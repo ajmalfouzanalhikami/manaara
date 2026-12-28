@@ -1,6 +1,6 @@
 name: apply-update
 on:
-    workflow_dispatch:
+  workflow_dispatch:
   push:
     paths:
       - 'site*.zip'
