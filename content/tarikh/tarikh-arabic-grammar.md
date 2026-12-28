@@ -35,4 +35,4 @@
 
 ജീവചരിത്രവും കൃതിയും: ബ്രിട്ടാനിക്ക, "Sībawayh" - https://www.britannica.com/biography/Sibawayh
 
-ഖുർആൻ: 12:2 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 12:2

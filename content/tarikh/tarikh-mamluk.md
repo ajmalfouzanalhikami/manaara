@@ -35,4 +35,4 @@
 
 ചരിത്രം: ബ്രിട്ടാനിക്ക, "Mamluk dynasty" - https://www.britannica.com/topic/Mamluk
 
-ഖുർആൻ: 4:59 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 4:59

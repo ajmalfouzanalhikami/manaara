@@ -176,3 +176,35 @@
     paint();
   });
 })();
+
+/* kids exercise: one click, marked at once, points kept for the page */
+(function () {
+  document.querySelectorAll('.ex').forEach(function (ex) {
+    var score = 0;
+    var scoreEl = ex.querySelector('.ex-score');
+    ex.querySelectorAll('.ex-q').forEach(function (q) {
+      var right = parseInt(q.getAttribute('data-a'), 10);
+      var pts = parseInt(q.getAttribute('data-pts'), 10) || 0;
+      var fb = q.querySelector('.ex-fb');
+      var opts = q.querySelectorAll('.ex-o');
+      opts.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (q.classList.contains('done')) return;
+          q.classList.add('done');
+          var i = parseInt(btn.getAttribute('data-i'), 10);
+          var ok = i === right;
+          opts.forEach(function (b) {
+            b.disabled = true;
+            if (parseInt(b.getAttribute('data-i'), 10) === right) b.classList.add('is-right');
+          });
+          if (!ok) btn.classList.add('is-wrong');
+          if (fb) fb.textContent = ok ? 'ശരി.' : 'അല്ല. ശരിയുത്തരം പച്ചയിൽ കാണിച്ചിരിക്കുന്നു.';
+          var e = q.querySelector('.ex-e');
+          if (e) e.hidden = false;
+          if (ok) score += pts;
+          if (scoreEl) scoreEl.textContent = score;
+        });
+      });
+    });
+  });
+})();

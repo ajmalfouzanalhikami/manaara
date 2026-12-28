@@ -37,6 +37,6 @@
 
 ജീവചരിത്രം: Encyclopedia.com, "Shafi'i, al- (C. 767-820)" - https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/shafii-al-c-767-820
 
-ഖുർആൻ: 4:59, 16:43 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 4:59, 16:43
 
 ഹദീസ്: തിർമിദി 2645; ഗ്രേഡിംഗ് ദുറാർ (الدرر السنية) ൽ നിന്ന് - https://dorar.net

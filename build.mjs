@@ -85,16 +85,12 @@ for (const p of pages) {
 }
 
 const bySlug = new Map();
-const seenSectionSlug = new Set();
 for (const p of pages) {
   if (!p.slug) { p.slug = path.basename(p.file || '', '.md'); console.warn('slug derived for', p.title, '->', p.slug); }
-  // URLs are /<section>/<slug>/, so the same slug may live in two sections
-  // (quran is in adisthanangal, granthalayam and kids). Only a clash inside one
-  // section is a real duplicate.
-  const sectionSlug = (p.section || '') + '/' + p.slug;
-  if (seenSectionSlug.has(sectionSlug)) throw new Error('Duplicate slug: ' + p.slug + ' in section ' + p.section);
-  seenSectionSlug.add(sectionSlug);
-  if (!bySlug.has(p.slug)) bySlug.set(p.slug, p);
+  if (p.section === 'kids') continue; // kids live in their own namespace (kidsBySlug)
+  const prior = bySlug.get(p.slug);
+  if (prior && prior.section === p.section) throw new Error('Duplicate slug: ' + p.slug + ' in ' + p.section);
+  if (!prior) bySlug.set(p.slug, p);
 }
 const secOf = (dir) => SECTIONS.find((s) => s.dir === dir);
 const ERAS = (dir) => (SECTIONS.find((x) => x.dir === dir) || {}).eras || [];
@@ -1172,6 +1168,8 @@ const portalHits = new Map();
     raw = raw.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
     const text = raw.replace(/<[^>]*>/g, ' ').replace(/&[a-z]+;/gi, ' ').toLowerCase();
     const found = PORTALS.filter((p) => text.includes(p));
+    const domains = [...new Set((text.match(/\b[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)*\.(?:com|org|net|sa|ae|cloud|io|dev|co|in|info|edu|me|app|site|xyz|tv)\b/g) || []))];
+    if (domains.length) found.push(...domains.map((d) => 'domain:' + d));
     if (found.length) portalHits.set(r, found);
   }
 })();

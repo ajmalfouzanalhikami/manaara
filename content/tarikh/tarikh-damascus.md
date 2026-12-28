@@ -39,4 +39,4 @@
 
 ഉമവി കാലം: ബ്രിട്ടാനിക്ക, "Umayyad dynasty" - https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history
 
-ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 49:13

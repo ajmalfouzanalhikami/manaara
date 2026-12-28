@@ -35,4 +35,4 @@
 
 പ്രതിയെക്കുറിച്ചുള്ള വിവരങ്ങൾ: University of Birmingham, Cadbury Research Library - https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is ; https://www.birmingham.ac.uk/news-archive/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world
 
-ഖുർആൻ: 15:9, 85:21-22 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 15:9, 85:21-22
