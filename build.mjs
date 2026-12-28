@@ -339,7 +339,7 @@ function head({ page, title, desc, canonical, type = 'website', jsonld = [], noi
 <link rel="manifest" href="${r}site.webmanifest">
 <link rel="preload" href="${r}assets/fonts/NotoSerifMalayalam-400-malayalam.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${r}assets/style.css">
-<script>try{var t=localStorage.getItem('ik-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem('ik-theme');if(t)document.documentElement.dataset.theme=t;var f=localStorage.getItem('manaara-font-scale');if(f)document.documentElement.style.setProperty('--font-scale',f)}catch(e){}</script>
 ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n')}
 </head>
 <body>
@@ -352,6 +352,9 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
       <a class="btn search-link" href="${r}search/" aria-label="തിരയുക">തിരയുക</a>
       <a class="btn kids-link" href="${r}kids/">കുട്ടികൾക്ക്</a>
       ${(cfg.sections || []).filter((s) => s.heroButton && s.dir !== 'kids').map((s) => `<a class="btn kids-link" href="${r}${s.dir}/">${esc(s.heroButton)}</a>`).join('')}
+      <a class="btn saved-link" href="${r}saved/">സൂക്ഷിച്ചവ</a>
+      <button class="font-dec" type="button" aria-label="അക്ഷരം ചെറുതാക്കുക">A−</button>
+      <button class="font-inc" type="button" aria-label="അക്ഷരം വലുതാക്കുക">A+</button>
       <button class="theme-btn" type="button" aria-label="നിറം മാറ്റുക" title="നിറം മാറ്റുക"><span aria-hidden="true">◐</span></button>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="tree-drawer" aria-label="വിഭാഗങ്ങൾ തുറക്കുക"><span class="menu-bars" aria-hidden="true"></span><span class="menu-txt">വിഭാഗങ്ങൾ</span></button>
     </div>
@@ -374,6 +377,10 @@ function foot(page) {
   <div class="wrap foot-base"><p>© ${new Date().getFullYear()} ${esc(cfg.name)}.</p></div>
 </footer>
 <script src="${r}assets/app.js" defer></script>
+<script src="${r}assets/bookmarks.js" defer></script>
+<script src="${r}assets/prayer.js" defer></script>
+<script src="${r}assets/dua.js" defer></script>
+<script src="${r}assets/courses.js" defer></script>
 <script>(function(){var b=document.querySelector('.theme-btn');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement;var cur=d.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var next=cur==='dark'?'light':'dark';d.dataset.theme=next;try{localStorage.setItem('ik-theme',next)}catch(e){}});})();</script>
 </body>
 </html>`;
@@ -461,6 +468,10 @@ function renderArticle(p) {
         .join('')}</section>`
     : '';
   const siblings = pagesIn(p.section).filter((x) => x.slug !== p.slug);
+  const secList = pagesIn(p.section);
+  const secIdx = secList.findIndex((x) => x.slug === p.slug);
+  const nextInSec = secIdx >= 0 && secIdx < secList.length - 1 ? secList[secIdx + 1] : null;
+  const nextReadHtml = nextInSec ? `<aside class="next-read"><p class="nr-label">അടുത്തത് വായിക്കൂ</p><a href="${rel(depthOf(p))}${p.section}/${nextInSec.slug}/">${esc(nextInSec.title)} →</a><div class="nr-progress" aria-hidden="true"><i style="width:${Math.round((secIdx + 1) / secList.length * 100)}%"></i></div><p class="nr-meta">${esc(sec.title)}: ${secIdx + 1} / ${secList.length} പേജ്</p></aside>` : '';
   const sibHtml = siblings.length
     ? `<section class="siblings"><h2>${esc(sec.title)}: മറ്റ് പേജുകൾ</h2><ul>${siblings
         .map((x) => `<li><a href="${rel(depthOf(p))}${x.section}/${x.slug}/">${esc(x.title)}</a></li>`)
@@ -489,7 +500,8 @@ function renderArticle(p) {
     ${p.level ? coursePager(p) : ''}
     ${refFootHtml}
     ${seriesHtml}
-    <div class="share-row"><button class="btn copy-link" type="button">ലിങ്ക് പകർത്തുക</button></div>
+    ${nextReadHtml}
+    <div class="share-row"><button class="btn bookmark-btn" type="button">സൂക്ഷിക്കുക</button><button class="btn copy-link" type="button">ലിങ്ക് പകർത്തുക</button><a class="btn wa-share" href="#" target="_blank" rel="noopener">WhatsApp</a><button class="btn share-card-btn" type="button">Share ചിത്രം</button></div>
     ${faqHtml}
     ${relHtml}
     ${EXERCISES[p.slug] ? exerciseHtml(p.slug, EXERCISES[p.slug]) : ''}
@@ -620,6 +632,14 @@ function renderHome() {
       </aside>
     </div>
   </section>
+  <section class="wrap prayer-wrap"><div id="prayer-widget" class="prayer-widget">
+    <div class="prayer-head"><h2>നമസ്കാര സമയം</h2><p class="hijri-line hijri-today"></p>
+    <label class="sr-only" for="prayer-place">സ്ഥലം</label>
+    <select id="prayer-place"><option value="kerala">കേരളം</option><option value="makkah">മക്ക</option><option value="madinah">മദീന</option><option value="riyadh">റിയാദ്</option><option value="geo">എന്റെ സ്ഥലം</option></select></div>
+    <p class="prayer-next" role="status">സമയം എടുക്കുന്നു…</p>
+    <ul class="prayer-list"></ul>
+    <p class="prayer-note">സമയങ്ങൾ കണക്കുകൂട്ടിയതാണ്; പ്രാദേശിക പള്ളിയിലെ സമയം ഉറപ്പാക്കുക.</p>
+  </div></section>
   <section class="wrap home-secs">
     <h2 class="sr-only">വിഭാഗങ്ങൾ</h2>
     <ul class="sec-grid">${secCards}</ul>
@@ -729,6 +749,8 @@ function kidsFoot() {
   </div>
 </footer>
 <script src="/assets/app.js" defer></script>
+<script src="/assets/kids-quiz.js" defer></script>
+<script src="/assets/kids-games.js" defer></script>
 </body>
 </html>`;
 }
@@ -747,6 +769,7 @@ function renderKidsHome() {
     <p class="k-lede">ഇവിടെ ഓരോ പേജിലും ഒരു കാര്യം മാത്രം. വായിച്ചു തുടങ്ങാം.</p>
     <span class="k-hero-rule" aria-hidden="true">${MOTIF.rule()}</span>
   </section>
+  <p class="k-games-link"><a href="games/">കളികൾ കളിക്കാം ★</a></p>
   <ul class="k-grid">${cards}</ul>
 </main>
 ${kidsFoot()}`;
@@ -993,6 +1016,215 @@ function renderKidsPage(p) {
 ${kidsFoot()}`;
 }
 
+
+/* ---------- dua library, saved, seerah timeline ---------- */
+const DUAS = [
+  { t: 'രാവിലെ', topic: 'ravile', title: 'രാവിലെ പറയുന്ന ദുആ', ar: 'اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ', ml: 'അല്ലാഹുവേ, നിന്റെ (അനുഗ്രഹം) കൊണ്ടാണ് ഞങ്ങൾ പ്രഭാതത്തിലെത്തിയത്, നിന്റെ കൊണ്ടാണ് സായാഹ്നത്തിലെത്തിയത്, നിന്റെ കൊണ്ടാണ് ഞങ്ങൾ ജീവിക്കുന്നത്, നിന്റെ കൊണ്ടാണ് മരിക്കുന്നത്, നിന്റെ അടുക്കലേക്കാണ് ഉയിർത്തെഴുന്നേൽപ്പ്.', src: 'തിർമിദി: 3391' },
+  { t: 'വൈകുന്നേരം', topic: 'ravile', title: 'വൈകുന്നേരം പറയുന്ന ദുആ', ar: 'اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ', ml: 'അല്ലാഹുവേ, നിന്റെ (അനുഗ്രഹം) കൊണ്ടാണ് ഞങ്ങൾ സായാഹ്നത്തിലെത്തിയത്, നിന്റെ കൊണ്ടാണ് പ്രഭാതത്തിലെത്തിയത്, നിന്റെ കൊണ്ടാണ് ഞങ്ങൾ ജീവിക്കുന്നത്, നിന്റെ കൊണ്ടാണ് മരിക്കുന്നത്, നിന്റെ അടുക്കലേക്കാണ് മടക്കം.', src: 'തിർമിദി: 3391' },
+  { t: 'ഉറക്കം', topic: 'urakkam', title: 'ഉറങ്ങുമ്പോൾ', ar: 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا', ml: 'അല്ലാഹുവേ, നിന്റെ നാമത്തിൽ ഞാൻ മരിക്കുകയും (ഉറങ്ങുകയും) ജീവിക്കുകയും (ഉണരുകയും) ചെയ്യുന്നു.', src: 'ബുഖാരി: 6324' },
+  { t: 'ഉണരുമ്പോൾ', topic: 'urakkam', title: 'ഉണരുമ്പോൾ', ar: 'الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ', ml: 'ഞങ്ങളെ മരിപ്പിച്ച ശേഷം ജീവിപ്പിച്ച അല്ലാഹുവിന് സ്തുതി; അവന്റെ അടുക്കലേക്കാണ് ഉയിർത്തെഴുന്നേൽപ്പ്.', src: 'ബുഖാരി: 6324' },
+  { t: 'ഭക്ഷണം', topic: 'bhakshanam', title: 'ഭക്ഷണത്തിന് മുമ്പ്', ar: 'بِسْمِ اللَّهِ', ml: 'അല്ലാഹുവിന്റെ നാമത്തിൽ (തുടങ്ങുന്നു).', src: 'ബുഖാരി: 5376, മുസ്‌ലിം: 2022' },
+  { t: 'ഭക്ഷണം', topic: 'bhakshanam', title: 'ഭക്ഷണത്തിന് ശേഷം', ar: 'الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ', ml: 'എന്റെ യാതൊരു ശക്തിയും കഴിവും ഇല്ലാതെ എനിക്ക് ഇത് ഭക്ഷിപ്പിക്കുകയും ഉപജീവനമായി നൽകുകയും ചെയ്ത അല്ലാഹുവിന് സ്തുതി.', src: 'അബൂദാവൂദ്: 4023, തിർമിദി: 3458' },
+  { t: 'വീട്', topic: 'veedu', title: 'വീട്ടിൽ നിന്ന് ഇറങ്ങുമ്പോൾ', ar: 'بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ', ml: 'അല്ലാഹുവിന്റെ നാമത്തിൽ; അല്ലാഹുവിൽ ഞാൻ ഭരമേൽപ്പിച്ചു; അല്ലാഹുവിനെക്കൊണ്ടല്ലാതെ യാതൊരു ശക്തിയും കഴിവുമില്ല.', src: 'അബൂദാവൂദ്: 5095, തിർമിദി: 3426' },
+  { t: 'വീട്', topic: 'veedu', title: 'വീട്ടിൽ പ്രവേശിക്കുമ്പോൾ', ar: 'بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا', ml: 'അല്ലാഹുവിന്റെ നാമത്തിൽ ഞങ്ങൾ പ്രവേശിച്ചു, അല്ലാഹുവിന്റെ നാമത്തിൽ ഞങ്ങൾ ഇറങ്ങി, ഞങ്ങളുടെ രക്ഷിതാവിൽ ഞങ്ങൾ ഭരമേൽപ്പിച്ചു.', src: 'അബൂദാവൂദ്: 5096' },
+  { t: 'പള്ളി', topic: 'palli', title: 'പള്ളിയിൽ പ്രവേശിക്കുമ്പോൾ', ar: 'اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ', ml: 'അല്ലാഹുവേ, നിന്റെ കാരുണ്യത്തിന്റെ വാതിലുകൾ എനിക്ക് തുറന്നുതരണേ.', src: 'മുസ്‌ലിം: 713' },
+  { t: 'പള്ളി', topic: 'palli', title: 'പള്ളിയിൽ നിന്ന് ഇറങ്ങുമ്പോൾ', ar: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ', ml: 'അല്ലാഹുവേ, നിന്റെ ഔദാര്യത്തിൽ നിന്ന് ഞാൻ നിന്നോട് ചോദിക്കുന്നു.', src: 'മുസ്‌ലിം: 713' },
+  { t: 'യാത്ര', topic: 'yathra', title: 'യാത്രയുടെ ദുആ', ar: 'اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ', ml: 'അല്ലാഹു ഏറ്റവും വലിയവൻ (മൂന്ന് തവണ). ഇതിനെ ഞങ്ങൾക്ക് കീഴ്പ്പെടുത്തിത്തന്നവൻ പരിശുദ്ധൻ; ഞങ്ങൾക്ക് അതിന് കഴിവുണ്ടായിരുന്നില്ല. തീർച്ചയായും ഞങ്ങൾ ഞങ്ങളുടെ രക്ഷിതാവിലേക്ക് മടങ്ങുന്നവരാണ്. അല്ലാഹുവേ, ഈ യാത്രയിൽ നന്മയും തഖ്‌വയും നീ തൃപ്തിപ്പെടുന്ന പ്രവൃത്തിയും ഞങ്ങൾ നിന്നോട് ചോദിക്കുന്നു. അല്ലാഹുവേ, ഈ യാത്ര ഞങ്ങൾക്ക് എളുപ്പമാക്കുകയും അതിന്റെ ദൂരം ചുരുക്കിത്തരികയും ചെയ്യണേ.', src: 'മുസ്‌ലിം: 1342' },
+  { t: 'രോഗം', topic: 'rogam', title: 'രോഗിയെ സന്ദർശിക്കുമ്പോൾ', ar: 'أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ', ml: 'മഹത്തായ അർശിന്റെ രക്ഷിതാവായ മഹാനായ അല്ലാഹുവോട് നിന്നെ സുഖപ്പെടുത്താൻ ഞാൻ ചോദിക്കുന്നു. (ഏഴ് തവണ)', src: 'അബൂദാവൂദ്: 3106, തിർമിദി: 2083' },
+  { t: 'രോഗം', topic: 'rogam', title: 'വേദനയുള്ളിടത്ത്', ar: 'بِسْمِ اللَّهِ', ml: 'അല്ലാഹുവിന്റെ നാമത്തിൽ (മൂന്ന് തവണ). ശേഷം: أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ — ഞാൻ അനുഭവിക്കുന്നതും ഭയപ്പെടുന്നതുമായ തിന്മയിൽ നിന്ന് അല്ലാഹുവിനെയും അവന്റെ കഴിവിനെയും കൊണ്ട് ഞാൻ കാവൽ തേടുന്നു (ഏഴ് തവണ).', src: 'മുസ്‌ലിം: 2202' },
+  { t: 'സങ്കടം', topic: 'sankadam', title: 'സങ്കടവും ഉത്കണ്ഠയും', ar: 'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ', ml: 'അല്ലാഹുവേ, ഉത്കണ്ഠയിൽ നിന്നും സങ്കടത്തിൽ നിന്നും, കഴിവില്ലായ്മയിൽ നിന്നും മടിയിൽ നിന്നും, പിശുക്കിൽ നിന്നും ഭീരുത്വത്തിൽ നിന്നും, കടത്തിന്റെ ഭാരത്തിൽ നിന്നും ആളുകളുടെ ആധിപത്യത്തിൽ നിന്നും നിന്നെക്കൊണ്ട് ഞാൻ കാവൽ തേടുന്നു.', src: 'ബുഖാരി: 6369' },
+  { t: 'സങ്കടം', topic: 'sankadam', title: 'വിഷമത്തിൽ', ar: 'لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ', ml: 'മഹാനും സഹനശീലനുമായ അല്ലാഹുവല്ലാതെ ആരാധ്യനില്ല. മഹത്തായ അർശിന്റെ രക്ഷിതാവായ അല്ലാഹുവല്ലാതെ ആരാധ്യനില്ല. ആകാശങ്ങളുടെയും ഭൂമിയുടെയും മഹത്തായ അർശിന്റെയും രക്ഷിതാവായ അല്ലാഹുവല്ലാതെ ആരാധ്യനില്ല.', src: 'ബുഖാരി: 6346, മുസ്‌ലിം: 2730' },
+  { t: 'അറിവ്', topic: 'arivu', title: 'അറിവിനായി', ar: 'رَّبِّ زِدْنِي عِلْمًا', ml: 'എന്റെ രക്ഷിതാവേ, എനിക്ക് അറിവ് വർധിപ്പിച്ചുതരണേ.', src: 'ഖുർആൻ 20:114' },
+  { t: 'അറിവ്', topic: 'arivu', title: 'ഉപകാരമുള്ള അറിവ്', ar: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا', ml: 'അല്ലാഹുവേ, ഉപകാരമുള്ള അറിവും നല്ല ഉപജീവനവും സ്വീകരിക്കപ്പെടുന്ന പ്രവൃത്തിയും ഞാൻ നിന്നോട് ചോദിക്കുന്നു.', src: 'ഇബ്നു മാജ: 925' },
+  { t: 'മാതാപിതാക്കൾ', topic: 'kudumbam', title: 'മാതാപിതാക്കൾക്കായി', ar: 'رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا', ml: 'എന്റെ രക്ഷിതാവേ, ചെറുപ്പത്തിൽ അവർ എന്നെ വളർത്തിയതുപോലെ അവരോട് നീ കാരുണ്യം കാണിക്കണേ.', src: 'ഖുർആൻ 17:24' },
+  { t: 'കുടുംബം', topic: 'kudumbam', title: 'കുടുംബത്തിനായി', ar: 'رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا', ml: 'ഞങ്ങളുടെ രക്ഷിതാവേ, ഞങ്ങളുടെ ഇണകളിൽ നിന്നും സന്തതികളിൽ നിന്നും കൺകുളിർമ ഞങ്ങൾക്ക് നൽകുകയും ഞങ്ങളെ സൂക്ഷ്മതയുള്ളവർക്ക് മാതൃകയാക്കുകയും ചെയ്യണേ.', src: 'ഖുർആൻ 25:74' },
+  { t: 'ഇഹലോകവും പരലോകവും', topic: 'nallathu', title: 'ഇഹലോകത്തും പരലോകത്തും നന്മ', ar: 'رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ', ml: 'ഞങ്ങളുടെ രക്ഷിതാവേ, ഇഹലോകത്ത് ഞങ്ങൾക്ക് നന്മ നൽകുകയും പരലോകത്ത് നന്മ നൽകുകയും നരകശിക്ഷയിൽ നിന്ന് ഞങ്ങളെ കാക്കുകയും ചെയ്യണേ.', src: 'ഖുർആൻ 2:201' },
+  { t: 'ക്ഷമ', topic: 'nallathu', title: 'ഹൃദയത്തിന്റെ ഉറപ്പിനായി', ar: 'يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ', ml: 'ഹൃദയങ്ങളെ മാറ്റിമറിക്കുന്നവനേ, എന്റെ ഹൃദയത്തെ നിന്റെ ദീനിൽ ഉറപ്പിച്ചുനിർത്തണേ.', src: 'തിർമിദി: 3522' },
+  { t: 'മഴ', topic: 'mazha', title: 'മഴ പെയ്യുമ്പോൾ', ar: 'اللَّهُمَّ صَيِّبًا نَافِعًا', ml: 'അല്ലാഹുവേ, ഉപകാരമുള്ള മഴയാക്കണേ.', src: 'ബുഖാരി: 1032' },
+  { t: 'കണ്ണാടി', topic: 'nallathu', title: 'നല്ല സ്വഭാവത്തിനായി', ar: 'اللَّهُمَّ أَنْتَ حَسَّنْتَ خَلْقِي فَحَسِّنْ خُلُقِي', ml: 'അല്ലാഹുവേ, നീ എന്റെ രൂപം നന്നാക്കി; അതിനാൽ എന്റെ സ്വഭാവവും നന്നാക്കണേ.', src: 'അഹ്മദ്: 3823' },
+];
+function renderDua() {
+  const pseudo = { slug: 'dua', section: null, depth: 1, title: 'ദുആകൾ', kind: 'page' };
+  const topics = [['all', 'എല്ലാം'], ['ravile', 'രാവിലെ/വൈകുന്നേരം'], ['urakkam', 'ഉറക്കം'], ['bhakshanam', 'ഭക്ഷണം'], ['veedu', 'വീട്'], ['palli', 'പള്ളി'], ['yathra', 'യാത്ര'], ['rogam', 'രോഗം'], ['sankadam', 'സങ്കടം'], ['arivu', 'അറിവ്'], ['kudumbam', 'കുടുംബം'], ['mazha', 'മഴ'], ['nallathu', 'നല്ലത്']];
+  const chips = topics.map(([k, label], i) => `<button type="button" class="dua-chip${i === 0 ? ' is-on' : ''}" data-topic="${k}">${label}</button>`).join('');
+  const cards = DUAS.map((d) => `<article class="dua-card" data-topic="${d.topic}">
+    <h2 class="dua-title">${esc(d.title)}</h2>
+    <p class="ar" lang="ar" dir="rtl">${esc(d.ar)}</p>
+    <p class="dua-ml">${esc(d.ml)}</p>
+    <p class="dua-src">ഉറവിടം: ${esc(d.src)}</p>
+    <div class="dua-actions"><button type="button" class="btn" data-dua-copy>പകർത്തുക</button><button type="button" class="btn" data-dua-share>WhatsApp</button></div>
+  </article>`).join('');
+  const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'ദുആകൾ', url: BASE + '/dua/', inLanguage: 'ml' }];
+  return head({ page: pseudo, title: `ദുആകൾ | ${cfg.name}`, desc: 'വിഷയം തിരിച്ച് ദുആകൾ: അറബി പാഠവും മലയാള അർത്ഥവും ഉറവിടവും സഹിതം.', canonical: BASE + '/dua/', jsonld }) + `
+<main id="main" class="wrap">
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>ദുആകൾ</span></nav>
+  <header class="sec-head"><h1>ദുആകൾ</h1><p class="lede">വിഷയം തിരഞ്ഞെടുക്കുക. ഓരോ ദുആയുടെയും അറബിയും അർത്ഥവും ഉറവിടവും നൽകിയിരിക്കുന്നു.</p></header>
+  <div id="dua-library">
+    <div class="dua-chips" role="group" aria-label="വിഷയം">${chips}</div>
+    <div class="dua-grid">${cards}</div>
+  </div>
+</main>
+${foot(pseudo)}`;
+}
+function renderSaved() {
+  const pseudo = { slug: 'saved', section: null, depth: 1, title: 'സൂക്ഷിച്ചവ', kind: 'page' };
+  return head({ page: pseudo, title: `സൂക്ഷിച്ചവ | ${cfg.name}`, desc: 'നിങ്ങൾ സൂക്ഷിച്ച ലേഖനങ്ങൾ, ഈ ഉപകരണത്തിൽ തന്നെ.', canonical: BASE + '/saved/', noindex: true }) + `
+<main id="main" class="wrap">
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>സൂക്ഷിച്ചവ</span></nav>
+  <header class="sec-head"><h1>സൂക്ഷിച്ചവ</h1><p class="lede">നിങ്ങൾ സൂക്ഷിച്ച ലേഖനങ്ങൾ ഇവിടെ. ഇവ ഈ ഉപകരണത്തിൽ മാത്രമാണ് സൂക്ഷിക്കുന്നത്.</p></header>
+  <ul id="saved-list" class="cards"></ul>
+  <noscript><p class="empty">സൂക്ഷിച്ചവ കാണാൻ ജാവാസ്ക്രിപ്റ്റ് വേണം.</p></noscript>
+</main>
+${foot(pseudo)}`;
+}
+const SEERAH = [
+  ['ആനക്കാരുടെ വർഷം', '570 CE', 'നബി ﷺയുടെ ജനനം മക്കയിൽ.', 'katha-birth'],
+  ['കുട്ടിക്കാലം', '570–576 CE', 'ഹലീമയുടെ അടുക്കൽ, പിന്നെ മാതാവ് ആമിനയുടെ കൂടെ.', 'katha-halima'],
+  ['മാതാവിന്റെ വേർപാട്', '576 CE', 'അബ്‌വയിൽ വെച്ച് ആമിന (റ) മരിക്കുന്നു.', 'katha-abwa'],
+  ['പിതാമഹന്റെ സംരക്ഷണം', '576–578 CE', 'അബ്ദുൽ മുത്തലിബിന്റെ കൂടെ; ശേഷം അബൂത്വാലിബിന്റെ കൂടെ.', 'katha-grandfather'],
+  ['ആട്ടിടയൻ', 'കൗമാരം', 'മക്കയിലെ ആടുകളെ മേയ്ക്കുന്ന കാലം.', 'katha-shepherd'],
+  ['ബഹീറ', 'ഏകദേശം 582 CE', 'ശാമിലേക്കുള്ള യാത്രയിൽ ബഹീറ എന്ന സന്യാസിയുമായുള്ള കൂടിക്കാഴ്ച.', 'katha-bahira'],
+  ['ഹിൽഫുൽ ഫുദൂൽ', 'ഏകദേശം 590 CE', 'അക്രമത്തിനെതിരായ ഉടമ്പടിയിൽ പങ്കാളിത്തം.', 'katha-hilf'],
+  ['ഖദീജ (റ)യുമായുള്ള വിവാഹം', 'ഏകദേശം 595 CE', '25-ാം വയസ്സിൽ ഖദീജ (റ)യെ വിവാഹം ചെയ്യുന്നു.', 'katha-marriage'],
+  ['കഅ്ബ പുതുക്കൽ', 'ഏകദേശം 605 CE', 'ഹജറുൽ അസ്‌വദ് സ്ഥാപിക്കുന്നതിലെ തർക്കം പരിഹരിക്കുന്നു.', 'katha-kaba'],
+  ['ഹിറാ ഗുഹ', '610 CE വരെ', 'ഏകാന്തതയിൽ ചിന്തയും ആരാധനയും.', 'katha-hira'],
+  ['ആദ്യ വഹ്‌യ്', '610 CE, റമദാൻ', 'ഹിറയിൽ ജിബ്‌രീൽ (അ) വരുന്നു; സൂറ അലഖിന്റെ ആദ്യ വചനങ്ങൾ.', 'katha-iqra'],
+  ['ആദ്യ വിശ്വാസികൾ', '610 CE', 'ഖദീജ (റ), അബൂബകർ (റ), അലി (റ), സൈദ് (റ).', 'katha-first-believers'],
+  ['സങ്കടത്തിന്റെ വർഷം', '10 പ്രവാചക വർഷം', 'ഖദീജ (റ)യുടെയും അബൂത്വാലിബിന്റെയും വേർപാട്.', 'katha-fatra'],
+  ['ഹിജ്റ', '1 ഹി / 622 CE', 'മക്കയിൽ നിന്ന് മദീനയിലേക്ക്.', 'katha-abubakr'],
+  ['ബദർ', '2 ഹി / 624 CE', 'ആദ്യത്തെ വലിയ യുദ്ധം.', null],
+  ['ഉഹുദ്', '3 ഹി / 625 CE', 'ഉഹുദ് യുദ്ധം.', null],
+  ['ഖന്ദഖ്', '5 ഹി / 627 CE', 'കിടങ്ങ് യുദ്ധം.', null],
+  ['ഹുദൈബിയ', '6 ഹി / 628 CE', 'ഹുദൈബിയ ഉടമ്പടി.', null],
+  ['മക്കാ വിജയം', '8 ഹി / 630 CE', 'മക്ക സമാധാനപരമായി തുറക്കുന്നു.', null],
+  ['വിടവാങ്ങൽ ഹജ്ജ്', '10 ഹി / 632 CE', 'അറഫയിലെ പ്രസംഗം.', null],
+  ['വഫാത്ത്', '11 ഹി / 632 CE', 'മദീനയിൽ നബി ﷺയുടെ വേർപാട്.', null],
+];
+function renderTimeline() {
+  const pseudo = { slug: 'timeline', section: 'tarikh', depth: 2, title: 'സീറത്ത് കാലരേഖ', kind: 'page' };
+  const items = SEERAH.map(([title, when, desc, slug]) => `<li class="tl-item">
+    <span class="tl-dot" aria-hidden="true"></span>
+    <p class="tl-when">${esc(when)}</p>
+    <h2 class="tl-title">${slug ? `<a href="../${slug}/">${esc(title)}</a>` : esc(title)}</h2>
+    <p class="tl-desc">${esc(desc)}</p>
+  </li>`).join('');
+  const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'സീറത്ത് കാലരേഖ', url: BASE + '/tarikh/timeline/', inLanguage: 'ml' }];
+  return head({ page: pseudo, title: `സീറത്ത് കാലരേഖ | ${cfg.name}`, desc: 'നബി ﷺയുടെ ജീവിതത്തിലെ പ്രധാന സംഭവങ്ങൾ, ജനനം മുതൽ വഫാത്ത് വരെ ക്രമത്തിൽ.', canonical: BASE + '/tarikh/timeline/', jsonld }) + `
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="പാത"><a href="../../">ഹോം</a> <span aria-hidden="true">›</span> <a href="../">ചരിത്രം</a> <span aria-hidden="true">›</span> <span>സീറത്ത് കാലരേഖ</span></nav>
+  <header class="art-head"><h1>സീറത്ത് കാലരേഖ</h1><p class="meta">ജനനം മുതൽ വഫാത്ത് വരെ; കഥയുള്ള സംഭവങ്ങളിൽ ലിങ്ക് ഉണ്ട്.</p></header>
+  <ol class="timeline">${items}</ol>
+</main>
+${foot(pseudo)}`;
+}
+
+
+/* ---------- hijri, courses, community, kids games ---------- */
+function renderHijri() {
+  const pseudo = { slug: 'hijri', section: null, depth: 1, title: 'ഹിജ്റി കലണ്ടർ', kind: 'page' };
+  const days = [
+    ['1 മുഹർറം', 'ഹിജ്റി വർഷാരംഭം'],
+    ['10 മുഹർറം', 'ആശൂറാഅ് — നോമ്പ് സുന്നത്ത് (ബുഖാരി: 2004, മുസ്‌ലിം: 1130)'],
+    ['12 റബീഉൽ അവ്വൽ', 'നബി ﷺയുടെ ജനനത്തെക്കുറിച്ച് ചരിത്രഗ്രന്ഥങ്ങളിൽ പരാമർശം'],
+    ['27 റജബ്', 'ഇസ്റാഉം മിഅ്റാജും നടന്നതായി പ്രസിദ്ധം'],
+    ['1 റമദാൻ', 'റമദാൻ നോമ്പ് തുടങ്ങുന്നു'],
+    ['ലൈലത്തുൽ ഖദ്ർ', 'റമദാനിലെ അവസാന പത്തിലെ ഒറ്റ രാത്രികളിൽ തേടുക (ബുഖാരി: 2017)'],
+    ['1 ശവ്വാൽ', 'ഈദുൽ ഫിത്വ്ർ'],
+    ['9 ദുൽഹിജ്ജ', 'അറഫാ ദിനം — ഹജ്ജ് ചെയ്യാത്തവർക്ക് നോമ്പ് സുന്നത്ത് (മുസ്‌ലിം: 1162)'],
+    ['10 ദുൽഹിജ്ജ', 'ഈദുൽ അദ്‌ഹാ'],
+    ['11–13 ദുൽഹിജ്ജ', 'തശ്‌രീഖ് ദിനങ്ങൾ'],
+  ];
+  const rows = days.map(([d, what]) => `<tr><td><strong>${esc(d)}</strong></td><td>${esc(what)}</td></tr>`).join('');
+  return head({ page: pseudo, title: `ഹിജ്റി കലണ്ടർ | ${cfg.name}`, desc: 'ഇന്നത്തെ ഹിജ്റി തീയതിയും വർഷത്തിലെ പ്രധാന ദിനങ്ങളും.', canonical: BASE + '/hijri/' }) + `
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>ഹിജ്റി കലണ്ടർ</span></nav>
+  <header class="art-head"><h1>ഹിജ്റി കലണ്ടർ</h1>
+  <p class="hijri-line">ഇന്ന്: <span class="hijri-today"></span></p>
+  <p class="meta">തീയതി ഉമ്മുൽ ഖുറാ കണക്കനുസരിച്ച്; പ്രാദേശിക ചന്ദ്രദർശനം അനുസരിച്ച് ഒരു ദിവസം വ്യത്യാസം വരാം.</p></header>
+  <h2>പ്രധാന ദിനങ്ങൾ</h2>
+  <div class="table-wrap"><table><thead><tr><th>തീയതി</th><th>ദിനം</th></tr></thead><tbody>${rows}</tbody></table></div>
+</main>
+${foot(pseudo)}`;
+}
+function renderCourses() {
+  const pseudo = { slug: 'courses', section: null, depth: 1, title: 'പാഠപരമ്പര', kind: 'page' };
+  const defs = [
+    ['aqeeda-path', 'അഖീദ പാഠപരമ്പര', 'aqeeda', 'വിശ്വാസത്തിന്റെ അടിത്തറ ക്രമത്തിൽ.'],
+    ['fiqh-path', 'ഫിഖ്ഹ് പാഠപരമ്പര', 'fiqh', 'ദൈനംദിന കർമ്മശാസ്ത്രം ക്രമത്തിൽ.'],
+    ['tarikh-path', 'ചരിത്ര പാഠപരമ്പര', 'tarikh', 'സീറത്തും ചരിത്രവും ക്രമത്തിൽ.'],
+  ];
+  const cards = defs.map(([id, title, dir, desc]) => {
+    const list = pagesIn(dir).slice(0, 10);
+    const items = list.map((p) => `<li><label><input type="checkbox" class="course-check" value="${esc(p.slug)}"> <a href="../${dir}/${p.slug}/">${esc(p.title)}</a></label></li>`).join('');
+    return `<section class="course-card" data-course="${id}">
+      <h2>${esc(title)}</h2><p>${esc(desc)}</p>
+      <div class="nr-progress" aria-hidden="true"><i style="width:0%"></i></div>
+      <p class="course-meta nr-meta"></p>
+      <ol>${items}</ol>
+      <div class="cert-box" hidden>
+        <div class="cert"><p>മനാറ</p><h3>പാഠപരമ്പര പൂർത്തിയാക്കി</h3>
+        <p class="cert-who">വിദ്യാർത്ഥി</p><p>${esc(title)} മുഴുവൻ വായിച്ചു തീർത്തു.</p>
+        <p class="cert-date"></p></div>
+        <p class="no-print"><label>പേര്: <input type="text" class="cert-name" placeholder="നിങ്ങളുടെ പേര്"></label>
+        <button type="button" class="btn cert-print">സർട്ടിഫിക്കറ്റ് print ചെയ്യുക</button></p>
+      </div>
+    </section>`;
+  }).join('');
+  return head({ page: pseudo, title: `പാഠപരമ്പര | ${cfg.name}`, desc: 'അഖീദ, ഫിഖ്ഹ്, ചരിത്രം — ക്രമത്തിൽ വായിക്കാനുള്ള പാഠപരമ്പരകൾ, പുരോഗതി സഹിതം.', canonical: BASE + '/courses/' }) + `
+<main id="main" class="wrap">
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>പാഠപരമ്പര</span></nav>
+  <header class="sec-head"><h1>പാഠപരമ്പര</h1><p class="lede">ഓരോ വിഷയവും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും.</p></header>
+  ${cards}
+</main>
+${foot(pseudo)}`;
+}
+function renderCommunity() {
+  const pseudo = { slug: 'community', section: null, depth: 1, title: 'ചോദ്യങ്ങളും ഉത്തരങ്ങളും', kind: 'page' };
+  const qa = [
+    ['ചോദ്യം എങ്ങനെ അയയ്ക്കാം?', 'താഴെയുള്ള ഫോമിൽ ചോദ്യം എഴുതി WhatsApp വഴിയോ email വഴിയോ അയയ്ക്കാം. ഉത്തരം തയ്യാറാകുമ്പോൾ ഈ പേജിൽ ചേർക്കും.'],
+    ['ഉത്തരം എപ്പോൾ കിട്ടും?', 'ഓരോ ചോദ്യവും ഉറവിടം പരിശോധിച്ച് എഴുതുന്നതിനാൽ കുറച്ച് സമയം എടുക്കും. വ്യക്തിപരമായ ഫത്‌വകൾക്ക് അടുത്തുള്ള പണ്ഡിതനെ സമീപിക്കുക.'],
+  ];
+  const qaHtml = qa.map(([q, a]) => `<details><summary>${esc(q)}</summary><div class="faq-a"><p>${esc(a)}</p></div></details>`).join('');
+  return head({ page: pseudo, title: `ചോദ്യങ്ങളും ഉത്തരങ്ങളും | ${cfg.name}`, desc: 'മനാറയിലേക്ക് ചോദ്യം അയയ്ക്കുക; തിരഞ്ഞെടുത്ത ഉത്തരങ്ങൾ ഇവിടെ പ്രസിദ്ധീകരിക്കും.', canonical: BASE + '/community/' }) + `
+<main id="main" class="wrap article">
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>ചോദ്യങ്ങളും ഉത്തരങ്ങളും</span></nav>
+  <header class="art-head"><h1>ചോദ്യങ്ങളും ഉത്തരങ്ങളും</h1>
+  <p class="meta">ഇവിടെ live comment ഇല്ല. ചോദ്യം WhatsApp/email വഴി അയയ്ക്കുക; ഉറവിടത്തോടെ തയ്യാറാക്കിയ ഉത്തരങ്ങൾ ഈ പേജിൽ ചേർക്കും.</p></header>
+  <form id="ask-form" class="ask-form" onsubmit="return false">
+    <label>പേര് (വേണമെങ്കിൽ) <input id="ask-name" type="text" autocomplete="name"></label>
+    <label>വിഷയം <select id="ask-topic"><option>അഖീദ</option><option>ഫിഖ്ഹ്</option><option>ഖുർആൻ</option><option>ഹദീസ്</option><option>ചരിത്രം</option><option>കുടുംബം</option><option>മറ്റുള്ളവ</option></select></label>
+    <label>ചോദ്യം <textarea id="ask-q" rows="4" required placeholder="നിങ്ങളുടെ ചോദ്യം എഴുതുക"></textarea></label>
+    <div class="share-row"><button type="button" class="btn btn-primary" id="ask-wa">WhatsApp വഴി അയയ്ക്കുക</button>
+    <button type="button" class="btn" id="ask-mail">Email വഴി അയയ്ക്കുക</button></div>
+  </form>
+  <section class="faq"><h2>പതിവ് ചോദ്യങ്ങൾ</h2>${qaHtml}</section>
+</main>
+${foot(pseudo)}`;
+}
+function renderKidsGames() {
+  const pseudo = { slug: 'games', section: 'kids', depth: 2, title: 'കളികൾ' };
+  const colour = (label, paths) => `<figure class="colour-page"><svg viewBox="0 0 300 300" role="img" aria-label="${label}">${paths}</svg><figcaption>${label}</figcaption><button type="button" class="btn colour-print">Print ചെയ്യുക</button></figure>`;
+  const mosque = colour('പള്ളി', '<g fill="none" stroke="#222" stroke-width="3"><path d="M60 260 V150 Q150 60 240 150 V260 Z"/><path d="M150 60 V30"/><circle cx="150" cy="24" r="8"/><path d="M125 260 V200 Q150 175 175 200 V260"/><rect x="30" y="110" width="18" height="150"/><path d="M24 110 Q39 80 54 110"/><rect x="252" y="110" width="18" height="150"/><path d="M246 110 Q261 80 276 110"/></g>');
+  const moon = colour('ചന്ദ്രനും നക്ഷത്രവും', '<g fill="none" stroke="#222" stroke-width="3"><path d="M190 40 A115 115 0 1 0 190 260 A90 90 0 1 1 190 40 Z"/><path d="M225 90 l10 26 28 2 -21 18 6 27 -23 -15 -23 15 6 -27 -21 -18 28 -2 Z"/></g>');
+  const kaaba = colour('കഅ്ബ', '<g fill="none" stroke="#222" stroke-width="3"><rect x="70" y="90" width="160" height="160"/><path d="M70 90 L110 50 H270 L230 90"/><path d="M230 90 V250 L270 210 V50"/><rect x="70" y="130" width="160" height="26"/><rect x="185" y="185" width="34" height="65"/></g>');
+  return kidsHead({ page: pseudo, title: 'കളികൾ | മനാറ കുട്ടികൾക്ക്', desc: 'ഓർമ്മക്കളി, അറബി അക്ഷരക്കളി, നിറം കൊടുക്കാനുള്ള ചിത്രങ്ങൾ.', canonical: BASE + '/kids/games/' }) + `
+<main id="main" class="k-wrap">
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>കളികൾ</span></nav>
+  <h1 class="k-games-title">കളികൾ</h1>
+  <div id="kids-games">
+    <section class="game-box"><h2>ഓർമ്മക്കളി</h2><p id="memory-status" role="status"></p>
+      <div id="memory-game" class="memory-grid"></div>
+      <button type="button" class="btn" id="memory-restart">വീണ്ടും കളിക്കാം</button></section>
+    <section class="game-box"><h2>അറബി അക്ഷരക്കളി</h2><p id="letter-status" role="status"></p>
+      <div id="letter-game"></div>
+      <button type="button" class="btn" id="letter-restart">വീണ്ടും കളിക്കാം</button></section>
+    <section class="game-box"><h2>നിറം കൊടുക്കാം</h2>
+      <div class="colour-grid">${mosque}${moon}${kaaba}</div></section>
+  </div>
+</main>
+${kidsFoot()}`;
+}
+
 /* ---------- write ---------- */
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
@@ -1085,12 +1317,32 @@ write('index.html', renderHome());
 write('search/index.html', renderSearch());
 write('kids/index.html', renderKidsHome());
 for (const p of kidsPages) write(`kids/${p.slug}/index.html`, renderKidsPage(p));
-write('search-index.json', JSON.stringify(pages.map((p) => ({
-  path: urlOf(p), title: p.title, desc: p.desc,
-  sec: p.section ? (secOf(p.section) || {}).short || '' : '',
-  k: p.keywords || '',
-}))));
+write('search-index.json', JSON.stringify([
+  ...pages.map((p) => ({
+    path: urlOf(p), title: p.title, desc: p.desc,
+    sec: p.section ? (secOf(p.section) || {}).short || '' : '',
+    k: ((p.keywords || '') + ' ' + p.slug.replace(/-/g, ' ') + ' ' + (p.section || '')).trim(),
+  })),
+  ...kidsPages.map((p) => ({
+    path: `/kids/${p.slug}/`, title: p.title, desc: p.desc, sec: 'കുട്ടികൾക്ക്',
+    k: ('kids ' + p.slug.replace(/-/g, ' ')).trim(),
+  })),
+  { path: '/dua/', title: 'ദുആകൾ', desc: 'വിഷയം തിരിച്ച് ദുആകൾ: അറബിയും മലയാള അർത്ഥവും ഉറവിടവും.', sec: 'അദബ്', k: 'dua duas prarthana' },
+  { path: '/tarikh/timeline/', title: 'സീറത്ത് കാലരേഖ', desc: 'നബി ﷺയുടെ ജീവിതത്തിലെ പ്രധാന സംഭവങ്ങൾ ക്രമത്തിൽ.', sec: 'ചരിത്രം', k: 'seerah timeline sira' },
+  { path: '/saved/', title: 'സൂക്ഷിച്ചവ', desc: 'നിങ്ങൾ സൂക്ഷിച്ച ലേഖനങ്ങൾ.', sec: '', k: 'saved bookmarks' },
+  { path: '/hijri/', title: 'ഹിജ്റി കലണ്ടർ', desc: 'ഇന്നത്തെ ഹിജ്റി തീയതിയും പ്രധാന ദിനങ്ങളും.', sec: '', k: 'hijri calendar ramadan eid' },
+  { path: '/courses/', title: 'പാഠപരമ്പര', desc: 'അഖീദ, ഫിഖ്ഹ്, ചരിത്രം ക്രമത്തിൽ വായിക്കാം.', sec: '', k: 'course patham padam' },
+  { path: '/community/', title: 'ചോദ്യങ്ങളും ഉത്തരങ്ങളും', desc: 'ചോദ്യം അയയ്ക്കുക.', sec: '', k: 'question chodyam community' },
+  { path: '/kids/games/', title: 'കളികൾ', desc: 'കുട്ടികൾക്കുള്ള കളികൾ.', sec: 'കുട്ടികൾക്ക്', k: 'kids games kali' },
+]));
 write('tree/index.html', renderTree());
+write('dua/index.html', renderDua());
+write('saved/index.html', renderSaved());
+write('tarikh/timeline/index.html', renderTimeline());
+write('hijri/index.html', renderHijri());
+write('courses/index.html', renderCourses());
+write('community/index.html', renderCommunity());
+write('kids/games/index.html', renderKidsGames());
 for (const s of SECTIONS) write(`${s.dir}/index.html`, s.shell === 'sthree' ? renderSthreeHub(s) : renderSection(s));
 for (const s of SECTIONS) if (s.shell === 'sthree') for (const sub of (s.subsections || [])) write(`${s.dir}/${sub.key}/index.html`, renderSthreeSub(s, sub));
 for (const p of pages) write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, p.section === 'sthree' ? renderSthreePage(p) : (p.kind === 'article' ? renderArticle(p) : renderPage(p)));

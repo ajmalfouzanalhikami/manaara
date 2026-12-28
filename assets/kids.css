@@ -127,3 +127,24 @@ h1{line-height:1.3}
 /* ---- restored 2026-12-28: RIT Ala headings (approved kids font) ---- */
 @font-face{font-family:'RIT Ala';src:url('fonts/RIT-Ala.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
 :root{--k-head:"RIT Ala","Anek Malayalam","Manjari",system-ui,sans-serif}
+
+/* kids games + quiz stars */
+.k-games-title{font-family:var(--k-head)}
+.k-games-link a{display:inline-block;background:var(--k-accent);color:#fff;padding:.6rem 1.2rem;border-radius:999px;text-decoration:none;font-family:var(--k-head)}
+.k-total-stars{font-family:var(--k-head);font-size:1.2rem;color:var(--k-accent2)}
+.k-card-stars{display:block;color:var(--k-accent2);letter-spacing:.15em}
+.k-stars{font-size:1.3rem;color:var(--k-accent2);letter-spacing:.2em}
+.game-box{background:var(--k-surface);border:2px solid var(--k-line);border-radius:18px;padding:1.1rem;margin:1.2rem 0}
+.game-box h2{font-family:var(--k-head)}
+.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1rem 0}
+@media (min-width:700px){.memory-grid{grid-template-columns:repeat(4,1fr)}}
+.game-card{min-height:84px;border-radius:14px;border:2px solid var(--k-line);background:var(--k-bg2);font-family:var(--k-head);font-size:1.05rem;cursor:pointer;color:var(--k-ink)}
+.game-card.is-open{background:#fff}
+.game-card.is-done{background:var(--k-accent);color:#fff;border-color:var(--k-accent)}
+.letter-big{font-size:5rem;text-align:center;margin:.5rem 0;line-height:1.4}
+.letter-opts{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.colour-grid{display:grid;gap:1rem}
+@media (min-width:700px){.colour-grid{grid-template-columns:repeat(3,1fr)}}
+.colour-page{margin:0;text-align:center}
+.colour-page svg{width:100%;max-width:300px;background:#fff;border:2px solid var(--k-line);border-radius:14px}
+@media print{.k-head,.k-foot,.game-box .btn,#memory-game,#letter-game{display:none!important}}

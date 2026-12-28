@@ -34,8 +34,10 @@
     var run = function () {
       var v = box.value.trim().toLowerCase();
       if (!v) { out.innerHTML = ''; return; }
+      var words = v.split(/\s+/);
       render(idx.filter(function (i) {
-        return (i.title + ' ' + i.desc + ' ' + i.sec + ' ' + (i.k || '')).toLowerCase().indexOf(v) > -1;
+        var hay = (i.title + ' ' + i.desc + ' ' + i.sec + ' ' + (i.k || '') + ' ' + i.path).toLowerCase();
+        return words.every(function (w) { return hay.indexOf(w) > -1; });
       }).slice(0, 24));
     };
     var start = function () {

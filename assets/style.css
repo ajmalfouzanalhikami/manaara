@@ -603,3 +603,50 @@ a:hover{text-decoration-thickness:2px}
 @media (prefers-color-scheme:dark){.ayah-ar{color:var(--ink)}}
 
 .sec-note{margin:.6em 0 0;font-size:.94rem;color:var(--muted)}
+
+/* ---------- features: prayer, dua, timeline, saved, font size ---------- */
+:root{--font-scale:1}
+body{font-size:calc(1rem * var(--font-scale))}
+@media (min-width:760px){body{font-size:calc(1.06rem * var(--font-scale))}}
+.font-dec,.font-inc{background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:.35rem .6rem;cursor:pointer;font-family:var(--font-head)}
+.prayer-widget{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1.2rem 0}
+.prayer-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.prayer-head h2{margin:0;font-family:var(--font-head)}
+.prayer-head select{font:inherit;padding:.35rem .6rem;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.prayer-next{font-weight:700;color:var(--accent-ink);margin:.5rem 0}
+.prayer-list{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;padding:0;margin:0}
+@media (min-width:700px){.prayer-list{grid-template-columns:repeat(3,1fr)}}
+.prayer-item{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;display:flex;justify-content:space-between;gap:.5rem}
+.prayer-item.is-next{border-color:var(--accent);outline:2px solid var(--accent)}
+.prayer-note{color:var(--muted);font-size:.85rem;margin:.6rem 0 0}
+.dua-chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}
+.dua-chip{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:999px;padding:.4rem .85rem;cursor:pointer;font-family:var(--font-head)}
+.dua-chip.is-on{background:var(--accent);color:var(--btn-ink);border-color:var(--accent)}
+.dua-grid{display:grid;gap:1rem;margin-bottom:2.5rem}
+@media (min-width:800px){.dua-grid{grid-template-columns:1fr 1fr}}
+.dua-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.dua-card .ar{font-family:var(--font-ar);font-size:1.5rem;line-height:2;text-align:right}
+.dua-src{color:var(--muted);font-size:.9rem}
+.dua-actions,.share-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.bookmark-btn.is-on{background:var(--accent);color:var(--btn-ink)}
+.saved-remove{margin:.5rem}
+.timeline{list-style:none;padding:0 0 0 1.4rem;margin:1.5rem 0;border-left:3px solid var(--line-strong);position:relative}
+.tl-item{position:relative;padding:0 0 1.4rem .6rem}
+.tl-dot{position:absolute;left:-1.95rem;top:.35rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl-when{color:var(--gold);font-weight:700;margin:0;font-family:var(--font-head)}
+.tl-title{margin:.15rem 0;font-size:1.25rem}
+.tl-desc{margin:0;color:var(--ink-2)}
+.next-read{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1.5rem 0}
+.next-read .nr-label{font-family:var(--font-head);font-weight:700;color:var(--accent-ink);margin:0 0 .3rem}
+.next-read a{font-size:1.15rem;font-weight:700}
+.nr-progress{height:8px;background:var(--surface);border-radius:99px;overflow:hidden;margin:.6rem 0 .3rem}
+.nr-progress i{display:block;height:100%;background:var(--accent)}
+.nr-meta{color:var(--muted);font-size:.88rem;margin:0}
+.hijri-line{font-family:var(--font-head);color:var(--accent-ink);font-weight:700}
+.course-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;margin:1rem 0}
+.course-card ol{margin:.6rem 0;padding-left:1.3rem}
+.course-done{color:var(--accent);font-weight:700}
+.cert{border:3px double var(--gold);border-radius:var(--radius);padding:2rem;text-align:center;background:var(--surface);margin:1.5rem 0}
+@media print{header.site-head,footer.site-foot,.no-print{display:none!important}.cert{border-color:#a07a34}}
+.ask-form{display:grid;gap:.7rem;max-width:36rem}
+.ask-form input,.ask-form textarea,.ask-form select{font:inherit;padding:.6rem .8rem;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);color:var(--ink)}
