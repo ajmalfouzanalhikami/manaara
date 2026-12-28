@@ -46,7 +46,7 @@
 - പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 8: https://www.doolnews.com/wisdom-s-tk-ashraf-about-minister-pk-basheer-lighting-nilavilakku-61-173.html
 - പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11: https://malayalam.news18.com/news/kerala/jamaat-e-islami-criticises-minister-p-k-basheer-over-lighting-nilavilakku-says-no-compromise-on-tawhid-rv-ws-l-798292.html
 - പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11: https://www.newindianexpress.com/states/kerala/2026/Dec/11/lighting-lamp-an-individual-choice-those-against-it-can-stay-away-iuml-gs-pma-salam
-- സുനൻ അബൂദാവൂദ് 4031 (ഹസൻ സ്വഹീഹ്, അൽബാനി): https://sunnah.com/abudawud:4031
+- സുനൻ അബൂദാവൂദ് 4031 (ഹസൻ സ്വഹീഹ്, അൽബാനി): [ഹദീസ്](https://sunnah.com/abudawud:4031)
 - ഇബ്നു തൈമിയ്യ, ഇഖ്‌തിദാഉസ്സിറാത്വിൽ മുസ്തഖീം 1/549
 - ഫതാവൽ ലജ്‌നത്തിദ്ദാഇമ 2/48, ഫത്‌വ 5124
 - ദുറർ അസ്സുന്നിയ്യ (dorar.net), അബൂദാവൂദ് 4031ന്റെ തഖ്‌രീജും ഗ്രേഡിംഗും

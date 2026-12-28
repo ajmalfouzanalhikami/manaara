@@ -1,7 +1,6 @@
 #!/usr/bin/env node
 /* Manaara static site builder — no dependencies. */
 import fs from 'node:fs';
-import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { stepRow } from './figs.mjs';
@@ -35,8 +34,8 @@ const SIDRA_URL = 'https://sidra-women.pages.dev/';
 const RUMMAN_URL = 'https://rumman-kids.pages.dev/';
 const audienceUrl = (dir) => dir === 'sthree' ? SIDRA_URL : dir === 'kids' ? RUMMAN_URL : null;
 function treeNumber(dir) { return AUDIENCE.has(topOf(dir)) ? '' : (NUM.get(topOf(dir)) || 99); }
-function treeLabel(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്റ'; const s = sectionByDir(dir); return s ? s.title : dir; }
-function treeShort(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്റ'; const s = sectionByDir(dir); return s ? s.short : dir; }
+function treeLabel(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.title : dir; }
+function treeShort(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.short : dir; }
 function treeCount(dir) { if (dir === 'kids') return kidsPages.length; return pagesIn(dir).length; }
 
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quizzes.json'), 'utf8'));
@@ -501,19 +500,6 @@ function renderFigure({ head, lists }, where) {
 
 
 
-/* prayer times computed at build time, for readers with JavaScript off */
-const require_ = createRequire(import.meta.url);
-let PRAYER = null;
-try { require_('./assets/prayer.js'); PRAYER = globalThis.ManaaraPrayer || null; } catch (e) { PRAYER = null; }
-function staticPrayerRows() {
-  if (!PRAYER) return '';
-  const today = new Date();
-  return PRAYER.CITIES.map((c) => {
-    const t = PRAYER.timesFor(c, today);
-    const cells = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].map((k) => `<td>${PRAYER.label(t[k])}</td>`).join('');
-    return `<tr><th scope="row">${esc(c.d || c.ml)}</th>${cells}</tr>`;
-  }).join('');
-}
 
 
 /* ---------- schematic map of the Arabian Peninsula ---------- */
@@ -871,7 +857,7 @@ function drawerHtml(r) {
     const subs = (t.subs || []).map((d) => sectionByDir(d)).filter(Boolean);
     return `<li><a href="${audienceUrl(t.dir) || r + t.dir + '/'}">${NUM.has(t.dir) ? `<span class="d-n" aria-hidden="true">${NUM.get(t.dir)}</span>` : ''}${esc(treeShort(t.dir))}</a>${subs.length ? `<ul class="d-subs">${subs.map((sd) => `<li><a href="${r}${sd.dir}/">${esc(sd.short)}</a></li>`).join('')}</ul>` : ''}</li>`;
   }).join('');
-  return `<div class="drawer" id="tree-drawer" hidden><nav aria-label="ഉള്ളടക്കക്രമം"><ol class="d-list">${rows}</ol><p class="d-all"><a href="${r}tree/">ഉള്ളടക്കക്രമം മുഴുവൻ</a> · <a href="${r}saved/">സൂക്ഷിച്ചവ</a></p></nav></div>`;
+  return `<div class="drawer" id="tree-drawer" hidden><nav aria-label="ഉള്ളടക്കക്രമം"><ol class="d-list">${rows}</ol><p class="d-all"><a href="${r}tree/">ഉള്ളടക്കക്രമം മുഴുവൻ</a></p></nav></div>`;
 }
 
 function navHtml(page) {
@@ -920,10 +906,14 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="${r}"><img class="brand-mark" src="${r}assets/mark.svg" alt="" width="30" height="30" decoding="async"><span class="brand-name">${esc(cfg.name)}</span></a>
+    ${navHtml(page)}
     <div class="head-actions">
       <a class="btn search-link" href="${r}search/" aria-label="തിരയുക">തിരയുക</a>
-      <a class="btn kids-link" href="https://sidra-women.pages.dev/">സിദ്റ</a>
+      <a class="btn kids-link" href="https://sidra-women.pages.dev/">സിദ്ര</a>
       <a class="btn kids-link" href="https://rumman-kids.pages.dev/">റുമ്മാൻ</a>
+      <a class="btn saved-link" href="${r}saved/">സൂക്ഷിച്ചവ</a>
+      <button class="font-dec" type="button" aria-label="അക്ഷരം ചെറുതാക്കുക">A−</button>
+      <button class="font-inc" type="button" aria-label="അക്ഷരം വലുതാക്കുക">A+</button>
       <button class="theme-btn" type="button" aria-label="നിറം മാറ്റുക" title="നിറം മാറ്റുക"><span aria-hidden="true">◐</span></button>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="tree-drawer" aria-label="വിഭാഗങ്ങൾ തുറക്കുക"><span class="menu-bars" aria-hidden="true"></span><span class="menu-txt">വിഭാഗങ്ങൾ</span></button>
     </div>
@@ -944,8 +934,6 @@ function foot(page) {
     <nav aria-label="വിഭാഗങ്ങൾ"><ul>${links}</ul></nav>
   </div>
   <div class="wrap foot-base"><p>© ${new Date().getFullYear()} ${esc(cfg.name)}. <span class="foot-inst">${esc(cfg.attribution)}</span></p></div>
-<nav class="ux-sitemap" aria-label="എല്ലാ പേജുകളും"><a href="${r}">ഹോം</a> <a href="${r}search/">തിരയുക</a> <a href="${r}courses/">കോഴ്സുകൾ</a> <a href="${r}tree/">വിഭാഗങ്ങൾ</a> <a href="https://rushd-institute.pages.dev/">Rushd</a> <a href="https://sidra-women.pages.dev/">സിദ്റ</a> <a href="https://rumman-kids.pages.dev/">റുമ്മാൻ</a> <a href="https://uturnramadan.pages.dev/">Uturn</a> <a href="https://ajmalfouzanalhikami.github.io/">Portfolio</a></nav>
-<nav class="ux-bottom" aria-label="പ്രധാനം"><a href="${r}">ഹോം</a><a href="${r}search/">തിരയുക</a><a href="${r}courses/">കോഴ്സുകൾ</a><a href="${r}tree/">വിഭാഗങ്ങൾ</a></nav>
 </footer>
 <script src="${r}assets/app.js" defer></script>
 <script src="${r}assets/bookmarks.js" defer></script>
@@ -1228,7 +1216,7 @@ function renderHome() {
           <li><a href="marupadi/">ആശയക്കുഴപ്പങ്ങൾക്ക് മറുപടി <span aria-hidden="true">→</span></a></li>
           <li><a href="sanshayam/">സംശയങ്ങൾക്ക് ഉത്തരം <span aria-hidden="true">→</span></a></li>
           <li><a href="tarikh/">താരീഖ്: കഥകളിലൂടെ <span aria-hidden="true">→</span></a></li>
-          <li><a href="https://sidra-women.pages.dev/">സിദ്റ: വനിതകൾക്ക് <span aria-hidden="true">→</span></a></li>
+          <li><a href="https://sidra-women.pages.dev/">സിദ്ര: വനിതകൾക്ക് <span aria-hidden="true">→</span></a></li>
           <li><a href="https://rumman-kids.pages.dev/">റുമ്മാൻ: കുട്ടികൾക്ക് <span aria-hidden="true">→</span></a></li>
         </ul>
       </aside>
@@ -1275,40 +1263,6 @@ ${foot(p)}`;
 }
 
 
-
-/* ---------- prayer times for the fourteen districts ---------- */
-function renderPrayerPage() {
-  const slug = 'namaskaram-samayam';
-  const pseudo = { slug: '', section: null, depth: 1, title: 'നമസ്കാര സമയം' };
-  const canonical = `${BASE}/${slug}/`;
-  const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'നമസ്കാര സമയം', inLanguage: 'ml', url: canonical }];
-  const rows = `<table class="prayer-table"><caption>ജില്ല തിരിച്ച് ഇന്നത്തെ സമയങ്ങൾ</caption>
-    <thead><tr><th scope="col">ജില്ല</th><th scope="col">ഫജ്ർ</th><th scope="col">സൂര്യോദയം</th><th scope="col">ളുഹ്ർ</th><th scope="col">അസർ</th><th scope="col">മഗ്‌രിബ്</th><th scope="col">ഇശ</th></tr></thead>
-    <tbody data-prayer-table>${staticPrayerRows()}</tbody></table>`;
-  return head({ page: pseudo, title: 'നമസ്കാര സമയം | കേരളം | ' + cfg.name, desc: 'കേരളത്തിലെ പതിനാല് ജില്ലകളിലെ നമസ്കാര സമയങ്ങൾ, ബ്രൗസറിൽ തന്നെ കണക്കാക്കുന്നത്.', canonical, jsonld }) + `
-<main id="main" class="wrap prayer-page">
-  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>നമസ്കാര സമയം</span></nav>
-  <header class="art-head"><h1>നമസ്കാര സമയം</h1>
-    <p class="meta">കേരളത്തിലെ പതിനാല് ജില്ലകൾ</p></header>
-  <div class="prayer-widget prayer-widget-page" data-prayer>
-    <div class="prayer-head"><label for="prayer-city-page">ജില്ല തിരഞ്ഞെടുക്കുക</label>
-      <select id="prayer-city-page" data-prayer-city></select>
-      <button type="button" class="prayer-geo" data-prayer-geo hidden>എന്റെ സ്ഥലം</button></div>
-    <p class="prayer-next" role="status" data-prayer-next></p>
-    <ul class="prayer-list" data-prayer-list></ul>
-  </div>
-  ${renderKeralaMap()}
-  <div class="prayer-table-wrap">${rows}</div>
-  <p class="prayer-hint">പട്ടിക വലിച്ച് നോക്കുക. ഇവിടെ കാണുന്നത് ഇന്നത്തെ സമയങ്ങളാണ്; ബ്രൗസറിൽ തുറക്കുമ്പോൾ അവ തനിയെ പുതുക്കും.</p>
-  <section class="prayer-method">
-    <h2>എങ്ങനെയാണ് കണക്കാക്കുന്നത്</h2>
-    <p>ഫജ്ർ 18 ഡിഗ്രി, ഇശ 18 ഡിഗ്രി, അസർ ഷാഫിഈ മദ്ഹബിലെ നിഴൽ അനുപാതം ഒന്ന്, സൂര്യാസ്തമയം 0.833 ഡിഗ്രി. ഇന്ത്യൻ ഉപഭൂഖണ്ഡത്തിൽ പൊതുവെ ഉപയോഗിക്കുന്ന രീതിയാണിത്; ഓരോ പള്ളിയും അൽപം വ്യത്യാസപ്പെട്ടേക്കാം, പ്രാദേശിക പള്ളിയിലെ സമയം ഉറപ്പാക്കുക.</p>
-    <p>സമയങ്ങൾ നിങ്ങളുടെ ബ്രൗസറിൽ തന്നെയാണ് കണക്കാക്കുന്നത്; ഒരു സേവനത്തിലേക്കും ഡാറ്റ പോകുന്നില്ല.</p>
-  </section>
-</main>
-<script src="/assets/prayer.js" defer></script>
-${foot(pseudo)}`;
-}
 
 /* ---------- children's edition ---------- */
 const KIDS_SRC = path.join(ROOT, 'content-kids');
@@ -1516,7 +1470,7 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
 <a class="skip" href="#main">ഉള്ളടക്കത്തിലേക്ക്</a>
 <header class="s-head">
   <div class="wrap s-head-in">
-    <a class="s-brand" href="${slug ? '../' : './'}"><img class="s-mark" src="${r}assets/mark.svg" alt="" width="26" height="26" decoding="async"><span>സിദ്റ</span></a>
+    <a class="s-brand" href="${slug ? '../' : './'}"><img class="s-mark" src="${r}assets/mark.svg" alt="" width="26" height="26" decoding="async"><span>സിദ്ര</span></a>
     <nav class="s-nav" aria-label="വിഷയങ്ങൾ">${(sec.subsections || []).map((t) => `<a href="${slug ? '../' : './'}${t.key}/">${esc(t.title)}</a>`).join('')}</nav>
     <a class="s-switch" href="${r}">മുഖ്യ സൈറ്റിലേക്ക്</a>
   </div>
@@ -1558,8 +1512,8 @@ function renderTree() {
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>ഉള്ളടക്കക്രമം</span></nav>
   <header class="sec-head"><h1>ഉള്ളടക്കക്രമം</h1><p class="lede">${mlCount(TOP.length)} വിഭാഗങ്ങൾ, അവയുടെ ക്രമത്തിൽ. ഓരോ വിഭാഗത്തിനും കീഴിൽ അതിന്റെ ഉപവിഭാഗങ്ങൾ.</p></header>
-  <div class="prayer-table-wrap">${rows}</div>
-  <p class="prayer-hint">പട്ടിക വലിച്ച് നോക്കുക.</p>
+  <div class="table-wrap">${rows}</div>
+  <p class="table-hint">പട്ടിക വലിച്ച് നോക്കുക.</p>
 </main>
 ${foot({ slug: 'tree', depth: 1 })}`;
 }
@@ -1880,7 +1834,7 @@ function renderCourses() {
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>കോഴ്സുകൾ</span></nav>
   <header class="sec-head"><h1>കോഴ്സുകൾ</h1><p class="lede">8 അടിസ്ഥാന കോഴ്സുകളും 6 ആഴത്തിലുള്ള സർട്ടിഫിക്കറ്റ് കോഴ്സുകളും. ഓരോന്നും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും; മുഴുവൻ കഴിഞ്ഞാൽ അവസാന പരീക്ഷ; 90%-ന് മുകളിൽ മാർക്ക് കിട്ടിയാൽ സർട്ടിഫിക്കറ്റ് download ചെയ്യാം.</p>
-  <p class="course-also">വനിതകളുടെ കോഴ്സുകൾ <a href="https://sidra-women.pages.dev/courses/">സിദ്റയിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="https://rumman-kids.pages.dev/">റുമ്മാനിൽ</a></p></header>
+  <p class="course-also">വനിതകളുടെ കോഴ്സുകൾ <a href="https://sidra-women.pages.dev/courses/">സിദ്രയിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="https://rumman-kids.pages.dev/">റുമ്മാനിൽ</a></p></header>
   <p class="course-back" hidden><a href="./">← എല്ലാ കോഴ്സുകളും</a></p>
   <h2 class="course-group">അടിസ്ഥാന കോഴ്സുകൾ</h2><div class="course-grid">${basicCards}</div><h2 class="course-group">ആഴത്തിലുള്ള സർട്ടിഫിക്കറ്റ് കോഴ്സുകൾ (Deep Certificate Courses)</h2><p class="lede">16 മുതൽ 24 പാഠങ്ങൾ വരെ. മുഴുവൻ പാഠങ്ങളും കഴിഞ്ഞ് അവസാന പരീക്ഷയിൽ 90 ശതമാനത്തിന് മുകളിൽ മാർക്ക് നേടിയാൽ സർട്ടിഫിക്കറ്റ് ലഭിക്കും.</p><div class="course-grid">${deepCards}</div>
 </main>
@@ -2086,7 +2040,7 @@ fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.
 const HELD = new Set(TREE.filter((t) => !NUM.has(t.dir)).flatMap((t) => [t.dir, ...(t.subs || [])]));
 const INTERNAL = new Set(['adab/elements-demo', 'parichayam']);
 /* redirect stubs: old source-marked URLs that must never appear in the sitemap */
-const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/']]
+const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/'], ['namaskaram-samayam', '../']]
 const REDIRECT_SET = new Set(REDIRECTS.map(([from]) => from));
 const pageByUrl = new Map(pages.map((p) => [urlOf(p), p]));
 for (const p of kidsPages) pageByUrl.set(`/kids/${p.slug}/`, p);

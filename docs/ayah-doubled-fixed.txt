@@ -1,6 +1,1 @@
-content/keralam/kerala-story-2023-05-05.md	-	stray closer removed at line 65
-content/keralam/kerala-story-2023-05-05.md	2:256	opener repaired
-content/keralam/love-jihad-2020-01-15.md	-	stray closer removed at line 63
-content/keralam/love-jihad-2020-01-15.md	-	stray closer removed at line 68
-content/keralam/love-jihad-2020-01-15.md	2:256	opener repaired
-content/keralam/love-jihad-2020-01-15.md	5:5	opener repaired
+
