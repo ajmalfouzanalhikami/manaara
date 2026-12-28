@@ -750,6 +750,7 @@ function kidsFoot() {
 </footer>
 <script src="/assets/app.js" defer></script>
 <script src="/assets/kids-lang.js" defer></script>
+<script src="/assets/kids-lessons-en.js" defer></script>
 <script src="/assets/kids-quiz.js" defer></script>
 <script src="/assets/kids-games.js" defer></script>
 <script src="/assets/kids-interactive.js" defer></script>
