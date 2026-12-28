@@ -22,8 +22,8 @@ let NUM = new Map();     /* dir -> its number among visible sections */
 const sectionByDir = (d) => SECTIONS.find((x) => x.dir === d);
 function topOf(dir) { return PARENT.get(dir) || dir; }
 const AUDIENCE = new Set(['sthree', 'kids']);
-const SIDRA_URL = 'https://ajmalfouzanalhikami.github.io/sidra/';
-const RUMMAN_URL = 'https://ajmalfouzanalhikami.github.io/rumman/';
+const SIDRA_URL = 'https://sidra-women.pages.dev/';
+const RUMMAN_URL = 'https://rumman-kids.pages.dev/';
 const audienceUrl = (dir) => dir === 'sthree' ? SIDRA_URL : dir === 'kids' ? RUMMAN_URL : null;
 function treeNumber(dir) { return AUDIENCE.has(topOf(dir)) ? '' : (NUM.get(topOf(dir)) || 99); }
 function treeLabel(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.title : dir; }
@@ -876,8 +876,8 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
     ${navHtml(page)}
     <div class="head-actions">
       <a class="btn search-link" href="${r}search/" aria-label="തിരയുക">തിരയുക</a>
-      <a class="btn kids-link" href="https://ajmalfouzanalhikami.github.io/sidra/">സിദ്ര</a>
-      <a class="btn kids-link" href="https://ajmalfouzanalhikami.github.io/rumman/">റുമ്മാൻ</a>
+      <a class="btn kids-link" href="https://sidra-women.pages.dev/">സിദ്ര</a>
+      <a class="btn kids-link" href="https://rumman-kids.pages.dev/">റുമ്മാൻ</a>
       <a class="btn saved-link" href="${r}saved/">സൂക്ഷിച്ചവ</a>
       <button class="font-dec" type="button" aria-label="അക്ഷരം ചെറുതാക്കുക">A−</button>
       <button class="font-inc" type="button" aria-label="അക്ഷരം വലുതാക്കുക">A+</button>
@@ -1184,8 +1184,8 @@ function renderHome() {
           <li><a href="marupadi/">ആശയക്കുഴപ്പങ്ങൾക്ക് മറുപടി <span aria-hidden="true">→</span></a></li>
           <li><a href="sanshayam/">സംശയങ്ങൾക്ക് ഉത്തരം <span aria-hidden="true">→</span></a></li>
           <li><a href="tarikh/">താരീഖ്: കഥകളിലൂടെ <span aria-hidden="true">→</span></a></li>
-          <li><a href="https://ajmalfouzanalhikami.github.io/sidra/">സിദ്ര: വനിതകൾക്ക് <span aria-hidden="true">→</span></a></li>
-          <li><a href="https://ajmalfouzanalhikami.github.io/rumman/">റുമ്മാൻ: കുട്ടികൾക്ക് <span aria-hidden="true">→</span></a></li>
+          <li><a href="https://sidra-women.pages.dev/">സിദ്ര: വനിതകൾക്ക് <span aria-hidden="true">→</span></a></li>
+          <li><a href="https://rumman-kids.pages.dev/">റുമ്മാൻ: കുട്ടികൾക്ക് <span aria-hidden="true">→</span></a></li>
         </ul>
       </aside>
     </div>
@@ -1845,7 +1845,7 @@ function renderCourses() {
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>കോഴ്സുകൾ</span></nav>
   <header class="sec-head"><h1>കോഴ്സുകൾ</h1><p class="lede">8 അടിസ്ഥാന കോഴ്സുകളും 6 ആഴത്തിലുള്ള സർട്ടിഫിക്കറ്റ് കോഴ്സുകളും. ഓരോന്നും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും; മുഴുവൻ കഴിഞ്ഞാൽ അവസാന പരീക്ഷ; 90%-ന് മുകളിൽ മാർക്ക് കിട്ടിയാൽ സർട്ടിഫിക്കറ്റ് download ചെയ്യാം.</p>
-  <p class="course-also">വനിതകളുടെ കോഴ്സുകൾ <a href="https://ajmalfouzanalhikami.github.io/sidra/courses/">സിദ്രയിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="https://ajmalfouzanalhikami.github.io/rumman/">റുമ്മാനിൽ</a></p></header>
+  <p class="course-also">വനിതകളുടെ കോഴ്സുകൾ <a href="https://sidra-women.pages.dev/courses/">സിദ്രയിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="https://rumman-kids.pages.dev/">റുമ്മാനിൽ</a></p></header>
   <p class="course-back" hidden><a href="./">← എല്ലാ കോഴ്സുകളും</a></p>
   <h2 class="course-group">അടിസ്ഥാന കോഴ്സുകൾ</h2><div class="course-grid">${basicCards}</div><h2 class="course-group">ആഴത്തിലുള്ള സർട്ടിഫിക്കറ്റ് കോഴ്സുകൾ (Deep Certificate Courses)</h2><p class="lede">16 മുതൽ 24 പാഠങ്ങൾ വരെ. മുഴുവൻ പാഠങ്ങളും കഴിഞ്ഞ് അവസാന പരീക്ഷയിൽ 90 ശതമാനത്തിന് മുകളിൽ മാർക്ക് നേടിയാൽ സർട്ടിഫിക്കറ്റ് ലഭിക്കും.</p><div class="course-grid">${deepCards}</div>
 </main>
