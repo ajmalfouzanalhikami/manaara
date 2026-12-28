@@ -896,6 +896,7 @@ function sthreeFoot() {
   <p class="s-note"><a href="../">മുഖ്യ സൈറ്റ്</a> · <a href="../kids/">കുട്ടികൾക്ക്</a></p>
 </div></footer>
 <script src="/assets/app.js" defer></script>
+<script src="/assets/sthree.js" defer></script>
 </body></html>`;
 }
 
@@ -947,8 +948,22 @@ function renderSthreeHub(s) {
     <span class="s-hero-rule" aria-hidden="true">${MOTIF.rule()}</span>
     ${s.intro ? `<p class="s-lede">${esc(s.intro)}</p>` : ''}
   </header>
+  <section class="s-tools" aria-label="ദിവസത്തെ ദുആയും ഉപകരണങ്ങളും">
+    <div class="s-dua" id="s-dua"><p class="s-dua-kicker">ദിവസത്തെ ദുആ</p>
+      <p class="s-dua-text"></p><p class="s-dua-src"></p>
+      <button type="button" class="s-btn s-dua-copy">പകർത്തുക</button>
+      <button type="button" class="s-btn s-btn-ghost s-dua-wa">WhatsApp</button>
+      <button type="button" class="s-btn s-btn-ghost s-dua-next">അടുത്ത ദുആ</button></div>
+    <ul class="s-tool-cards">
+      <li><a href="tracker/"><strong>ആർത്തവവും ഖളായും tracker</strong><span>സ്വകാര്യമായി ഈ ഉപകരണത്തിൽ മാത്രം</span></a></li>
+      <li><a href="garbha-week-guide/"><strong>ഗർഭകാല വഴികാട്ടി</strong><span>ആഴ്ച തിരിച്ച് ദുആകളും അറിവും</span></a></li>
+      <li><a href="sahabiyat-profiles/"><strong>വനിതാരത്നങ്ങൾ</strong><span>ഖദീജ, ആയിഷ, ഫാത്വിമ (റ)…</span></a></li>
+      <li><a href="reading-paths/"><strong>വായനാപാതകൾ</strong><span>ക്രമമായി പഠിക്കാം</span></a></li>
+    </ul>
+  </section>
   ${lead ? `<a class="s-lead" href="${lead.slug}/"><span class="s-lead-kicker">ഇവിടെ നിന്ന് തുടങ്ങാം</span><span class="s-lead-title">${esc(lead.title)}</span><span class="s-lead-desc">${esc(lead.desc || '')}</span></a>` : ''}
   <ul class="s-subs">${cards}</ul>
+  <section class="s-ask"><h2>ചോദ്യമുണ്ടോ?</h2><p>വനിതാ വിഷയങ്ങളിൽ ചോദ്യം അയക്കാം; ഉറവിടത്തോടെ ഉത്തരം തയ്യാറാക്കും.</p><a class="s-btn" href="../community/">ചോദ്യം അയക്കുക</a></section>
 </main>
 ${sthreeFoot()}`;
 }
@@ -989,6 +1004,9 @@ function renderSthreePage(p) {
   <article class="s-article">
     <header><h1>${esc(p.title)}</h1><p class="meta">${mins} മിനിറ്റ് വായന${p.updated ? ` · പുതുക്കിയത് ${esc(p.updated)}` : ''}</p></header>
     ${bodyHtml}
+    ${p.slug === 'tracker' ? '<div id="s-tracker" class="s-tool"></div>' : ''}
+    ${p.slug === 'marriage-checklist' ? '<div id="s-marriage"></div>' : ''}
+    ${p.slug === 'reading-paths' ? '<div id="s-paths"></div>' : ''}
     <nav class="s-pager" aria-label="അടുത്തതും മുൻപത്തേതും">
       ${prev ? `<a href="../${prev.slug}/">← ${esc(prev.title)}</a>` : '<span></span>'}
       ${next ? `<a href="../${next.slug}/">${esc(next.title)} →</a>` : '<span></span>'}

@@ -140,3 +140,37 @@ html[data-theme="dark"] body.sthree{--sth-primary:#d79aab;--sth-ground:#171214;-
   .s-sub a{transition:none}
   .s-sub a:hover{transform:none}
 }
+
+/* Women elements 2026-12-28: dua widget, tools, tracker, checklists, paths.
+   Soft rose + teal within Manara palette. */
+body.sthree{--sth-teal:#2f6f6a;--sth-rose-soft:#f7e8ec}
+@media (prefers-color-scheme:dark){body.sthree{--sth-teal:#8fc4bd;--sth-rose-soft:#2a1e22}}
+html[data-theme="dark"] body.sthree{--sth-teal:#8fc4bd;--sth-rose-soft:#2a1e22}
+.s-tools{display:grid;gap:1rem;margin:1.4rem 0}
+@media (min-width:640px){.s-tools{grid-template-columns:1fr 1fr}}
+.s-dua{background:linear-gradient(135deg,var(--sth-rose-soft),var(--sth-surface));border:1px solid var(--sth-line);
+  border-radius:18px;padding:1.2rem}
+.s-dua-kicker{color:var(--sth-teal);font-weight:700;margin:0 0 .4rem}
+.s-dua-text{font-size:1.15rem;line-height:1.9;margin:0 0 .3rem}
+.s-dua-src{color:var(--sth-ink2);margin:0 0 .8rem}
+.s-tool-cards{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.s-tool-cards a{display:block;background:var(--sth-surface);border:1px solid var(--sth-line);border-radius:14px;
+  padding:.85rem 1rem;text-decoration:none;color:var(--sth-ink);min-height:44px}
+.s-tool-cards a:hover{border-color:var(--sth-teal)}
+.s-tool-cards strong{color:var(--sth-primary);display:block}
+.s-tool-cards span{color:var(--sth-ink2);font-size:.92rem}
+.s-btn{background:var(--sth-primary);color:#fff;border:0;border-radius:999px;padding:.55rem 1.1rem;
+  min-height:44px;cursor:pointer;font:inherit}
+.s-btn-ghost{background:transparent;color:var(--sth-primary);border:1px solid var(--sth-line)}
+.s-btn-danger{background:transparent;color:#b03a3a;border:1px solid currentColor}
+.s-ask{background:var(--sth-surface);border:1px dashed var(--sth-teal);border-radius:18px;padding:1.2rem;margin:1.4rem 0;text-align:center}
+.s-check{list-style:none;padding:0;margin:.6rem 0 1.2rem}
+.s-check li{padding:.45rem 0;border-bottom:1px solid var(--sth-line)}
+.s-check input{width:20px;height:20px;accent-color:var(--sth-primary);vertical-align:middle}
+.s-bar{height:10px;background:var(--sth-rose-soft);border-radius:99px;overflow:hidden;margin:.4rem 0 1rem}
+.s-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--sth-primary),var(--sth-teal));transition:width .3s}
+.s-tool-note{color:var(--sth-ink2);font-size:.93rem}
+#s-tracker input[type=date]{min-height:44px;font:inherit;padding:.4rem;border:1px solid var(--sth-line);border-radius:10px;background:var(--sth-surface);color:var(--sth-ink)}
+.s-path{margin-bottom:1.6rem}
+.s-path-n{color:var(--sth-teal);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){.s-bar span{transition:none}}
