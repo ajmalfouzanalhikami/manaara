@@ -897,6 +897,8 @@ function foot(page) {
     <nav aria-label="വിഭാഗങ്ങൾ"><ul>${links}</ul></nav>
   </div>
   <div class="wrap foot-base"><p>© ${new Date().getFullYear()} ${esc(cfg.name)}. <span class="foot-inst">${esc(cfg.attribution)}</span></p></div>
+<nav class="ux-sitemap" aria-label="എല്ലാ പേജുകളും"><a href="${r}">ഹോം</a> <a href="${r}search/">തിരയുക</a> <a href="${r}courses/">കോഴ്സുകൾ</a> <a href="${r}tree/">വിഭാഗങ്ങൾ</a> <a href="https://rushd-institute.pages.dev/">Rushd</a> <a href="https://sidra-women.pages.dev/">സിദ്റ</a> <a href="https://rumman-kids.pages.dev/">റുമ്മാൻ</a> <a href="https://uturnramadan.pages.dev/">Uturn</a> <a href="https://ajmalfouzanalhikami.github.io/">Portfolio</a></nav>
+<nav class="ux-bottom" aria-label="പ്രധാനം"><a href="${r}">ഹോം</a><a href="${r}search/">തിരയുക</a><a href="${r}courses/">കോഴ്സുകൾ</a><a href="${r}tree/">വിഭാഗങ്ങൾ</a></nav>
 </footer>
 <script src="${r}assets/app.js" defer></script>
 <script src="${r}assets/bookmarks.js" defer></script>
