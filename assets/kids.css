@@ -376,3 +376,8 @@ body.kids .k-nav a:nth-child(4n+3){border-color:#3aa655}body.kids .k-nav a:nth-c
 .k-celebrate-star{font-size:3.5rem;color:#e6a028;margin:0;animation:k-float 1.6s ease-in-out infinite}
 @keyframes k-pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
 @media(prefers-reduced-motion:reduce){.k-celebrate-card,.k-celebrate-star{animation:none}.k-xp-track span{transition:none}}
+
+/* Kids English toggle 2026-12-28 */
+.k-lang-btn{min-height:44px;padding:.45rem 1rem;border-radius:999px;border:2px solid var(--k-accent2,#c58a2b);background:var(--k-surface,#fffdf7);color:var(--k-ink,#26221a);font:inherit;font-weight:700;cursor:pointer}
+body.kids-en{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+body.kids-en h1,body.kids-en h2,body.kids-en h3,body.kids-en .k-card-title,body.kids-en .k-node-label{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
