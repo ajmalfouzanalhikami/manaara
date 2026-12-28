@@ -82,8 +82,8 @@ for (const p of pages) {
 const bySlug = new Map();
 for (const p of pages) {
   if (!p.slug) { p.slug = path.basename(p.file || '', '.md'); console.warn('slug derived for', p.title, '->', p.slug); }
-  if (bySlug.has(p.slug)) throw new Error('Duplicate slug: ' + p.slug);
-  bySlug.set(p.slug, p);
+  if (bySlug.has(p.slug) && bySlug.get(p.slug).section === p.section) throw new Error('Duplicate slug: ' + p.slug);
+  if (!bySlug.has(p.slug)) bySlug.set(p.slug, p); /* same slug allowed in another section (e.g. granthalayam/quran) */
 }
 const secOf = (dir) => SECTIONS.find((s) => s.dir === dir);
 const ERAS = (dir) => (SECTIONS.find((x) => x.dir === dir) || {}).eras || [];
@@ -1069,6 +1069,7 @@ fs.copyFileSync(path.join(ROOT, 'assets', 'favicon.ico'), path.join(DIST, 'favic
 fs.copyFileSync(path.join(ROOT, 'assets', 'favicon-32.png'), path.join(DIST, 'favicon-32.png'));
 fs.copyFileSync(path.join(ROOT, 'assets', 'apple-touch-icon.png'), path.join(DIST, 'apple-touch-icon.png'));
 for (const f of ['icon-32.png', 'icon-180.png', 'icon-512.png']) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(DIST, f));
+for (const f of ['google2656d89343fe257c.html', '_redirects']) { const src = path.join(ROOT, 'static', f); if (fs.existsSync(src)) fs.copyFileSync(src, path.join(DIST, f)); }
 fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.name, short_name: cfg.name, description: cfg.description, start_url: BASE + '/', display: 'standalone', background_color: '#f7f4ec', theme_color: '#0e5b43', lang: 'ml', icons: [{src: BASE + '/icon-180.png', sizes: '180x180', type: 'image/png'}, {src: BASE + '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any'}]}, null, 2));
 
 /* sitemap + robots + 404 */
