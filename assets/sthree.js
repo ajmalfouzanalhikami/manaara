@@ -128,6 +128,7 @@
       ['vanitha-aqeeda', 'അഖീദയും ജീവിതവും', 'ഇടത്തരം', '~2 മണിക്കൂർ', [['സ്ത്രീയുടെ സ്ഥാനം', '../sthreeyude-sthanam/'],['ഹിജാബ്', '../hijab/'],['ഹിജാബിന്റെ ഹിക്മത്ത്', '../hijab-hikmath/'],['വസ്ത്രം എന്ത്', '../vasthram-enthu/'],['വിദ്യാഭ്യാസം', '../vidya-abhyasam/'],['സോഷ്യൽ മീഡിയ സുരക്ഷ', '../social-media-suraksha/']]]
     ];
     var state = LS.get('manaara-sthree-paths', {});
+    setTimeout(function(){var q=new URLSearchParams(location.search).get('course');if(q){var el=document.getElementById('course-'+q);if(el){el.scrollIntoView({behavior:'smooth'});el.style.outline='3px solid #b08d57';}}},300);
     rp.innerHTML = '<p class="s-course-intro">4 കോഴ്സുകൾ — ക്രമത്തിൽ വായിക്കുക, കഴിഞ്ഞ പാഠം അടയാളപ്പെടുത്തുക. മുഴുവൻ കഴിഞ്ഞാൽ സർട്ടിഫിക്കറ്റ് print ചെയ്യാം.</p>' + PATHS.map(function (p) {
       var done = p[4].filter(function (x) { return state[x[1]]; }).length;
       var full = done === p[4].length;
