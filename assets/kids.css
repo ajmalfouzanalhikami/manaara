@@ -1,7 +1,8 @@
+@font-face{font-family:'RIT Ala';src:url('fonts/RIT-Ala.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Anek Malayalam';src:url('fonts/anek-malayalam-600-ml.woff2') format('woff2');font-weight:400 800;font-style:normal;font-display:swap;unicode-range:U+0D00-0D7F,U+0020-007E}
 :root{--k-bg:#fff8ec;--k-bg2:#fdf0d9;--k-surface:#fffdf7;--k-ink:#26221a;--k-ink2:#4a4335;--k-muted:#7b7160;
 --k-accent:#1f6b5e;--k-accent2:#c58a2b;--k-line:rgba(38,34,26,.12);
---k-font:"Manjari","Noto Serif Malayalam",system-ui,sans-serif;--k-head:"Anek Malayalam","Manjari",system-ui,sans-serif;--k-hand:"Chilanka","Manjari",cursive}
+--k-font:"Manjari","Noto Serif Malayalam",system-ui,sans-serif;--k-head:"RIT Ala","Manjari",system-ui,sans-serif;--k-hand:"Chilanka","Manjari",cursive}
 *{box-sizing:border-box}
 body.kids{margin:0;background:var(--k-bg);color:var(--k-ink);font-family:var(--k-font);
 font-size:clamp(1.12rem,1rem + .6vw,1.32rem);line-height:1.95;overflow-wrap:break-word}
