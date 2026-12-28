@@ -9,32 +9,181 @@
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function passScore(correct, total) { return total > 0 && (correct * 100 / total) > 90; }
 
-  function certDownload(name, course, score, en) {
-    var c = document.createElement('canvas'); c.width = 1600; c.height = 1130;
-    var x = c.getContext('2d');
-    x.fillStyle = '#f7f4ec'; x.fillRect(0, 0, 1600, 1130);
-    x.strokeStyle = '#c9a24b'; x.lineWidth = 10; x.strokeRect(50, 50, 1500, 1030);
-    x.strokeStyle = '#0e5b43'; x.lineWidth = 3; x.strokeRect(85, 85, 1430, 960);
-    x.textAlign = 'center'; x.fillStyle = '#0e5b43';
-    x.font = 'bold 64px Manjari, sans-serif'; x.fillText(en ? 'Manara' : 'മനാറ', 800, 230);
-    x.font = 'bold 84px Manjari, sans-serif'; x.fillText(en ? 'Certificate' : 'സർട്ടിഫിക്കറ്റ്', 800, 360);
-    x.fillStyle = '#26221a'; x.font = '48px Manjari, sans-serif';
-    x.fillText(name, 800, 520);
-    x.font = '42px Manjari, sans-serif';
-    x.fillText(course, 800, 640);
-    x.fillText((en ? 'Final exam score: ' : 'അവസാന പരീക്ഷാ മാർക്ക്: ') + score + '%', 800, 740);
-    x.font = '36px Manjari, sans-serif'; x.fillStyle = '#5a5344';
-    x.fillText(new Date().toLocaleDateString(en ? 'en-GB' : 'ml-IN'), 800, 880);
-    x.fillText('manaara.pages.dev', 800, 960);
-    c.toBlob(function (b) {
-      var a = document.createElement('a');
-      a.href = URL.createObjectURL(b);
-      a.download = 'manara-certificate.png';
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
-    }, 'image/png');
+/* Premium certificate (sundus 2026-12-28): A4 landscape 2480x1754 PNG + print.
+     Variants: main emerald/gold, women rose/gold, kids colourful. >90% rule unchanged. */
+  function certId(name, course) {
+    var s = name + '|' + course + '|' + new Date().toISOString().slice(0, 10), h = 5381;
+    for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
+    return 'MN-' + new Date().getFullYear() + '-' + h.toString(36).toUpperCase().slice(0, 6);
   }
-
+  function certDownload(name, course, score, en, variant, printMode) {
+    var V = {
+      main:  { deep: '#093d2c', main: '#0e5b43', gold: '#c9a24b', goldL: '#e8c97a', bg: '#fbf7ec', ink: '#26221a', sub: '#6b6250' },
+      women: { deep: '#5e1a30', main: '#9d2c4a', gold: '#c9a24b', goldL: '#eec9a8', bg: '#fdf4f1', ink: '#33202a', sub: '#7a5a66' },
+      kids:  { deep: '#0a4a5e', main: '#0e7c86', gold: '#f2a93b', goldL: '#ffd166', bg: '#fffaf0', ink: '#22303a', sub: '#5a6b74' }
+    }[variant] || null;
+    if (!V) { variant = 'main'; V = { deep: '#093d2c', main: '#0e5b43', gold: '#c9a24b', goldL: '#e8c97a', bg: '#fbf7ec', ink: '#26221a', sub: '#6b6250' }; }
+    var head = variant === 'kids' ? '"RIT Ala", Manjari, sans-serif' : '"Noto Serif Malayalam", Manjari, serif';
+    var body = 'Manjari, sans-serif';
+    function draw() {
+      var W = 2480, H = 1754, c = document.createElement('canvas');
+      c.width = W; c.height = H;
+      var x = c.getContext('2d');
+      /* deep ground + geometric diamond lattice */
+      var g = x.createLinearGradient(0, 0, W, H);
+      g.addColorStop(0, V.deep); g.addColorStop(0.55, V.main); g.addColorStop(1, V.deep);
+      x.fillStyle = g; x.fillRect(0, 0, W, H);
+      x.save(); x.strokeStyle = 'rgba(232,201,122,0.20)'; x.lineWidth = 3;
+      var step = 124;
+      for (var i = -H; i < W + H; i += step) {
+        x.beginPath(); x.moveTo(i, 0); x.lineTo(i + H, H); x.stroke();
+        x.beginPath(); x.moveTo(i + H, 0); x.lineTo(i, H); x.stroke();
+      }
+      x.restore();
+      function star8(cx, cy, r, fill) {
+        x.save(); x.fillStyle = fill; x.beginPath();
+        for (var k = 0; k < 16; k++) {
+          var rr = k % 2 ? r * 0.45 : r, a = Math.PI * k / 8 - Math.PI / 2;
+          var px = cx + rr * Math.cos(a), py = cy + rr * Math.sin(a);
+          if (k === 0) x.moveTo(px, py); else x.lineTo(px, py);
+        }
+        x.closePath(); x.fill(); x.restore();
+      }
+      function diamond(cx, cy, r, fill) {
+        x.save(); x.fillStyle = fill; x.beginPath();
+        x.moveTo(cx, cy - r); x.lineTo(cx + r, cy); x.lineTo(cx, cy + r); x.lineTo(cx - r, cy);
+        x.closePath(); x.fill(); x.restore();
+      }
+      /* cream panel + ornate frames */
+      x.fillStyle = V.bg; x.fillRect(128, 128, W - 256, H - 256);
+      x.strokeStyle = V.gold; x.lineWidth = 8; x.strokeRect(128, 128, W - 256, H - 256);
+      x.lineWidth = 2.5; x.strokeRect(162, 162, W - 324, H - 324);
+      x.strokeStyle = V.main; x.lineWidth = 3; x.strokeRect(186, 186, W - 372, H - 372);
+      [[186, 186], [W - 186, 186], [186, H - 186], [W - 186, H - 186]].forEach(function (p) {
+        star8(p[0], p[1], 44, V.gold); star8(p[0], p[1], 20, V.main);
+      });
+      if (variant === 'kids') {
+        var cols = ['#ef476f', '#f78c6b', '#ffd166', '#06d6a0', '#118ab2'];
+        cols.forEach(function (col, idx) {
+          x.strokeStyle = col; x.lineWidth = 26;
+          x.beginPath(); x.arc(250, 250, 150 - idx * 30, Math.PI, Math.PI * 1.5); x.stroke();
+          x.beginPath(); x.arc(W - 250, 250, 150 - idx * 30, Math.PI * 1.5, Math.PI * 2); x.stroke();
+        });
+        [[420, 420], [2060, 460], [380, 1330], [2100, 1300], [640, 300], [1860, 300]].forEach(function (p, idx) {
+          star8(p[0], p[1], 34, cols[idx % cols.length]);
+        });
+      }
+      x.textAlign = 'center'; x.textBaseline = 'middle';
+      /* emblem: gold ring + mihrab/minaret mark */
+      var ex = W / 2, ey = 392;
+      x.strokeStyle = V.gold; x.lineWidth = 7;
+      x.beginPath(); x.arc(ex, ey, 118, 0, Math.PI * 2); x.stroke();
+      x.lineWidth = 2.5; x.beginPath(); x.arc(ex, ey, 100, 0, Math.PI * 2); x.stroke();
+      x.strokeStyle = V.main; x.lineWidth = 11; x.lineCap = 'round';
+      x.beginPath();
+      x.moveTo(ex - 58, ey + 66); x.lineTo(ex - 58, ey - 6);
+      x.quadraticCurveTo(ex - 58, ey - 52, ex, ey - 82);
+      x.quadraticCurveTo(ex + 58, ey - 52, ex + 58, ey - 6);
+      x.lineTo(ex + 58, ey + 66); x.stroke();
+      x.fillStyle = V.main;
+      x.beginPath();
+      x.moveTo(ex - 20, ey + 66); x.lineTo(ex - 13, ey - 18); x.lineTo(ex + 13, ey - 18); x.lineTo(ex + 20, ey + 66);
+      x.closePath(); x.fill();
+      x.fillRect(ex - 30, ey - 30, 60, 11);
+      x.beginPath(); x.moveTo(ex - 16, ey - 30); x.lineTo(ex, ey - 58); x.lineTo(ex + 16, ey - 30); x.closePath(); x.fill();
+      x.fillRect(ex - 72, ey + 66, 144, 9);
+      star8(ex, ey - 142, 26, V.gold);
+      /* brand + title */
+      x.fillStyle = V.main; x.font = '700 62px ' + head;
+      x.fillText(en ? 'MANARA' : 'മനാറ', ex, 580);
+      x.fillStyle = V.gold; x.font = '600 34px ' + body;
+      x.fillText(variant === 'women' ? (en ? 'WOMEN  •  M A N A A R A . P A G E S . D E V' : 'വനിതാ വിഭാഗം  •  M A N A A R A . P A G E S . D E V')
+        : variant === 'kids' ? (en ? 'MANARA KIDS' : 'മനാറ കുട്ടികൾ')
+        : 'M A N A A R A . P A G E S . D E V', ex, 642);
+      x.fillStyle = V.deep;
+      x.font = '700 ' + (variant === 'kids' ? 148 : 158) + 'px ' + head;
+      x.fillText(variant === 'kids' ? (en ? 'Well Done!' : 'അഭിനന്ദനങ്ങൾ!') : (en ? 'Certificate' : 'സർട്ടിഫിക്കറ്റ്'), ex, 782);
+      if (variant === 'kids') {
+        x.fillStyle = V.main; x.font = '700 64px ' + head;
+        x.fillText(en ? 'Certificate of Completion' : 'കോഴ്സ് പൂർത്തീകരണ സർട്ടിഫിക്കറ്റ്', ex, 892);
+      } else {
+        x.fillStyle = V.sub; x.font = '600 44px ' + body;
+        x.fillText(en ? 'of successful completion' : 'കോഴ്സ് വിജയകരമായി പൂർത്തിയാക്കിയതിനുള്ള അംഗീകാരം', ex, 892);
+      }
+      /* gold rule with diamond */
+      x.strokeStyle = V.gold; x.lineWidth = 4;
+      x.beginPath(); x.moveTo(ex - 520, 958); x.lineTo(ex - 60, 958); x.stroke();
+      x.beginPath(); x.moveTo(ex + 60, 958); x.lineTo(ex + 520, 958); x.stroke();
+      diamond(ex, 958, 26, V.gold); diamond(ex, 958, 12, V.main);
+      x.fillStyle = V.sub; x.font = '500 46px ' + body;
+      x.fillText(en ? 'This is to certify that' : 'ഈ സർട്ടിഫിക്കറ്റ് സാക്ഷ്യപ്പെടുത്തുന്നത്', ex, 1032);
+      function fit(text, maxW, size, weight, fam) {
+        x.font = weight + ' ' + size + 'px ' + fam;
+        while (x.measureText(text).width > maxW && size > 40) { size -= 6; x.font = weight + ' ' + size + 'px ' + fam; }
+        return size;
+      }
+      x.fillStyle = V.deep;
+      fit(name, 1800, 168, '700', head);
+      x.fillText(name, ex, 1168);
+      x.strokeStyle = V.goldL; x.lineWidth = 3;
+      x.beginPath(); x.moveTo(ex - 620, 1262); x.lineTo(ex + 620, 1262); x.stroke();
+      x.fillStyle = V.sub; x.font = '500 46px ' + body;
+      x.fillText(en ? 'has successfully completed the course' : 'താഴെ പറയുന്ന കോഴ്സ് വിജയകരമായി പൂർത്തിയാക്കി', ex, 1298);
+      x.fillStyle = V.main;
+      fit(course, 1750, 96, '700', head);
+      x.fillText(course, ex, 1388);
+      /* bottom row: date/id | gold seal with score | signature */
+      var by = 1556;
+      x.textAlign = 'left'; x.fillStyle = V.sub; x.font = '500 40px ' + body;
+      x.fillText((en ? 'Date: ' : 'തീയതി: ') + new Date().toLocaleDateString(en ? 'en-GB' : 'ml-IN'), 300, by - 34);
+      x.fillText((en ? 'Certificate ID: ' : 'സർട്ടിഫിക്കറ്റ് ID: ') + certId(name, course), 300, by + 34);
+      x.textAlign = 'right';
+      x.strokeStyle = V.sub; x.lineWidth = 3;
+      x.beginPath(); x.moveTo(W - 760, by + 6); x.lineTo(W - 300, by + 6); x.stroke();
+      x.fillStyle = V.deep; x.font = '700 72px ' + head;
+      x.fillText(en ? 'Manara' : 'മനാറ', W - 330, by - 52);
+      x.fillStyle = V.sub; x.font = '500 38px ' + body;
+      x.fillText(en ? 'Manara • manaara.pages.dev' : 'മനാറ • manaara.pages.dev', W - 300, by + 52);
+      /* seal */
+      var sx = ex, sy = by - 6;
+      x.save();
+      x.fillStyle = V.main;
+      x.beginPath(); x.moveTo(sx - 52, sy + 78); x.lineTo(sx - 96, sy + 138); x.lineTo(sx - 34, sy + 140); x.lineTo(sx - 6, sy + 146); x.lineTo(sx + 6, sy + 84); x.closePath(); x.fill();
+      x.beginPath(); x.moveTo(sx + 52, sy + 78); x.lineTo(sx + 96, sy + 138); x.lineTo(sx + 34, sy + 140); x.lineTo(sx + 6, sy + 146); x.lineTo(sx - 6, sy + 84); x.closePath(); x.fill();
+      var sg = x.createRadialGradient(sx - 34, sy - 40, 20, sx, sy, 128);
+      sg.addColorStop(0, V.goldL); sg.addColorStop(1, V.gold);
+      x.fillStyle = sg; x.beginPath(); x.arc(sx, sy, 108, 0, Math.PI * 2); x.fill();
+      x.strokeStyle = V.deep; x.lineWidth = 3; x.setLineDash([10, 8]);
+      x.beginPath(); x.arc(sx, sy, 92, 0, Math.PI * 2); x.stroke(); x.setLineDash([]);
+      x.textAlign = 'center'; x.fillStyle = V.deep;
+      x.font = '700 76px ' + body; x.fillText(score + '%', sx, sy - 16);
+      x.font = '600 36px ' + body; x.fillText(en ? 'SCORE' : 'മാർക്ക്', sx, sy + 48);
+      x.restore();
+      c.toBlob(function (b) {
+        var url = URL.createObjectURL(b);
+        if (printMode) {
+          var w = window.open('', '_blank');
+          if (w) {
+            w.document.write('<title>Manara Certificate</title><style>@page{size:A4 landscape;margin:0}body{margin:0}img{width:100vw;height:100vh;object-fit:contain}</style><img src="' + url + '" onload="setTimeout(function(){window.print()},300)">');
+            w.document.close();
+          }
+        } else {
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'manara-certificate-' + variant + '.png';
+          document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+        }
+      }, 'image/png');
+    }
+    if (document.fonts && document.fonts.load) {
+      Promise.all([
+        document.fonts.load('700 100px "Noto Serif Malayalam"'),
+        document.fonts.load('700 100px Manjari'),
+        document.fonts.load('700 100px "RIT Ala"')
+      ]).then(draw, draw);
+    } else draw();
+  }
   function attach(card, id, title, questions, hrefFn, opts) {
     opts = opts || {};
     if (!card || card.querySelector('.exam-box') || !questions || !questions.length) return;
@@ -84,13 +233,20 @@
     function certHtml(st) {
       return '<div class="exam-cert"><p><strong>' + T.pass + '</strong></p>' +
         '<label>' + T.name + ': <input type="text" class="exam-name" placeholder="' + (en ? 'Name' : 'പേര്') + '"></label> ' +
-        '<button type="button" class="btn exam-download">' + T.download + '</button></div>';
+        '<button type="button" class="btn exam-download">' + T.download + '</button> ' +
+        '<button type="button" class="btn exam-print">' + (en ? 'Print' : 'Print ചെയ്യുക') + '</button></div>';
     }
     function bindCert(st) {
+      function certName() {
+        return (box.querySelector('.exam-name').value || '').trim() || (en ? 'Student' : 'വിദ്യാർത്ഥി');
+      }
       var b = box.querySelector('.exam-download');
       if (b) b.addEventListener('click', function () {
-        var name = (box.querySelector('.exam-name').value || '').trim() || (en ? 'Student' : 'വിദ്യാർത്ഥി');
-        certDownload(name, title, st.best, en);
+        certDownload(certName(), title, st.best, en, opts.variant || 'main', false);
+      });
+      var pb = box.querySelector('.exam-print');
+      if (pb) pb.addEventListener('click', function () {
+        certDownload(certName(), title, st.best, en, opts.variant || 'main', true);
       });
     }
     function renderExam() {
@@ -163,6 +319,7 @@
     if (!BANKS[id]) return;
     var title = ((card.querySelector('h3') || {}).textContent || id).replace(/\s*\d+\/\d+\s*$/, '');
     attach(card, 'sthree-' + id, title, BANKS[id], function (lesson) { return '../' + lesson + '/'; }, {
+      variant: 'women',
       isDone: function () {
         var boxes = card.querySelectorAll('input[type=checkbox]');
         return boxes.length && Array.prototype.every.call(boxes, function (b) { return b.checked; });
@@ -193,7 +350,7 @@
       var doneCount = unit.levels.filter(function (_, li) { return doneMap[ui * 10 + li + 1]; }).length;
       attach(wrap, 'kids-' + age + '-unit-' + (ui + 1),
         (en ? 'Course ' : 'കോഴ്സ് ') + (ui + 1) + ': ' + unit.name, qs, null, {
-          en: en,
+          en: en, variant: 'kids',
           isDone: function () { return doneCount >= 10; }
         });
       var eb = wrap.querySelector('.exam-box');
