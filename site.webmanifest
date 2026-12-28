@@ -1,0 +1,23 @@
+{
+  "name": "മനാറ",
+  "short_name": "മനാറ",
+  "description": "ഇസ്‌ലാമിന്റെ അടിസ്ഥാനങ്ങൾ, ആശയക്കുഴപ്പങ്ങൾക്കുള്ള മറുപടികൾ, സംശയങ്ങൾക്കുള്ള ഉത്തരങ്ങൾ, അടിസ്ഥാന ആശയങ്ങൾ, ലളിതമായ മലയാളത്തിൽ, വ്യക്തമായ ഉറവിടങ്ങളോടെ.",
+  "start_url": "https://manaara.pages.dev/",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#0e5b43",
+  "lang": "ml",
+  "icons": [
+    {
+      "src": "https://manaara.pages.dev/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "https://manaara.pages.dev/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
