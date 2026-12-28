@@ -22,9 +22,12 @@ let NUM = new Map();     /* dir -> its number among visible sections */
 const sectionByDir = (d) => SECTIONS.find((x) => x.dir === d);
 function topOf(dir) { return PARENT.get(dir) || dir; }
 const AUDIENCE = new Set(['sthree', 'kids']);
+const SIDRA_URL = 'https://ajmalfouzanalhikami.github.io/sidra/';
+const RUMMAN_URL = 'https://ajmalfouzanalhikami.github.io/rumman/';
+const audienceUrl = (dir) => dir === 'sthree' ? SIDRA_URL : dir === 'kids' ? RUMMAN_URL : null;
 function treeNumber(dir) { return AUDIENCE.has(topOf(dir)) ? '' : (NUM.get(topOf(dir)) || 99); }
-function treeLabel(dir) { if (dir === 'kids') return 'കുട്ടികൾക്ക്'; const s = sectionByDir(dir); return s ? s.title : dir; }
-function treeShort(dir) { if (dir === 'kids') return 'കുട്ടികൾക്ക്'; const s = sectionByDir(dir); return s ? s.short : dir; }
+function treeLabel(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.title : dir; }
+function treeShort(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.short : dir; }
 function treeCount(dir) { if (dir === 'kids') return kidsPages.length; return pagesIn(dir).length; }
 
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quizzes.json'), 'utf8'));
@@ -819,7 +822,7 @@ function renderBlocks(md, page, state = { toc: [] }) {
 function drawerHtml(r) {
   const rows = TOP.map((t) => {
     const subs = (t.subs || []).map((d) => sectionByDir(d)).filter(Boolean);
-    return `<li><a href="${r}${t.dir}/">${NUM.has(t.dir) ? `<span class="d-n" aria-hidden="true">${NUM.get(t.dir)}</span>` : ''}${esc(treeShort(t.dir))}</a>${subs.length ? `<ul class="d-subs">${subs.map((sd) => `<li><a href="${r}${sd.dir}/">${esc(sd.short)}</a></li>`).join('')}</ul>` : ''}</li>`;
+    return `<li><a href="${audienceUrl(t.dir) || r + t.dir + '/'}">${NUM.has(t.dir) ? `<span class="d-n" aria-hidden="true">${NUM.get(t.dir)}</span>` : ''}${esc(treeShort(t.dir))}</a>${subs.length ? `<ul class="d-subs">${subs.map((sd) => `<li><a href="${r}${sd.dir}/">${esc(sd.short)}</a></li>`).join('')}</ul>` : ''}</li>`;
   }).join('');
   return `<div class="drawer" id="tree-drawer" hidden><nav aria-label="ഉള്ളടക്കക്രമം"><ol class="d-list">${rows}</ol><p class="d-all"><a href="${r}tree/">ഉള്ളടക്കക്രമം മുഴുവൻ</a></p></nav></div>`;
 }
@@ -828,7 +831,7 @@ function navHtml(page) {
   const r = rel(depthOf(page));
   const items = TOP.map((t) => {
     const active = topOf(page.section) === t.dir ? ' class="active" aria-current="page"' : '';
-    return `<a href="${r}${t.dir}/"${active}>${NUM.has(t.dir) ? `<span class="nav-n" aria-hidden="true">${NUM.get(t.dir)}</span>` : ''}${esc(treeShort(t.dir))}</a>`;
+    return `<a href="${audienceUrl(t.dir) || r + t.dir + '/'}"${active}>${NUM.has(t.dir) ? `<span class="nav-n" aria-hidden="true">${NUM.get(t.dir)}</span>` : ''}${esc(treeShort(t.dir))}</a>`;
   }).join('');
   return `<nav class="nav" aria-label="വിഭാഗങ്ങൾ">${items}</nav>`;
 }
@@ -873,8 +876,8 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
     ${navHtml(page)}
     <div class="head-actions">
       <a class="btn search-link" href="${r}search/" aria-label="തിരയുക">തിരയുക</a>
-      <a class="btn kids-link" href="${r}kids/">കുട്ടികൾക്ക്</a>
-      ${(cfg.sections || []).filter((s) => s.heroButton && s.dir !== 'kids').map((s) => `<a class="btn kids-link" href="${r}${s.dir}/">${esc(s.heroButton)}</a>`).join('')}
+      <a class="btn kids-link" href="https://ajmalfouzanalhikami.github.io/sidra/">സിദ്ര</a>
+      <a class="btn kids-link" href="https://ajmalfouzanalhikami.github.io/rumman/">റുമ്മാൻ</a>
       <a class="btn saved-link" href="${r}saved/">സൂക്ഷിച്ചവ</a>
       <button class="font-dec" type="button" aria-label="അക്ഷരം ചെറുതാക്കുക">A−</button>
       <button class="font-inc" type="button" aria-label="അക്ഷരം വലുതാക്കുക">A+</button>
@@ -1181,7 +1184,8 @@ function renderHome() {
           <li><a href="marupadi/">ആശയക്കുഴപ്പങ്ങൾക്ക് മറുപടി <span aria-hidden="true">→</span></a></li>
           <li><a href="sanshayam/">സംശയങ്ങൾക്ക് ഉത്തരം <span aria-hidden="true">→</span></a></li>
           <li><a href="tarikh/">താരീഖ്: കഥകളിലൂടെ <span aria-hidden="true">→</span></a></li>
-          <li><a href="kids/">കുട്ടികൾക്കുള്ള പതിപ്പ് <span aria-hidden="true">→</span></a></li>
+          <li><a href="https://ajmalfouzanalhikami.github.io/sidra/">സിദ്ര: വനിതകൾക്ക് <span aria-hidden="true">→</span></a></li>
+          <li><a href="https://ajmalfouzanalhikami.github.io/rumman/">റുമ്മാൻ: കുട്ടികൾക്ക് <span aria-hidden="true">→</span></a></li>
         </ul>
       </aside>
     </div>
@@ -1286,7 +1290,7 @@ for (const p of kidsPages) {
   p.__bySlug = kidsBySlug;
 }
 
-assignMeta(kidsPages, () => 'കുട്ടികൾക്ക്');
+assignMeta(kidsPages, () => 'റുമ്മാൻ');
 
 /* ---------- visible sections: a section shows only when it has pages ----------
    Numbering is derived from the order in site.json among the visible ones, so an
@@ -1326,7 +1330,7 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
 <a class="skip" href="#main">ഉള്ളടക്കത്തിലേക്ക്</a>
 <header class="k-head">
   <div class="k-wrap k-head-in">
-    <a class="k-brand" href="${page.slug ? '../' : './'}"><img class="k-mark" src="/assets/mark-small.svg" alt="" width="26" height="26" decoding="async"><span>മനാറ കുട്ടികൾക്ക്</span></a>
+    <a class="k-brand" href="${page.slug ? '../' : './'}"><img class="k-mark" src="/assets/mark-small.svg" alt="" width="26" height="26" decoding="async"><span>റുമ്മാൻ</span></a>
     <nav class="k-nav" aria-label="പാഠങ്ങൾ">${kidsPages.slice(0, 8).map((p) => `<a href="${page.slug ? '../' : './'}${p.slug}/"${page.slug === p.slug ? ' aria-current="page"' : ''}>${esc(p.short || p.title)}</a>`).join('')}</nav>
     <a class="k-switch" href="${r}">വലിയവർക്കുള്ള സൈറ്റ്</a>
   </div>
@@ -1336,7 +1340,7 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
 function kidsFoot() {
   return `${SPRITE}<footer class="k-foot">
   <div class="k-wrap">
-    <p>മനാറ · കുട്ടികൾക്കുള്ള പതിപ്പ്</p>
+    <p>റുമ്മാൻ · കുട്ടികൾക്കുള്ള പതിപ്പ്</p>
     <p class="k-inst">${esc(cfg.attribution)}</p>
     <p><a href="../">വലിയവർക്കുള്ള സൈറ്റിലേക്ക് മടങ്ങുക</a></p>
   </div>
@@ -1355,13 +1359,13 @@ function kidsFoot() {
 }
 
 function renderKidsHome() {
-  const pseudo = { slug: '', section: 'kids', depth: 1, title: 'മനാറ കുട്ടികൾക്ക്' };
+  const pseudo = { slug: '', section: 'kids', depth: 1, title: 'റുമ്മാൻ' };
   const canonical = `${BASE}/kids/`;
-  const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'മനാറ കുട്ടികൾക്ക്', url: canonical, inLanguage: 'ml' }];
+  const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'റുമ്മാൻ', url: canonical, inLanguage: 'ml' }];
   const cards = kidsPages.map((p) => `<li class="k-card"><a href="${p.slug}/"><span class="k-card-star" aria-hidden="true">${MOTIF.star()}</span><svg class="k-motif" aria-hidden="true"><use href="#${MOTIFS[(p.order ?? 0) % MOTIFS.length]}"/></svg><span class="k-card-title">${esc(p.title)}</span><span class="k-card-desc">${esc(p.desc)}</span></a></li>`).join('');
-  return kidsHead({ page: pseudo, title: 'മനാറ കുട്ടികൾക്ക് | മനാറ', desc: 'കുട്ടികൾക്കായി ലളിതമായ ഇസ്‌ലാം പാഠങ്ങൾ: അല്ലാഹു, പ്രവാചകൻ, അഞ്ച് സ്തംഭങ്ങൾ, ഖുർആൻ, നമസ്കാരം, നല്ല സ്വഭാവം.', canonical, jsonld }).replace('</head>', `<link rel="stylesheet" href="/assets/kids-hub.css"></head>`) + `
+  return kidsHead({ page: pseudo, title: 'റുമ്മാൻ | മനാറ', desc: 'കുട്ടികൾക്കായി ലളിതമായ ഇസ്‌ലാം പാഠങ്ങൾ: അല്ലാഹു, പ്രവാചകൻ, അഞ്ച് സ്തംഭങ്ങൾ, ഖുർആൻ, നമസ്കാരം, നല്ല സ്വഭാവം.', canonical, jsonld }).replace('</head>', `<link rel="stylesheet" href="/assets/kids-hub.css"></head>`) + `
 <main id="main" class="k-wrap">
-  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>മനാറ കുട്ടികൾക്ക്</span></nav>
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>റുമ്മാൻ</span></nav>
   <section class="k-hero">
     <span class="k-hero-arch" aria-hidden="true">${MOTIF.arch()}</span>
     <h1>ചെറിയ കഥകളിൽ, ചെറിയ വാക്കുകളിൽ</h1>
@@ -1477,7 +1481,7 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
 <a class="skip" href="#main">ഉള്ളടക്കത്തിലേക്ക്</a>
 <header class="s-head">
   <div class="wrap s-head-in">
-    <a class="s-brand" href="${slug ? '../' : './'}"><img class="s-mark" src="${r}assets/mark.svg" alt="" width="26" height="26" decoding="async"><span>മനാറ · വനിതകൾക്ക്</span></a>
+    <a class="s-brand" href="${slug ? '../' : './'}"><img class="s-mark" src="${r}assets/mark.svg" alt="" width="26" height="26" decoding="async"><span>സിദ്ര</span></a>
     <nav class="s-nav" aria-label="വിഷയങ്ങൾ">${(sec.subsections || []).map((t) => `<a href="${slug ? '../' : './'}${t.key}/">${esc(t.title)}</a>`).join('')}</nav>
     <a class="s-switch" href="${r}">മുഖ്യ സൈറ്റിലേക്ക്</a>
   </div>
@@ -1488,7 +1492,7 @@ function sthreeFoot() {
   return `<footer class="s-foot"><div class="wrap">
   <p class="s-note">ആരോഗ്യത്തെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് ഡോക്ടറെ സമീപിക്കുക. വിധിയെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് പണ്ഡിതനെ സമീപിക്കുക.</p>
   <p class="s-note s-copy">© ${new Date().getFullYear()} മനാറ</p>
-  <p class="s-note"><a href="/">മുഖ്യ സൈറ്റ്</a> · <a href="/kids/">കുട്ടികൾക്ക്</a></p>
+  <p class="s-note"><a href="/">മുഖ്യ സൈറ്റ്</a> · <a href="/kids/">റുമ്മാൻ</a></p>
   <p class="s-inst">${esc(cfg.attribution)}</p>
 </div></footer>
 <script src="/assets/sthree.js" defer></script>
@@ -1624,9 +1628,9 @@ ${sthreeFoot()}`;
 
 function renderKidsLetters() {
   const pseudo = { slug: 'letters', section: 'kids', depth: 2, title: 'അറബി അക്ഷരങ്ങൾ' };
-  return kidsHead({ page: pseudo, title: 'അറബി അക്ഷരങ്ങൾ: വരച്ചു പഠിക്കാം | മനാറ കുട്ടികൾക്ക്', desc: '28 അറബി അക്ഷരങ്ങൾ: പേര്, ശബ്ദം, ഉദാഹരണ വാക്ക്, വരച്ചു പഠിക്കാം.', canonical: BASE + '/kids/letters/' }) + `
+  return kidsHead({ page: pseudo, title: 'അറബി അക്ഷരങ്ങൾ: വരച്ചു പഠിക്കാം | റുമ്മാൻ', desc: '28 അറബി അക്ഷരങ്ങൾ: പേര്, ശബ്ദം, ഉദാഹരണ വാക്ക്, വരച്ചു പഠിക്കാം.', canonical: BASE + '/kids/letters/' }) + `
 <main id="main" class="k-wrap">
-  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>അറബി അക്ഷരങ്ങൾ</span></nav>
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">റുമ്മാൻ</a> <span aria-hidden="true">›</span> <span>അറബി അക്ഷരങ്ങൾ</span></nav>
   <h1 class="k-games-title">അറബി അക്ഷരങ്ങൾ</h1>
   <p>ഒരു അക്ഷരം തൊടൂ. പേരും ശബ്ദവും വാക്കും കാണാം. താഴെ വിരൽ കൊണ്ട് വരച്ചു പഠിക്കാം.</p>
   <div id="kids-letters"></div>
@@ -1636,9 +1640,9 @@ ${kidsFoot()}`;
 
 function renderKidsLeaderboard() {
   const pseudo = { slug: 'leaderboard', section: 'kids', depth: 2, title: 'Leaderboard' };
-  return kidsHead({ page: pseudo, title: 'Leaderboard | മനാറ കുട്ടികൾക്ക്', desc: 'കുട്ടികളുടെ പോയിന്റുകളും മുന്നിൽ നിൽക്കുന്നവരും.', canonical: BASE + '/kids/leaderboard/' }) + `
+  return kidsHead({ page: pseudo, title: 'Leaderboard | റുമ്മാൻ', desc: 'കുട്ടികളുടെ പോയിന്റുകളും മുന്നിൽ നിൽക്കുന്നവരും.', canonical: BASE + '/kids/leaderboard/' }) + `
 <main id="main" class="k-wrap">
-  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>Leaderboard</span></nav>
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">റുമ്മാൻ</a> <span aria-hidden="true">›</span> <span>Leaderboard</span></nav>
   <h1 class="k-games-title">🏆 Leaderboard</h1>
   <p>Quiz, കളികൾ, അക്ഷരങ്ങൾ, സ്റ്റിക്കറുകൾ — എല്ലാം ചേർത്ത് പോയിന്റുകൾ. ആരാണ് മുന്നിൽ?</p>
   <div id="kids-leaderboard"></div>
@@ -1648,13 +1652,13 @@ ${kidsFoot()}`;
 
 function renderKidsPage(p) {
   const canonical = `${BASE}/kids/${p.slug}/`;
-  const jsonld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: p.title, inLanguage: 'ml', url: canonical, isPartOf: { '@type': 'CollectionPage', name: 'മനാറ കുട്ടികൾക്ക്', url: BASE + '/kids/' } }];
+  const jsonld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: p.title, inLanguage: 'ml', url: canonical, isPartOf: { '@type': 'CollectionPage', name: 'റുമ്മാൻ', url: BASE + '/kids/' } }];
   const i = kidsPages.findIndex((x) => x.slug === p.slug);
   const prev = i > 0 ? kidsPages[i - 1] : null;
   const next = i >= 0 && i < kidsPages.length - 1 ? kidsPages[i + 1] : null;
   const state = { toc: [] };
   const bodyHtml = renderBlocks(p.body, p, state);
-  return kidsHead({ page: p, title: `${p.title} | മനാറ കുട്ടികൾക്ക്`, desc: p.desc, canonical, jsonld }) + `
+  return kidsHead({ page: p, title: `${p.title} | റുമ്മാൻ`, desc: p.desc, canonical, jsonld }) + `
 <main id="main" class="k-wrap k-article">
   <nav class="k-crumbs" aria-label="പാത"><a href="../">ചെറിയവർക്ക്</a> <span aria-hidden="true">›</span> <span>${esc(p.title)}</span></nav>
   <h1>${esc(p.title)}</h1>
@@ -1841,7 +1845,7 @@ function renderCourses() {
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>കോഴ്സുകൾ</span></nav>
   <header class="sec-head"><h1>കോഴ്സുകൾ</h1><p class="lede">8 അടിസ്ഥാന കോഴ്സുകളും 6 ആഴത്തിലുള്ള സർട്ടിഫിക്കറ്റ് കോഴ്സുകളും. ഓരോന്നും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും; മുഴുവൻ കഴിഞ്ഞാൽ അവസാന പരീക്ഷ; 90%-ന് മുകളിൽ മാർക്ക് കിട്ടിയാൽ സർട്ടിഫിക്കറ്റ് download ചെയ്യാം.</p>
-  <p class="course-also">വനിതകൾക്കുള്ള കോഴ്സുകൾ <a href="../sthree/reading-paths/">വനിതകൾക്ക് വിഭാഗത്തിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="../kids/">കുട്ടികൾക്ക് വിഭാഗത്തിൽ</a></p></header>
+  <p class="course-also">വനിതകളുടെ കോഴ്സുകൾ <a href="https://ajmalfouzanalhikami.github.io/sidra/courses/">സിദ്രയിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="https://ajmalfouzanalhikami.github.io/rumman/">റുമ്മാനിൽ</a></p></header>
   <p class="course-back" hidden><a href="./">← എല്ലാ കോഴ്സുകളും</a></p>
   <h2 class="course-group">അടിസ്ഥാന കോഴ്സുകൾ</h2><div class="course-grid">${basicCards}</div><h2 class="course-group">ആഴത്തിലുള്ള സർട്ടിഫിക്കറ്റ് കോഴ്സുകൾ (Deep Certificate Courses)</h2><p class="lede">16 മുതൽ 24 പാഠങ്ങൾ വരെ. മുഴുവൻ പാഠങ്ങളും കഴിഞ്ഞ് അവസാന പരീക്ഷയിൽ 90 ശതമാനത്തിന് മുകളിൽ മാർക്ക് നേടിയാൽ സർട്ടിഫിക്കറ്റ് ലഭിക്കും.</p><div class="course-grid">${deepCards}</div>
 </main>
@@ -1876,9 +1880,9 @@ function renderKidsGames() {
   const mosque = colour('പള്ളി', '<g fill="none" stroke="#222" stroke-width="3"><path d="M60 260 V150 Q150 60 240 150 V260 Z"/><path d="M150 60 V30"/><circle cx="150" cy="24" r="8"/><path d="M125 260 V200 Q150 175 175 200 V260"/><rect x="30" y="110" width="18" height="150"/><path d="M24 110 Q39 80 54 110"/><rect x="252" y="110" width="18" height="150"/><path d="M246 110 Q261 80 276 110"/></g>');
   const moon = colour('ചന്ദ്രനും നക്ഷത്രവും', '<g fill="none" stroke="#222" stroke-width="3"><path d="M190 40 A115 115 0 1 0 190 260 A90 90 0 1 1 190 40 Z"/><path d="M225 90 l10 26 28 2 -21 18 6 27 -23 -15 -23 15 6 -27 -21 -18 28 -2 Z"/></g>');
   const kaaba = colour('കഅ്ബ', '<g fill="none" stroke="#222" stroke-width="3"><rect x="70" y="90" width="160" height="160"/><path d="M70 90 L110 50 H270 L230 90"/><path d="M230 90 V250 L270 210 V50"/><rect x="70" y="130" width="160" height="26"/><rect x="185" y="185" width="34" height="65"/></g>');
-  return kidsHead({ page: pseudo, title: 'കളികൾ | മനാറ കുട്ടികൾക്ക്', desc: 'ഓർമ്മക്കളി, അറബി അക്ഷരക്കളി, നിറം കൊടുക്കാനുള്ള ചിത്രങ്ങൾ: കുട്ടികൾ കളിച്ചു പഠിക്കാൻ ലളിതമായ വഴികൾ.', canonical: BASE + '/kids/games/' }) + `
+  return kidsHead({ page: pseudo, title: 'കളികൾ | റുമ്മാൻ', desc: 'ഓർമ്മക്കളി, അറബി അക്ഷരക്കളി, നിറം കൊടുക്കാനുള്ള ചിത്രങ്ങൾ: കുട്ടികൾ കളിച്ചു പഠിക്കാൻ ലളിതമായ വഴികൾ.', canonical: BASE + '/kids/games/' }) + `
 <main id="main" class="k-wrap">
-  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>കളികൾ</span></nav>
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">റുമ്മാൻ</a> <span aria-hidden="true">›</span> <span>കളികൾ</span></nav>
   <h1 class="k-games-title">കളികൾ</h1>
   <div id="kids-games">
     <section class="game-box"><h2>ഓർമ്മക്കളി</h2><p id="memory-status" role="status"></p>
@@ -1999,7 +2003,7 @@ const SEARCH_ENTRIES = [
     k: ((p.keywords || '') + ' ' + p.slug.replace(/-/g, ' ') + ' ' + (p.section || '')).trim(),
   })),
   ...kidsPages.map((p) => ({
-    path: `/kids/${p.slug}/`, title: p.title, desc: p.desc, sec: 'കുട്ടികൾക്ക്',
+    path: `/kids/${p.slug}/`, title: p.title, desc: p.desc, sec: 'റുമ്മാൻ',
     k: ('kids ' + p.slug.replace(/-/g, ' ')).trim(),
   })),
   { path: '/dua/', title: 'ദുആകൾ', desc: 'വിഷയം തിരിച്ച് ദുആകൾ: അറബിയും മലയാള അർത്ഥവും ഉറവിടവും.', sec: 'അദബ്', k: 'dua duas prarthana' },
@@ -2008,7 +2012,7 @@ const SEARCH_ENTRIES = [
   { path: '/hijri/', title: 'ഹിജ്റി കലണ്ടർ', desc: 'ഇന്നത്തെ ഹിജ്റി തീയതിയും പ്രധാന ദിനങ്ങളും.', sec: '', k: 'hijri calendar ramadan eid' },
   { path: '/courses/', title: 'പാഠപരമ്പര', desc: 'അഖീദ, ഫിഖ്ഹ്, ചരിത്രം ക്രമത്തിൽ വായിക്കാം.', sec: '', k: 'course patham padam' },
   { path: '/community/', title: 'ചോദ്യങ്ങളും ഉത്തരങ്ങളും', desc: 'ചോദ്യം അയയ്ക്കുക.', sec: '', k: 'question chodyam community' },
-  { path: '/kids/games/', title: 'കളികൾ', desc: 'കുട്ടികൾക്കുള്ള കളികൾ: അക്ഷരം, നിറം, ഓർമ്മ എന്നിവ കളിച്ചു പഠിക്കാൻ ലളിതമായ വഴികൾ.', sec: 'കുട്ടികൾക്ക്', k: 'kids games kali' },
+  { path: '/kids/games/', title: 'കളികൾ', desc: 'കുട്ടികൾക്കുള്ള കളികൾ: അക്ഷരം, നിറം, ഓർമ്മ എന്നിവ കളിച്ചു പഠിക്കാൻ ലളിതമായ വഴികൾ.', sec: 'റുമ്മാൻ', k: 'kids games kali' },
 ];
 write('tree/index.html', renderTree());
 write('dua/index.html', renderDua());
