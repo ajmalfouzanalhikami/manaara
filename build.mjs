@@ -378,7 +378,6 @@ function foot(page) {
 </footer>
 <script src="${r}assets/app.js" defer></script>
 <script src="${r}assets/bookmarks.js" defer></script>
-<script src="${r}assets/prayer.js" defer></script>
 <script src="${r}assets/dua.js" defer></script>
 <script src="${r}assets/courses.js" defer></script>
 <script src="${r}assets/course-exam.js" defer></script>
@@ -633,14 +632,7 @@ function renderHome() {
       </aside>
     </div>
   </section>
-  <section class="wrap prayer-wrap"><div id="prayer-widget" class="prayer-widget">
-    <div class="prayer-head"><h2>നമസ്കാര സമയം</h2><p class="hijri-line hijri-today"></p>
-    <label class="sr-only" for="prayer-place">സ്ഥലം</label>
-    <select id="prayer-place"><option value="kerala">കേരളം</option><option value="makkah">മക്ക</option><option value="madinah">മദീന</option><option value="riyadh">റിയാദ്</option><option value="geo">എന്റെ സ്ഥലം</option></select></div>
-    <p class="prayer-next" role="status">സമയം എടുക്കുന്നു…</p>
-    <ul class="prayer-list"></ul>
-    <p class="prayer-note">സമയങ്ങൾ കണക്കുകൂട്ടിയതാണ്; പ്രാദേശിക പള്ളിയിലെ സമയം ഉറപ്പാക്കുക.</p>
-  </div></section>
+  <section class="wrap"><p class="hijri-line hijri-today"></p></section>
   <section class="wrap home-secs">
     <h2 class="sr-only">വിഭാഗങ്ങൾ</h2>
     <ul class="sec-grid">${secCards}</ul>
