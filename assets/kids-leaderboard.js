@@ -15,7 +15,7 @@
     var ks = [];
     for (var i = 0; i < localStorage.length; i++) {
       var k = localStorage.key(i);
-      if (/^manaara-kids-(stars|stickers|letters|game-|challenge-|done|xp-days|active-days|celebrated)/.test(k)) ks.push(k);
+      if (/^manaara-kids-(stars|stickers|letters|game-|challenge-|done|xp-days|active-days|celebrated|levels-|age|start-level)/.test(k)) ks.push(k);
     }
     return ks;
   }
@@ -38,8 +38,15 @@
     });
     var doneLessons = j('manaara-kids-done', []).length;
     var gameWins = Object.keys(data).filter(function (k) { return k.indexOf('manaara-kids-game-') === 0; }).length;
-    /* points = XP (kids-path.js rules): lesson +20, quiz star +5, game +15, letter +2, challenge +15 */
-    return { total: doneLessons * 20 + starTotal * 5 + gameWins * 15 + letters * 2 + challenges * 15,
+    var levelXp = 0;
+    Object.keys(data).forEach(function (k) {
+      if (k.indexOf('manaara-kids-levels-') === 0) {
+        var bm = j(k, {});
+        levelXp += Object.keys(bm).reduce(function (s2, k2) { return s2 + (bm[k2] || 0); }, 0);
+      }
+    });
+    /* points = XP: lesson +20, quiz star +5, game +15, letter +2, challenge +15, 100-level path XP */
+    return { total: doneLessons * 20 + starTotal * 5 + gameWins * 15 + letters * 2 + challenges * 15 + levelXp,
              stars: starTotal, stickers: stickers, letters: letters, challenges: challenges };
   }
 

@@ -103,3 +103,45 @@
 .k-grid-title{font-family:var(--k-head);text-align:center}
 @media(max-width:420px){.k-node:nth-child(4n+2){transform:translateX(38px)}.k-node:nth-child(4n+4){transform:translateX(-38px)}.k-node-btn{width:68px;height:68px}}
 @media(prefers-reduced-motion:reduce){.k-node.is-current .k-node-btn,.k-node-start{animation:none}.k-node-btn{transition:none}}
+
+/* 100-level deep path 2026-12-28 */
+.k-overall{height:18px;background:#eee6d2;border-radius:999px;overflow:hidden;max-width:26rem;margin:.4rem auto}
+.k-overall span{display:block;height:100%;background:linear-gradient(90deg,#3aa655,#f2c94c);transition:width .5s ease}
+.k-overall-note{color:var(--k-muted);margin:.2rem 0 1rem}
+.k-unit-banner{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;justify-content:center}
+.k-unit-age{background:rgba(255,255,255,.25);border-radius:999px;padding:.1rem .6rem;font-size:.85rem}
+.k-unit-prog{background:rgba(0,0,0,.18);border-radius:999px;padding:.1rem .6rem;font-size:.85rem}
+.k-node.is-open .k-node-btn{filter:saturate(.75)}
+.k-age-modal,.k-level-modal{position:fixed;inset:0;background:rgba(38,34,26,.55);display:flex;align-items:center;justify-content:center;z-index:120;padding:1rem;overflow:auto}
+.k-age-card,.k-level-card{background:var(--k-surface,#fffdf7);border-radius:26px;padding:1.6rem;max-width:30rem;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.3);position:relative;max-height:92vh;overflow:auto}
+.k-age-card h2,.k-level-card h2{font-family:var(--k-head);margin:.3rem 0 .6rem}
+.k-age-mascot{font-size:3rem;margin:0;color:#e6a028}
+.k-age-btns{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem}
+.k-age-btn{min-height:52px;padding:.6rem 1.1rem;border-radius:999px;border:3px solid #e6a028;background:#fff8ec;font-family:var(--k-head);font-size:1.05rem;cursor:pointer;display:flex;flex-direction:column;align-items:center}
+.k-age-btn small{font-size:.75rem;color:var(--k-muted)}
+.k-age-btn.is-active{background:#e6a028;color:#fff}
+.k-level-close{position:absolute;top:.6rem;inset-inline-end:.8rem;width:44px;height:44px;border-radius:50%;border:0;background:#f3ead2;font-size:1.4rem;cursor:pointer}
+.k-level-kicker{color:var(--k-muted);margin:0}
+.k-level-hint{color:var(--k-muted)}
+.k-teach{background:#fdf6e0;border:2px dashed #e6a028;border-radius:18px;padding:1rem;text-align:start;line-height:1.9}
+.k-ref{color:#1f6b5e;font-weight:700;margin:.4rem 0 0}
+.k-memory{background:linear-gradient(90deg,#e8f6ee,#fdf6e0);border-radius:18px;padding:.9rem;margin:1rem 0;display:flex;flex-direction:column;gap:.2rem}
+.k-memory span{color:var(--k-muted);font-size:.9rem}
+.k-memory strong{font-family:var(--k-head);font-size:1.2rem}
+.k-level-next{min-height:52px;padding:.7rem 1.8rem;border-radius:999px;border:0;background:linear-gradient(90deg,#3aa655,#1f6b5e);color:#fff;font-family:var(--k-head);font-size:1.1rem;cursor:pointer;box-shadow:0 5px 0 rgba(38,34,26,.25)}
+.k-choices{display:flex;flex-direction:column;gap:.7rem;margin:1rem 0}
+.k-choice{min-height:56px;padding:.8rem 1rem;border-radius:18px;border:3px solid #e8e2d2;background:#fff;font-size:1.1rem;font-family:var(--k-head);cursor:pointer}
+.k-choice.is-right{background:#dff3e4;border-color:#3aa655}
+.k-choice.is-wrong{background:#fde3e3;border-color:#e65a5a}
+.k-flip{width:100%;min-height:130px;border-radius:22px;border:3px dashed #e6a028;background:linear-gradient(135deg,#fff8ec,#e8f6ee);font-family:var(--k-head);font-size:1.4rem;cursor:pointer;margin:.6rem 0 1rem;padding:1rem}
+.k-order-picked{min-height:2rem;font-family:var(--k-head);color:#1f6b5e}
+.k-reflect{text-align:start;margin:1rem 0}
+.k-reflect textarea{width:100%;border-radius:14px;border:2px solid #e8e2d2;padding:.6rem;font-size:1rem;margin-top:.4rem}
+.k-age-change{margin-top:1.2rem}
+/* age-band sizing */
+.k-path.age-34 .k-node-label{font-size:1.05rem}
+.k-level-modal.age-34 .k-level-card{font-size:1.25rem}
+.k-level-modal.age-34 .k-choice{min-height:72px;font-size:1.35rem}
+.k-level-modal.age-56 .k-level-card{font-size:1.15rem}
+.k-level-modal.age-1112 .k-teach{line-height:2}
+@media (prefers-reduced-motion:reduce){.k-overall span{transition:none}}
