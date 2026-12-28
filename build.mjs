@@ -26,8 +26,8 @@ const SIDRA_URL = 'https://sidra-women.pages.dev/';
 const RUMMAN_URL = 'https://rumman-kids.pages.dev/';
 const audienceUrl = (dir) => dir === 'sthree' ? SIDRA_URL : dir === 'kids' ? RUMMAN_URL : null;
 function treeNumber(dir) { return AUDIENCE.has(topOf(dir)) ? '' : (NUM.get(topOf(dir)) || 99); }
-function treeLabel(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.title : dir; }
-function treeShort(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.short : dir; }
+function treeLabel(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്റ'; const s = sectionByDir(dir); return s ? s.title : dir; }
+function treeShort(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്റ'; const s = sectionByDir(dir); return s ? s.short : dir; }
 function treeCount(dir) { if (dir === 'kids') return kidsPages.length; return pagesIn(dir).length; }
 
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quizzes.json'), 'utf8'));
@@ -824,7 +824,7 @@ function drawerHtml(r) {
     const subs = (t.subs || []).map((d) => sectionByDir(d)).filter(Boolean);
     return `<li><a href="${audienceUrl(t.dir) || r + t.dir + '/'}">${NUM.has(t.dir) ? `<span class="d-n" aria-hidden="true">${NUM.get(t.dir)}</span>` : ''}${esc(treeShort(t.dir))}</a>${subs.length ? `<ul class="d-subs">${subs.map((sd) => `<li><a href="${r}${sd.dir}/">${esc(sd.short)}</a></li>`).join('')}</ul>` : ''}</li>`;
   }).join('');
-  return `<div class="drawer" id="tree-drawer" hidden><nav aria-label="ഉള്ളടക്കക്രമം"><ol class="d-list">${rows}</ol><p class="d-all"><a href="${r}tree/">ഉള്ളടക്കക്രമം മുഴുവൻ</a></p></nav></div>`;
+  return `<div class="drawer" id="tree-drawer" hidden><nav aria-label="ഉള്ളടക്കക്രമം"><ol class="d-list">${rows}</ol><p class="d-all"><a href="${r}tree/">ഉള്ളടക്കക്രമം മുഴുവൻ</a> · <a href="${r}saved/">സൂക്ഷിച്ചവ</a></p></nav></div>`;
 }
 
 function navHtml(page) {
@@ -873,14 +873,10 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="${r}"><img class="brand-mark" src="${r}assets/mark.svg" alt="" width="30" height="30" decoding="async"><span class="brand-name">${esc(cfg.name)}</span></a>
-    ${navHtml(page)}
     <div class="head-actions">
       <a class="btn search-link" href="${r}search/" aria-label="തിരയുക">തിരയുക</a>
-      <a class="btn kids-link" href="https://sidra-women.pages.dev/">സിദ്ര</a>
+      <a class="btn kids-link" href="https://sidra-women.pages.dev/">സിദ്റ</a>
       <a class="btn kids-link" href="https://rumman-kids.pages.dev/">റുമ്മാൻ</a>
-      <a class="btn saved-link" href="${r}saved/">സൂക്ഷിച്ചവ</a>
-      <button class="font-dec" type="button" aria-label="അക്ഷരം ചെറുതാക്കുക">A−</button>
-      <button class="font-inc" type="button" aria-label="അക്ഷരം വലുതാക്കുക">A+</button>
       <button class="theme-btn" type="button" aria-label="നിറം മാറ്റുക" title="നിറം മാറ്റുക"><span aria-hidden="true">◐</span></button>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="tree-drawer" aria-label="വിഭാഗങ്ങൾ തുറക്കുക"><span class="menu-bars" aria-hidden="true"></span><span class="menu-txt">വിഭാഗങ്ങൾ</span></button>
     </div>
@@ -1183,7 +1179,7 @@ function renderHome() {
           <li><a href="marupadi/">ആശയക്കുഴപ്പങ്ങൾക്ക് മറുപടി <span aria-hidden="true">→</span></a></li>
           <li><a href="sanshayam/">സംശയങ്ങൾക്ക് ഉത്തരം <span aria-hidden="true">→</span></a></li>
           <li><a href="tarikh/">താരീഖ്: കഥകളിലൂടെ <span aria-hidden="true">→</span></a></li>
-          <li><a href="https://sidra-women.pages.dev/">സിദ്ര: വനിതകൾക്ക് <span aria-hidden="true">→</span></a></li>
+          <li><a href="https://sidra-women.pages.dev/">സിദ്റ: വനിതകൾക്ക് <span aria-hidden="true">→</span></a></li>
           <li><a href="https://rumman-kids.pages.dev/">റുമ്മാൻ: കുട്ടികൾക്ക് <span aria-hidden="true">→</span></a></li>
         </ul>
       </aside>
@@ -1471,7 +1467,7 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
 <a class="skip" href="#main">ഉള്ളടക്കത്തിലേക്ക്</a>
 <header class="s-head">
   <div class="wrap s-head-in">
-    <a class="s-brand" href="${slug ? '../' : './'}"><img class="s-mark" src="${r}assets/mark.svg" alt="" width="26" height="26" decoding="async"><span>സിദ്ര</span></a>
+    <a class="s-brand" href="${slug ? '../' : './'}"><img class="s-mark" src="${r}assets/mark.svg" alt="" width="26" height="26" decoding="async"><span>സിദ്റ</span></a>
     <nav class="s-nav" aria-label="വിഷയങ്ങൾ">${(sec.subsections || []).map((t) => `<a href="${slug ? '../' : './'}${t.key}/">${esc(t.title)}</a>`).join('')}</nav>
     <a class="s-switch" href="${r}">മുഖ്യ സൈറ്റിലേക്ക്</a>
   </div>
@@ -1835,7 +1831,7 @@ function renderCourses() {
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>കോഴ്സുകൾ</span></nav>
   <header class="sec-head"><h1>കോഴ്സുകൾ</h1><p class="lede">8 അടിസ്ഥാന കോഴ്സുകളും 6 ആഴത്തിലുള്ള സർട്ടിഫിക്കറ്റ് കോഴ്സുകളും. ഓരോന്നും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും; മുഴുവൻ കഴിഞ്ഞാൽ അവസാന പരീക്ഷ; 90%-ന് മുകളിൽ മാർക്ക് കിട്ടിയാൽ സർട്ടിഫിക്കറ്റ് download ചെയ്യാം.</p>
-  <p class="course-also">വനിതകളുടെ കോഴ്സുകൾ <a href="https://sidra-women.pages.dev/courses/">സിദ്രയിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="https://rumman-kids.pages.dev/">റുമ്മാനിൽ</a></p></header>
+  <p class="course-also">വനിതകളുടെ കോഴ്സുകൾ <a href="https://sidra-women.pages.dev/courses/">സിദ്റയിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="https://rumman-kids.pages.dev/">റുമ്മാനിൽ</a></p></header>
   <p class="course-back" hidden><a href="./">← എല്ലാ കോഴ്സുകളും</a></p>
   <h2 class="course-group">അടിസ്ഥാന കോഴ്സുകൾ</h2><div class="course-grid">${basicCards}</div><h2 class="course-group">ആഴത്തിലുള്ള സർട്ടിഫിക്കറ്റ് കോഴ്സുകൾ (Deep Certificate Courses)</h2><p class="lede">16 മുതൽ 24 പാഠങ്ങൾ വരെ. മുഴുവൻ പാഠങ്ങളും കഴിഞ്ഞ് അവസാന പരീക്ഷയിൽ 90 ശതമാനത്തിന് മുകളിൽ മാർക്ക് നേടിയാൽ സർട്ടിഫിക്കറ്റ് ലഭിക്കും.</p><div class="course-grid">${deepCards}</div>
 </main>
