@@ -1,0 +1,4 @@
+content/arabi/arabi-patham-03.md	1	| അൽ-അബ് | അച്ഛൻ | -> | അൽ-അബ് | ഉപ്പ |
+content/arabi/arabi-patham-11.md	1	| أَبٌ | അച്ഛൻ | -> | أَبٌ | ഉപ്പ |
+content/arabi/arabi-patham-11.md	1	സഹോദരൻ, സഹോദരി, അച -> സഹോദരൻ, സഹോദരി, ഉപ
+content/sthree/hajj.md	1	ഭർത്താവ്, അച്ഛൻ, മ -> ഭർത്താവ്, ഉപ്പ, മക

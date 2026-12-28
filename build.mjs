@@ -1633,7 +1633,7 @@ function renderKidsLeaderboard() {
 <main id="main" class="k-wrap">
   <nav class="k-crumbs" aria-label="പാത"><a href="../">റുമ്മാൻ</a> <span aria-hidden="true">›</span> <span>Leaderboard</span></nav>
   <h1 class="k-games-title">🏆 Leaderboard</h1>
-  <p>Quiz, കളികൾ, അക്ഷരങ്ങൾ, സ്റ്റിക്കറുകൾ — എല്ലാം ചേർത്ത് പോയിന്റുകൾ. ആരാണ് മുന്നിൽ?</p>
+  <p>Quiz, കളികൾ, അക്ഷരങ്ങൾ, സ്റ്റിക്കറുകൾ, എല്ലാം ചേർത്ത് പോയിന്റുകൾ. ആരാണ് മുന്നിൽ?</p>
   <div id="kids-leaderboard"></div>
 </main>
 ${kidsFoot()}`;

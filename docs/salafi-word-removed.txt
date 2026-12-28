@@ -1,0 +1,5 @@
+content/aqeeda/asma-sifat-methodology-academic.md	സലഫി രീതിശാസ്ത്രം -> സലഫിന്റെ രീതിശാസ്ത്രം (1)
+content/aqeeda/asma-sifat-methodology-academic.md	സലഫി പണ്ഡിതന്മാർ -> ആദ്യകാല പണ്ഡിതന്മാർ (1)
+content/granthalayam/aqeeda.md	ആദ്യകാല സലഫി വിശ്വാസത് -> ആദ്യകാല സലഫുകളുടെ വിശ് (1)
+content/marupadi/sthree-adhikaram.md	സലഫി -> സലഫ് (1)
+build.mjs	സ്റ്റിക്കറുകൾ — എല്ലാം -> സ്റ്റിക്കറുകൾ, എല്ലാം (1)
