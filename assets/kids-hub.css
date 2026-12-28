@@ -145,3 +145,25 @@
 .k-level-modal.age-56 .k-level-card{font-size:1.15rem}
 .k-level-modal.age-1112 .k-teach{line-height:2}
 @media (prefers-reduced-motion:reduce){.k-overall span{transition:none}}
+
+/* ===== Kids Premium hub/path 2026-12-28 ===== */
+.k-hero{background:linear-gradient(130deg,#0a3d2c,#0e7a63 65%,#15a37f);border:2px solid #c9a24b;border-radius:32px;box-shadow:0 30px 60px -24px rgba(10,61,44,.55);color:#fff;position:relative;overflow:hidden}
+.k-hero::before{content:"";position:absolute;inset:0;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23e8c97a' stroke-width='1.4'%3E%3Cpath d='M36 4 44 28 68 36 44 44 36 68 28 44 4 36 28 28Z'/%3E%3Ccircle cx='36' cy='36' r='7'/%3E%3C/g%3E%3C/svg%3E")}
+.k-hero>*{position:relative}
+.k-hero h1{background:linear-gradient(100deg,#fff,#ffe9ad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.k-unit-banner{background:linear-gradient(120deg,#0a3d2c,#0e7a63);border:1.5px solid #c9a24b;border-radius:22px;color:#fff;box-shadow:0 18px 36px -18px rgba(10,61,44,.5);position:relative;overflow:hidden}
+.k-unit-banner::after{content:"";position:absolute;inset:0;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23e8c97a'%3E%3Cpath d='M28 2 34 22 54 28 34 34 28 54 22 34 2 28 22 22Z'/%3E%3C/g%3E%3C/svg%3E")}
+.k-unit-banner>*{position:relative;z-index:1}
+.k-node-btn{border:3px solid rgba(201,162,75,.75);box-shadow:0 14px 28px -12px rgba(10,61,44,.55),inset 0 -6px 0 rgba(0,0,0,.14),inset 0 3px 0 rgba(255,255,255,.55);transition:transform .3s cubic-bezier(.34,1.8,.64,1),box-shadow .3s}
+.k-node-btn:hover{transform:translateY(-4px) scale(1.06)}
+.k-node.done .k-node-btn,.k-node-btn.done{background:linear-gradient(150deg,#e8c97a,#c9a24b 60%,#a97f2c);color:#0a3d2c;border-color:#fff2c9}
+.k-node.current .k-node-btn,.k-node-btn.current{animation:kp-pulse 1.8s ease-in-out infinite;border-color:#ffe9ad}
+@keyframes kp-pulse{0%,100%{box-shadow:0 0 0 0 rgba(232,201,122,.75),0 14px 28px -12px rgba(10,61,44,.55)}50%{box-shadow:0 0 0 14px rgba(232,201,122,0),0 18px 34px -12px rgba(10,61,44,.6)}}
+.k-node.checkpoint .k-node-btn{border-width:4px;border-color:#ffe9ad;background:linear-gradient(150deg,#0e7a63,#0a3d2c);color:#ffe9ad}
+.k-node-start{background:linear-gradient(120deg,#c9a24b,#e8c97a);color:#0a3d2c;font-weight:900;border-radius:999px;box-shadow:0 10px 20px -8px rgba(169,127,44,.8)}
+.k-overall{background:rgba(255,253,247,.8);backdrop-filter:blur(12px);border:1px solid rgba(201,162,75,.5);border-radius:22px;box-shadow:0 18px 40px -18px rgba(10,61,44,.35)}
+.k-choice{border-radius:18px;border:2px solid rgba(14,122,99,.35);transition:transform .25s cubic-bezier(.34,1.8,.64,1),border-color .2s,background .2s}
+.k-choice:hover{transform:translateY(-2px);border-color:#c9a24b}
+.k-teach{background:linear-gradient(160deg,#fffdf7,#fdf3d7);border:1.5px solid rgba(201,162,75,.6);border-radius:22px;box-shadow:0 16px 34px -18px rgba(10,61,44,.4)}
+@media (prefers-color-scheme:dark){.k-overall{background:rgba(16,52,40,.75);color:#f3ecd9}.k-teach{background:linear-gradient(160deg,#103428,#0a2e22);color:#f3ecd9}}
+@media (prefers-reduced-motion:reduce){.k-node.current .k-node-btn{animation:none}.k-node-btn,.k-choice{transition:none}}
