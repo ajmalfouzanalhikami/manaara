@@ -58,7 +58,7 @@ for (const s of SECTIONS) {
   }
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
-for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
+for (const f of (fs.existsSync(pagesDir) ? fs.readdirSync(pagesDir) : []).filter((f) => f.endsWith('.md'))) {
   const { meta, body } = parseFile(path.join(pagesDir, f));
   pages.push({ ...meta, body, section: null, kind: 'page' });
 }
