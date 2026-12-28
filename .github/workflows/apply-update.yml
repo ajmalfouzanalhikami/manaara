@@ -1,0 +1,23 @@
+name: Apply update
+on:
+  push:
+    branches: [main]
+    paths: ['site*.zip']
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip update and clean up
+        run: |
+          for z in site*.zip; do unzip -o "$z"; rm "$z"; done
+          rm -f .github/workflows/apply-update.yml
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Apply site update"
+          git push
