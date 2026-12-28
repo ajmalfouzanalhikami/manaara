@@ -35,7 +35,12 @@ const SECTIONS = cfg.sections;
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 /* ---------- citation data (exact Arabic + Malayalam, verified) ---------- */
-const QURAN = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quran.json'), 'utf8')).map((v) => [v.ref, v]));
+const QFULL_EARLY = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quran-full.json'), 'utf8'));
+const SURA_ML = new Map(QFULL_EARLY.suras.map((s) => [s.n, s.name_ml]));
+const QURAN = Object.fromEntries([
+  ...QFULL_EARLY.ayahs.map((v) => ({ ref: `${v.s}:${v.a}`, ar: v.ar, ml: v.ml, caption: `${SURA_ML.get(v.s)} ${v.s}:${v.a}` })),
+  ...JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quran.json'), 'utf8')),
+].map((v) => [v.ref, v]));
 const HADITH = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'hadith.json'), 'utf8'));
 
 /* ---------- content loading ---------- */
@@ -80,10 +85,16 @@ for (const p of pages) {
 }
 
 const bySlug = new Map();
+const seenSectionSlug = new Set();
 for (const p of pages) {
   if (!p.slug) { p.slug = path.basename(p.file || '', '.md'); console.warn('slug derived for', p.title, '->', p.slug); }
-  if (bySlug.has(p.slug) && bySlug.get(p.slug).section === p.section) throw new Error('Duplicate slug: ' + p.slug);
-  if (!bySlug.has(p.slug)) bySlug.set(p.slug, p); /* same slug allowed in another section (e.g. granthalayam/quran) */
+  // URLs are /<section>/<slug>/, so the same slug may live in two sections
+  // (quran is in adisthanangal, granthalayam and kids). Only a clash inside one
+  // section is a real duplicate.
+  const sectionSlug = (p.section || '') + '/' + p.slug;
+  if (seenSectionSlug.has(sectionSlug)) throw new Error('Duplicate slug: ' + p.slug + ' in section ' + p.section);
+  seenSectionSlug.add(sectionSlug);
+  if (!bySlug.has(p.slug)) bySlug.set(p.slug, p);
 }
 const secOf = (dir) => SECTIONS.find((s) => s.dir === dir);
 const ERAS = (dir) => (SECTIONS.find((x) => x.dir === dir) || {}).eras || [];
@@ -132,7 +143,7 @@ const esc = (s) => zwnj(s == null ? '' : String(s)).replace(/&/g, '&amp;').repla
 
 function inline(text, page) {
   let s = esc(text);
-  s = s.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" rel="noopener nofollow">$2</a>');
+  s = s.replace(/(^|[\s])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" rel="noopener nofollow">$2</a>');
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, href) => {
@@ -172,6 +183,36 @@ function renderBlocks(md, page, state = { toc: [] }) {
       if (name.startsWith('steps ')) {
         const items = buf.filter((l) => /^\d+\.\s/.test(l)).map((l) => inline(l.replace(/^\d+\.\s/, ''), page));
         out.push(stepRow(name.slice(6).trim(), items));
+      } else if (name === 'ayah' || name.startsWith('ayah ')) {
+        const arg = name.replace(/^ayah\s*/, '').trim();
+        const m = arg.match(/(\d+)\s*[:：]\s*(\d+)/);
+        const ref = m ? `${m[1]}:${m[2]}` : '';
+        const v = ref ? QURAN[ref] : null;
+        const where = `${page.file || page.slug} (${arg || 'no reference'})`;
+        if (!v) throw new Error(`::ayah with no verse in the data: ${where}`);
+        const body_ = buf.filter((l) => l.trim());
+        const norm = (s) => s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d\u0640]/g, '').replace(/[\u0622\u0623\u0625\u0627\u0671]/g, '\u0627').replace(/\u0649/g, '\u064a').replace(/\s+/g, ' ').trim();
+        const arGiven = (body_[0] || '').trim();
+        const mlGiven = body_.slice(1).join(' ').trim();
+        const diffAt = (a, b2) => { const n = Math.min(a.length, b2.length); for (let i = 0; i < n; i++) if (a[i] !== b2[i]) return i; return n; };
+        if (arGiven && norm(arGiven) !== norm(v.ar)) {
+          const i = diffAt(norm(arGiven), norm(v.ar));
+          throw new Error(`::ayah Arabic differs from the data at ${ref} in ${where}: desk "${norm(arGiven).slice(i, i + 20)}" vs data "${norm(v.ar).slice(i, i + 20)}"`);
+        }
+        if (mlGiven && norm(mlGiven) !== norm(v.ml)) {
+          const i = diffAt(norm(mlGiven), norm(v.ml));
+          throw new Error(`::ayah Malayalam differs from the data at ${ref} in ${where}: desk "${norm(mlGiven).slice(i, i + 20)}" vs data "${norm(v.ml).slice(i, i + 20)}"`);
+        }
+        out.push(`<figure class="quote"><p class="ar" lang="ar" dir="rtl">${esc(v.ar)}</p><p class="ml">${esc(v.ml)}</p><figcaption>${esc(v.caption)}</figcaption></figure>`);
+      } else if (name === 'hadith' || name.startsWith('hadith ')) {
+        const arg = name.replace(/^hadith\s*/, '').trim();
+        const h = HADITH[arg] || HADITH[arg.replace(/[^a-z0-9]/gi, '')];
+        const where = `${page.file || page.slug} (${arg || 'no key'})`;
+        if (!h) throw new Error(`::hadith with an unknown key: ${where}`);
+        const body_ = buf.filter((l) => l.trim());
+        const norm = (s) => s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d]/g, '').replace(/\s+/g, ' ').trim();
+        if (body_[0] && norm(body_[0]) !== norm(h.ar)) throw new Error(`::hadith Arabic differs from the data at ${arg} in ${where}`);
+        out.push(`<figure class="quote hadith"><p class="ar" lang="ar" dir="rtl">${esc(h.ar)}</p><p class="ml">${esc(h.ml)}</p><figcaption>${esc(h.collection)}: ${h.number}</figcaption></figure>`);
       } else if (name === 'answer') {
         out.push(`<aside class="answer"><p class="box-label">ചുരുക്കത്തിൽ</p>${renderBlocks(body, page, state)}</aside>`);
       } else if (name === 'note') {
@@ -314,6 +355,7 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
     <div class="head-actions">
       <a class="btn search-link" href="${r}search/" aria-label="തിരയുക">തിരയുക</a>
       <a class="btn kids-link" href="${r}kids/">കുട്ടികൾക്ക്</a>
+      ${(cfg.sections || []).filter((s) => s.heroButton && s.dir !== 'kids').map((s) => `<a class="btn kids-link" href="${r}${s.dir}/">${esc(s.heroButton)}</a>`).join('')}
       <button class="theme-btn" type="button" aria-label="നിറം മാറ്റുക" title="നിറം മാറ്റുക"><span aria-hidden="true">◐</span></button>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="tree-drawer" aria-label="വിഭാഗങ്ങൾ തുറക്കുക"><span class="menu-bars" aria-hidden="true"></span><span class="menu-txt">വിഭാഗങ്ങൾ</span></button>
     </div>
@@ -391,7 +433,7 @@ function renderArticle(p) {
       headline: p.title,
       description: p.desc,
       inLanguage: 'ml',
-      datePublished: p.updated || BUILD_DATE,
+      datePublished: p.date || p.updated || BUILD_DATE,
       dateModified: p.updated || BUILD_DATE,
       articleSection: sec.title,
       keywords: (p.keywords || []).join(', '),
@@ -615,7 +657,7 @@ function renderPage(p) {
 <main id="main" class="wrap article">
   ${crumb.html}
   <article>
-    <header class="art-head"><h1>${esc(p.title)}</h1>${p.updated ? `<p class="meta">പുതുക്കിയത് ${esc(p.updated)}</p>` : ''}</header>
+    <header class="art-head"><h1>${esc(p.title)}</h1>${p.date ? `<p class="meta">തീയതി ${esc(p.date)}</p>` : ''}${p.updated ? `<p class="meta">പുതുക്കിയത് ${esc(p.updated)}</p>` : ''}</header>
     ${bodyHtml}
   </article>
 </main>
@@ -700,12 +742,11 @@ function renderKidsHome() {
   const canonical = `${BASE}/kids/`;
   const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'മനാറ കുട്ടികൾക്ക്', url: canonical, inLanguage: 'ml' }];
   const cards = kidsPages.map((p) => `<li class="k-card"><a href="${p.slug}/"><span class="k-card-star" aria-hidden="true">${MOTIF.star()}</span><svg class="k-motif" aria-hidden="true"><use href="#${MOTIFS[(p.order ?? 0) % MOTIFS.length]}"/></svg><span class="k-card-title">${esc(p.title)}</span><span class="k-card-desc">${esc(p.desc)}</span></a></li>`).join('');
-  return kidsHead({ page: pseudo, title: 'മനാറ കുട്ടികൾക്ക് | മനാറ', desc: 'കുട്ടികൾക്കായി ലളിതമായ ഇസ്‌ലാം പാഠങ്ങൾ: അല്ലാഹു, പ്രവാചകൻ, അഞ്ച് സ്തംഭങ്ങൾ, ഖുർആൻ, നമസ്കാരം, നല്ല സ്വഭാവം.', canonical, jsonld }).replace('</head>', '<link rel="stylesheet" href="./assets/kids-hub.css"></head>') + `
+  return kidsHead({ page: pseudo, title: 'മനാറ കുട്ടികൾക്ക് | മനാറ', desc: 'കുട്ടികൾക്കായി ലളിതമായ ഇസ്‌ലാം പാഠങ്ങൾ: അല്ലാഹു, പ്രവാചകൻ, അഞ്ച് സ്തംഭങ്ങൾ, ഖുർആൻ, നമസ്കാരം, നല്ല സ്വഭാവം.', canonical, jsonld }).replace('</head>', `<link rel="stylesheet" href="../assets/kids-hub.css"></head>`) + `
 <main id="main" class="k-wrap">
   <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber('kids')}</span><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>മനാറ കുട്ടികൾക്ക്</span></nav>
   <section class="k-hero">
     <span class="k-hero-arch" aria-hidden="true">${MOTIF.arch()}</span>
-    <p class="k-kicker">ഏഴ് മുതൽ പന്ത്രണ്ട് വയസ്സ് വരെ</p>
     <h1>ചെറിയ കഥകളിൽ, ചെറിയ വാക്കുകളിൽ</h1>
     <p class="k-lede">ഇവിടെ ഓരോ പേജിലും ഒരു കാര്യം മാത്രം. വായിച്ചു തുടങ്ങാം.</p>
     <span class="k-hero-rule" aria-hidden="true">${MOTIF.rule()}</span>
@@ -988,7 +1029,7 @@ function renderSurahIndex() {
   <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber('quran')}</span><a href="../../">ഹോം</a> <span aria-hidden="true">›</span> <a href="../">${esc((secOf('quran') || {}).short || 'ഖുർആൻ')}</a> <span aria-hidden="true">›</span> <span>സൂറത്തുകൾ</span></nav>
   <header class="sec-head">
     <h1>ഖുർആൻ: സൂറത്തുകൾ</h1>
-    <p class="lede">ഓരോ സൂറയും പൂർണമായി: അറബി പാഠവും അബ്ദുൽ ഹമീദ് &amp; പറപ്പൂർ മലയാള പരിഭാഷയും.</p>
+    <p class="lede">ഓരോ സൂറയും പൂർണമായി: അറബി പാഠവും മലയാള പരിഭാഷയും.</p>
   </header>
   <ol class="sura-list">${rows}</ol>
 </main>
@@ -1069,7 +1110,6 @@ fs.copyFileSync(path.join(ROOT, 'assets', 'favicon.ico'), path.join(DIST, 'favic
 fs.copyFileSync(path.join(ROOT, 'assets', 'favicon-32.png'), path.join(DIST, 'favicon-32.png'));
 fs.copyFileSync(path.join(ROOT, 'assets', 'apple-touch-icon.png'), path.join(DIST, 'apple-touch-icon.png'));
 for (const f of ['icon-32.png', 'icon-180.png', 'icon-512.png']) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(DIST, f));
-for (const f of ['google2656d89343fe257c.html', '_redirects']) { const src = path.join(ROOT, 'static', f); if (fs.existsSync(src)) fs.copyFileSync(src, path.join(DIST, f)); }
 fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.name, short_name: cfg.name, description: cfg.description, start_url: BASE + '/', display: 'standalone', background_color: '#f7f4ec', theme_color: '#0e5b43', lang: 'ml', icons: [{src: BASE + '/icon-180.png', sizes: '180x180', type: 'image/png'}, {src: BASE + '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any'}]}, null, 2));
 
 /* sitemap + robots + 404 */
@@ -1113,4 +1153,31 @@ for (const [from, to] of [['uruvikal', '../'], ['parichayam', '../']]) {
 }
 write('.nojekyll', '');
 
+
+/* ---------- no website names anywhere ----------
+   A page may name a kitab, an author or a classical scholar. It may not name a
+   portal, blog or channel, however useful the link was. This fails the build. */
+const PORTALS = ['islamqa', 'dorar', 'binbaz', 'alukah', 'sunnah.com', 'sultan.org', 'quranenc',
+  'islamweb', 'fatwa-online', 'islamway', 'albayan', 'almeshkat', 'hadith.islam', 'shamela',
+  'islamport', 'rasoulallah', 'kalemasunnah', 'islamhouse', 'archive.org', 'youtube.com',
+  'facebook.com', 'twitter.com', 'x.com', 'wikipedia'];
+const portalHits = new Map();
+(function scanPortals(dir = DIST, rel = '') {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, e.name);
+    const r = rel ? rel + '/' + e.name : e.name;
+    if (e.isDirectory()) { scanPortals(full, r); continue; }
+    if (!e.name.endsWith('.html')) continue;
+    let raw = fs.readFileSync(full, 'utf8');
+    raw = raw.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
+    const text = raw.replace(/<[^>]*>/g, ' ').replace(/&[a-z]+;/gi, ' ').toLowerCase();
+    const found = PORTALS.filter((p) => text.includes(p));
+    if (found.length) portalHits.set(r, found);
+  }
+})();
+if (portalHits.size) {
+  console.error(`\nFAIL: ${portalHits.size} page(s) name a website. Kitab, author or scholar only.`);
+  for (const [r, f] of [...portalHits].slice(0, 40)) console.error('  -', r, '→', f.join(', '));
+  if (process.env.PORTALS_STRICT) throw new Error(`${portalHits.size} page(s) contain a website name`);
+}
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
