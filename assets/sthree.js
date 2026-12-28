@@ -29,7 +29,7 @@
     showDua();
     duaBox.querySelector('.s-dua-next').addEventListener('click', function () { idx = (idx + 1) % DUAS.length; showDua(); });
     duaBox.querySelector('.s-dua-copy').addEventListener('click', function () {
-      var t = DUAS[idx][0] + ' (' + DUAS[idx][1] + ') — മനാറ വനിതകൾക്ക്';
+      var t = DUAS[idx][0] + ' (' + DUAS[idx][1] + '), മനാറ വനിതകൾക്ക്';
       if (navigator.clipboard) navigator.clipboard.writeText(t);
       this.textContent = 'പകർത്തി ✓'; var b = this; setTimeout(function () { b.textContent = 'പകർത്തുക'; }, 1500);
     });
@@ -129,7 +129,7 @@
     ];
     var state = LS.get('manaara-sthree-paths', {});
     setTimeout(function(){var q=new URLSearchParams(location.search).get('course');if(q){var el=document.getElementById('course-'+q);if(el){el.scrollIntoView({behavior:'smooth'});el.style.outline='3px solid #b08d57';}}},300);
-    rp.innerHTML = '<p class="s-course-intro">4 കോഴ്സുകൾ — ക്രമത്തിൽ വായിക്കുക, കഴിഞ്ഞ പാഠം അടയാളപ്പെടുത്തുക. മുഴുവൻ കഴിഞ്ഞാൽ സർട്ടിഫിക്കറ്റ് print ചെയ്യാം.</p>' + PATHS.map(function (p) {
+    rp.innerHTML = '<p class="s-course-intro">4 കോഴ്സുകൾ, ക്രമത്തിൽ വായിക്കുക, കഴിഞ്ഞ പാഠം അടയാളപ്പെടുത്തുക. മുഴുവൻ കഴിഞ്ഞാൽ സർട്ടിഫിക്കറ്റ് print ചെയ്യാം.</p>' + PATHS.map(function (p) {
       var done = p[4].filter(function (x) { return state[x[1]]; }).length;
       var full = done === p[4].length;
       return '<section class="s-path" data-course="' + p[0] + '"><h3>' + esc(p[1]) + ' <span class="s-path-n">' + done + '/' + p[4].length + '</span></h3>' +

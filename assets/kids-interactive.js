@@ -154,7 +154,7 @@
     terms = terms.slice(0, 6);
     if (terms.length < 2) return;
     var sec = el('section', 'k-flash');
-    sec.innerHTML = '<h2>വാക്ക് കാർഡുകൾ</h2><p class="k-flash-hint">കാർഡിൽ തൊടൂ — മറുവശം കാണാം!</p>';
+    sec.innerHTML = '<h2>വാക്ക് കാർഡുകൾ</h2><p class="k-flash-hint">കാർഡിൽ തൊടൂ, മറുവശം കാണാം!</p>';
     var row = el('div', 'k-flash-row');
     terms.forEach(function (pair) {
       var card = el('button', 'k-flash-card');

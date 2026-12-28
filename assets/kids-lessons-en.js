@@ -18,7 +18,7 @@
       '<p>So when you do something good, even if nobody saw it, He saw it.</p>' +
       '<h2>A Small Dua</h2>' +
       '<p>O Allah, please help me.</p>' +
-      '<p>You do not need a special time to say this. Walking, sitting, or lying down — you can say it any time.</p>' },
+      '<p>You do not need a special time to say this. Walking, sitting, or lying down, you can say it any time.</p>' },
     'nabiyodu': { title: 'Our Prophet', html:
       '<p>A city. Makkah.</p>' +
       '<p>A baby was born there. His name was <strong>Muhammad</strong>.</p>' +
@@ -140,7 +140,7 @@
       '<h2>Before Eating</h2>' +
       '<p lang="ar" dir="rtl">بِسْمِ اللَّهِ</p>' +
       '<p>Bismillah. Meaning: In the name of Allah.</p>' +
-      '<p>If you forget, say it when you remember: Bismillahi fee awwalihi wa aakhirihi — in the name of Allah at its beginning and its end. (Abu Dawud, Tirmidhi)</p>' +
+      '<p>If you forget, say it when you remember: Bismillahi fee awwalihi wa aakhirihi, in the name of Allah at its beginning and its end. (Abu Dawud, Tirmidhi)</p>' +
       '<h2>After Eating</h2>' +
       '<p lang="ar" dir="rtl">الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ</p>' +
       '<p>Alhamdu lillahil-ladhi at‘amani hadha wa razaqanihi min ghayri hawlin minni wa la quwwah.</p>' +
@@ -168,9 +168,9 @@
       '<p>We worship Allah alone. We walk on the path the Prophet ﷺ taught.</p>' +
       '<p>It is not just words. We must believe it in our hearts. And show it in our lives.</p>' +
       '<h2>Some Other Words</h2>' +
-      '<p>Subhanallah — Allah is Pure.</p>' +
-      '<p>Alhamdulillah — Praise be to Allah.</p>' +
-      '<p>Allahu Akbar — Allah is the Greatest.</p>' +
+      '<p>Subhanallah, Allah is Pure.</p>' +
+      '<p>Alhamdulillah, Praise be to Allah.</p>' +
+      '<p>Allahu Akbar, Allah is the Greatest.</p>' +
       '<p>Allah loves it when we say these words.</p>' +
       '<h2>Small Questions</h2>' +
       '<p>One answer for each question. It is okay to get it wrong.</p>' +

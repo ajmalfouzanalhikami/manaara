@@ -21,7 +21,7 @@
     var text = card.querySelector('.dua-title').textContent.trim() + '\n' +
       card.querySelector('.ar').textContent.trim() + '\n' +
       card.querySelector('.dua-ml').textContent.trim() + '\n' +
-      card.querySelector('.dua-src').textContent.trim() + '\n— മനാറ ' + location.href;
+      card.querySelector('.dua-src').textContent.trim() + '\n, മനാറ ' + location.href;
     if (btn.hasAttribute('data-dua-copy') && navigator.clipboard) {
       navigator.clipboard.writeText(text).then(function () {
         var old = btn.textContent; btn.textContent = 'പകർത്തി';

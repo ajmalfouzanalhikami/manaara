@@ -25,7 +25,7 @@
         b.closest('li').classList.toggle('course-done', b.checked);
       });
       if (bar) bar.style.width = (boxes.length ? n / boxes.length * 100 : 0) + '%';
-      if (meta) meta.textContent = n + ' / ' + boxes.length + ' പാഠങ്ങൾ കഴിഞ്ഞു' + (n === boxes.length && n ? ' — മുഴുവൻ കഴിഞ്ഞു, അൽഹംദുലില്ലാഹ്!' : '');
+      if (meta) meta.textContent = n + ' / ' + boxes.length + ' പാഠങ്ങൾ കഴിഞ്ഞു' + (n === boxes.length && n ? ', മുഴുവൻ കഴിഞ്ഞു, അൽഹംദുലില്ലാഹ്!' : '');
       var cert = card.querySelector('.cert-box');
       if (cert) cert.hidden = !(n === boxes.length && n);
     };
@@ -54,7 +54,7 @@
       var name = form.querySelector('#ask-name').value.trim();
       var topic = form.querySelector('#ask-topic').value;
       var q = form.querySelector('#ask-q').value.trim();
-      return 'മനാറ — ചോദ്യം\nവിഷയം: ' + topic + '\n' + (name ? 'പേര്: ' + name + '\n' : '') + 'ചോദ്യം: ' + q;
+      return 'മനാറ, ചോദ്യം\nവിഷയം: ' + topic + '\n' + (name ? 'പേര്: ' + name + '\n' : '') + 'ചോദ്യം: ' + q;
     };
     form.querySelector('#ask-wa').addEventListener('click', function () {
       if (!form.querySelector('#ask-q').value.trim()) { alert('ചോദ്യം എഴുതുക'); return; }
@@ -62,7 +62,7 @@
     });
     form.querySelector('#ask-mail').addEventListener('click', function () {
       if (!form.querySelector('#ask-q').value.trim()) { alert('ചോദ്യം എഴുതുക'); return; }
-      location.href = 'mailto:?subject=' + encodeURIComponent('മനാറ — ചോദ്യം') + '&body=' + encodeURIComponent(build());
+      location.href = 'mailto:?subject=' + encodeURIComponent('മനാറ, ചോദ്യം') + '&body=' + encodeURIComponent(build());
     });
   }
   /* course detail view ?course=<id> */
