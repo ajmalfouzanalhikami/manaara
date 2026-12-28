@@ -418,3 +418,13 @@ body.kids{background:linear-gradient(180deg,#fdf6e3 0,#f7f4ec 340px,#eef6f1 100%
 @media (prefers-color-scheme:dark){body.kids{background:linear-gradient(180deg,#07231a,#0a2e22 60%,#0d3a2b)}:root{--kp-glass:rgba(16,52,40,.72)}.k-card,.game-box,.k-challenge,.k-level-card,.k-age-card{color:#f3ecd9}.k-mascot-msg,.k-speech{background:#103428;color:#f3ecd9}}
 body.kids-dark{background:linear-gradient(180deg,#07231a,#0a2e22 60%,#0d3a2b)}
 @media (prefers-reduced-motion:reduce){.k-xp-fill::after,.k-skeleton{animation:none}.k-card,.btn,.k-nav a{transition:none}}
+
+/* ===== Kids Premium contrast fix 2026-12-28 (washed-out repair) ===== */
+/* Root cause: gradient-clipped transparent heading text + .78-alpha glass
+   cards over a pale gradient + dark lede text on the dark hero. Fix with
+   solid colours and near-opaque surfaces; premium gold/emerald kept. */
+body.kids .k-hero h1,body.kids .k-path-title{background:none;-webkit-background-clip:initial;background-clip:initial;color:#0a3d2c}
+body.kids .k-card,body.kids .game-box,body.kids .k-challenge,body.kids .k-level-card,body.kids .k-age-card{background:#fffdf7;color:#26221a;border:1.5px solid rgba(169,127,44,.65)}
+body.kids .k-card a,body.kids .k-card-title{color:#0a3d2c}
+body.kids .k-card p,body.kids .k-card .k-card-desc{color:#4a4335}
+@media (prefers-color-scheme:dark){body.kids .k-hero h1,body.kids .k-path-title{color:#ffe9ad}body.kids .k-card,body.kids .game-box,body.kids .k-challenge,body.kids .k-level-card,body.kids .k-age-card{background:#103428;color:#f3ecd9}body.kids .k-card a,body.kids .k-card-title{color:#ffe9ad}body.kids .k-card p,body.kids .k-card .k-card-desc{color:#e6ddc4}}

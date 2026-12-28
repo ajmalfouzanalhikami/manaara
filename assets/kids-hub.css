@@ -167,3 +167,15 @@
 .k-teach{background:linear-gradient(160deg,#fffdf7,#fdf3d7);border:1.5px solid rgba(201,162,75,.6);border-radius:22px;box-shadow:0 16px 34px -18px rgba(10,61,44,.4)}
 @media (prefers-color-scheme:dark){.k-overall{background:rgba(16,52,40,.75);color:#f3ecd9}.k-teach{background:linear-gradient(160deg,#103428,#0a2e22);color:#f3ecd9}}
 @media (prefers-reduced-motion:reduce){.k-node.current .k-node-btn{animation:none}.k-node-btn,.k-choice{transition:none}}
+
+/* ===== Kids Premium contrast fix 2026-12-28 (washed-out repair) ===== */
+body.kids .k-hero{background:linear-gradient(130deg,#083325,#0a4d38 55%,#0e7a63);color:#fff;border:2px solid #c9a24b}
+body.kids .k-hero h1{background:none;-webkit-background-clip:initial;background-clip:initial;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+body.kids .k-hero .k-lede{color:#eaf5ee}
+body.kids .k-hero .k-kicker{color:#ffe9ad}
+body.kids .k-hero a{color:#ffe9ad}
+body.kids .k-grid .k-card{background:#fffdf7;color:#26221a;border:2px solid rgba(169,127,44,.55)}
+body.kids .k-overall{background:#fffdf7;color:#26221a}
+body.kids .k-unit-banner{background:linear-gradient(120deg,#083325,#0e7a63);color:#fff}
+body.kids .k-unit-banner h3,body.kids .k-unit-banner p{color:#fff}
+@media (prefers-color-scheme:dark){body.kids .k-grid .k-card,body.kids .k-overall{background:#103428;color:#f3ecd9}}
