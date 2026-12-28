@@ -1,0 +1,2 @@
+@font-face{font-family:'Chilanka';src:url('fonts/chilanka-accents.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+.k-kicker,.k-hero .k-kicker{font-family:'Chilanka',var(--k-head);font-weight:400;letter-spacing:.02em}

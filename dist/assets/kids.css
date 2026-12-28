@@ -1,0 +1,116 @@
+@font-face{font-family:'Anek Malayalam';src:url('fonts/anek-malayalam-600-ml.woff2') format('woff2');font-weight:400 800;font-style:normal;font-display:swap;unicode-range:U+0D00-0D7F,U+0020-007E}
+:root{--k-bg:#fff8ec;--k-bg2:#fdf0d9;--k-surface:#fffdf7;--k-ink:#26221a;--k-ink2:#4a4335;--k-muted:#7b7160;
+--k-accent:#1f6b5e;--k-accent2:#c58a2b;--k-line:rgba(38,34,26,.12);
+--k-font:"Manjari","Noto Serif Malayalam",system-ui,sans-serif;--k-head:"Anek Malayalam","Manjari",system-ui,sans-serif;--k-hand:"Chilanka","Manjari",cursive}
+*{box-sizing:border-box}
+body.kids{margin:0;background:var(--k-bg);color:var(--k-ink);font-family:var(--k-font);
+font-size:clamp(1.12rem,1rem + .6vw,1.32rem);line-height:1.95;overflow-wrap:break-word}
+.k-wrap{max-width:62rem;margin:0 auto;padding:0 1.15rem}
+a{color:var(--k-accent);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--k-accent2);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:99}
+.k-head{background:linear-gradient(180deg,var(--k-bg2),var(--k-bg));border-bottom:2px solid rgba(197,138,43,.28)}
+.k-head-in{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding-block:.7rem}
+.k-brand{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--k-ink)}
+.k-mark{display:block;width:26px;height:26px;flex:0 0 auto}
+.k-nav{display:flex;flex-wrap:wrap;gap:.3rem;flex:1 1 100%;order:3;padding-block:.2rem}
+@media (min-width:820px){.k-nav{flex:1 1 auto;order:0;flex-wrap:wrap}}
+.k-nav a{white-space:nowrap;text-decoration:none;padding:.35rem .7rem;border-radius:999px;background:var(--k-surface);
+border:1px solid var(--k-line);font-size:.95rem;color:var(--k-ink2)}
+.k-nav a[aria-current="page"]{background:var(--k-accent);color:#fff;border-color:transparent}
+.k-switch{margin-left:auto;text-decoration:none;font-size:.92rem;padding:.42rem .85rem;border-radius:999px;
+border:1.5px dashed var(--k-accent2);color:var(--k-ink2)}
+.k-hero{padding-block:2.2rem 1rem}
+.k-kicker{color:var(--k-accent);font-weight:700;margin:0 0 .3rem}
+.k-hero h1{font-size:clamp(1.7rem,1.3rem + 2vw,2.6rem);line-height:1.35;margin:0 0 .6rem}
+.k-lede{color:var(--k-ink2);margin:0}
+.k-grid{list-style:none;padding:0;margin:1.4rem 0 3rem;display:grid;gap:.9rem;grid-template-columns:1fr}
+@media (min-width:620px){.k-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.k-grid{grid-template-columns:repeat(3,1fr)}}
+.k-card{background:var(--k-surface);border:2px solid var(--k-line);border-radius:18px;transition:transform .15s ease}
+.k-card:hover{transform:translateY(-3px)}
+.k-card a{display:block;padding:1.1rem;text-decoration:none;color:inherit}
+.k-motif{width:2rem;height:2rem;display:block;margin-bottom:.4rem;color:var(--k-accent2)}
+.k-motif use{fill:none;stroke:currentColor;stroke-width:1.6}
+.k-card-title{display:block;font-weight:700;font-size:1.1rem}
+.k-card-desc{display:block;color:var(--k-muted);font-size:.95rem;margin-top:.25rem;line-height:1.7}
+.k-article{padding-block:1.4rem 3rem;max-width:44rem}
+.k-crumbs{font-size:.9rem;color:var(--k-muted);margin-bottom:.6rem}
+.k-article h1{font-size:clamp(1.5rem,1.2rem + 1.6vw,2.2rem);line-height:1.4;margin:0 0 1rem}
+.k-article p{margin:0 0 1.05em}
+.k-article h2{font-size:1.25rem;margin:1.8rem 0 .5rem}
+.k-article blockquote{margin:1.2rem 0;padding:.9rem 1rem;background:var(--k-bg2);border-radius:14px;border:0}
+.k-article ul,.k-article ol{padding-inline-start:1.2rem}
+.k-pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.4rem;padding-top:1.2rem;border-top:2px dashed var(--k-line);font-size:.95rem}
+.k-pager a{text-decoration:none}
+.k-pager .k-next{text-align:right;margin-left:auto}
+.k-foot{background:var(--k-bg2);border-top:2px solid rgba(197,138,43,.28);padding-block:1.4rem;font-size:.9rem;color:var(--k-ink2)}
+.k-foot p{margin:.2rem 0}
+@media (prefers-color-scheme:dark){
+  :root{--k-bg:#151712;--k-bg2:#1b1e17;--k-surface:#1f231b;--k-ink:#f2ecdf;--k-ink2:#d6cfc0;--k-muted:#a89f8d;
+  --k-accent:#8fd0b6;--k-accent2:#e0b060;--k-line:rgba(242,236,223,.16)}
+  .k-nav a{color:var(--k-ink)}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.001ms!important;animation-duration:.001ms!important}}
+
+@font-face{font-family:'Amiri';font-style:normal;font-weight:400;font-display:swap;
+  src:url('fonts/Amiri-400-normal-7caf28.woff2') format('woff2');
+  unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+08E3-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF}
+.saw{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:1.18em;line-height:1;vertical-align:-.06em;unicode-bidi:isolate}
+
+/* quiz */
+.quiz{margin:2.4rem 0 1rem;padding:1.2rem 1.1rem 1.4rem;background:var(--k-surface);border:1px solid var(--k-line);border-radius:16px}
+.quiz h2{font-size:1.25rem;margin:0 0 .4rem}
+.qz-intro{font-size:.95rem;color:var(--k-ink2);margin:0 0 1rem}
+.qz-list{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.qz-q{margin:0 0 .5rem;font-weight:600;font-size:1.02rem}
+.qz-n{display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:var(--k-accent);color:#fff;font-size:.8rem;margin-inline-end:.45rem}
+.qz-opts{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.qz-opts label{display:flex;gap:.55rem;align-items:flex-start;padding:.5rem .65rem;border:1px solid var(--k-line);border-radius:10px;background:#fff;cursor:pointer}
+.qz-opts input{margin-top:.35em}
+.qz-opts label.is-right{border-color:#2f7d5b;background:#eaf6ee}
+.qz-opts label.is-wrong{border-color:#b4543f;background:#fbeee9}
+.qz-a{margin-top:.5rem;font-size:.94rem}
+.qz-a summary{cursor:pointer;color:var(--k-accent);font-weight:600}
+.qz-a p{margin:.4rem 0 0}
+.qz-score{margin:.9rem 0 0;font-weight:600}
+
+/* kids typography: rounded display for headings, handwriting only for tiny accents */
+h1,h2,h3,.k-card-title,.k-brand,.k-nav a,.k-switch,.quiz h2{font-family:var(--k-head);letter-spacing:0}
+/* Baloo Chettan 2 withdrawn: it mis-shapes ക്ഷ and ജ്ഞ. Anek Malayalam replaces it. */
+h1{line-height:1.3}
+.k-kicker,.k-badge,.qz-n,.k-tag{font-family:var(--k-head);font-weight:500;letter-spacing:.01em}
+.k-lede,.k-article p,.k-article li,.k-card-desc{font-family:var(--k-font)}
+
+/* ---- ornament and depth ---- */
+.k-hero{position:relative;padding-block:2.6rem 1.4rem;overflow:hidden}
+.k-hero-arch{position:absolute;inset-inline-end:-1.5rem;top:-.5rem;width:min(46vw,220px);height:auto;color:var(--k-accent);opacity:.10;pointer-events:none}
+.k-hero-arch svg{width:100%;height:auto;display:block}
+.k-hero h1{position:relative;font-size:clamp(1.9rem,1.4rem+2.4vw,2.9rem);line-height:1.28;margin:0 0 .7rem;max-width:22ch}
+.k-hero .k-lede{position:relative;max-width:44ch;font-size:1.06rem;color:var(--k-ink2)}
+.k-hero-rule{display:block;margin:.2rem 0 1rem;color:var(--k-accent2);opacity:.6}
+.k-hero-rule svg{width:160px;height:auto;display:block}
+.k-grid{gap:1.5rem}
+.k-card{position:relative;border-radius:20px;background:linear-gradient(180deg,#fffdf7, #fdf6e6);
+  border:1px solid rgba(197,138,43,.28);box-shadow:0 1px 0 rgba(38,34,26,.04),0 10px 24px -18px rgba(38,34,26,.45);
+  transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease}
+.k-card a{padding:1.35rem 1.2rem 1.25rem;border-radius:inherit}
+.k-card:hover,.k-card:focus-within{transform:translateY(-3px);border-color:var(--k-accent2);
+  box-shadow:0 2px 0 rgba(38,34,26,.05),0 18px 34px -20px rgba(38,34,26,.55)}
+.k-card-star{position:absolute;inset-block-start:.7rem;inset-inline-end:.7rem;width:18px;height:18px;color:var(--k-accent2);opacity:.55}
+.k-card-star svg{width:100%;height:100%;display:block}
+.k-card-title{font-size:1.22rem;margin-block:.15rem .35rem}
+.k-motif{width:34px;height:34px;color:var(--k-accent)}
+@media (prefers-reduced-motion:reduce){.k-card{transition:none}.k-card:hover,.k-card:focus-within{transform:none}}
+.crumbs{font-size:.92rem;color:var(--k-ink2);margin:0 0 .6rem}
+.crumbs a{color:var(--k-ink2)}
+.crumb-n{display:inline-block;font-size:.74rem;color:var(--k-accent2);margin-inline-end:.5rem;font-variant-numeric:tabular-nums}
+
+/* instructional diagrams: line art of limbs, water, vessels and places only */
+.figrow{list-style:none;margin:1.1rem 0 1.4rem;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:.55rem}
+.figrow li{position:relative;border:1px solid var(--line,rgba(0,0,0,.12));border-radius:12px;padding:.9rem .5rem .65rem;background:var(--panel,transparent);text-align:center;margin:0}
+.fig-cell{display:block;color:var(--accent,#0e5b43)}
+.fig{width:100%;height:auto;max-width:68px;display:block;margin:0 auto}
+.fig-n{position:absolute;top:.35rem;left:.5rem;font-size:.72rem;line-height:1;color:var(--gold,#b08a3e);font-family:var(--font-head,inherit)}
+.figrow p{margin:.5rem 0 0;font-size:.82rem;line-height:1.45;color:var(--ink-soft,inherit)}
+@media (max-width:520px){.figrow{grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:.45rem}.figrow p{font-size:.78rem}}

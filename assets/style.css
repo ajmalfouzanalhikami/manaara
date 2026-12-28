@@ -549,7 +549,7 @@ a:hover{text-decoration-thickness:2px}
   .brand-mark{width:26px;height:26px}
   .brand-name{font-size:1.16rem}
   .head-actions{gap:6px}
-  .search-link,.kids-link,.women-link{font-size:.9rem;padding:7px 10px}
+  .search-link,.kids-link{font-size:.9rem;padding:7px 10px}
 }
 
 /* exercises: buttons, instant feedback, live scoreboard */
