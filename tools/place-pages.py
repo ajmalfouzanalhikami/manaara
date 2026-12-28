@@ -109,6 +109,16 @@ def main(argv):
         sec = LABELS.get(sec, sec)
         if not sec and meta.get('era'):
             sec = 'tarikh'
+        if not sec:
+            parts = [x for x in os.path.dirname(os.path.abspath(f)).split(os.sep) if x]
+            for seg in parts:
+                if seg in SECTIONS:
+                    sec = seg
+            if not sec:
+                for seg in reversed(parts):
+                    cand = LABELS.get(seg, seg)
+                    if cand in SECTIONS:
+                        sec = cand
         if sec not in SECTIONS:
             skipped.append((os.path.basename(f), sec or 'no section'))
             continue

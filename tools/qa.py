@@ -113,7 +113,7 @@ def tap_targets():
     """Fail loudly if any control outside prose is under 44px."""
     import subprocess, sys, os
     here = os.path.dirname(os.path.abspath(__file__))
-    for page in ('/', '/namaskaram-samayam/', '/fiqh/', '/tarikh/', '/quran/', '/aqeeda/', '/dua/', '/hadees/', '/seerah/', '/sthree/', '/adab/', '/kids/', '/mahasin/'):
+    for page in ('/', '/tree/', '/fiqh/', '/tarikh/', '/quran/', '/aqeeda/', '/dua/', '/hadees/', '/seerah/', '/sthree/', '/adab/', '/kids/', '/mahasin/'):
         r = subprocess.run([sys.executable, os.path.join(here, 'check-targets.py'), page],
                            capture_output=True, text=True)
         print(r.stdout.strip() or r.stderr.strip())

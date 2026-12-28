@@ -1,0 +1,8 @@
+content/fiqh/maqasid-shariah-academic.md	removed: ഗസാലി അദ്ദേഹത്തിന്റെ അൽ-മുസ്തസ്വഫായിൽ അഞ
+content/fiqh/maqasid-shariah-academic.md	removed: - അൽ-മുസ്തസ്വഫാ: ഇമാം ഗസാലി
+
+content/fiqh/usul-evidence-hierarchy-academic.md	removed: പിന്നീട് ഗസാലി അൽ-മുസ്തസ്വഫായിലും ശാത്വി
+content/fiqh/usul-evidence-hierarchy-academic.md	removed: പിന്നെ അർ-രിസാല, പിന്നെ അൽ-മുസ്തസ്വഫാ, ഒ
+content/fiqh/usul-evidence-hierarchy-academic.md	removed: - അൽ-മുസ്തസ്വഫാ: ഇമാം ഗസാലി
+
+content/granthalayam/fiqh.md	removed: - അൽ-മുസ്തസ്വഫാ المستصفى — ഇമാം അൽ-ഗസാലി

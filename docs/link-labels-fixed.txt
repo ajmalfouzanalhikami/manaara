@@ -1,0 +1,12 @@
+content/keralam/beef-2017-05-31.md	1	bare sunnah.com url given a Malayalam label
+content/keralam/graves-istighasa-2026-12-28.md	1	bare sunnah.com url given a Malayalam label
+content/keralam/jihad-2026-12-28-keralam.md	1	bare sunnah.com url given a Malayalam label
+content/keralam/milad-2026-12-28.md	1	bare sunnah.com url given a Malayalam label
+content/keralam/music-2026-12-28.md	1	bare sunnah.com url given a Malayalam label
+content/keralam/nilavilakku-2026-06-05.md	1	bare sunnah.com url given a Malayalam label
+content/keralam/terrorism-2022-09-26.md	1	bare sunnah.com url given a Malayalam label
+content/keralam/women-masjid-2026-12-28-keralam.md	2	bare sunnah.com url given a Malayalam label
+content/keralam/zumba-2025-06-27.md	1	bare sunnah.com url given a Malayalam label
+content/marupadi/jihad-2026-12-28.md	1	labelled
+content/marupadi/women-masjid-2026-12-28.md	2	labelled
+content/hadees/hadees-pareeksha.md	1	faq answer no longer names a site
