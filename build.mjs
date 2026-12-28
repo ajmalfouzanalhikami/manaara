@@ -728,7 +728,7 @@ function kidsFoot() {
     <p><a href="../">വലിയവർക്കുള്ള സൈറ്റിലേക്ക് മടങ്ങുക</a></p>
   </div>
 </footer>
-<script src="../assets/app.js" defer></script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>`;
 }
@@ -867,7 +867,7 @@ function sthreeFoot() {
   <p class="s-note s-copy">© ${new Date().getFullYear()} മനാറ</p>
   <p class="s-note"><a href="../">മുഖ്യ സൈറ്റ്</a> · <a href="../kids/">കുട്ടികൾക്ക്</a></p>
 </div></footer>
-<script src="../assets/app.js" defer></script>
+<script src="/assets/app.js" defer></script>
 </body></html>`;
 }
 
