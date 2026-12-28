@@ -56,12 +56,43 @@ A caveat.
 
 ## Adding a verse or a hadith
 
+Verses come from one stream only: `data/quran-full.json`, QuranEnc `malayalam_kunhi v1.0.3` with the Uthmani Arabic and the Kunhi Muhammad translation, all 6,236 ayahs. Nothing is appended to it by hand, and a second edition must never sit behind a merge and override some verses. Hadith come from `data/hadith.json`, rebuilt with:
+
 ```bash
-python3 tools/fetchverses.py 21:25 3:159        # appends to data/quran.json
-python3 tools/mkhadith.py /tmp/ara-bukhari.min.json   # rebuilds data/hadith.json from the Bukhari dataset
+python3 tools/mkhadith.py /tmp/ara-bukhari.min.json
 ```
 
 `tools/mkhadith.py` slices the exact Arabic matn out of the dataset by a marker, so the Arabic is never retyped. Malayalam translations live in that file and are written by hand.
+
+### The verse block
+
+Two forms are accepted. Reference only is preferred for new pages.
+
+Reference only:
+
+```markdown
+:::ayah അൽ-ബഖറ 2:255
+:::
+```
+
+The builder fills the Arabic, the Malayalam and the caption from `data/quran-full.json`. Nothing is typed, so nothing can drift.
+
+The older three-line form still builds, and the lines it carries are checked against the data character by character:
+
+```markdown
+:::ayah അൽ-ബഖറ 2:255
+<Arabic>
+<Malayalam>
+:::
+```
+
+Three traps in the three-line form:
+
+- The first body line is always read as Arabic. A body that starts with Malayalam fails as an Arabic mismatch.
+- A body with Arabic only is fine; the Malayalam is filled from the data.
+- An elided or paraphrased Malayalam line fails. Give the data's text exactly, or give no body at all.
+
+A reference that is not in the data fails the build.
 
 ## Content rules (do not relax)
 

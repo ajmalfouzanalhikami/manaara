@@ -369,6 +369,44 @@ function inline(text, page) {
 
 
 /* ---------- :::figure — structured infographic blocks ---------- */
+/* A desk may write a figure's columns and rows as block YAML lists:
+     columns:
+       - പേര്
+     rows:
+       - - cell, with a comma
+         - cell
+   Normalise that to the inline form the parser reads, keeping a cell's own
+   commas by using || between cells. Their figure is not rewritten. */
+function normaliseFigureYaml(lines) {
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^\s*columns:\s*$/.test(line)) {
+      const cols = [];
+      while (i + 1 < lines.length && /^\s*-\s+/.test(lines[i + 1])) { cols.push(lines[++i].replace(/^\s*-\s+/, '').trim()); }
+      out.push('columns: [' + cols.join(', ') + ']');
+      continue;
+    }
+    if (/^\s*rows:\s*$/.test(line)) {
+      const rows = [];
+      let row = null;
+      while (i + 1 < lines.length) {
+        const nx = lines[i + 1];
+        const startsRow = nx.match(/^\s*-\s+-\s*(.*)$/);
+        const cell = nx.match(/^\s*-\s+(.*)$/);
+        if (startsRow) { if (row) rows.push(row); row = [startsRow[1].trim()]; i++; continue; }
+        if (cell && row) { row.push(cell[1].trim()); i++; continue; }
+        break;
+      }
+      if (row) rows.push(row);
+      for (const r of rows) out.push('- [' + r.join(' || ') + ']');
+      continue;
+    }
+    out.push(line);
+  }
+  return out;
+}
+
 function parseFigureBlock(lines, where) {
   const head = {};
   const lists = { rows: [], items: [], steps: [], events: [] };
@@ -402,7 +440,7 @@ function parseFigureBlock(lines, where) {
       if (mode === 'rows') {
         const m = item.match(/^\[(.*)\]$/);
         if (!m) throw new Error(`:::figure row must be [a, b] in ${where}: "${item.slice(0, 40)}"`);
-        lists.rows.push(m[1].split(',').map((x) => x.trim()));
+        lists.rows.push((m[1].includes('||') ? m[1].split('||') : m[1].split(',')).map((x) => x.trim()));
       } else if (mode === 'items') lists.items.push(item);
       else if (mode === 'steps') lists.steps.push(item);
       else if (mode === 'events') {
@@ -699,7 +737,7 @@ function renderBlocks(md, page, state = { toc: [] }) {
           if (!/^<(svg|table|div|img|figure)/i.test(raw)) throw new Error(`:::figure raw form needs inline SVG or a table, in ${where}: "${raw.slice(0, 40)}"`);
           out.push(`<figure class="fig-inline">${raw}<figcaption>${esc(cap)}</figcaption></figure>`);
         } else {
-          const f = parseFigureBlock(buf, where);
+          const f = parseFigureBlock(normaliseFigureYaml(buf), where);
           out.push(renderFigure(f, where));
         }
       } else if (name === 'hadith' || name.startsWith('hadith ')) {
