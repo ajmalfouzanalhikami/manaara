@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/al-khwarizmi/", "title": "അൽ-ഖ്വാരിസ്മി: ബീജഗണിതത്തിന് ഒരു പേര് നൽകിയ ആൾ", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"al-Khwārizmī\"); ഖുർആൻ 54:49, 55:5", "slug": "tarikh-al-khwarizmi", "seoTitle": "അൽ-ഖ്വാരിസ്മി: ബീജഗണിതത്തിന് ഒരു പേര് നൽകിയ ആൾ", "era": "islamic", "order": 15, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/al-khwarizmi/", "title": "അൽ-ഖ്വാരിസ്മി: ബീജഗണിതത്തിന് ഒരു പേര് നൽകിയ ആൾ", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"al-Khwārizmī\"); ഖുർആൻ 54:49, 55:5", "slug": "tarikh-al-khwarizmi", "seoTitle": "അൽ-ഖ്വാരിസ്മി: ബീജഗണിതത്തിന് ഒരു പേര് നൽകിയ ആൾ", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -37,4 +37,4 @@
 
 ജീവചരിത്രവും കൃതികളും: ബ്രിട്ടാനിക്ക, "al-Khwārizmī" - https://www.britannica.com/biography/al-Khwarizmi
 
-ഖുർആൻ: 54:49, 55:5
+ഖുർആൻ: 54:49, 55:5 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

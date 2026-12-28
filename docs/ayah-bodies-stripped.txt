@@ -4,6 +4,7 @@ content/chintadharakal/libralism-sarvvanasham-janakeeya-vicharana.md	45:23	malay
 content/fiqh/fiqh-riba.md	4:29	malayalam	diff=0.0019
 content/fiqh/garbhachidram-vidhiyile-aashankakal.md	17:31	malayalam	diff=0.0122
 content/keralam/kerala-aided.md	26:183	malayalam	diff=0.0042
+content/keralam/kerala-arab-vanijyam.md	2:256	malayalam	diff=0.6587
 content/keralam/kerala-nilavilakku-2026-06-05.md	50:45	malayalam	diff=0.0052
 content/keralam/wayanadinte-bakkipathram.md	90:16	malayalam	diff=0.0588
 content/marupadi/janasankhya-niyantranam.md	17:31	malayalam	diff=0.0122

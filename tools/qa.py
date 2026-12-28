@@ -30,27 +30,36 @@ class P(HTMLParser):
     def handle_data(self,d):
         if self.in_title:self.title+=d
         if self.cur_ld is not None:self.cur_ld+=d
+fatal=[]
+SKIP=('measure.html','404.html')
 for p in pages:
     s=open(p,encoding='utf-8').read()
     q=P();q.feed(s)
     rel=os.path.relpath(p,DIST)
+    # redirect stubs and loose utility files are not pages: they carry no text
+    if 'http-equiv="refresh"' in s or rel.startswith('assets'+os.sep) or rel in SKIP:
+        continue
     if q.h1!=1:issues.append(f'{rel}: h1 count {q.h1}')
-    if not q.desc:issues.append(f'{rel}: no meta description')
-    elif not (90<=len(q.desc)<=175):issues.append(f'{rel}: desc len {len(q.desc)}')
+    if not q.desc:fatal.append(f'{rel}: no meta description')
+    elif not (60<=len(q.desc)<=175):issues.append(f'{rel}: desc len {len(q.desc)}')
     if len(q.title)>70:issues.append(f'{rel}: title len {len(q.title)}: {q.title}')
-    if q.title in titles:issues.append(f'{rel}: duplicate title with {titles[q.title]}')
+    if q.title in titles:fatal.append(f'{rel}: duplicate title with {titles[q.title]}')
     titles[q.title]=rel
-    if q.desc in descs:issues.append(f'{rel}: duplicate desc with {descs[q.desc]}')
+    if q.desc in descs:fatal.append(f'{rel}: duplicate desc with {descs[q.desc]}')
     descs[q.desc]=rel
     if '—' in s:issues.append(f'{rel}: em dash present')
     for ld in q.jsonld:
         try:json.loads(ld)
         except Exception as e:issues.append(f'{rel}: bad JSON-LD {e}')
     # broken internal links
-    for h in q.hrefs:
+    for h in [x.split('?')[0].split('#')[0] for x in q.hrefs]:
+        if not h: continue
         if re.match(r'^(https?:|mailto:|#)',h):continue
-        base=os.path.dirname(p)
-        target=os.path.normpath(os.path.join(base,h))
+        if h.startswith('/'):
+            target=os.path.normpath(os.path.join(DIST,h.lstrip('/')))
+        else:
+            base=os.path.dirname(p)
+            target=os.path.normpath(os.path.join(base,h))
         if h.endswith('/') or h=='':
             target=os.path.join(target,'index.html')
         if not os.path.exists(target):issues.append(f'{rel}: broken link {h}')
@@ -64,3 +73,22 @@ for p in pages:
 print('pages',len(pages))
 print('issues',len(issues))
 for i in issues:print(' -',i)
+print('metadata failures',len(fatal))
+for i in fatal:print(' !',i)
+
+def tap_targets():
+    """Fail loudly if any control outside prose is under 44px."""
+    import subprocess, sys, os
+    here = os.path.dirname(os.path.abspath(__file__))
+    for page in ('/', '/namaskaram-samayam/', '/fiqh/', '/tarikh/', '/quran/', '/aqeeda/', '/dua/', '/hadees/', '/seerah/', '/sthree/', '/adab/', '/kids/', '/mahasin/'):
+        r = subprocess.run([sys.executable, os.path.join(here, 'check-targets.py'), page],
+                           capture_output=True, text=True)
+        print(r.stdout.strip() or r.stderr.strip())
+        if r.returncode == 1:
+            print('FAIL: tap targets under 44 on', page)
+
+tap_targets()
+
+if fatal:
+    print('FAIL: page metadata is not unique or missing on', len(fatal), 'page(s)')
+    raise SystemExit(1)

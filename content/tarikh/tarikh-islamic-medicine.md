@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/islamic-medicine/", "title": "ഇസ്‌ലാമിക വൈദ്യശാസ്ത്രം: രണ്ട് വലിയ പേരുകളും ഒരു ചരിത്രവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"al-Rāzī\", \"Avicenna\"); ഖുർആൻ 26:80, 17:82", "seoTitle": "ഇസ്‌ലാമിക വൈദ്യശാസ്ത്രം: രണ്ട് വലിയ പേരുകളും ഒരു ചരിത്രവും", "slug": "tarikh-islamic-medicine", "era": "islamic", "order": 11, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/islamic-medicine/", "title": "ഇസ്‌ലാമിക വൈദ്യശാസ്ത്രം: രണ്ട് വലിയ പേരുകളും ഒരു ചരിത്രവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"al-Rāzī\", \"Avicenna\"); ഖുർആൻ 26:80, 17:82", "slug": "tarikh-islamic-medicine", "seoTitle": "ഇസ്‌ലാമിക വൈദ്യശാസ്ത്രം: രണ്ട് വലിയ പേരുകളും ഒരു ചരിത്രവും", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -39,4 +39,4 @@
 
 ജീവചരിത്രങ്ങളും കൃതികളും: ബ്രിട്ടാനിക്ക, "al-Rāzī" - https://www.britannica.com/biography/al-Razi ; "Avicenna" - https://www.britannica.com/biography/Avicenna
 
-ഖുർആൻ: 26:80, 17:82
+ഖുർആൻ: 26:80, 17:82 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

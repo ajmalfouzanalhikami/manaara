@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/damascus/", "title": "ദമാസ്കസ്: ഒരു പഴയ നഗരവും ഒരു തലസ്ഥാനവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Damascus\", \"Umayyad dynasty\"); ഖുർആൻ 49:13", "seoTitle": "ദമാസ്കസ്: ഒരു പഴയ നഗരവും ഒരു തലസ്ഥാനവും", "slug": "tarikh-damascus", "era": "islamic", "order": 9, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/damascus/", "title": "ദമാസ്കസ്: ഒരു പഴയ നഗരവും ഒരു തലസ്ഥാനവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Damascus\", \"Umayyad dynasty\"); ഖുർആൻ 49:13", "slug": "tarikh-damascus", "seoTitle": "ദമാസ്കസ്: ഒരു പഴയ നഗരവും ഒരു തലസ്ഥാനവും", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -39,4 +39,4 @@
 
 ഉമവി കാലം: ബ്രിട്ടാനിക്ക, "Umayyad dynasty" - https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history
 
-ഖുർആൻ: 49:13
+ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

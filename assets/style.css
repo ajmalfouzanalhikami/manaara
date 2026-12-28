@@ -604,11 +604,21 @@ a:hover{text-decoration-thickness:2px}
 
 .sec-note{margin:.6em 0 0;font-size:.94rem;color:var(--muted)}
 
-/* ---------- features: dua, timeline, saved, font size ---------- */
+/* ---------- features: prayer, dua, timeline, saved, font size ---------- */
 :root{--font-scale:1}
 body{font-size:calc(1rem * var(--font-scale))}
 @media (min-width:760px){body{font-size:calc(1.06rem * var(--font-scale))}}
 .font-dec,.font-inc{background:var(--surface);border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:.35rem .6rem;cursor:pointer;font-family:var(--font-head)}
+.prayer-widget{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1.2rem 0}
+.prayer-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.prayer-head h2{margin:0;font-family:var(--font-head)}
+.prayer-head select{font:inherit;padding:.35rem .6rem;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.prayer-next{font-weight:700;color:var(--accent-ink);margin:.5rem 0}
+.prayer-list{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;padding:0;margin:0}
+@media (min-width:700px){.prayer-list{grid-template-columns:repeat(3,1fr)}}
+.prayer-item{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;display:flex;justify-content:space-between;gap:.5rem}
+.prayer-item.is-next{border-color:var(--accent);outline:2px solid var(--accent)}
+.prayer-note{color:var(--muted);font-size:.85rem;margin:.6rem 0 0}
 .dua-chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}
 .dua-chip{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:999px;padding:.4rem .85rem;cursor:pointer;font-family:var(--font-head)}
 .dua-chip.is-on{background:var(--accent);color:var(--btn-ink);border-color:var(--accent)}
@@ -640,6 +650,152 @@ body{font-size:calc(1rem * var(--font-scale))}
 @media print{header.site-head,footer.site-foot,.no-print{display:none!important}.cert{border-color:#a07a34}}
 .ask-form{display:grid;gap:.7rem;max-width:36rem}
 .ask-form input,.ask-form textarea,.ask-form select{font:inherit;padding:.6rem .8rem;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);color:var(--ink)}
+
+/* prayer times */
+.prayer-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0 .3rem;border:1px solid var(--line);border-radius:.8rem;background:var(--surface)}
+.prayer-table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+.prayer-table caption{text-align:start;padding:.7rem .8rem .2rem;color:var(--ink-2);font-size:.9rem}
+.prayer-table th,.prayer-table td{padding:.5rem .6rem;border-top:1px solid var(--line);text-align:start;white-space:nowrap}
+.prayer-table thead th{color:var(--ink-2);font-weight:600;font-size:.85rem;border-top:0}
+.prayer-table tbody th{font-weight:700}
+.prayer-hint{margin:0 0 1.4rem;font-size:.85rem;color:var(--ink-2)}
+.prayer-widget .prayer-next{color:var(--ink);font-weight:600}
+.prayer-geo{margin-top:.5rem;padding:.35rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:.9rem}
+.prayer-page .prayer-widget{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1rem}
+/* prayer rows: keep the label and the time apart */
+.prayer-list li{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.prayer-list .p-n{margin-inline-end:.75rem}
+.prayer-list .p-t{font-variant-numeric:tabular-nums;white-space:nowrap}
+.prayer-table td,.prayer-table th{white-space:nowrap}
+
+/* inline infographic figure: sits in the text column, scales on a phone */
+.fig-inline{margin:1.4rem 0;padding:0;display:block;text-align:center}
+.fig-inline>svg,.fig-inline>table,.fig-inline>img{max-width:100%;height:auto;display:block;margin:0 auto}
+.fig-inline>table{width:100%;border-collapse:collapse;font-size:.92rem;text-align:start}
+.fig-inline>table th,.fig-inline>table td{border:1px solid var(--line);padding:.45rem .55rem}
+.fig-inline figcaption{margin-top:.5rem;font-size:.85rem;color:var(--ink-2);line-height:1.6}
+/* structured figures */
+.fig-inline .fig-title{margin:0 0 .6rem;font-weight:700;color:var(--ink);font-size:1rem}
+.fig-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.fig-table th,.fig-table td{border:1px solid var(--line);padding:.45rem .55rem;text-align:start}
+.fig-table thead th{background:var(--accent-soft, #f3efe6);font-weight:700}
+.fig-list{margin:0;padding-inline-start:1.1rem}
+.fig-list li{margin:.3rem 0}
+.fig-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.fig-flow li{position:relative}
+.fig-flow .fig-step{display:block;border:1px solid var(--line);border-radius:.6rem;padding:.5rem .7rem;background:var(--surface)}
+.fig-flow li+li::before{content:"";position:absolute;inset-inline-start:1.1rem;top:-.55rem;width:.6rem;height:.55rem;border-inline-start:2px solid var(--accent,#8c3552);border-block-end:2px solid var(--accent,#8c3552);border-end-start-radius:.45rem}
+.fig-flow li+li::after{content:"";position:absolute;inset-inline-start:.62rem;top:-.18rem;width:0;height:0;border-inline-start:.28rem solid transparent;border-inline-end:.28rem solid transparent;border-block-start:.3rem solid var(--accent,#8c3552)}
+.fig-timeline{list-style:none;margin:0;padding:0;border-inline-start:2px solid var(--line)}
+.fig-timeline li{position:relative;padding:.35rem 0 .55rem .9rem}
+.fig-timeline li::before{content:"";position:absolute;inset-inline-start:-.42rem;top:.75rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--accent,#8c3552)}
+.fig-timeline .fig-date{display:block;font-weight:700;color:var(--accent,#8c3552);font-size:.9rem}
+.fig-timeline .fig-text{display:block}
+@media (min-width:700px){.fig-flow{flex-direction:row;flex-wrap:wrap}.fig-flow li{flex:1 1 30%}.fig-flow li+li::before{display:none}}
+
+/* ---------- content elements ---------- */
+.quote{margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:.9rem;background:var(--surface)}
+.quote .ar{font-family:var(--font-ar, serif);font-size:1.15rem;line-height:2.1;margin:0 0 .6rem;text-align:end}
+.quote .ml{margin:0;color:var(--ink)}
+.quote figcaption{margin-top:.7rem;padding-top:.5rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.quote.hadith{border-inline-start:3px solid var(--accent,#8c3552)}
+.hd-narrator{margin:0 0 .5rem;font-size:.9rem;color:var(--ink-2)}
+.hd-grade{background:var(--accent-soft,#f3efe6);border-radius:999px;padding:.1rem .55rem;font-size:.8rem}
+.quote-card{margin:1.5rem 0;padding:0}
+.quote-card blockquote{margin:0;padding:.9rem 1.1rem;border-inline-start:3px solid var(--accent,#8c3552);background:var(--accent-soft,#f6f2ea);border-radius:0 .8rem .8rem 0}
+.quote-card blockquote p{margin:.3rem 0}
+.quote-card figcaption{margin-top:.4rem;font-size:.85rem;color:var(--ink-2)}
+.callout{margin:1.4rem 0;padding:.9rem 1rem;border:1px solid var(--line);border-radius:.8rem;background:var(--surface);box-shadow:inset 3px 0 0 var(--accent,#8c3552)}
+.callout .box-label{margin:0 0 .4rem;font-weight:700;color:var(--accent,#8c3552);font-size:.9rem}
+mark.band{background:linear-gradient(180deg,transparent 50%,color-mix(in srgb,var(--accent,#8c3552) 22%,transparent) 50%,color-mix(in srgb,var(--accent,#8c3552) 22%,transparent) 94%,transparent 94%);color:inherit;padding:0 .12rem;border-radius:.15rem}
+.art-body hr,article hr{margin:2rem 0;border:0;border-top:1px solid var(--line)}
+
+.fig-chart{margin:1.6rem 0}
+.fig-chart svg{width:100%;height:auto;max-width:100%;overflow:visible}
+.fig-chart text{font-family:var(--font-body,inherit)}
+
+/* schematic Kerala map */
+.kl-map svg{width:100%;height:auto;max-width:22rem}
+.kl-sea{fill:color-mix(in srgb,var(--accent,#8c3552) 6%,transparent);stroke:var(--line);stroke-width:1}
+.kl-coast{stroke:var(--accent,#8c3552);stroke-opacity:.35;stroke-width:2;stroke-dasharray:3 4}
+.kl-d rect{fill:var(--surface);stroke:var(--accent,#8c3552);stroke-opacity:.45;stroke-width:1.2;transition:fill .15s ease}
+.kl-d text{fill:var(--ink);font-family:var(--font-body,inherit)}
+.kl-d:hover rect,.kl-d:focus-visible rect{fill:color-mix(in srgb,var(--accent,#8c3552) 14%,transparent);stroke-opacity:1}
+.kl-d[aria-pressed="true"] rect{fill:color-mix(in srgb,var(--accent,#8c3552) 24%,transparent);stroke-opacity:1}
+@media (prefers-reduced-motion:reduce){.kl-d rect{transition:none}}
+
+/* section icon */
+.sec-icon{display:inline-flex;width:1.9rem;height:1.9rem;color:var(--accent,#8c3552);margin-bottom:.35rem}
+.sec-icon svg{width:100%;height:100%}
+@media (min-width:700px){.sec-icon{width:2.2rem;height:2.2rem}}
+
+/* schematic Arabia */
+.ar-map svg{width:100%;height:auto;max-width:22rem}
+.ar-land{fill:color-mix(in srgb,var(--accent,#8c3552) 10%,transparent);stroke:var(--accent,#8c3552);stroke-opacity:.55;stroke-width:1.4}
+.ar-sea,.ar-gulf{stroke:color-mix(in srgb,var(--accent,#8c3552) 45%,transparent);stroke-width:2;stroke-dasharray:3 4}
+.ar-map text{fill:var(--ink);font-family:var(--font-body,inherit)}
+.ar-map text.ar-water{fill:var(--ink-2);opacity:.8}
+
+/* icon set */
+.icon-row{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.icon-cell{display:flex;flex-direction:column;align-items:center;gap:.3rem;padding:.55rem .3rem;border:1px solid var(--line);border-radius:.7rem;background:var(--surface);color:var(--accent,#8c3552)}
+.icon-cell svg{width:1.6rem;height:1.6rem}
+.icon-label{font-size:.72rem;color:var(--ink-2)}
+@media (min-width:560px){.icon-row{grid-template-columns:repeat(6,1fr)}}
+
+/* tap targets: nothing interactive under 44px in the prayer tool */
+.prayer-widget select,.prayer-widget button,.prayer-geo{min-height:44px;height:44px;padding-block:.35rem}
+.kl-d:focus-visible{outline:2px solid var(--accent,#8c3552);outline-offset:2px}
+
+/* ---------- shell tap targets: grow the hit area, keep the look ---------- */
+.a.brand,.btn,.font-dec,.font-inc,.theme-btn,.menu-btn,.crumbs a,.s-switch,.s-nav a{position:relative}
+.crumbs a::after,.s-nav a::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-width:100%;min-height:44px;width:44px;height:44px}
+/* header controls: 44 tall, the row grows to fit */
+.a.brand,.btn,.font-dec,.font-inc,.theme-btn,.menu-btn{min-height:44px;display:inline-flex;align-items:center}
+.foot a,.s-note a,.other-secs a,.s-list a{min-height:44px;display:inline-flex;align-items:center}
+.crumbs a{padding-block:.35rem}
+.foot a,.s-note a{padding-block:.25rem;display:inline-block}
+.brand{min-height:44px;display:inline-flex;align-items:center}
+.foot a,.foot li a,.other-secs a,.sec-grid a,.tree a,.s-list a{min-height:44px;display:inline-flex;align-items:center}
+
+/* footer + section links: real containers, 44 tall */
+.site-foot a{min-height:44px;display:inline-flex;align-items:center}
+.site-foot ul{gap:.15rem}
+.other-secs li a,.other-secs a{min-height:44px;display:inline-flex;align-items:center}
+/* icon buttons: 44 wide, glyph unmoved */
+.font-dec,.font-inc,.theme-btn{min-width:44px;justify-content:center}
+.crumbs a{padding-block:.5rem}
+.crumbs a{padding-inline:.45rem;margin-inline:-.45rem}
+
+.crumbs a{padding-block:.6rem;display:inline-block}
+
+.crumbs a{padding-block:.68rem}
+
+.hero-in a,.hero a,.sec-card a,.entry-panel a,.hero-links a{min-height:44px;display:inline-flex;align-items:center}
+
+main .btn,main .btn-lg,.hero .btn{min-height:44px;display:inline-flex;align-items:center}
+
+.btn.btn-primary,.btn.ghost,.btn.search-link,.btn.saved-link{min-height:44px;display:inline-flex;align-items:center}
+
+.hero-cta a,.hero a[href],.hero-in a[href]{min-height:44px;display:inline-flex;align-items:center}
+body.sthree .s-brand,body.sthree .s-nav a,body.sthree .s-switch{min-height:44px;display:inline-flex;align-items:center}
+
+.prayer-note a{display:inline-flex;align-items:center;min-height:44px}
+.story-list a,.story-list li a{display:flex;align-items:center;min-height:44px}
+.nav a{display:inline-flex;align-items:center;min-height:44px}
+.era-nav a{display:inline-flex;align-items:center;min-height:44px}
+.ex-o{min-height:44px}
+.subnav a{display:inline-flex;align-items:center;min-height:44px}
+.site-foot a{display:inline-flex;align-items:center;min-height:44px}
+.dua-chip{min-height:44px}
+a.skip{display:inline-flex;align-items:center;min-height:44px}
+.k-brand{min-height:44px}
+.k-nav a{display:inline-flex;align-items:center;min-height:44px}
+
+.foot-inst,.k-inst,.s-inst{display:block;font-size:.86em;color:var(--ink-2,#5d4a52);margin-top:.25rem}
+
+/* ---- merged from main 2026-12-28 ---- */
+/* ---------- features: dua, timeline, saved, font size ---------- */
 
 /* ============================================================
    Responsive layer 2026-12-28 (sundus: mobile / tablet / PC)
@@ -760,3 +916,13 @@ input,select,textarea{font-size:16px} /* stops iOS zoom-on-focus */
 .exam-cert{border:2px solid var(--gold,#c9a24b);border-radius:12px;padding:1rem;margin:1rem 0;text-align:center}
 .exam-name{min-height:44px;padding:.4rem .6rem}
 @media print{.exam-box{display:none!important}}
+
+/* ---- tap targets last, so no later layer can shrink them ---- */
+.nav a,.site-foot a,.subnav a,.era-nav a,a.skip,.k-brand,.k-nav a,.crumbs a{display:inline-flex;align-items:center;min-height:44px}
+.nav a,.subnav a,.era-nav a,.site-foot a{padding-inline:.35rem}
+.menu-btn,.theme-btn{min-width:44px;min-height:44px}
+.site-foot li{display:block}
+.site-foot li a{min-height:44px}
+.s-btn,.k-leader-widget .btn,.s-tools .s-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding-block:.55rem}
+.course-card li label{display:flex;align-items:center;gap:.55rem;min-height:44px}
+.course-card li label a{display:inline-flex;align-items:center;min-height:44px;flex:1}

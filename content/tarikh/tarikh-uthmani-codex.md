@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/uthmani-codex/", "title": "ഉസ്മാനി പ്രതികൾ: ഖുർആൻ ഒരു ഗ്രന്ഥമായത് എങ്ങനെ", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "University of Birmingham (ക്രോഡീകരണ കാലം); ബ്രിട്ടാനിക്ക (\"Qurʾān\"); ഖുർആൻ 15:9, 85:22", "slug": "tarikh-uthmani-codex", "seoTitle": "ഉസ്മാനി പ്രതികൾ: ഖുർആൻ ഒരു ഗ്രന്ഥമായത് എങ്ങനെ", "era": "islamic", "order": 13, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/uthmani-codex/", "title": "ഉസ്മാനി പ്രതികൾ: ഖുർആൻ ഒരു ഗ്രന്ഥമായത് എങ്ങനെ", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "University of Birmingham (ക്രോഡീകരണ കാലം); ബ്രിട്ടാനിക്ക (\"Qurʾān\"); ഖുർആൻ 15:9, 85:22", "slug": "tarikh-uthmani-codex", "seoTitle": "ഉസ്മാനി പ്രതികൾ: ഖുർആൻ ഒരു ഗ്രന്ഥമായത് എങ്ങനെ", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -39,4 +39,4 @@
 
 വെളിപാടിന്റെ കാലയളവ്: ബ്രിട്ടാനിക്ക, "Qurʾān" - https://www.britannica.com/topic/Quran
 
-ഖുർആൻ: 15:9, 85:22
+ഖുർആൻ: 15:9, 85:22 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

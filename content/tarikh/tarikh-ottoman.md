@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/ottoman/", "title": "ഓട്ടോമൻ സാമ്രാജ്യം: ആറ് നൂറ്റാണ്ടിന്റെ ഒരു ഭരണം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Ottoman Empire\", \"Al-Azhar University\"); ഖുർആൻ 4:59", "slug": "tarikh-ottoman", "seoTitle": "ഓട്ടോമൻ സാമ്രാജ്യം: ആറ് നൂറ്റാണ്ടിന്റെ ഒരു ഭരണം", "era": "islamic", "order": 16, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/ottoman/", "title": "ഓട്ടോമൻ സാമ്രാജ്യം: ആറ് നൂറ്റാണ്ടിന്റെ ഒരു ഭരണം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Ottoman Empire\", \"Al-Azhar University\"); ഖുർആൻ 4:59", "slug": "tarikh-ottoman", "seoTitle": "ഓട്ടോമൻ സാമ്രാജ്യം: ആറ് നൂറ്റാണ്ടിന്റെ ഒരു ഭരണം", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -39,4 +39,4 @@
 
 ചരിത്രം: ബ്രിട്ടാനിക്ക, "Ottoman Empire" - https://www.britannica.com/place/Ottoman-Empire ; "Al-Azhar University" - https://www.britannica.com/topic/al-Azhar-University
 
-ഖുർആൻ: 4:59
+ഖുർആൻ: 4:59 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/arabic-grammar/", "title": "അറബി വ്യാകരണം: ഒരു ഭാഷയെ ക്രമപ്പെടുത്തിയ ശാസ്ത്രം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Sībawayh\"); ഖുർആൻ 12:2", "slug": "tarikh-arabic-grammar", "seoTitle": "അറബി വ്യാകരണം: ഒരു ഭാഷയെ ക്രമപ്പെടുത്തിയ ശാസ്ത്രം", "era": "islamic", "order": 12, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/arabic-grammar/", "title": "അറബി വ്യാകരണം: ഒരു ഭാഷയെ ക്രമപ്പെടുത്തിയ ശാസ്ത്രം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Sībawayh\"); ഖുർആൻ 12:2", "slug": "tarikh-arabic-grammar", "seoTitle": "അറബി വ്യാകരണം: ഒരു ഭാഷയെ ക്രമപ്പെടുത്തിയ ശാസ്ത്രം", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -35,4 +35,4 @@
 
 ജീവചരിത്രവും കൃതിയും: ബ്രിട്ടാനിക്ക, "Sībawayh" - https://www.britannica.com/biography/Sibawayh
 
-ഖുർആൻ: 12:2
+ഖുർആൻ: 12:2 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

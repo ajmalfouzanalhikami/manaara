@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/cordoba/", "title": "കോർഡോബ: യൂറോപ്പിലെ ഏറ്റവും വലിയ നഗരം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Córdoba\", \"Mosque-Cathedral of Córdoba\"); ഖുർആൻ 49:13", "seoTitle": "കോർഡോബ: യൂറോപ്പിലെ ഏറ്റവും വലിയ നഗരം", "slug": "tarikh-cordoba", "era": "islamic", "order": 10, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/cordoba/", "title": "കോർഡോബ: യൂറോപ്പിലെ ഏറ്റവും വലിയ നഗരം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Córdoba\", \"Mosque-Cathedral of Córdoba\"); ഖുർആൻ 49:13", "slug": "tarikh-cordoba", "seoTitle": "കോർഡോബ: യൂറോപ്പിലെ ഏറ്റവും വലിയ നഗരം", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -39,4 +39,4 @@
 
 ചരിത്രം: ബ്രിട്ടാനിക്ക, "Córdoba" - https://www.britannica.com/place/Cordoba-Spain ; "Mosque-Cathedral of Córdoba" - https://www.britannica.com/topic/Mosque-Cathedral-of-Cordoba
 
-ഖുർആൻ: 49:13
+ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/abbasid/", "title": "അബ്ബാസി യുഗം: അഞ്ച് നൂറ്റാണ്ടിന്റെ ഭരണവും അറിവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Abbasid caliphate\", \"Baghdad\", \"Bayt al-Hikmah\"); ഖുർആൻ 49:13", "seoTitle": "അബ്ബാസി യുഗം: അഞ്ച് നൂറ്റാണ്ടിന്റെ ഭരണവും അറിവും", "slug": "tarikh-abbasid", "era": "islamic", "order": 8, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/abbasid/", "title": "അബ്ബാസി യുഗം: അഞ്ച് നൂറ്റാണ്ടിന്റെ ഭരണവും അറിവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Abbasid caliphate\", \"Baghdad\", \"Bayt al-Hikmah\"); ഖുർആൻ 49:13", "slug": "tarikh-abbasid", "seoTitle": "അബ്ബാസി യുഗം: അഞ്ച് നൂറ്റാണ്ടിന്റെ ഭരണവും അറിവും", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -35,4 +35,4 @@
 
 ചരിത്രം: ബ്രിട്ടാനിക്ക, "Abbasid caliphate" - https://www.britannica.com/topic/Abbasid-dynasty ; "Baghdad" - https://www.britannica.com/place/Baghdad ; "Bayt al-Hikmah" - https://www.britannica.com/topic/Bayt-al-Hikmah
 
-ഖുർആൻ: 49:13
+ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

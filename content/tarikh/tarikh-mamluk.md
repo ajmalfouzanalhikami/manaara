@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/mamluk/", "title": "മാമ്ലൂക്ക് യുഗം: അടിമകളിൽ നിന്ന് ഭരണാധികാരികളിലേക്ക്", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Mamluk dynasty\"); ഖുർആൻ 4:59", "slug": "tarikh-mamluk", "seoTitle": "മാമ്ലൂക്ക് യുഗം: അടിമകളിൽ നിന്ന് ഭരണാധികാരികളിലേക്ക്", "era": "islamic", "order": 18, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/mamluk/", "title": "മാമ്ലൂക്ക് യുഗം: അടിമകളിൽ നിന്ന് ഭരണാധികാരികളിലേക്ക്", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Mamluk dynasty\"); ഖുർആൻ 4:59", "slug": "tarikh-mamluk", "seoTitle": "മാമ്ലൂക്ക് യുഗം: അടിമകളിൽ നിന്ന് ഭരണാധികാരികളിലേക്ക്", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -35,4 +35,4 @@
 
 ചരിത്രം: ബ്രിട്ടാനിക്ക, "Mamluk dynasty" - https://www.britannica.com/topic/Mamluk
 
-ഖുർആൻ: 4:59
+ഖുർആൻ: 4:59 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

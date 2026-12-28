@@ -41,6 +41,15 @@
   .k-grid .k-card:nth-child(n) .k-card-title{color:var(--k-ink)}
 }
 
+/* tap targets: hub shell */
+a.skip,.k-brand{display:inline-flex;align-items:center;min-height:44px}
+.k-nav a{display:inline-flex;align-items:center;min-height:44px}
+
+.crumbs a{display:inline-flex;align-items:center;min-height:44px}
+.crumbs a{padding-inline:6px}
+
+/* ---- merged from main 2026-12-28 ---- */
+
 /* ============================================================
    Responsive layer 2026-12-28 (hub): mobile <640 · tablet 640–1023 · desktop ≥1024
    ============================================================ */
@@ -63,7 +72,6 @@
 
 /* Colourful entertainer UI (sundus, 2026-12-28) */
 .k-hero{background:linear-gradient(135deg,#ffe6e6 0%,#fff2cd 30%,#e2f5e9 55%,#e3ecfd 80%,#f3e8fd 100%);border-radius:36px 36px 36px 12px;border:3px solid #fff;box-shadow:0 10px 30px rgba(38,34,26,.12);position:relative;overflow:hidden}
-.k-hero::before{content:"★ ☾ ★ ☾ ★";position:absolute;top:.6rem;right:1rem;color:rgba(185,122,16,.55);font-size:1.3rem;letter-spacing:.6rem;animation:k-float 3.2s ease-in-out infinite}
 .k-grid .k-card{border-radius:28px 28px 28px 10px;border-width:3px;transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s}
 .k-grid .k-card:hover{transform:translateY(-6px) rotate(-1deg) scale(1.02);box-shadow:0 14px 28px rgba(38,34,26,.16)}
 .k-grid .k-card:active{transform:scale(.98)}
@@ -87,7 +95,6 @@
 .k-node.is-done .k-node-btn{background:linear-gradient(180deg,#f2c94c,#e6a028)}
 .k-node.is-current .k-node-btn{animation:k-bounce 1.4s ease-in-out infinite;outline:4px solid rgba(58,166,85,.35)}
 .k-node.is-locked .k-node-btn{background:#cfc9ba;color:#8a8271;box-shadow:0 7px 0 rgba(38,34,26,.15)}
-.k-node-start{font-family:var(--k-head);background:#fff;border:2px solid #3aa655;color:#1f6b5e;border-radius:999px;padding:.1rem .8rem;animation:k-float 1.8s ease-in-out infinite}
 .k-node-label{font-family:var(--k-head);font-size:1.02rem}
 .k-node.is-locked .k-node-label{color:var(--k-muted)}
 .k-node-stars{color:#e6a028;letter-spacing:.15em}
@@ -207,3 +214,4 @@ body.kids .k-unit-banner h3,body.kids .k-unit-banner p{color:#fff}
 
 .k-exam-wrap{grid-column:1/-1}
 .k-exam-wrap .exam-box{background:#fffdf7;color:#26221a}
+.k-leader-widget .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px}

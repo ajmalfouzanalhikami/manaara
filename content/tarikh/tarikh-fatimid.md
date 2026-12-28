@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/fatimid/", "title": "ഫാത്വിമി യുഗം: കൈറോ പണിത ഒരു രാജവംശം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Fatimid dynasty\"); ഖുർആൻ 49:13", "slug": "tarikh-fatimid", "seoTitle": "ഫാത്വിമി യുഗം: കൈറോ പണിത ഒരു രാജവംശം", "era": "islamic", "order": 17, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/fatimid/", "title": "ഫാത്വിമി യുഗം: കൈറോ പണിത ഒരു രാജവംശം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Fatimid dynasty\"); ഖുർആൻ 49:13", "slug": "tarikh-fatimid", "seoTitle": "ഫാത്വിമി യുഗം: കൈറോ പണിത ഒരു രാജവംശം", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -33,4 +33,4 @@
 
 ചരിത്രം: ബ്രിട്ടാനിക്ക, "Fatimid dynasty" - https://www.britannica.com/topic/Fatimid-dynasty ; "Al-Azhar University" - https://www.britannica.com/topic/al-Azhar-University
 
-ഖുർആൻ: 49:13
+ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

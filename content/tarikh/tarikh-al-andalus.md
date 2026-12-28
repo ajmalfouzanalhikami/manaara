@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/al-andalus/", "title": "അൽ-അന്ദലുസ്: സ്പെയിനിലെ എട്ട് നൂറ്റാണ്ട്", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Al-Andalus\", \"Córdoba\"); ഖുർആൻ 49:13", "slug": "tarikh-al-andalus", "seoTitle": "അൽ-അന്ദലുസ്: സ്പെയിനിലെ എട്ട് നൂറ്റാണ്ട്", "era": "islamic", "order": 19, "updated": "2026-12-28"}
+{"section": "താരീഖ്", "path": "/tarikh/al-andalus/", "title": "അൽ-അന്ദലുസ്: സ്പെയിനിലെ എട്ട് നൂറ്റാണ്ട്", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Al-Andalus\", \"Córdoba\"); ഖുർആൻ 49:13", "slug": "tarikh-al-andalus", "seoTitle": "അൽ-അന്ദലുസ്: സ്പെയിനിലെ എട്ട് നൂറ്റാണ്ട്", "updated": "2026-12-28", "era": "islamic"}
 ---
 ## ചുരുക്കത്തിൽ
 
@@ -35,4 +35,4 @@
 
 ചരിത്രം: ബ്രിട്ടാനിക്ക, "Al-Andalus" - https://www.britannica.com/place/Al-Andalus ; "Córdoba" - https://www.britannica.com/place/Cordoba-Spain
 
-ഖുർആൻ: 49:13
+ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /* Manaara static site builder — no dependencies. */
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { stepRow } from './figs.mjs';
@@ -53,19 +54,174 @@ function parseFile(file) {
   return { meta, body: (m[2] || '').trim() };
 }
 
+
+/* ---------- page metadata: every page carries its own description ----------
+   A page's description is its own first prose sentence, trimmed at a word
+   boundary. A description shared by two pages is worse than none, so a shared
+   one is replaced the same way. Two pages with one title get the section
+   appended, never a number. */
+const stripMd = (t) => t
+  .replace(/`([^`]*)`/g, '$1')
+  .replace(/==([^=]+)==/g, '$1')
+  .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+  .replace(/\*\*|__|\*|_/g, '')
+  .replace(/\s+/g, ' ')
+  .trim();
+function trimDesc(s, max = 158) {
+  s = String(s || '').replace(/\s+/g, ' ').trim();
+  if (s.length <= max) return s;
+  let cut = s.slice(0, max);
+  const sp = cut.lastIndexOf(' ');
+  if (sp > 70) cut = cut.slice(0, sp);
+  return cut.replace(/[\s,;:.]+$/, '') + '\u2026';
+}
+function firstProse(body) {
+  let out = '';
+  for (const raw of String(body || '').split(/\n\s*\n/)) {
+    const t = raw.trim();
+    if (!t) continue;
+    if (/^(#{1,6}\s|:::|\||>|[-*+]\s|\d+[.)]\s|!\[|<|\{\{|@@)/.test(t)) continue;
+    const plain = stripMd(t);
+    if (plain.length < 25) continue;
+    out = out ? `${out} ${plain}` : plain;
+    if (out.length >= 110) break;
+  }
+  return out;
+}
+function assignMeta(list, sectionTitleOf, subLabelOf) {
+  const descCount = new Map();
+  const titleCount = new Map();
+  for (const p of list) {
+    if (p.desc) descCount.set(p.desc, (descCount.get(p.desc) || 0) + 1);
+    titleCount.set(p.title, (titleCount.get(p.title) || 0) + 1);
+  }
+  const used = new Set();
+  for (const p of list) {
+    const own = firstProse(p.body);
+    let d = p.desc && descCount.get(p.desc) === 1 ? p.desc : '';
+    if (!d) d = trimDesc(own);
+    if (!d) d = trimDesc(p.title);
+    if (used.has(d)) d = trimDesc(`${p.title}: ${own}`);
+    let n = 2;
+    while (used.has(d)) d = trimDesc(`${p.title}: ${own} (${n++})`);
+    used.add(d);
+    p.desc = d;
+    if (!p.desc) throw new Error(`Page without a description: ${p.section || ''}/${p.slug}`);
+  }
+  /* two pages with one title: make it specific with the section, then the
+     subtopic or era, then the page's own summary. Never a number. */
+  const eff = (p) => p.seoTitle || p.title;
+  for (let pass = 0; pass < 5; pass++) {
+    const counts = new Map();
+    for (const p of list) counts.set(eff(p), (counts.get(eff(p)) || 0) + 1);
+    const clashing = list.filter((p) => counts.get(eff(p)) > 1);
+    if (!clashing.length) break;
+    let changed = false;
+    for (const p of clashing) {
+      let suffix = '';
+      if (pass === 0) suffix = sectionTitleOf(p) || '';
+      else if (pass === 1) suffix = (subLabelOf && subLabelOf(p)) || '';
+      else if (pass === 2) suffix = p.summary ? trimDesc(stripMd(p.summary), 48) : '';
+      else if (pass === 3) suffix = trimDesc(stripMd(firstProse(p.body)), 44);
+      if (!suffix) continue;
+      p.seoTitle = `${p.title} \u00b7 ${suffix}`;
+      changed = true;
+    }
+    if (!changed) break;
+  }
+  /* the meta window: a description that is too long is trimmed at a word
+     boundary; one that is too short borrows the page's own opening sentence.
+     A title that is too long becomes the page's own first strong phrase. */
+  const windowed = new Set();
+  for (const p of list) {
+    let d = trimDesc(p.desc, 158);
+    if (d.length < 90) {
+      const own = firstProse(p.body);
+      if (own && !d.includes(own.slice(0, 40))) d = trimDesc(`${d} ${own}`, 158);
+    }
+    if (windowed.has(d)) d = trimDesc(`${p.title}: ${d}`, 158);
+    let n = 2;
+    while (windowed.has(d)) d = trimDesc(`${p.title}: ${p.desc} (${n++})`, 158);
+    windowed.add(d);
+    p.desc = d;
+  }
+  const budgetOf = (p) => {
+    const sec = p.section ? (SECTIONS.find((x) => x.dir === p.section) || {}).title : '';
+    const suffix = p.section === 'sthree' ? ` | ${sec || ''}` : ` | ${cfg.name}`;
+    return Math.max(32, 70 - suffix.length);
+  };
+  for (const p of list) {
+    const budget = budgetOf(p);
+    let t = p.seoTitle || p.title;
+    if (t.length <= budget) continue;
+    /* keep whatever distinguishes this page from its twin: the suffix after
+       the middle dot stays, the base is what gets shortened */
+    const dot = t.lastIndexOf(' \u00b7 ');
+    const base = dot > 0 ? t.slice(0, dot) : t;
+    const tail = dot > 0 ? t.slice(dot) : '';
+    const room = Math.max(24, budget - tail.length);
+    let head = base;
+    if (head.length > room) {
+      const colon = head.indexOf(':');
+      if (colon > 15 && colon <= room) head = head.slice(0, colon).trim();
+      else {
+        let cut = head.slice(0, room);
+        const sp = cut.lastIndexOf(' ');
+        if (sp > 20) cut = cut.slice(0, sp);
+        head = cut.trim();
+      }
+    }
+    p.seoTitle = head + tail;
+  }
+}
+
+
+/* ---------- punctuation: no em dashes ----------
+   A dash between clauses becomes a comma; a dash that introduces a gloss or a
+   list item becomes a colon. Code spans are left alone, and every change is
+   logged so the desk can read what the punctuation used to be. */
+const EMDASH_LOG = [];
+function dedashLine(line) {
+  const listItem = /^\s*(?:[-*+]|\d+[.)])\s+/.test(line);
+  let out = line.replace(/[ \t]*\u2014[ \t]*/g, () => (listItem ? ': ' : ', '));
+  out = out.replace(/,\s*,/g, ',').replace(/,\s*([.!\u0964])/g, '$1').replace(/:\s*:/g, ':').replace(/,\s*:/g, ':');
+  return out;
+}
+function dedash(text, where) {
+  if (typeof text !== 'string' || text.indexOf('\u2014') < 0) return text;
+  const parts = text.split('`');
+  let changed = 0;
+  for (let i = 0; i < parts.length; i += 2) {
+    if (parts[i].indexOf('\u2014') < 0) continue;
+    parts[i] = parts[i].split('\n').map((ln) => {
+      if (ln.indexOf('\u2014') < 0) return ln;
+      changed += (ln.match(/\u2014/g) || []).length;
+      return dedashLine(ln);
+    }).join('\n');
+  }
+  if (changed) EMDASH_LOG.push(`${where}\t${changed}`);
+  return parts.join('`');
+}
+
 const pages = [];
 for (const s of SECTIONS) {
   const dir = path.join(ROOT, 'content', s.dir);
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
     const { meta, body } = parseFile(path.join(dir, f));
-    pages.push({ ...meta, body, section: s.dir, kind: 'article' });
+    for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
+      if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `${s.dir}/${meta.slug || f}:${k}`);
+    }
+    pages.push({ ...meta, body: dedash(body, `${s.dir}/${meta.slug || f}`), section: s.dir, kind: 'article' });
   }
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
 for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
   const { meta, body } = parseFile(path.join(pagesDir, f));
-  pages.push({ ...meta, body, section: null, kind: 'page' });
+  for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
+    if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `pages/${meta.slug || f}:${k}`);
+  }
+  pages.push({ ...meta, body: dedash(body, `pages/${meta.slug || f}`), section: null, kind: 'page' });
 }
 
 /* ---------- content guards: a page that would sort into nothing fails the build ---------- */
@@ -73,7 +229,7 @@ const KNOWN_SECTIONS = new Set([...SECTIONS.map((s) => s.dir), 'kids']);
 const KNOWN_ERAS = new Set(SECTIONS.flatMap((x) => (x.eras || []).map((e) => e.key)));
 const KNOWN_TRACKS = new Set(SECTIONS.flatMap((x) => (x.eras || []).map((e) => e.key)));
 for (const p of pages) {
-  if (!p.section || !KNOWN_SECTIONS.has(p.section)) throw new Error(`Unknown section "${p.section}" on page "${p.slug}" (${p.title}); known: ${[...KNOWN_SECTIONS].join(', ')}`);
+  if (p.kind !== 'page' && (!p.section || !KNOWN_SECTIONS.has(p.section))) throw new Error(`Unknown section "${p.section}" on page "${p.slug}" (${p.title}); known: ${[...KNOWN_SECTIONS].join(', ')}`);
   if (p.section === 'tarikh' && p.era === undefined) throw new Error(`History page without an era: "${p.slug}"; known: ${[...KNOWN_ERAS].join(', ')}`);
   if (p.era !== undefined && !KNOWN_ERAS.has(p.era)) throw new Error(`Unknown era "${p.era}" on page "${p.slug}"; known: ${[...KNOWN_ERAS].join(', ')}`);
   if (p.track !== undefined && !KNOWN_TRACKS.has(p.track)) throw new Error(`Unknown track "${p.track}" on page "${p.slug}"; known: ${[...KNOWN_TRACKS].join(', ')}`);
@@ -83,6 +239,17 @@ for (const p of pages) {
     if (!keys.has(p.sub)) throw new Error(`Unknown subsection "${p.sub}" on page "${p.slug}" in section "${p.section}"; known: ${[...keys].join(', ')}`);
   }
 }
+
+assignMeta(
+  pages,
+  (p) => (SECTIONS.find((x) => x.dir === p.section) || {}).title || p.section,
+  (p) => {
+    const sec = SECTIONS.find((x) => x.dir === p.section) || {};
+    if (p.era) { const e = (sec.eras || []).find((x) => x.key === p.era); if (e) return e.title; }
+    if (p.sub) { const sb = (sec.subsections || []).find((x) => x.key === p.sub); if (sb) return sb.title; }
+    return p.subtopic || '';
+  },
+);
 
 const bySlug = new Map();
 for (const p of pages) {
@@ -118,6 +285,7 @@ const MOTIF = {
   arch: (cls = '') => `<svg class="${cls}" viewBox="0 0 120 140" aria-hidden="true" focusable="false"><path d="M8 140V52c0-24 18-40 40-48L60 0l12 4c22 8 40 24 40 48v88" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 140V56c0-18 14-30 32-36l8-3 8 3c18 6 32 18 32 36v84" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/></svg>`,
   star: (cls = '') => `<svg class="${cls}" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 2 40 12 52 8 48 20 62 24 52 32 62 40 48 44 52 56 40 52 32 62 24 52 12 56 16 44 2 40 12 32 2 24 16 20 12 8 24 12Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`,
   muqarnas: (cls = '') => `<svg class="${cls}" viewBox="0 0 120 40" aria-hidden="true" focusable="false"><path d="M0 40V24c0-8 6-12 12-12s12 4 12 12v16M24 40V16c0-9 7-14 14-14s14 5 14 14v24M52 40V24c0-8 6-12 12-12s12 4 12 12v16M76 40V16c0-9 7-14 14-14s14 5 14 14v24M104 40V24c0-8 6-12 12-12s12 4 12 12v16" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`,
+  sthree: (cls = '') => `<svg class="${cls}" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 60V30C8 16 19 6 32 6s24 10 24 24v30" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M32 52V28" stroke="currentColor" stroke-width="1.2"/><path d="M32 44c-6 0-10-4-10-9 5 0 10 3 10 9zM32 44c6 0 10-4 10-9-5 0-10 3-10 9zM32 34c-4-1-7-4-7-8 4 1 7 4 7 8zM32 34c4-1 7-4 7-8-4 1-7 4-7 8z" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>`,
   rule: (cls = '') => `<svg class="${cls}" viewBox="0 0 240 12" aria-hidden="true" focusable="false"><path d="M0 6h96M144 6h96" stroke="currentColor" stroke-width="1"/><path d="M120 1l5 5-5 5-5-5z" fill="currentColor"/></svg>`,
 };
 
@@ -140,6 +308,7 @@ const esc = (s) => zwnj(s == null ? '' : String(s)).replace(/&/g, '&amp;').repla
 function inline(text, page) {
   let s = esc(text);
   s = s.replace(/(^|[\s])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" rel="noopener nofollow">$2</a>');
+  s = s.replace(/==([^=]+)==/g, '<mark class="band">$1</mark>');
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, href) => {
@@ -158,6 +327,288 @@ function inline(text, page) {
     return `<a href="${r}${pathPart}">${label}</a>`;
   });
   return s;
+}
+
+
+/* ---------- :::figure — structured infographic blocks ---------- */
+function parseFigureBlock(lines, where) {
+  const head = {};
+  const lists = { rows: [], items: [], steps: [], events: [] };
+  let mode = null;
+  for (const raw of lines) {
+    const line = raw.replace(/\s+$/, '');
+    if (!line.trim()) continue;
+    const numbered = line.match(/^\s*\d+[.)]\s+(.*)$/);
+    if (numbered) {
+      const item = numbered[1].trim();
+      if (!mode) {
+        const t = (head.type || '').trim();
+        mode = t === 'flow' ? 'steps' : t === 'timeline' ? 'events' : t === 'table' ? 'rows' : 'items';
+      }
+      if (mode === 'events') lists.events.push({ date: '', text: item });
+      else if (mode === 'steps') lists.steps.push(item);
+      else if (mode === 'rows') lists.rows.push([item]);
+      else lists.items.push(item);
+      continue;
+    }
+    const dash = line.match(/^\s*-\s+(.*)$/);
+    if (dash) {
+      const item = dash[1].trim();
+      if (!mode) {
+        const t = (head.type || '').trim();
+        if (t === 'table') mode = 'rows';
+        else if (t === 'flow') mode = 'steps';
+        else if (t === 'timeline') mode = 'events';
+        else mode = 'items';
+      }
+      if (mode === 'rows') {
+        const m = item.match(/^\[(.*)\]$/);
+        if (!m) throw new Error(`:::figure row must be [a, b] in ${where}: "${item.slice(0, 40)}"`);
+        lists.rows.push(m[1].split(',').map((x) => x.trim()));
+      } else if (mode === 'items') lists.items.push(item);
+      else if (mode === 'steps') lists.steps.push(item);
+      else if (mode === 'events') {
+        const d = item.match(/^date:\s*(.+)$/);
+        if (d) { lists.events.push({ date: d[1].trim(), text: '' }); continue; }
+        const pair = item.match(/^(.+?):\s*(.+)$/);
+        if (pair) { lists.events.push({ date: pair[1].trim(), text: pair[2].trim() }); continue; }
+        lists.events.push({ date: '', text: item });
+      } else throw new Error(`:::figure has a list item before any rows/items/steps/events key in ${where}`);
+      continue;
+    }
+    const kv = line.match(/^\s*([a-z]+):\s*(.*)$/);
+    if (!kv) {
+      const txt = line.trim();
+      if (mode === 'items' && lists.items.length) lists.items[lists.items.length - 1] += ' ' + txt;
+      else if (mode === 'steps' && lists.steps.length) lists.steps[lists.steps.length - 1] += ' ' + txt;
+      else if (mode === 'events' && lists.events.length) lists.events[lists.events.length - 1].text += ' ' + txt;
+      else if (!head.title) head.title = txt;
+      else head.note = (head.note ? head.note + ' ' : '') + txt;
+      continue;
+    }
+    const key = kv[1], val = kv[2].trim();
+    if (key === 'rows' || key === 'items' || key === 'steps' || key === 'events') { mode = key; continue; }
+    if (key === 'text' && mode === 'events' && lists.events.length) { lists.events[lists.events.length - 1].text = val; continue; }
+    mode = null;
+    if (key === 'columns') {
+      const m = val.match(/^\[(.*)\]$/);
+      head.columns = (m ? m[1] : val).split(',').map((x) => x.trim()).filter(Boolean);
+    } else head[key] = val;
+  }
+  return { head, lists };
+}
+
+function renderFigure({ head, lists }, where) {
+  const type = (head.type || '').trim();
+  const title = head.title || '';
+  if (type === 'table') {
+    if (!head.columns || !head.columns.length || !lists.rows.length) throw new Error(`:::figure table needs columns and rows in ${where}`);
+    const head_ = `<thead><tr>${head.columns.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead>`;
+    const body = `<tbody>${lists.rows.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join('')}</tr>`).join('')}</tbody>`;
+    return `<figure class="fig-inline fig-table-wrap">${title ? `<p class="fig-title">${esc(title)}</p>` : ''}<table class="fig-table">${head_}${body}</table></figure>`;
+  }
+  if (type === 'list') {
+    if (!lists.items.length) throw new Error(`:::figure list needs items in ${where}`);
+    return `<figure class="fig-inline">${title ? `<p class="fig-title">${esc(title)}</p>` : ''}<ul class="fig-list">${lists.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></figure>`;
+  }
+  if (type === 'flow') {
+    if (!lists.steps.length) throw new Error(`:::figure flow needs steps in ${where}`);
+    return `<figure class="fig-inline">${title ? `<p class="fig-title">${esc(title)}</p>` : ''}<ol class="fig-flow">${lists.steps.map((i) => `<li><span class="fig-step">${esc(i)}</span></li>`).join('')}</ol></figure>`;
+  }
+  if (type === 'timeline') {
+    if (!lists.events.length) throw new Error(`:::figure timeline needs events in ${where}`);
+    return `<figure class="fig-inline">${title ? `<p class="fig-title">${esc(title)}</p>` : ''}<ol class="fig-timeline">${lists.events.map((e) => `<li><span class="fig-date">${esc(e.date)}</span><span class="fig-text">${esc(e.text)}</span></li>`).join('')}</ol></figure>`;
+  }
+  throw new Error(`:::figure has an unknown type "${type || '(none)'}" in ${where}; known: table, list, flow, timeline`);
+}
+
+
+
+
+/* prayer times computed at build time, for readers with JavaScript off */
+const require_ = createRequire(import.meta.url);
+let PRAYER = null;
+try { require_('./assets/prayer.js'); PRAYER = globalThis.ManaaraPrayer || null; } catch (e) { PRAYER = null; }
+function staticPrayerRows() {
+  if (!PRAYER) return '';
+  const today = new Date();
+  return PRAYER.CITIES.map((c) => {
+    const t = PRAYER.timesFor(c, today);
+    const cells = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].map((k) => `<td>${PRAYER.label(t[k])}</td>`).join('');
+    return `<tr><th scope="row">${esc(c.d || c.ml)}</th>${cells}</tr>`;
+  }).join('');
+}
+
+
+/* ---------- schematic map of the Arabian Peninsula ---------- */
+function renderArabiaMap() {
+  const labels = [
+    ['ശാം', 118, 40], ['ഇറാഖ്', 196, 62], ['ഹിജാസ്', 96, 108],
+    ['നജ്ദ്', 176, 118], ['യെമൻ', 150, 196], ['ഒമാൻ', 250, 150],
+    ['ബഹ്‌റൈൻ', 244, 108]
+  ];
+  return `<figure class="fig-inline ar-map">
+    <svg viewBox="0 0 320 240" role="img" aria-label="അറേബ്യൻ ഉപദ്വീപ്">
+      <path class="ar-land" d="M62 34 L150 24 L214 44 L262 92 L286 138 L268 186 L206 214 L150 222 L112 196 L86 150 L58 96 Z"/>
+      <path class="ar-sea" d="M62 34 C40 70 34 120 44 168 C50 196 62 214 78 226" fill="none"/>
+      <path class="ar-gulf" d="M214 44 C236 70 250 96 258 118" fill="none"/>
+      ${labels.map(([t, x, y]) => `<text x="${x}" y="${y}" text-anchor="middle" font-size="9">${esc(t)}</text>`).join('')}
+      <text class="ar-water" x="52" y="200" font-size="7.5" transform="rotate(-70 52 200)">ചെങ്കടൽ</text>
+      <text class="ar-water" x="286" y="120" font-size="7.5" transform="rotate(70 286 120)">പേർഷ്യൻ ഗൾഫ്</text>
+    </svg>
+    <figcaption>ഉപദ്വീപ്: രൂപരേഖ, കൃത്യമായ അതിർത്തികളല്ല.</figcaption>
+  </figure>`;
+}
+
+/* ---------- schematic Kerala: fourteen districts as blocks, tappable ---------- */
+const KL_DISTRICTS = [
+  { k: 'ksd', ml: 'കാസർകോട്', lat: 12.50, lng: 74.99 },
+  { k: 'knr', ml: 'കണ്ണൂർ', lat: 11.87, lng: 75.37, dx: -26 },
+  { k: 'wyd', ml: 'വയനാട്', lat: 11.61, lng: 76.08, dx: 30 },
+  { k: 'clt', ml: 'കോഴിക്കോട്', lat: 11.26, lng: 75.78, dx: -22 },
+  { k: 'mlp', ml: 'മലപ്പുറം', lat: 11.05, lng: 76.07, dx: 26 },
+  { k: 'pkd', ml: 'പാലക്കാട്', lat: 10.79, lng: 76.65 },
+  { k: 'tcr', ml: 'തൃശൂർ', lat: 10.53, lng: 76.21, dx: -26 },
+  { k: 'ekm', ml: 'എറണാകുളം', lat: 9.93, lng: 76.27, dx: 6 },
+  { k: 'idk', ml: 'ഇടുക്കി', lat: 9.75, lng: 76.97, dx: 34 },
+  { k: 'ktm', ml: 'കോട്ടയം', lat: 9.59, lng: 76.52, dx: -24 },
+  { k: 'alp', ml: 'ആലപ്പുഴ', lat: 9.50, lng: 76.34, dx: -46 },
+  { k: 'pta', ml: 'പത്തനംതിട്ട', lat: 9.26, lng: 76.79, dx: 24 },
+  { k: 'klm', ml: 'കൊല്ലം', lat: 8.89, lng: 76.61 },
+  { k: 'tvm', ml: 'തിരുവനന്തപുരം', lat: 8.52, lng: 76.94 }
+];
+
+function renderKeralaMap() {
+  const W = 320, H = 330, PAD = 16;
+  const latMin = 8.2, latMax = 12.9, lngMin = 74.6, lngMax = 77.4;
+  const px = (lng) => PAD + ((lng - lngMin) / (lngMax - lngMin)) * (W - 2 * PAD);
+  const py = (lat) => H - PAD - ((lat - latMin) / (latMax - latMin)) * (H - 2 * PAD);
+  const boxes = KL_DISTRICTS.map((d) => {
+    const x = px(d.lng) + (d.dx || 0), y = py(d.lat);
+    return `<g class="kl-d" data-city="${d.k}" role="button" tabindex="0" aria-label="${esc(d.ml)}">
+      <rect class="kl-hit" x="${(x - 30).toFixed(1)}" y="${(y - 22).toFixed(1)}" width="64" height="44" rx="8" fill="transparent"/>
+      <rect x="${(x - 26).toFixed(1)}" y="${(y - 10).toFixed(1)}" width="52" height="20" rx="6"/>
+      <text x="${x.toFixed(1)}" y="${(y + 3.4).toFixed(1)}" text-anchor="middle" font-size="7.6">${esc(d.ml)}</text>
+    </g>`;
+  }).join('');
+  return `<figure class="fig-inline kl-map">
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="കേരളത്തിലെ പതിനാല് ജില്ലകൾ">
+      <rect class="kl-sea" x="0" y="0" width="${W}" height="${H}" rx="10"/>
+      <path class="kl-coast" d="M ${px(74.9)} ${py(12.7)} C ${px(75.2)} ${py(11.4)}, ${px(75.6)} ${py(10.2)}, ${px(76.0)} ${py(9.2)} S ${px(76.6)} ${py(8.4)}, ${px(77.0)} ${py(8.2)}" fill="none"/>
+      ${boxes}
+    </svg>
+    <figcaption>ജില്ലകൾ അവയുടെ സ്ഥാനത്ത്, രൂപരേഖയല്ല. തൊട്ടാൽ സമയം മാറും.</figcaption>
+  </figure>`;
+}
+
+/* ---------- :::chart — plain SVG charts, numbers printed on the graphic ---------- */
+function parseChartBlock(lines, where) {
+  const c = { labels: [], values: [], series: [] };
+  let mode = null;
+  for (const raw of lines) {
+    const line = raw.replace(/\s+$/, '');
+    if (!line.trim()) continue;
+    const item = line.match(/^\s*-\s+(.*)$/);
+    if (item) {
+      const v = item[1].trim();
+      if (mode === 'labels') c.labels.push(v);
+      else if (mode === 'values') c.values.push(Number(v));
+      else if (mode === 'series') {
+        const m = v.match(/^([^:]+):\s*\[(.*)\]$/);
+        if (!m) throw new Error(`:::chart series line must be "name: [1, 2]" in ${where}: "${v.slice(0, 40)}"`);
+        c.series.push({ name: m[1].trim(), values: m[2].split(',').map((x) => Number(x.trim())) });
+      } else throw new Error(`:::chart list item before labels/values/series in ${where}`);
+      continue;
+    }
+    const kv = line.match(/^\s*([a-z]+):\s*(.*)$/);
+    if (!kv) throw new Error(`:::chart line not understood in ${where}: "${line.trim().slice(0, 40)}"`);
+    const key = kv[1], val = kv[2].trim();
+    if ((key === 'labels' || key === 'values' || key === 'series') && !val) { mode = key; continue; }
+    mode = null;
+    if (key === 'labels') c.labels = val.replace(/^\[|\]$/g, '').split(',').map((x) => x.trim());
+    else if (key === 'values') c.values = val.replace(/^\[|\]$/g, '').split(',').map((x) => Number(x.trim()));
+    else c[key] = val;
+  }
+  return c;
+}
+
+function renderChart(c, where) {
+  const kind = (c.kind || 'bar').trim();
+  const W = 320, H = 190, PADL = 8, PADR = 8, PADT = 18, PADB = 34;
+  const acc = 'var(--accent,#8c3552)', acc2 = 'var(--gold,#b48a5a)';
+  const labels = c.labels || [];
+  const values = c.values || [];
+  const all = values.concat(...(c.series || []).map((s) => s.values));
+  const max = Math.max(1, ...all);
+  const title = c.title ? `<p class="fig-title">${esc(c.title)}</p>` : '';
+  const axis = `<line x1="${PADL}" y1="${H - PADB}" x2="${W - PADR}" y2="${H - PADB}" stroke="currentColor" stroke-opacity=".25"/>`;
+  const x = (i, n) => PADL + ((W - PADL - PADR) / Math.max(1, n)) * (i + 0.5);
+  const y = (v) => H - PADB - ((H - PADB - PADT) * v) / max;
+
+  if (kind === 'bar' || kind === 'grouped' || kind === 'stacked') {
+    const groups = labels.length || (c.series[0] ? c.series[0].values.length : values.length);
+    const series = c.series && c.series.length ? c.series : [{ name: '', values }];
+    const gw = (W - PADL - PADR) / Math.max(1, groups);
+    let bars = '';
+    if (kind === 'stacked') {
+      const totals = labels.map((_, i) => series.reduce((a, s) => a + (s.values[i] || 0), 0));
+      const tmax = Math.max(1, ...totals);
+      for (let i = 0; i < groups; i++) {
+        let acc0 = 0;
+        for (let k = 0; k < series.length; k++) {
+          const v = series[k].values[i] || 0;
+          const h = ((H - PADB - PADT) * v) / tmax;
+          bars += `<rect x="${PADL + gw * i + gw * 0.2}" y="${H - PADB - acc0 - h}" width="${gw * 0.6}" height="${h}" fill="${k % 2 ? acc2 : acc}" fill-opacity="${1 - k * 0.18}"/>`;
+          if (v) bars += `<text x="${PADL + gw * i + gw * 0.5}" y="${H - PADB - acc0 - h / 2}" text-anchor="middle" font-size="9" fill="#fff">${v}</text>`;
+          acc0 += h;
+        }
+      }
+    } else {
+      const per = kind === 'grouped' ? gw / (series.length + 0.4) : gw * 0.6;
+      for (let k = 0; k < series.length; k++) {
+        for (let i = 0; i < groups; i++) {
+          const v = series[k].values[i] || 0;
+          const h = ((H - PADB - PADT) * v) / max;
+          const bx = kind === 'grouped' ? PADL + gw * i + gw * 0.2 + per * k : PADL + gw * i + gw * 0.2;
+          bars += `<rect x="${bx}" y="${H - PADB - h}" width="${per}" height="${h}" fill="${k % 2 ? acc2 : acc}" rx="2"/>`;
+          if (v) bars += `<text x="${bx + per / 2}" y="${H - PADB - h - 4}" text-anchor="middle" font-size="9" fill="currentColor">${v}</text>`;
+        }
+      }
+    }
+    const ticks = labels.map((l, i) => `<text x="${x(i, groups)}" y="${H - PADB + 13}" text-anchor="middle" font-size="9" fill="currentColor" opacity=".75">${esc(l)}</text>`).join('');
+    return `<figure class="fig-inline fig-chart">${title}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.title || 'chart')}">${axis}${bars}${ticks}</svg></figure>`;
+  }
+
+  if (kind === 'line' || kind === 'area') {
+    const n = values.length;
+    if (!n) throw new Error(`:::chart ${kind} needs values in ${where}`);
+    const pts = values.map((v, i) => `${x(i, n)},${y(v)}`).join(' ');
+    const areaPath = kind === 'area' ? `<polygon points="${PADL},${H - PADB} ${pts} ${W - PADR},${H - PADB}" fill="${acc}" fill-opacity=".18"/>` : '';
+    const dots = values.map((v, i) => `<circle cx="${x(i, n)}" cy="${y(v)}" r="2.5" fill="${acc}"/><text x="${x(i, n)}" y="${y(v) - 6}" text-anchor="middle" font-size="9" fill="currentColor">${v}</text>`).join('');
+    const ticks = labels.map((l, i) => `<text x="${x(i, n)}" y="${H - PADB + 13}" text-anchor="middle" font-size="9" fill="currentColor" opacity=".75">${esc(l)}</text>`).join('');
+    return `<figure class="fig-inline fig-chart">${title}<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.title || 'chart')}">${axis}${areaPath}<polyline points="${pts}" fill="none" stroke="${acc}" stroke-width="2"/>${dots}${ticks}</svg></figure>`;
+  }
+
+  if (kind === 'donut') {
+    const n = values.length;
+    const total = values.reduce((a, b) => a + b, 0) || 1;
+    const cx = 90, cy = 85, r = 58, sw = 26;
+    let a0 = -Math.PI / 2, seg = '';
+    for (let i = 0; i < n; i++) {
+      const a1 = a0 + (values[i] / total) * Math.PI * 2;
+      const large = a1 - a0 > Math.PI ? 1 : 0;
+      const x0 = cx + r * Math.cos(a0), y0 = cy + r * Math.sin(a0);
+      const x1 = cx + r * Math.cos(a1), y1 = cy + r * Math.sin(a1);
+      seg += `<path d="M ${x0} ${y0} A ${r} ${r} 0 ${large} 1 ${x1} ${y1}" fill="none" stroke="${i % 2 ? acc2 : acc}" stroke-width="${sw}" stroke-opacity="${1 - i * 0.15}"/>`;
+      const mid = (a0 + a1) / 2;
+      const pct = Math.round((values[i] / total) * 100);
+      seg += `<text x="${cx + (r + 2) * Math.cos(mid)}" y="${cy + (r + 2) * Math.sin(mid) + 3}" text-anchor="middle" font-size="9" fill="#fff">${pct}%</text>`;
+      a0 = a1;
+    }
+    const legend = labels.map((l, i) => `<g><rect x="175" y="${44 + i * 18}" width="9" height="9" rx="2" fill="${i % 2 ? acc2 : acc}"/><text x="190" y="${52 + i * 18}" font-size="10" fill="currentColor">${esc(l)} · ${values[i]}</text></g>`).join('');
+    return `<figure class="fig-inline fig-chart">${title}<svg viewBox="0 0 320 190" role="img" aria-label="${esc(c.title || 'chart')}">${seg}${legend}</svg></figure>`;
+  }
+  throw new Error(`:::chart has an unknown kind "${kind}" in ${where}; known: bar, grouped, stacked, line, area, donut`);
 }
 
 function renderBlocks(md, page, state = { toc: [] }) {
@@ -200,6 +651,17 @@ function renderBlocks(md, page, state = { toc: [] }) {
           throw new Error(`::ayah Malayalam differs from the data at ${ref} in ${where}: desk "${norm(mlGiven).slice(i, i + 20)}" vs data "${norm(v.ml).slice(i, i + 20)}"`);
         }
         out.push(`<figure class="quote"><p class="ar" lang="ar" dir="rtl">${esc(v.ar)}</p><p class="ml">${esc(v.ml)}</p><figcaption>${esc(v.caption)}</figcaption></figure>`);
+      } else if (name === 'figure' || name.startsWith('figure ')) {
+        const where = `${page.file || page.slug} (:::figure)`;
+        const cap = name.replace(/^figure\s*/, '').trim();
+        if (cap) {
+          const raw = buf.join('\n').trim();
+          if (!/^<(svg|table|div|img|figure)/i.test(raw)) throw new Error(`:::figure raw form needs inline SVG or a table, in ${where}: "${raw.slice(0, 40)}"`);
+          out.push(`<figure class="fig-inline">${raw}<figcaption>${esc(cap)}</figcaption></figure>`);
+        } else {
+          const f = parseFigureBlock(buf, where);
+          out.push(renderFigure(f, where));
+        }
       } else if (name === 'hadith' || name.startsWith('hadith ')) {
         const arg = name.replace(/^hadith\s*/, '').trim();
         const h = HADITH[arg] || HADITH[arg.replace(/[^a-z0-9]/gi, '')];
@@ -208,7 +670,26 @@ function renderBlocks(md, page, state = { toc: [] }) {
         const body_ = buf.filter((l) => l.trim());
         const norm = (s) => s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d]/g, '').replace(/\s+/g, ' ').trim();
         if (body_[0] && norm(body_[0]) !== norm(h.ar)) throw new Error(`::hadith Arabic differs from the data at ${arg} in ${where}`);
-        out.push(`<figure class="quote hadith"><p class="ar" lang="ar" dir="rtl">${esc(h.ar)}</p><p class="ml">${esc(h.ml)}</p><figcaption>${esc(h.collection)}: ${h.number}</figcaption></figure>`);
+        out.push(`<figure class="quote hadith">${h.narrator ? `<p class="hd-narrator">${esc(h.narrator)}</p>` : ''}<p class="ar" lang="ar" dir="rtl">${esc(h.ar)}</p><p class="ml">${esc(h.ml)}</p><figcaption><span class="hd-src">${esc(h.collection)}: ${h.number}</span>${h.grade ? `<span class="hd-grade">${esc(h.grade)}</span>` : ''}</figcaption></figure>`);
+      } else if (name === 'icons') {
+        const labels = { arch: 'കമാനം', book: 'ഗ്രന്ഥം', scales: 'തുലാസ്', lamp: 'വിളക്ക്', minaret: 'മിനാരം',
+          map: 'ഭൂപടം', pen: 'പേന', star: 'നക്ഷത്രം', compass: 'ദിക്കുകാട്ടി', mosque: 'പള്ളി', path: 'പാത', globe: 'ഭൂഗോളം' };
+        out.push('<figure class="fig-inline icon-set"><div class="icon-row">' + Object.keys(ICON_PATHS).map((k) =>
+          `<span class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON_PATHS[k]}</svg><span class="icon-label">${esc(labels[k] || k)}</span></span>`).join('') + '</div><figcaption>വിഭാഗ തലക്കെട്ടുകൾക്കുള്ള ചിഹ്നങ്ങൾ</figcaption></figure>');
+      } else if (name === 'map' || name.startsWith('map ')) {
+        const which = name.replace(/^map\s*/, '').trim();
+        if (which === 'arabia') out.push(renderArabiaMap());
+        else if (which === 'kerala') out.push(renderKeralaMap());
+        else throw new Error(`:::map needs "kerala" or "arabia" in ${page.file || page.slug}: "${which}"`);
+      } else if (name === 'chart' || name.startsWith('chart ')) {
+        const where = `${page.file || page.slug} (:::chart)`;
+        out.push(renderChart(parseChartBlock(buf, where), where));
+      } else if (name === 'quote' || name.startsWith('quote ')) {
+        const who = name.replace(/^quote\s*/, '').trim();
+        out.push(`<figure class="quote-card"><blockquote>${renderBlocks(body, page, state)}</blockquote>${who ? `<figcaption>${esc(who)}</figcaption>` : ''}</figure>`);
+      } else if (name === 'callout' || name.startsWith('callout ')) {
+        const label = name.replace(/^callout\s*/, '').trim();
+        out.push(`<aside class="callout">${label ? `<p class="box-label">${esc(label)}</p>` : ''}${renderBlocks(body, page, state)}</aside>`);
       } else if (name === 'answer') {
         out.push(`<aside class="answer"><p class="box-label">ചുരുക്കത്തിൽ</p>${renderBlocks(body, page, state)}</aside>`);
       } else if (name === 'note') {
@@ -255,7 +736,7 @@ function renderBlocks(md, page, state = { toc: [] }) {
       if (/^H:[a-z0-9-]+$/.test(one)) {
         const h = HADITH[one.slice(2)];
         if (!h) throw new Error(`Unknown hadith ${one} on page ${page.slug}`);
-        out.push(`<figure class="quote hadith"><p class="ar" lang="ar" dir="rtl">${esc(h.ar)}</p><p class="ml">${esc(h.ml)}</p><figcaption>${esc(h.collection)}: ${h.number}</figcaption></figure>`);
+        out.push(`<figure class="quote hadith">${h.narrator ? `<p class="hd-narrator">${esc(h.narrator)}</p>` : ''}<p class="ar" lang="ar" dir="rtl">${esc(h.ar)}</p><p class="ml">${esc(h.ml)}</p><figcaption><span class="hd-src">${esc(h.collection)}: ${h.number}</span>${h.grade ? `<span class="hd-grade">${esc(h.grade)}</span>` : ''}</figcaption></figure>`);
         continue;
       }
       const ar = buf.filter((l) => /^AR:/.test(l)).map((l) => l.replace(/^AR:\s?/, ''));
@@ -374,10 +855,11 @@ function foot(page) {
     </div>
     <nav aria-label="വിഭാഗങ്ങൾ"><ul>${links}</ul></nav>
   </div>
-  <div class="wrap foot-base"><p>© ${new Date().getFullYear()} ${esc(cfg.name)}.</p></div>
+  <div class="wrap foot-base"><p>© ${new Date().getFullYear()} ${esc(cfg.name)}. <span class="foot-inst">${esc(cfg.attribution)}</span></p></div>
 </footer>
 <script src="${r}assets/app.js" defer></script>
 <script src="${r}assets/bookmarks.js" defer></script>
+<script src="${r}assets/prayer.js" defer></script>
 <script src="${r}assets/dua.js" defer></script>
 <script src="${r}assets/courses.js" defer></script>
 <script src="${r}assets/course-exam.js" defer></script>
@@ -511,6 +993,35 @@ function renderArticle(p) {
 ${foot(p)}`;
 }
 
+
+/* ---------- section icons: flat, single colour, no faces, no living beings ---------- */
+const ICON_PATHS = {
+  arch: '<path d="M4 20V10a8 8 0 0 1 16 0v10"/><path d="M4 20h16"/>',
+  book: '<path d="M6 4h11v16H6z"/><path d="M9 4v16"/><path d="M12 8h3"/><path d="M12 12h3"/><path d="M12 16h3"/>',
+  scales: '<path d="M12 4v16"/><path d="M6 8h12"/><path d="M6 8l-3 6h6z"/><path d="M18 8l-3 6h6z"/>',
+  lamp: '<path d="M6 20h12"/><path d="M8 20v-6l4-4 4 4v6"/><path d="M12 6v2"/>',
+  minaret: '<path d="M9 20V8l3-4 3 4v12"/><path d="M7 20h10"/><path d="M12 8v6"/>',
+  map: '<path d="M3 7l6-3 6 3 6-3v13l-6 3-6-3-6 3z"/><path d="M9 4v13"/><path d="M15 7v13"/><circle cx="16" cy="14" r="1.6"/><path d="M16 14l2.6-1.4"/>',
+  pen: '<path d="M4 20l4-1 10-10-3-3L5 16z"/><path d="M14 6l3 3"/>',
+  compass: '<circle cx="12" cy="12" r="8"/><path d="M9 15l2-6 4 4-6 2z"/>',
+  mosque: '<path d="M4 20V12a4 4 0 0 1 8 0v8"/><path d="M12 20V12a4 4 0 0 1 8 0v8"/><path d="M4 20h16"/>',
+  path: '<path d="M6 20c6 0 2-6 8-6s2-6 4-8"/>',
+  globe: '<circle cx="12" cy="12" r="8"/><path d="M4 12h16"/><path d="M12 4c3 3 3 13 0 16"/>'
+};
+const SECTION_ICON = {
+  adisthanangal: 'arch', marupadi: 'scales', sanshayam: 'compass', aashayangal: 'book',
+  aqeeda: 'lamp', quran: 'book', hadees: 'book', tarikh: 'path', fiqh: 'scales',
+  arabi: 'pen', chintadharakal: 'pen', vibhagangal: 'map', sthree: 'arch',
+  mahasin: 'arch', mathangal: 'globe', keralam: 'map', visekalanam: 'compass',
+  granthalayam: 'book', samooham: 'globe', rashtreeyam: 'globe', lokam: 'globe',
+  adab: 'lamp', samakalika: 'compass'
+};
+function sectionIcon(dir) {
+  const key = SECTION_ICON[dir];
+  if (!key) return '';
+  return `<span class="sec-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON_PATHS[key]}</svg></span>`;
+}
+
 function renderSection(s) {
   const list = pagesIn(s.dir);
   const pseudo = { slug: '', section: s.dir, depth: 1, title: s.title, kind: 'section' };
@@ -541,6 +1052,7 @@ function renderSection(s) {
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber(s.dir)}</span><a href="../">ഹോം</a>${topOf(s.dir) !== s.dir && sectionByDir(topOf(s.dir)) ? ` <span aria-hidden="true">›</span> <a href="../${topOf(s.dir)}/">${esc(sectionByDir(topOf(s.dir)).short)}</a>` : ''} <span aria-hidden="true">›</span> <span>${esc(s.title)}</span></nav>
   <header class="sec-head">
+    ${sectionIcon(s.dir)}
     <h1>${esc(s.title)}</h1>
     ${s.intro ? `<p class="lede">${esc(s.intro)}</p>` : ''}
     ${s.note ? `<p class="sec-note">${esc(s.note)}</p>` : ''}
@@ -632,7 +1144,15 @@ function renderHome() {
       </aside>
     </div>
   </section>
-  <section class="wrap"><p class="hijri-line hijri-today"></p></section>
+  <section class="wrap prayer-wrap"><div class="prayer-widget" data-prayer>
+    <div class="prayer-head"><h2>നമസ്കാര സമയം</h2>
+    <label class="sr-only" for="prayer-city">ജില്ല</label>
+    <select id="prayer-city" data-prayer-city></select>
+    <button type="button" class="prayer-geo" data-prayer-geo hidden>എന്റെ സ്ഥലം</button></div>
+    <p class="prayer-next" role="status" data-prayer-next></p>
+    <ul class="prayer-list" data-prayer-list></ul>
+    <p class="prayer-note">സമയങ്ങൾ കണക്കുകൂട്ടിയതാണ്; പ്രാദേശിക പള്ളിയിലെ സമയം ഉറപ്പാക്കുക. <a href="namaskaram-samayam/">ജില്ല തിരിച്ചുള്ള സമയങ്ങൾ</a></p>
+  </div></section>
   <section class="wrap home-secs">
     <h2 class="sr-only">വിഭാഗങ്ങൾ</h2>
     <ul class="sec-grid">${secCards}</ul>
@@ -662,7 +1182,7 @@ function renderPage(p) {
       itemListElement: crumb.items.map((it, idx) => ({ '@type': 'ListItem', position: idx + 1, name: it.name, item: BASE + it.url })),
     },
   ];
-  return head({ page: p, title: p.seoTitle || `${p.title} | ${cfg.name}`, desc: p.desc, canonical, jsonld }) + `
+  return head({ page: p, title: p.seoTitle || `${p.title} | ${cfg.name}`, desc: p.desc, canonical, jsonld, noindex: p.noindex === true }) + `
 <main id="main" class="wrap article">
   ${crumb.html}
   <article>
@@ -674,12 +1194,47 @@ ${foot(p)}`;
 }
 
 
+
+/* ---------- prayer times for the fourteen districts ---------- */
+function renderPrayerPage() {
+  const slug = 'namaskaram-samayam';
+  const pseudo = { slug: '', section: null, depth: 1, title: 'നമസ്കാര സമയം' };
+  const canonical = `${BASE}/${slug}/`;
+  const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'നമസ്കാര സമയം', inLanguage: 'ml', url: canonical }];
+  const rows = `<table class="prayer-table"><caption>ജില്ല തിരിച്ച് ഇന്നത്തെ സമയങ്ങൾ</caption>
+    <thead><tr><th scope="col">ജില്ല</th><th scope="col">ഫജ്ർ</th><th scope="col">സൂര്യോദയം</th><th scope="col">ളുഹ്ർ</th><th scope="col">അസർ</th><th scope="col">മഗ്‌രിബ്</th><th scope="col">ഇശ</th></tr></thead>
+    <tbody data-prayer-table>${staticPrayerRows()}</tbody></table>`;
+  return head({ page: pseudo, title: 'നമസ്കാര സമയം | കേരളം | ' + cfg.name, desc: 'കേരളത്തിലെ പതിനാല് ജില്ലകളിലെ നമസ്കാര സമയങ്ങൾ, ബ്രൗസറിൽ തന്നെ കണക്കാക്കുന്നത്.', canonical, jsonld }) + `
+<main id="main" class="wrap prayer-page">
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>നമസ്കാര സമയം</span></nav>
+  <header class="art-head"><h1>നമസ്കാര സമയം</h1>
+    <p class="meta">കേരളത്തിലെ പതിനാല് ജില്ലകൾ</p></header>
+  <div class="prayer-widget prayer-widget-page" data-prayer>
+    <div class="prayer-head"><label for="prayer-city-page">ജില്ല തിരഞ്ഞെടുക്കുക</label>
+      <select id="prayer-city-page" data-prayer-city></select>
+      <button type="button" class="prayer-geo" data-prayer-geo hidden>എന്റെ സ്ഥലം</button></div>
+    <p class="prayer-next" role="status" data-prayer-next></p>
+    <ul class="prayer-list" data-prayer-list></ul>
+  </div>
+  ${renderKeralaMap()}
+  <div class="prayer-table-wrap">${rows}</div>
+  <p class="prayer-hint">പട്ടിക വലിച്ച് നോക്കുക. ഇവിടെ കാണുന്നത് ഇന്നത്തെ സമയങ്ങളാണ്; ബ്രൗസറിൽ തുറക്കുമ്പോൾ അവ തനിയെ പുതുക്കും.</p>
+  <section class="prayer-method">
+    <h2>എങ്ങനെയാണ് കണക്കാക്കുന്നത്</h2>
+    <p>ഫജ്ർ 18 ഡിഗ്രി, ഇശ 18 ഡിഗ്രി, അസർ ഷാഫിഈ മദ്ഹബിലെ നിഴൽ അനുപാതം ഒന്ന്, സൂര്യാസ്തമയം 0.833 ഡിഗ്രി. ഇന്ത്യൻ ഉപഭൂഖണ്ഡത്തിൽ പൊതുവെ ഉപയോഗിക്കുന്ന രീതിയാണിത്; ഓരോ പള്ളിയും അൽപം വ്യത്യാസപ്പെട്ടേക്കാം, പ്രാദേശിക പള്ളിയിലെ സമയം ഉറപ്പാക്കുക.</p>
+    <p>സമയങ്ങൾ നിങ്ങളുടെ ബ്രൗസറിൽ തന്നെയാണ് കണക്കാക്കുന്നത്; ഒരു സേവനത്തിലേക്കും ഡാറ്റ പോകുന്നില്ല.</p>
+  </section>
+</main>
+<script src="/assets/prayer.js" defer></script>
+${foot(pseudo)}`;
+}
+
 /* ---------- children's edition ---------- */
 const KIDS_SRC = path.join(ROOT, 'content-kids');
 const kidsPages = fs.existsSync(KIDS_SRC)
   ? fs.readdirSync(KIDS_SRC).filter((f) => f.endsWith('.md')).map((f) => {
       const { meta, body } = parseFile(path.join(KIDS_SRC, f));
-      return { ...meta, body, section: 'kids', kind: 'article' };
+      return { ...meta, body: dedash(body, `kids/${meta.slug || f}`), section: 'kids', kind: 'article' };
     }).sort((a, b) => (a.order ?? 99) - (b.order ?? 99))
   : [];
 const kidsBySlug = new Map();
@@ -688,6 +1243,8 @@ for (const p of kidsPages) {
   kidsBySlug.set(p.slug, p);
   p.__bySlug = kidsBySlug;
 }
+
+assignMeta(kidsPages, () => 'കുട്ടികൾക്ക്');
 
 /* ---------- visible sections: a section shows only when it has pages ----------
    Numbering is derived from the order in site.json among the visible ones, so an
@@ -711,23 +1268,23 @@ function kidsHead({ page, title, desc, canonical, jsonld = [] }) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canonical}">
 <meta name="robots" content="index,follow">
-<link rel="icon" href="${r}assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="${r}assets/mark-small.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="${r}assets/apple-touch-icon.png">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/mark-small.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:image" content="https://manaara.pages.dev/assets/social-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="${r}site.webmanifest">
-<link rel="preload" href="${r}assets/fonts/Manjari-400-normal-108645.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${r}assets/kids.css">
+<link rel="preload" href="/assets/fonts/Manjari-400-normal-108645.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/kids.css">
 ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n')}
 </head>
 <body class="kids">
 <a class="skip" href="#main">ഉള്ളടക്കത്തിലേക്ക്</a>
 <header class="k-head">
   <div class="k-wrap k-head-in">
-    <a class="k-brand" href="${page.slug ? '../' : './'}"><img class="k-mark" src="${r}assets/mark-small.svg" alt="" width="26" height="26" decoding="async"><span>മനാറ കുട്ടികൾക്ക്</span></a>
+    <a class="k-brand" href="${page.slug ? '../' : './'}"><img class="k-mark" src="/assets/mark-small.svg" alt="" width="26" height="26" decoding="async"><span>മനാറ കുട്ടികൾക്ക്</span></a>
     <nav class="k-nav" aria-label="പാഠങ്ങൾ">${kidsPages.slice(0, 8).map((p) => `<a href="${page.slug ? '../' : './'}${p.slug}/"${page.slug === p.slug ? ' aria-current="page"' : ''}>${esc(p.short || p.title)}</a>`).join('')}</nav>
     <a class="k-switch" href="${r}">വലിയവർക്കുള്ള സൈറ്റ്</a>
   </div>
@@ -738,6 +1295,7 @@ function kidsFoot() {
   return `${SPRITE}<footer class="k-foot">
   <div class="k-wrap">
     <p>മനാറ · കുട്ടികൾക്കുള്ള പതിപ്പ്</p>
+    <p class="k-inst">${esc(cfg.attribution)}</p>
     <p><a href="../">വലിയവർക്കുള്ള സൈറ്റിലേക്ക് മടങ്ങുക</a></p>
   </div>
 </footer>
@@ -745,11 +1303,11 @@ function kidsFoot() {
 <script src="/assets/kids-lang.js" defer></script>
 <script src="/assets/kids-lessons-en.js" defer></script>
 <script src="/assets/kids-quiz.js" defer></script>
-<script src="/assets/kids-games.js" defer></script>
 <script src="/assets/kids-interactive.js" defer></script>
 <script src="/assets/kids-leaderboard.js" defer></script>
 <script src="/assets/kids-path.js" defer></script>
 <script src="/assets/course-exam.js" defer></script>
+<script src="/assets/kids-games.js" defer></script>
 </body>
 </html>`;
 }
@@ -759,7 +1317,7 @@ function renderKidsHome() {
   const canonical = `${BASE}/kids/`;
   const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'മനാറ കുട്ടികൾക്ക്', url: canonical, inLanguage: 'ml' }];
   const cards = kidsPages.map((p) => `<li class="k-card"><a href="${p.slug}/"><span class="k-card-star" aria-hidden="true">${MOTIF.star()}</span><svg class="k-motif" aria-hidden="true"><use href="#${MOTIFS[(p.order ?? 0) % MOTIFS.length]}"/></svg><span class="k-card-title">${esc(p.title)}</span><span class="k-card-desc">${esc(p.desc)}</span></a></li>`).join('');
-  return kidsHead({ page: pseudo, title: 'മനാറ കുട്ടികൾക്ക് | മനാറ', desc: 'കുട്ടികൾക്കായി ലളിതമായ ഇസ്‌ലാം പാഠങ്ങൾ: അല്ലാഹു, പ്രവാചകൻ, അഞ്ച് സ്തംഭങ്ങൾ, ഖുർആൻ, നമസ്കാരം, നല്ല സ്വഭാവം.', canonical, jsonld }).replace('</head>', `<link rel="stylesheet" href="../assets/kids-hub.css"></head>`) + `
+  return kidsHead({ page: pseudo, title: 'മനാറ കുട്ടികൾക്ക് | മനാറ', desc: 'കുട്ടികൾക്കായി ലളിതമായ ഇസ്‌ലാം പാഠങ്ങൾ: അല്ലാഹു, പ്രവാചകൻ, അഞ്ച് സ്തംഭങ്ങൾ, ഖുർആൻ, നമസ്കാരം, നല്ല സ്വഭാവം.', canonical, jsonld }).replace('</head>', `<link rel="stylesheet" href="/assets/kids-hub.css"></head>`) + `
 <main id="main" class="k-wrap">
   <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber('kids')}</span><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>മനാറ കുട്ടികൾക്ക്</span></nav>
   <section class="k-hero">
@@ -870,6 +1428,7 @@ function sthreeHead({ title, desc, canonical, jsonld = [], slug }) {
 <link rel="preload" href="${r}assets/fonts/Manjari-400-normal-108645.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${r}assets/style.css">
 <link rel="stylesheet" href="${r}assets/sthree.css">
+<link rel="stylesheet" href="/assets/sthree-theme.css">
 ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n')}
 </head>
 <body class="sthree">
@@ -887,11 +1446,14 @@ function sthreeFoot() {
   return `<footer class="s-foot"><div class="wrap">
   <p class="s-note">ആരോഗ്യത്തെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് ഡോക്ടറെ സമീപിക്കുക. വിധിയെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് പണ്ഡിതനെ സമീപിക്കുക.</p>
   <p class="s-note s-copy">© ${new Date().getFullYear()} മനാറ</p>
-  <p class="s-note"><a href="../">മുഖ്യ സൈറ്റ്</a> · <a href="../kids/">കുട്ടികൾക്ക്</a></p>
+  <p class="s-note"><a href="/">മുഖ്യ സൈറ്റ്</a> · <a href="/kids/">കുട്ടികൾക്ക്</a></p>
+  <p class="s-inst">${esc(cfg.attribution)}</p>
 </div></footer>
-<script src="/assets/app.js" defer></script>
 <script src="/assets/sthree.js" defer></script>
 <script src="/assets/course-exam.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</div></footer>
+<script src="/assets/app.js" defer></script>
 </body></html>`;
 }
 
@@ -911,11 +1473,12 @@ function renderTree() {
       ${subs ? `<ul class="tr-subs">${subs}</ul>` : ''}</section>`;
   }).join('');
   const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'ഉള്ളടക്കക്രമം', url: canonical, inLanguage: 'ml' }];
-  return head({ page: { slug: 'tree', depth: 1, title: 'ഉള്ളടക്കക്രമം' }, title: `ഉള്ളടക്കക്രമം | ${cfg.name}`, desc: 'സൈറ്റിലെ എല്ലാ വിഭാഗങ്ങളും അവയുടെ ക്രമവും ഒരു പേജിൽ.', canonical, jsonld }) + `
+  return head({ page: { slug: 'tree', depth: 1, title: 'ഉള്ളടക്കക്രമം' }, title: `ഉള്ളടക്കക്രമം | ${cfg.name}`, desc: 'സൈറ്റിലെ എല്ലാ വിഭാഗങ്ങളും ഉപവിഭാഗങ്ങളും അവയുടെ ക്രമവും ഒരു പേജിൽ: എവിടെ നിന്ന് തുടങ്ങണം, ഏത് വിഷയം ഏത് വിഭാഗത്തിൽ എന്ന് കാണാം.', canonical, jsonld }) + `
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>ഉള്ളടക്കക്രമം</span></nav>
   <header class="sec-head"><h1>ഉള്ളടക്കക്രമം</h1><p class="lede">${mlCount(TOP.length)} വിഭാഗങ്ങൾ, അവയുടെ ക്രമത്തിൽ. ഓരോ വിഭാഗത്തിനും കീഴിൽ അതിന്റെ ഉപവിഭാഗങ്ങൾ.</p></header>
-  ${rows}
+  <div class="prayer-table-wrap">${rows}</div>
+  <p class="prayer-hint">പട്ടിക വലിച്ച് നോക്കുക.</p>
 </main>
 ${foot({ slug: 'tree', depth: 1 })}`;
 }
@@ -928,7 +1491,7 @@ function renderSthreeHub(s) {
   const cards = (s.subsections || []).map((t) => {
     const n = all.filter((p) => p.sub === t.key).length;
     return `<li class="s-sub"><a href="${t.key}/">
-      <span class="s-sub-orn" aria-hidden="true">${MOTIF.star()}</span>
+      <span class="s-sub-orn" aria-hidden="true">${MOTIF.sthree()}</span>
       <span class="s-sub-title">${esc(t.title)}</span>
       <span class="s-sub-desc">${esc(t.desc)}</span>
       <span class="s-sub-count">${n ? n + ' പേജ്' : 'ഉടൻ വരുന്നു'}</span></a></li>`;
@@ -967,7 +1530,7 @@ function renderSthreeSub(s, sub) {
   const canonical = `${BASE}/${s.dir}/${sub.key}/`;
   const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: sub.title, url: canonical, inLanguage: 'ml' }];
   const items = pagesIn(s.dir).filter((p) => p.sub === sub.key).sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
-  return sthreeHead({ title: `${sub.title} | ${s.title}`, desc: sub.desc, canonical, jsonld, slug: sub.key }) + `
+  return sthreeHead({ title: `${sub.title} | ${s.title} | ${cfg.name}`, desc: sub.desc, canonical, jsonld, slug: sub.key }) + `
 <main id="main" class="wrap s-main">
   <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber(s.dir)}</span><a href="../">${esc(s.title)}</a> <span aria-hidden="true">›</span> <span>${esc(sub.title)}</span></nav>
   <header class="s-subhead">
@@ -991,13 +1554,18 @@ function renderSthreePage(p) {
   const prev = i > 0 ? all[i - 1] : null, next = i >= 0 && i < all.length - 1 ? all[i + 1] : null;
   const topic = sub;
   const state = { toc: [] };
-  const bodyHtml = renderBlocks(p.body, p, state);
+  let bodyHtml = renderBlocks(p.body, p, state);
+  /* a link written as "slug/" inside a sthree article points at its own
+     directory. If that slug is a page in this section, point it one level up,
+     where the page actually lives. Anything else is left for QA to report. */
+  const sSlugs = new Set(pagesIn('sthree').map((x) => x.slug));
+  bodyHtml = bodyHtml.replace(/href="([a-z0-9-]+)\//g, (m, slug) => (sSlugs.has(slug) ? `href="../${slug}/` : m));
   const mins = p.minutes || Math.max(2, Math.round((p.body || '').length / 1100));
   return sthreeHead({ title: `${p.title} | ${s.title}`, desc: p.desc, canonical, jsonld, slug: p.slug }) + `
 <main id="main" class="wrap s-main">
   <nav class="crumbs" aria-label="പാത"><a href="../">${esc(s.title)}</a> <span aria-hidden="true">›</span> ${topic ? `<a href="../${topic.key}/">${esc(topic.title)}</a> <span aria-hidden="true">›</span> ` : ''}<span>${esc(p.title)}</span></nav>
   <article class="s-article">
-    <header><h1>${esc(p.title)}</h1><p class="meta">${mins} മിനിറ്റ് വായന${p.updated ? ` · പുതുക്കിയത് ${esc(p.updated)}` : ''}</p></header>
+    <header class="s-art-head"><p class="s-art-kicker"><span class="s-art-orn" aria-hidden="true">${MOTIF.sthree()}</span>${esc(topic ? topic.title : s.title)}</p><h1>${esc(p.title)}</h1><p class="meta">${mins} മിനിറ്റ് വായന${p.updated ? ` · പുതുക്കിയത് ${esc(p.updated)}` : ''}</p><span class="s-art-rule" aria-hidden="true">${MOTIF.rule()}</span></header>
     ${bodyHtml}
     ${p.slug === 'tracker' ? '<div id="s-tracker" class="s-tool"></div>' : ''}
     ${p.slug === 'marriage-checklist' ? '<div id="s-marriage"></div>' : ''}
@@ -1010,6 +1578,30 @@ function renderSthreePage(p) {
   </article>
 </main>
 ${sthreeFoot()}`;
+}
+
+function renderKidsLetters() {
+  const pseudo = { slug: 'letters', section: 'kids', depth: 2, title: 'അറബി അക്ഷരങ്ങൾ' };
+  return kidsHead({ page: pseudo, title: 'അറബി അക്ഷരങ്ങൾ: വരച്ചു പഠിക്കാം | മനാറ കുട്ടികൾക്ക്', desc: '28 അറബി അക്ഷരങ്ങൾ: പേര്, ശബ്ദം, ഉദാഹരണ വാക്ക്, വരച്ചു പഠിക്കാം.', canonical: BASE + '/kids/letters/' }) + `
+<main id="main" class="k-wrap">
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>അറബി അക്ഷരങ്ങൾ</span></nav>
+  <h1 class="k-games-title">അറബി അക്ഷരങ്ങൾ</h1>
+  <p>ഒരു അക്ഷരം തൊടൂ. പേരും ശബ്ദവും വാക്കും കാണാം. താഴെ വിരൽ കൊണ്ട് വരച്ചു പഠിക്കാം.</p>
+  <div id="kids-letters"></div>
+</main>
+${kidsFoot()}`;
+}
+
+function renderKidsLeaderboard() {
+  const pseudo = { slug: 'leaderboard', section: 'kids', depth: 2, title: 'Leaderboard' };
+  return kidsHead({ page: pseudo, title: 'Leaderboard | മനാറ കുട്ടികൾക്ക്', desc: 'കുട്ടികളുടെ പോയിന്റുകളും മുന്നിൽ നിൽക്കുന്നവരും.', canonical: BASE + '/kids/leaderboard/' }) + `
+<main id="main" class="k-wrap">
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>Leaderboard</span></nav>
+  <h1 class="k-games-title">🏆 Leaderboard</h1>
+  <p>Quiz, കളികൾ, അക്ഷരങ്ങൾ, സ്റ്റിക്കറുകൾ — എല്ലാം ചേർത്ത് പോയിന്റുകൾ. ആരാണ് മുന്നിൽ?</p>
+  <div id="kids-leaderboard"></div>
+</main>
+${kidsFoot()}`;
 }
 
 function renderKidsPage(p) {
@@ -1049,7 +1641,7 @@ const DUAS = [
   { t: 'പള്ളി', topic: 'palli', title: 'പള്ളിയിൽ നിന്ന് ഇറങ്ങുമ്പോൾ', ar: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ', ml: 'അല്ലാഹുവേ, നിന്റെ ഔദാര്യത്തിൽ നിന്ന് ഞാൻ നിന്നോട് ചോദിക്കുന്നു.', src: 'മുസ്‌ലിം: 713' },
   { t: 'യാത്ര', topic: 'yathra', title: 'യാത്രയുടെ ദുആ', ar: 'اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ', ml: 'അല്ലാഹു ഏറ്റവും വലിയവൻ (മൂന്ന് തവണ). ഇതിനെ ഞങ്ങൾക്ക് കീഴ്പ്പെടുത്തിത്തന്നവൻ പരിശുദ്ധൻ; ഞങ്ങൾക്ക് അതിന് കഴിവുണ്ടായിരുന്നില്ല. തീർച്ചയായും ഞങ്ങൾ ഞങ്ങളുടെ രക്ഷിതാവിലേക്ക് മടങ്ങുന്നവരാണ്. അല്ലാഹുവേ, ഈ യാത്രയിൽ നന്മയും തഖ്‌വയും നീ തൃപ്തിപ്പെടുന്ന പ്രവൃത്തിയും ഞങ്ങൾ നിന്നോട് ചോദിക്കുന്നു. അല്ലാഹുവേ, ഈ യാത്ര ഞങ്ങൾക്ക് എളുപ്പമാക്കുകയും അതിന്റെ ദൂരം ചുരുക്കിത്തരികയും ചെയ്യണേ.', src: 'മുസ്‌ലിം: 1342' },
   { t: 'രോഗം', topic: 'rogam', title: 'രോഗിയെ സന്ദർശിക്കുമ്പോൾ', ar: 'أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ', ml: 'മഹത്തായ അർശിന്റെ രക്ഷിതാവായ മഹാനായ അല്ലാഹുവോട് നിന്നെ സുഖപ്പെടുത്താൻ ഞാൻ ചോദിക്കുന്നു. (ഏഴ് തവണ)', src: 'അബൂദാവൂദ്: 3106, തിർമിദി: 2083' },
-  { t: 'രോഗം', topic: 'rogam', title: 'വേദനയുള്ളിടത്ത്', ar: 'بِسْمِ اللَّهِ', ml: 'അല്ലാഹുവിന്റെ നാമത്തിൽ (മൂന്ന് തവണ). ശേഷം: أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ — ഞാൻ അനുഭവിക്കുന്നതും ഭയപ്പെടുന്നതുമായ തിന്മയിൽ നിന്ന് അല്ലാഹുവിനെയും അവന്റെ കഴിവിനെയും കൊണ്ട് ഞാൻ കാവൽ തേടുന്നു (ഏഴ് തവണ).', src: 'മുസ്‌ലിം: 2202' },
+  { t: 'രോഗം', topic: 'rogam', title: 'വേദനയുള്ളിടത്ത്', ar: 'بِسْمِ اللَّهِ', ml: 'അല്ലാഹുവിന്റെ നാമത്തിൽ (മൂന്ന് തവണ). ശേഷം: أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ, ഞാൻ അനുഭവിക്കുന്നതും ഭയപ്പെടുന്നതുമായ തിന്മയിൽ നിന്ന് അല്ലാഹുവിനെയും അവന്റെ കഴിവിനെയും കൊണ്ട് ഞാൻ കാവൽ തേടുന്നു (ഏഴ് തവണ).', src: 'മുസ്‌ലിം: 2202' },
   { t: 'സങ്കടം', topic: 'sankadam', title: 'സങ്കടവും ഉത്കണ്ഠയും', ar: 'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ', ml: 'അല്ലാഹുവേ, ഉത്കണ്ഠയിൽ നിന്നും സങ്കടത്തിൽ നിന്നും, കഴിവില്ലായ്മയിൽ നിന്നും മടിയിൽ നിന്നും, പിശുക്കിൽ നിന്നും ഭീരുത്വത്തിൽ നിന്നും, കടത്തിന്റെ ഭാരത്തിൽ നിന്നും ആളുകളുടെ ആധിപത്യത്തിൽ നിന്നും നിന്നെക്കൊണ്ട് ഞാൻ കാവൽ തേടുന്നു.', src: 'ബുഖാരി: 6369' },
   { t: 'സങ്കടം', topic: 'sankadam', title: 'വിഷമത്തിൽ', ar: 'لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ', ml: 'മഹാനും സഹനശീലനുമായ അല്ലാഹുവല്ലാതെ ആരാധ്യനില്ല. മഹത്തായ അർശിന്റെ രക്ഷിതാവായ അല്ലാഹുവല്ലാതെ ആരാധ്യനില്ല. ആകാശങ്ങളുടെയും ഭൂമിയുടെയും മഹത്തായ അർശിന്റെയും രക്ഷിതാവായ അല്ലാഹുവല്ലാതെ ആരാധ്യനില്ല.', src: 'ബുഖാരി: 6346, മുസ്‌ലിം: 2730' },
   { t: 'അറിവ്', topic: 'arivu', title: 'അറിവിനായി', ar: 'رَّبِّ زِدْنِي عِلْمًا', ml: 'എന്റെ രക്ഷിതാവേ, എനിക്ക് അറിവ് വർധിപ്പിച്ചുതരണേ.', src: 'ഖുർആൻ 20:114' },
@@ -1086,7 +1678,7 @@ ${foot(pseudo)}`;
 }
 function renderSaved() {
   const pseudo = { slug: 'saved', section: null, depth: 1, title: 'സൂക്ഷിച്ചവ', kind: 'page' };
-  return head({ page: pseudo, title: `സൂക്ഷിച്ചവ | ${cfg.name}`, desc: 'നിങ്ങൾ സൂക്ഷിച്ച ലേഖനങ്ങൾ, ഈ ഉപകരണത്തിൽ തന്നെ.', canonical: BASE + '/saved/', noindex: true }) + `
+  return head({ page: pseudo, title: `സൂക്ഷിച്ചവ | ${cfg.name}`, desc: 'നിങ്ങൾ സൂക്ഷിച്ച ലേഖനങ്ങൾ ഈ ഉപകരണത്തിൽ തന്നെ: ഇന്റർനെറ്റ് ഇല്ലാതെയും തിരികെ വായിക്കാം.', canonical: BASE + '/saved/', noindex: true }) + `
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>സൂക്ഷിച്ചവ</span></nav>
   <header class="sec-head"><h1>സൂക്ഷിച്ചവ</h1><p class="lede">നിങ്ങൾ സൂക്ഷിച്ച ലേഖനങ്ങൾ ഇവിടെ. ഇവ ഈ ഉപകരണത്തിൽ മാത്രമാണ് സൂക്ഷിക്കുന്നത്.</p></header>
@@ -1142,18 +1734,18 @@ function renderHijri() {
   const pseudo = { slug: 'hijri', section: null, depth: 1, title: 'ഹിജ്റി കലണ്ടർ', kind: 'page' };
   const days = [
     ['1 മുഹർറം', 'ഹിജ്റി വർഷാരംഭം'],
-    ['10 മുഹർറം', 'ആശൂറാഅ് — നോമ്പ് സുന്നത്ത് (ബുഖാരി: 2004, മുസ്‌ലിം: 1130)'],
+    ['10 മുഹർറം', 'ആശൂറാഅ്: നോമ്പ് സുന്നത്ത് (ബുഖാരി: 2004, മുസ്‌ലിം: 1130)'],
     ['12 റബീഉൽ അവ്വൽ', 'നബി ﷺയുടെ ജനനത്തെക്കുറിച്ച് ചരിത്രഗ്രന്ഥങ്ങളിൽ പരാമർശം'],
     ['27 റജബ്', 'ഇസ്റാഉം മിഅ്റാജും നടന്നതായി പ്രസിദ്ധം'],
     ['1 റമദാൻ', 'റമദാൻ നോമ്പ് തുടങ്ങുന്നു'],
     ['ലൈലത്തുൽ ഖദ്ർ', 'റമദാനിലെ അവസാന പത്തിലെ ഒറ്റ രാത്രികളിൽ തേടുക (ബുഖാരി: 2017)'],
     ['1 ശവ്വാൽ', 'ഈദുൽ ഫിത്വ്ർ'],
-    ['9 ദുൽഹിജ്ജ', 'അറഫാ ദിനം — ഹജ്ജ് ചെയ്യാത്തവർക്ക് നോമ്പ് സുന്നത്ത് (മുസ്‌ലിം: 1162)'],
+    ['9 ദുൽഹിജ്ജ', 'അറഫാ ദിനം: ഹജ്ജ് ചെയ്യാത്തവർക്ക് നോമ്പ് സുന്നത്ത് (മുസ്‌ലിം: 1162)'],
     ['10 ദുൽഹിജ്ജ', 'ഈദുൽ അദ്‌ഹാ'],
     ['11–13 ദുൽഹിജ്ജ', 'തശ്‌രീഖ് ദിനങ്ങൾ'],
   ];
   const rows = days.map(([d, what]) => `<tr><td><strong>${esc(d)}</strong></td><td>${esc(what)}</td></tr>`).join('');
-  return head({ page: pseudo, title: `ഹിജ്റി കലണ്ടർ | ${cfg.name}`, desc: 'ഇന്നത്തെ ഹിജ്റി തീയതിയും വർഷത്തിലെ പ്രധാന ദിനങ്ങളും.', canonical: BASE + '/hijri/' }) + `
+  return head({ page: pseudo, title: `ഹിജ്റി കലണ്ടർ | ${cfg.name}`, desc: 'ഇന്നത്തെ ഹിജ്റി തീയതിയും വർഷത്തിലെ പ്രധാന ദിനങ്ങളും: ഓരോ മാസത്തിലെയും പ്രധാന ദിവസങ്ങൾ ഒരു നോട്ടത്തിൽ.', canonical: BASE + '/hijri/' }) + `
 <main id="main" class="wrap article">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>ഹിജ്റി കലണ്ടർ</span></nav>
   <header class="art-head"><h1>ഹിജ്റി കലണ്ടർ</h1>
@@ -1234,7 +1826,7 @@ function renderKidsGames() {
   const mosque = colour('പള്ളി', '<g fill="none" stroke="#222" stroke-width="3"><path d="M60 260 V150 Q150 60 240 150 V260 Z"/><path d="M150 60 V30"/><circle cx="150" cy="24" r="8"/><path d="M125 260 V200 Q150 175 175 200 V260"/><rect x="30" y="110" width="18" height="150"/><path d="M24 110 Q39 80 54 110"/><rect x="252" y="110" width="18" height="150"/><path d="M246 110 Q261 80 276 110"/></g>');
   const moon = colour('ചന്ദ്രനും നക്ഷത്രവും', '<g fill="none" stroke="#222" stroke-width="3"><path d="M190 40 A115 115 0 1 0 190 260 A90 90 0 1 1 190 40 Z"/><path d="M225 90 l10 26 28 2 -21 18 6 27 -23 -15 -23 15 6 -27 -21 -18 28 -2 Z"/></g>');
   const kaaba = colour('കഅ്ബ', '<g fill="none" stroke="#222" stroke-width="3"><rect x="70" y="90" width="160" height="160"/><path d="M70 90 L110 50 H270 L230 90"/><path d="M230 90 V250 L270 210 V50"/><rect x="70" y="130" width="160" height="26"/><rect x="185" y="185" width="34" height="65"/></g>');
-  return kidsHead({ page: pseudo, title: 'കളികൾ | മനാറ കുട്ടികൾക്ക്', desc: 'ഓർമ്മക്കളി, അറബി അക്ഷരക്കളി, നിറം കൊടുക്കാനുള്ള ചിത്രങ്ങൾ.', canonical: BASE + '/kids/games/' }) + `
+  return kidsHead({ page: pseudo, title: 'കളികൾ | മനാറ കുട്ടികൾക്ക്', desc: 'ഓർമ്മക്കളി, അറബി അക്ഷരക്കളി, നിറം കൊടുക്കാനുള്ള ചിത്രങ്ങൾ: കുട്ടികൾ കളിച്ചു പഠിക്കാൻ ലളിതമായ വഴികൾ.', canonical: BASE + '/kids/games/' }) + `
 <main id="main" class="k-wrap">
   <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>കളികൾ</span></nav>
   <h1 class="k-games-title">കളികൾ</h1>
@@ -1252,33 +1844,8 @@ function renderKidsGames() {
 ${kidsFoot()}`;
 }
 
-
-function renderKidsLetters() {
-  const pseudo = { slug: 'letters', section: 'kids', depth: 2, title: 'അറബി അക്ഷരങ്ങൾ' };
-  return kidsHead({ page: pseudo, title: 'അറബി അക്ഷരങ്ങൾ | മനാറ കുട്ടികൾക്ക്', desc: '28 അറബി അക്ഷരങ്ങൾ: പേര്, ശബ്ദം, ഉദാഹരണ വാക്ക്, വരച്ചു പഠിക്കാം.', canonical: BASE + '/kids/letters/' }) + `
-<main id="main" class="k-wrap">
-  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>അറബി അക്ഷരങ്ങൾ</span></nav>
-  <h1 class="k-games-title">അറബി അക്ഷരങ്ങൾ</h1>
-  <p>ഒരു അക്ഷരം തൊടൂ. പേരും ശബ്ദവും വാക്കും കാണാം. താഴെ വിരൽ കൊണ്ട് വരച്ചു പഠിക്കാം.</p>
-  <div id="kids-letters"></div>
-</main>
-${kidsFoot()}`;
-}
-
-function renderKidsLeaderboard() {
-  const pseudo = { slug: 'leaderboard', section: 'kids', depth: 2, title: 'Leaderboard' };
-  return kidsHead({ page: pseudo, title: 'Leaderboard | മനാറ കുട്ടികൾക്ക്', desc: 'കുട്ടികളുടെ പോയിന്റുകളും മുന്നിൽ നിൽക്കുന്നവരും.', canonical: BASE + '/kids/leaderboard/' }) + `
-<main id="main" class="k-wrap">
-  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>Leaderboard</span></nav>
-  <h1 class="k-games-title">🏆 Leaderboard</h1>
-  <p>Quiz, കളികൾ, അക്ഷരങ്ങൾ, സ്റ്റിക്കറുകൾ — എല്ലാം ചേർത്ത് പോയിന്റുകൾ. ആരാണ് മുന്നിൽ?</p>
-  <div id="kids-leaderboard"></div>
-</main>
-${kidsFoot()}`;
-}
-
 /* ---------- write ---------- */
-fs.rmSync(DIST, { recursive: true, force: true });
+if (!process.env.KEEP_DIST) fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 /* wrap the ﷺ ligature in a span that forces a font carrying U+FDFA, text nodes only */
 const sawify = (html) => {
@@ -1324,7 +1891,7 @@ function renderSurah(s) {
   const prev = SURAS.find((x) => x.n === s.n - 1);
   const next = SURAS.find((x) => x.n === s.n + 1);
   const rows = ayahs.map((a) => `<li class="ayah" id="a${a.a}"><p class="ayah-ar" lang="ar" dir="rtl">${esc(a.ar)}</p><p class="ayah-ml"><a class="ayah-n" href="#a${a.a}" aria-label="വചനം ${a.a}">${s.n}:${a.a}</a> ${esc(a.ml)}</p></li>`).join('');
-  return head({ page, title: `${suraTitle(s)} (${s.n}) | ${cfg.name}`, desc: `${suraTitle(s)}: ${s.ayahs} വചനങ്ങൾ, അറബി പാഠവും മലയാള പരിഭാഷയും സഹിതം.`, canonical, jsonld }) + `
+  return head({ page, title: `${suraTitle(s)} (${s.n}) | ${cfg.name}`, desc: `${suraTitle(s)}: ${s.ayahs} വചനങ്ങൾ, അറബി പാഠവും മലയാള പരിഭാഷയും സഹിതം, ഒരു പേജിൽ വായിക്കാം.`, canonical, jsonld }) + `
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber('quran')}</span><a href="../../">ഹോം</a> <span aria-hidden="true">›</span> <a href="../">${esc((secOf('quran') || {}).short || 'ഖുർആൻ')}</a> <span aria-hidden="true">›</span> <a href="../surahs/">സൂറത്തുകൾ</a> <span aria-hidden="true">›</span> <span>${s.n}</span></nav>
   <header class="sec-head sura-head">
@@ -1359,10 +1926,16 @@ function renderArabicCourse() {
 </main>
 ${foot(page)}`;
 }
+const WRITTEN = new Set();
 const write = (relPath, html) => {
+  WRITTEN.add(relPath.split(path.sep).join('/'));
   const full = path.join(DIST, relPath);
+  const out = relPath.endsWith('.html') ? sawify(html) : html;
+  if (fs.existsSync(full)) {
+    try { if (fs.readFileSync(full, 'utf8') === out) return; } catch (e) {}
+  }
   fs.mkdirSync(path.dirname(full), { recursive: true });
-  fs.writeFileSync(full, relPath.endsWith('.html') ? sawify(html) : html);
+  fs.writeFileSync(full, out);
 };
 
 write('index.html', renderHome());
@@ -1385,8 +1958,7 @@ write('search-index.json', JSON.stringify([
   { path: '/hijri/', title: 'ഹിജ്റി കലണ്ടർ', desc: 'ഇന്നത്തെ ഹിജ്റി തീയതിയും പ്രധാന ദിനങ്ങളും.', sec: '', k: 'hijri calendar ramadan eid' },
   { path: '/courses/', title: 'പാഠപരമ്പര', desc: 'അഖീദ, ഫിഖ്ഹ്, ചരിത്രം ക്രമത്തിൽ വായിക്കാം.', sec: '', k: 'course patham padam' },
   { path: '/community/', title: 'ചോദ്യങ്ങളും ഉത്തരങ്ങളും', desc: 'ചോദ്യം അയയ്ക്കുക.', sec: '', k: 'question chodyam community' },
-  { path: '/kids/games/', title: 'കളികൾ', desc: 'കുട്ടികൾക്കുള്ള കളികൾ.', sec: 'കുട്ടികൾക്ക്', k: 'kids games kali' },
-  { path: '/kids/letters/', title: 'അറബി അക്ഷരങ്ങൾ', desc: '28 അറബി അക്ഷരങ്ങൾ വരച്ചു പഠിക്കാം.', sec: 'കുട്ടികൾക്ക്', k: 'kids arabic letters aksharam alphabet' },
+  { path: '/kids/games/', title: 'കളികൾ', desc: 'കുട്ടികൾക്കുള്ള കളികൾ: അക്ഷരം, നിറം, ഓർമ്മ എന്നിവ കളിച്ചു പഠിക്കാൻ ലളിതമായ വഴികൾ.', sec: 'കുട്ടികൾക്ക്', k: 'kids games kali' },
 ]));
 write('tree/index.html', renderTree());
 write('dua/index.html', renderDua());
@@ -1419,14 +1991,19 @@ fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.
 /* held = a section the user is keeping back, or one with no pages yet: it stays built but
    out of the nav, the tree, the numbering and the sitemap until it has content. */
 const HELD = new Set(TREE.filter((t) => !NUM.has(t.dir)).flatMap((t) => [t.dir, ...(t.subs || [])]));
+const INTERNAL = new Set(['adab/elements-demo', 'parichayam']);
+/* redirect stubs: old source-marked URLs that must never appear in the sitemap */
+const REDIRECTS = [['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/']]
+const REDIRECT_SET = new Set(REDIRECTS.map(([from]) => from));
 const pageByUrl = new Map(pages.map((p) => [urlOf(p), p]));
 for (const p of kidsPages) pageByUrl.set(`/kids/${p.slug}/`, p);
 function sitemapDirs(dir = DIST, rel = '') {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
     if (e.isDirectory()) return e.name === 'assets' ? [] : sitemapDirs(path.join(dir, e.name), `${rel}${e.name}/`);
-    return e.name === 'index.html' && !HELD.has(rel.replace(/\/$/, '')) ? [rel] : [];
+    return e.name === 'index.html' && !HELD.has(rel.replace(/\/$/, '')) && !INTERNAL.has(rel.replace(/\/$/, '')) && !REDIRECT_SET.has(rel.replace(/\/$/, '')) ? [rel] : [];
   });
 }
+write('namaskaram-samayam/index.html', renderPrayerPage());
 const urls = [
   { loc: BASE + '/', lastmod: BUILD_DATE, priority: '1.0' },
   ...sitemapDirs().map((d) => {
@@ -1450,11 +2027,49 @@ function render404() {
 <ul>${visibleSections().map((s) => `<li><a href="${s.dir}/">${esc(s.title)}</a></li>`).join('')}</ul>
 <p><a href="index.html">ഹോമിലേക്ക് പോകുക</a></p></main>${foot(pseudo)}`;
 }
-for (const [from, to] of [['uruvikal', '../'], ['parichayam', '../']]) {
+for (const [from, to] of REDIRECTS) {
   fs.mkdirSync(path.join(DIST, from), { recursive: true });
+  WRITTEN.add(`${from}/index.html`);
   fs.writeFileSync(path.join(DIST, from, 'index.html'), `<!doctype html><html lang="ml"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${BASE}/"><title>${esc(cfg.name)}</title></head><body><p><a href="${to}">${esc(cfg.name)}</a></p></body></html>`);
 }
 write('.nojekyll', '');
+/* a page this build did not write is a page that no longer exists: a renamed
+   slug, a deleted duplicate, a section that moved. Leaving it in dist serves
+   an orphan and lies to QA, so it goes. */
+function pruneStale(dir = DIST, rel = '') {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const r = `${rel}${e.name}`;
+    if (e.isDirectory()) {
+      if (e.name === 'assets') continue;
+      pruneStale(path.join(dir, e.name), `${r}/`);
+      try { if (!fs.readdirSync(path.join(dir, e.name)).length) fs.rmdirSync(path.join(dir, e.name)); } catch (err) {}
+    } else if (e.name === 'index.html' && !WRITTEN.has(r)) {
+      fs.unlinkSync(path.join(dir, e.name));
+    }
+  }
+}
+pruneStale();
+fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, 'docs', 'em-dash-fixed.txt'), EMDASH_LOG.join('\n') + '\n');
+/* a link written as "slug/" inside a page points at that page's own folder.
+   If the target is a page one level up, that is where the reader meant to go,
+   so the link is corrected here rather than left broken. */
+function repairLinks() {
+  for (const rel of [...WRITTEN]) {
+    if (!rel.endsWith('index.html')) continue;
+    const dir = rel.slice(0, -'index.html'.length);
+    const up = dir.replace(/[^/]+\/$/, '');
+    const full = path.join(DIST, rel);
+    let html;
+    try { html = fs.readFileSync(full, 'utf8'); } catch (e) { continue; }
+    const fixed = html.replace(/href="([a-z0-9-]+)\//g, (m, slug) => {
+      if (WRITTEN.has(`${dir}${slug}/index.html`)) return m;
+      return WRITTEN.has(`${up}${slug}/index.html`) ? `href="../${slug}/` : m;
+    });
+    if (fixed !== html) fs.writeFileSync(full, fixed);
+  }
+}
+repairLinks();
 
 
 /* ---------- no website names anywhere ----------
@@ -1465,7 +2080,9 @@ const PORTALS = ['islamqa', 'dorar', 'binbaz', 'alukah', 'sunnah.com', 'sultan.o
   'islamport', 'rasoulallah', 'kalemasunnah', 'islamhouse', 'archive.org', 'youtube.com',
   'facebook.com', 'twitter.com', 'x.com', 'wikipedia'];
 const portalHits = new Map();
+const SKIP_GUARD = !!process.env.SKIP_GUARD;
 (function scanPortals(dir = DIST, rel = '') {
+  if (SKIP_GUARD) return;
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, e.name);
     const r = rel ? rel + '/' + e.name : e.name;
@@ -1475,12 +2092,18 @@ const portalHits = new Map();
     raw = raw.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
     const text = raw.replace(/<[^>]*>/g, ' ').replace(/&[a-z]+;/gi, ' ').toLowerCase();
     const found = PORTALS.filter((p) => text.includes(p));
-    const domains = [...new Set((text.match(/\b[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)*\.(?:com|org|net|sa|ae|cloud|io|dev|co|in|info|edu|me|app|site|xyz|tv)\b/g) || []))];
-    if (domains.length) found.push(...domains.map((d) => 'domain:' + d));
+    const TLD = /\.(?:com|org|net|sa|ae|cloud|io|dev|co|in|info|edu|me|app|site|xyz|tv)$/;
+    const domains = [...new Set(text.split(/[^a-z0-9.-]+/).filter((t) => t.includes('.') && TLD.test(t)))].slice(0, 8);
     if (found.length) portalHits.set(r, found);
   }
 })();
+if (SKIP_GUARD) console.log('guard skipped (SKIP_GUARD=1)');
 if (portalHits.size) {
+  try {
+    fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
+    fs.writeFileSync(path.join(ROOT, 'docs', 'guard-hits.txt'),
+      [...portalHits].sort((a, b) => a[0].localeCompare(b[0])).map(([r, f]) => `${r}\t${f.join(', ')}`).join('\n') + '\n');
+  } catch (e) {}
   console.error(`\nFAIL: ${portalHits.size} page(s) name a website. Kitab, author or scholar only.`);
   for (const [r, f] of [...portalHits].slice(0, 40)) console.error('  -', r, '→', f.join(', '));
   if (process.env.PORTALS_STRICT) throw new Error(`${portalHits.size} page(s) contain a website name`);

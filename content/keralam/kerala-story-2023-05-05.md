@@ -1,9 +1,7 @@
 ---
-{"title": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "seoTitle": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ | മനാറ", "desc": "സിനിമ ഉയർത്തിയ കേന്ദ്രസംഖ്യ, അതായത് 32,000 പെൺകുട്ടികൾ, അതിന്റെ നിർമ്മാതാക്കൾ തന്നെ പിൻവലിച്ചു. തെളിവ് ആവശ്യപ്പെട്ടപ്പോൾ അവർ അത് \"മൂന്ന്…", "slug": "kerala-story-2023-05-05", "claimDate": "2023-05-05", "claim": "കേരളത്തിൽനിന്ന് 32,000 പെൺകുട്ടികളെ മതം മാറ്റി ഐഎസിലേക്ക് അയച്ചു; ലവ് ജിഹാദ് കേരളത്തിലെ യാഥാർത്ഥ്യമാണ്.", "sourceName": "The Indian Express", "sourceUrl": "https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/", "updated": "2026-12-28", "related": [], "faq": []}
+{"title": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "original_date": "2023-05-05", "source_name": "പത്ര റിപ്പോർട്ട്", "source_url": "https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/", "claim": "കേരളത്തിൽനിന്ന് 32,000 പെൺകുട്ടികളെ മതം മാറ്റി ഐഎസിലേക്ക് അയച്ചു; ലവ് ജിഹാദ് കേരളത്തിലെ യാഥാർത്ഥ്യമാണ്.", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "page_date": "2026-12-28", "tags": "[ദി കേരള സ്റ്റോറി, സിനിമ, ലവ് ജിഹാദ്, മതപരിവർത്തനം, കേരളം]", "slug": "kerala-story-2023-05-05", "seoTitle": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "updated": "2026-12-28", "date": "2026-12-28"}
 ---
-:::answer
-സിനിമ ഉയർത്തിയ കേന്ദ്രസംഖ്യ, അതായത് 32,000 പെൺകുട്ടികൾ, അതിന്റെ നിർമ്മാതാക്കൾ തന്നെ പിൻവലിച്ചു. തെളിവ് ആവശ്യപ്പെട്ടപ്പോൾ അവർ അത് "മൂന്ന് പെൺകുട്ടികളുടെ യഥാർത്ഥ കഥകളുടെ സമാഹാരം" എന്നാക്കി മാറ്റി. കേരളത്തിൽ ലവ് ജിഹാദ് എന്ന സംഘടിത പ്രവണതയുണ്ടെന്ന ആരോപണം സംസ്ഥാന പോലീസും കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയവും കോടതിയും നേരത്തെ തള്ളിയിരുന്നു. ഒപ്പം, സിനിമ ചിത്രീകരിക്കുന്ന പ്രവൃത്തി, അതായത് ബലമായോ വഞ്ചിച്ചോ ഉള്ള മതമാറ്റം, ഇസ്‌ലാമിൽ തന്നെ നിഷിദ്ധമാണ്.
-:::
+**ചുരുക്കം:** സിനിമ ഉയർത്തിയ കേന്ദ്രസംഖ്യ, അതായത് 32,000 പെൺകുട്ടികൾ, അതിന്റെ നിർമ്മാതാക്കൾ തന്നെ പിൻവലിച്ചു. തെളിവ് ആവശ്യപ്പെട്ടപ്പോൾ അവർ അത് "മൂന്ന് പെൺകുട്ടികളുടെ യഥാർത്ഥ കഥകളുടെ സമാഹാരം" എന്നാക്കി മാറ്റി. കേരളത്തിൽ ലവ് ജിഹാദ് എന്ന സംഘടിത പ്രവണതയുണ്ടെന്ന ആരോപണം സംസ്ഥാന പോലീസും കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയവും കോടതിയും നേരത്തെ തള്ളിയിരുന്നു. ഒപ്പം, സിനിമ ചിത്രീകരിക്കുന്ന പ്രവൃത്തി, അതായത് ബലമായോ വഞ്ചിച്ചോ ഉള്ള മതമാറ്റം, ഇസ്‌ലാമിൽ തന്നെ നിഷിദ്ധമാണ്.
 
 ## ആരോപണം, അതിന്റെ ഏറ്റവും നല്ല രൂപത്തിൽ
 
@@ -27,8 +25,8 @@
 
 ## സ്രോതസ്സുകൾ
 
-- ഇന്ത്യൻ എക്സ്പ്രസ്, 2023 മേയ് 2 (ചിത്രത്തിലെ വാദങ്ങളുടെ പരിശോധന): https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/
+- പത്ര റിപ്പോർട്ട്, 2023 മേയ് 2 (ചിത്രത്തിലെ വാദങ്ങളുടെ പരിശോധന): https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/
 - ലൈവ്ലോ, 2023 മേയ് 18 (സുപ്രീം കോടതി ഉത്തരവ്): https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994
-- സ്ക്രോൾ, 2026 ഡിസംബർ 11 (ഓസ്ട്രേലിയൻ ട്രിബ്യൂണൽ): https://scroll.in/latest/1097688/the-kerala-story-film-incited-hatred-against-muslims-finds-australia-tribunal
+- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11 (ഓസ്ട്രേലിയൻ ട്രിബ്യൂണൽ): https://scroll.in/latest/1097688/the-kerala-story-film-incited-hatred-against-muslims-finds-australia-tribunal
 - ഹിന്ദുസ്ഥാൻ ടൈംസ്, 2020 ഫെബ്രുവരി 4 (ലോക്സഭാ മറുപടി): https://www.hindustantimes.com/india-news/no-case-of-love-jihad-in-kerala-centre-tells-parliament/story-dQHAMLCBvkBcgoQJbtxF1L.html
 - ലൈവ്ലോ, 2017 ഒക്ടോബർ 19 (കേരള ഹൈക്കോടതി): https://www.livelaw.in/every-case-inter-religious-marriage-cant-termed-either-love-jihad-ghar-wapsi-kerala-hc
