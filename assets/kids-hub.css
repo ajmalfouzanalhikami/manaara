@@ -1,2 +1,42 @@
 @font-face{font-family:'Chilanka';src:url('fonts/chilanka-accents.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 .k-kicker,.k-hero .k-kicker{font-family:'Chilanka',var(--k-head);font-weight:400;letter-spacing:.02em}
+
+/* ---- restored 2026-12-28: approved kids beautification (hub only) ---- */
+/* sky-gradient hero */
+.k-hero{background:linear-gradient(180deg,#bee6f5 0%,#d8f0f7 55%,#f0f8f0 100%);
+  border-radius:28px;padding-inline:1.4rem;margin-top:1rem;
+  border:2px solid rgba(255,205,70,.55)}
+/* "ഇന്നത്തെ ദുആ" bubble, CSS-only */
+.k-hero::after{content:"ഇന്നത്തെ ദുആ\A“അല്ലാഹുവേ, എനിക്ക് നല്ല അറിവ് തരണേ”";
+  display:block;white-space:pre-line;position:relative;max-width:34rem;
+  margin:1.2rem auto .4rem;padding:.85rem 1.4rem;text-align:center;
+  background:#fff;border:3px solid #ffcd46;border-radius:999px;
+  font-family:var(--k-head);font-size:1.05rem;line-height:1.7;color:#3c463c;
+  box-shadow:0 10px 24px -18px rgba(38,34,26,.55)}
+/* coloured cards: 8 colours with tints, cycling */
+.k-card{border-width:2px}
+.k-card .k-card-star{display:none}
+.k-card::after{content:"★★☆";position:absolute;inset-block-start:.55rem;inset-inline-end:.8rem;
+  font-size:.8rem;letter-spacing:.15em;color:#c58a2b;pointer-events:none}
+.k-grid .k-card:nth-child(8n+1){background:linear-gradient(180deg,#ffe6e6,#fff5f5);border-color:#e65a5a}
+.k-grid .k-card:nth-child(8n+1) .k-card-title,.k-grid .k-card:nth-child(8n+1) .k-motif{color:#c23b3b}
+.k-grid .k-card:nth-child(8n+2){background:linear-gradient(180deg,#fff2cd,#fffaf0);border-color:#e6a028}
+.k-grid .k-card:nth-child(8n+2) .k-card-title,.k-grid .k-card:nth-child(8n+2) .k-motif{color:#b97a10}
+.k-grid .k-card:nth-child(8n+3){background:linear-gradient(180deg,#e1f5dc,#f4fbf2);border-color:#46aa64}
+.k-grid .k-card:nth-child(8n+3) .k-card-title,.k-grid .k-card:nth-child(8n+3) .k-motif{color:#2e7d46}
+.k-grid .k-card:nth-child(8n+4){background:linear-gradient(180deg,#dceeff,#f2f8ff);border-color:#468cdc}
+.k-grid .k-card:nth-child(8n+4) .k-card-title,.k-grid .k-card:nth-child(8n+4) .k-motif{color:#2f6cb3}
+.k-grid .k-card:nth-child(8n+5){background:linear-gradient(180deg,#eee4ff,#f8f4ff);border-color:#8c64dc}
+.k-grid .k-card:nth-child(8n+5) .k-card-title,.k-grid .k-card:nth-child(8n+5) .k-motif{color:#6d45b8}
+.k-grid .k-card:nth-child(8n+6){background:linear-gradient(180deg,#ffe8f5,#fff5fa);border-color:#dc64aa}
+.k-grid .k-card:nth-child(8n+6) .k-card-title,.k-grid .k-card:nth-child(8n+6) .k-motif{color:#b84384}
+.k-grid .k-card:nth-child(8n+7){background:linear-gradient(180deg,#dcfaf5,#f0fdfb);border-color:#28b4aa}
+.k-grid .k-card:nth-child(8n+7) .k-card-title,.k-grid .k-card:nth-child(8n+7) .k-motif{color:#17857c}
+.k-grid .k-card:nth-child(8n+8){background:linear-gradient(180deg,#ffeed7,#fff8ef);border-color:#f08c3c}
+.k-grid .k-card:nth-child(8n+8) .k-card-title,.k-grid .k-card:nth-child(8n+8) .k-motif{color:#c2661c}
+@media (prefers-color-scheme:dark){
+  .k-hero{background:linear-gradient(180deg,#17384a 0%,#1b3a3a 60%,#1b2a1e 100%)}
+  .k-hero::after{background:#1f231b;color:var(--k-ink)}
+  .k-grid .k-card{background:var(--k-surface)}
+  .k-grid .k-card:nth-child(n) .k-card-title{color:var(--k-ink)}
+}
