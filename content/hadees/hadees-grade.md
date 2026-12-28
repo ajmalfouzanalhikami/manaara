@@ -5,10 +5,6 @@
 ഹദീസിന് മൂന്ന് പ്രധാന നിലവാരമുണ്ട്: സ്വഹീഹ് (ഉറപ്പുള്ളത്), ഹസൻ (നല്ലത്), ളഈഫ് (ദുർബലം). നാലാമതായി മൗദൂഅ് ഉണ്ട്: നബി ﷺ യുടെ പേരിൽ കെട്ടിച്ചമച്ചത്.
 :::
 
-:::figure ഹദീസ് വർഗ്ഗീകരണം
-<img src="/assets/infographics/manara-hadith-classification.webp" alt="ഹദീസ് വർഗ്ഗീകരണം infographic: സ്വഹീഹ്, ഹസൻ, ദഈഫ്, മൗദൂഅ്" width="1080" height="1350" loading="lazy" decoding="async" style="width:100%;max-width:560px;height:auto;border-radius:18px">
-:::
-
 ഒരു ഹദീസ് കാണുന്നു. അതിന് ഒരു അടയാളം ഉണ്ട്: “സ്വഹീഹ്”, “ഹസൻ”, “ളഈഫ്”.
 
 ഇത് എന്താണ് പറയുന്നത്?

@@ -71,7 +71,6 @@ fiqh/fiqh-vivaham-ar/index.html	dorar
 fiqh/fiqh-walima/index.html	dorar
 fiqh/fiqh-waqf/index.html	dorar
 fiqh/fiqh-wasiyyat/index.html	dorar
-hadees/hadees-pareeksha/index.html	sunnah.com
 keralam/beef-2017-05-31/index.html	sunnah.com
 keralam/conversion-2026-12-28/index.html	wikipedia
 keralam/graves-istighasa-2026-12-28/index.html	dorar
@@ -84,12 +83,11 @@ keralam/triple-talaq-2017-08-22-keralam/index.html	dorar
 keralam/women-masjid-2026-12-28-keralam/index.html	sunnah.com
 keralam/women-status-2026-12-28-keralam/index.html	dorar
 keralam/zumba-2025-06-27/index.html	sunnah.com
-marupadi/jihad-2026-12-28/index.html	dorar, sunnah.com
+marupadi/jihad-2026-12-28/index.html	dorar
 marupadi/namaskaram-muriyunna-hadith/index.html	dorar
 marupadi/papam-cheyyunnu-kuzhappam-illalo/index.html	dorar
 marupadi/quran-oru-vari-nanma/index.html	dorar
 marupadi/triple-talaq-2017-08-22/index.html	dorar
-marupadi/women-masjid-2026-12-28/index.html	sunnah.com
 marupadi/women-status-2026-12-28/index.html	dorar
 samakalika/painting/index.html	dorar
 samakalika/tattoo/index.html	dorar
