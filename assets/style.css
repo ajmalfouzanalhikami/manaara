@@ -926,3 +926,14 @@ input,select,textarea{font-size:16px} /* stops iOS zoom-on-focus */
 .s-btn,.k-leader-widget .btn,.s-tools .s-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding-block:.55rem}
 .course-card li label{display:flex;align-items:center;gap:.55rem;min-height:44px}
 .course-card li label a{display:inline-flex;align-items:center;min-height:44px;flex:1}
+
+/* About page: the Institute's mark, once, centred, with the kit's clear space
+   (letter R height = 0.41 of the displayed width) on all four sides. In dark
+   theme the mark keeps the kit's cream ground so the colour version is never on
+   a dark surface. */
+.about-logo{display:block;text-align:center;margin:0}
+.about-logo img{display:inline-block;box-sizing:content-box;width:180px;height:auto;padding:74px;background:transparent}
+@media (min-width:561px){.about-logo img{width:230px;padding:94px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .about-logo img{background:#F7F3EB}}
+html[data-theme="dark"] .about-logo img{background:#F7F3EB}
+

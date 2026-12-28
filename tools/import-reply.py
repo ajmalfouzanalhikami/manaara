@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Import a Kerala-desk reply (YAML front matter) into content/keralam/<slug>.md
-Usage: python3 tools/import-reply.py /downloads/reply.md [...]
+Usage: python3 tools/import-reply.py path/to/reply.md [...]
 Remaps the desk's front-matter keys to this site's JSON block and wraps the
 desk's own summary paragraph in the answer box. Body prose is not touched."""
 import json, os, re, sys

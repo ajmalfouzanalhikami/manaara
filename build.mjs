@@ -39,10 +39,11 @@ const BUILD_DATE = new Date().toISOString().slice(0, 10);
 /* ---------- citation data (exact Arabic + Malayalam, verified) ---------- */
 const QFULL_EARLY = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quran-full.json'), 'utf8'));
 const SURA_ML = new Map(QFULL_EARLY.suras.map((s) => [s.n, s.name_ml]));
-const QURAN = Object.fromEntries([
-  ...QFULL_EARLY.ayahs.map((v) => ({ ref: `${v.s}:${v.a}`, ar: v.ar, ml: v.ml, caption: `${SURA_ML.get(v.s)} ${v.s}:${v.a}` })),
-  ...JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quran.json'), 'utf8')),
-].map((v) => [v.ref, v]));
+/* One stream only: QuranEnc Uthmani + Kunhi Muhammad Malayalam, all 6,236 ayahs.
+   A second edition must never sit behind a merge and override some verses. */
+const QURAN = Object.fromEntries(
+  QFULL_EARLY.ayahs.map((v) => [`${v.s}:${v.a}`, { ref: `${v.s}:${v.a}`, ar: v.ar, ml: v.ml, caption: `${SURA_ML.get(v.s)} ${v.s}:${v.a}` }])
+);
 const HADITH = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'hadith.json'), 'utf8'));
 
 /* ---------- content loading ---------- */
@@ -52,7 +53,31 @@ function parseFile(file) {
   if (!m) throw new Error('Missing JSON frontmatter: ' + file);
   let meta;
   try { meta = JSON.parse(m[1]); } catch (e) { throw new Error('Bad frontmatter JSON in ' + file + ': ' + e.message); }
-  return { meta, body: (m[2] || '').trim() };
+  const body = (m[2] || '').trim();
+  checkFences(body, file);
+  return { meta, body };
+}
+
+/* Every ::: block must open once and close once. A desk file that doubles the
+   opener (:::ayah :::ayah <ref>) leaves a stray closer that swallows the next
+   section, and a page must never publish like that. This fails the build. */
+function checkFences(body, file) {
+  const lines = String(body || '').split('\n');
+  let depth = 0;
+  const bad = [];
+  for (let i = 0; i < lines.length; i++) {
+    const s = lines[i].trim();
+    if (!s.startsWith(':::')) continue;
+    if (s === ':::') {
+      if (depth === 0) bad.push(`line ${i + 1}: closer that closes nothing`);
+      else depth--;
+      continue;
+    }
+    if (s.indexOf(':::', 3) !== -1) bad.push(`line ${i + 1}: doubled opener "${s.slice(0, 48)}"`);
+    depth++;
+  }
+  if (depth > 0) bad.push(`${depth} block(s) left open`);
+  if (bad.length) throw new Error(`Broken ::: block in ${file}\n  ` + bad.join('\n  '));
 }
 
 
@@ -647,9 +672,11 @@ function renderBlocks(md, page, state = { toc: [] }) {
           const i = diffAt(norm(arGiven), norm(v.ar));
           throw new Error(`::ayah Arabic differs from the data at ${ref} in ${where}: desk "${norm(arGiven).slice(i, i + 20)}" vs data "${norm(v.ar).slice(i, i + 20)}"`);
         }
-        if (mlGiven && norm(mlGiven) !== norm(v.ml)) {
+        const normMl = (t) => t.replace(/[\u200c\u200d\u0640]/g, '').replace(/\s+([.,;:!?])/g, '$1').replace(/[.,;:!?]+/g, '').replace(/\s+/g, ' ').trim();
+        if (mlGiven && normMl(mlGiven) !== normMl(v.ml)) {
           const i = diffAt(norm(mlGiven), norm(v.ml));
-          throw new Error(`::ayah Malayalam differs from the data at ${ref} in ${where}: desk "${norm(mlGiven).slice(i, i + 20)}" vs data "${norm(v.ml).slice(i, i + 20)}"`);
+          const i2 = diffAt(normMl(mlGiven), normMl(v.ml));
+          throw new Error(`::ayah Malayalam differs from the data at ${ref} in ${where}: desk "${normMl(mlGiven).slice(i2, i2 + 24)}" vs data "${normMl(v.ml).slice(i2, i2 + 24)}"`);
         }
         out.push(`<figure class="quote"><p class="ar" lang="ar" dir="rtl">${esc(v.ar)}</p><p class="ml">${esc(v.ml)}</p><figcaption>${esc(v.caption)}</figcaption></figure>`);
       } else if (name === 'figure' || name.startsWith('figure ')) {
@@ -665,13 +692,27 @@ function renderBlocks(md, page, state = { toc: [] }) {
         }
       } else if (name === 'hadith' || name.startsWith('hadith ')) {
         const arg = name.replace(/^hadith\s*/, '').trim();
-        const h = HADITH[arg] || HADITH[arg.replace(/[^a-z0-9]/gi, '')];
+        let h = HADITH[arg] || HADITH[arg.replace(/[^a-z0-9]/gi, '')];
+        if (!h) {
+          // a desk file names the collection and number instead of the data key
+          const num = (arg.match(/(\d+)\s*$/) || [])[1];
+          if (num) {
+            const wantMuslim = /മുസ്/.test(arg);
+            const cand = Object.values(HADITH).filter((v) => String(v.number) === num);
+            h = cand.find((v) => /മുസ്/.test(v.collection) === wantMuslim) || cand[0];
+          }
+        }
         const where = `${page.file || page.slug} (${arg || 'no key'})`;
         if (!h) throw new Error(`::hadith with an unknown key: ${where}`);
         const body_ = buf.filter((l) => l.trim());
         const norm = (s) => s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d]/g, '').replace(/\s+/g, ' ').trim();
-        if (body_[0] && norm(body_[0]) !== norm(h.ar)) throw new Error(`::hadith Arabic differs from the data at ${arg} in ${where}`);
+        const given = body_[0] ? norm(body_[0]) : '';
+        if (given && given !== norm(h.ar) && !norm(h.ar).includes(given)) throw new Error(`::hadith Arabic differs from the data at ${arg} in ${where}`);
         out.push(`<figure class="quote hadith">${h.narrator ? `<p class="hd-narrator">${esc(h.narrator)}</p>` : ''}<p class="ar" lang="ar" dir="rtl">${esc(h.ar)}</p><p class="ml">${esc(h.ml)}</p><figcaption><span class="hd-src">${esc(h.collection)}: ${h.number}</span>${h.grade ? `<span class="hd-grade">${esc(h.grade)}</span>` : ''}</figcaption></figure>`);
+      } else if (name === 'aboutlogo' || name.startsWith('aboutlogo ')) {
+        const src = (name.replace(/^aboutlogo\s*/, '').trim() || (buf.find((l) => l.trim()) || '').trim());
+        if (!src) throw new Error(`:::aboutlogo needs an image path in ${page.file || page.slug}`);
+        out.push(`<div class="about-logo"><img src="${esc(src)}" alt="റുഷ്ദ് ഇൻസ്റ്റിറ്റ്യൂട്ട് ഫോർ ഇസ്\u200cലാമിക് സ്റ്റഡീസ്" width="900" height="688" decoding="async"></div>`);
       } else if (name === 'icons') {
         const labels = { arch: 'കമാനം', book: 'ഗ്രന്ഥം', scales: 'തുലാസ്', lamp: 'വിളക്ക്', minaret: 'മിനാരം',
           map: 'ഭൂപടം', pen: 'പേന', star: 'നക്ഷത്രം', compass: 'ദിക്കുകാട്ടി', mosque: 'പള്ളി', path: 'പാത', globe: 'ഭൂഗോളം' };
@@ -1943,7 +1984,7 @@ write('index.html', renderHome());
 write('search/index.html', renderSearch());
 write('kids/index.html', renderKidsHome());
 for (const p of kidsPages) write(`kids/${p.slug}/index.html`, renderKidsPage(p));
-write('search-index.json', JSON.stringify([
+const SEARCH_ENTRIES = [
   ...pages.map((p) => ({
     path: urlOf(p), title: p.title, desc: p.desc,
     sec: p.section ? (secOf(p.section) || {}).short || '' : '',
@@ -1960,7 +2001,7 @@ write('search-index.json', JSON.stringify([
   { path: '/courses/', title: 'പാഠപരമ്പര', desc: 'അഖീദ, ഫിഖ്ഹ്, ചരിത്രം ക്രമത്തിൽ വായിക്കാം.', sec: '', k: 'course patham padam' },
   { path: '/community/', title: 'ചോദ്യങ്ങളും ഉത്തരങ്ങളും', desc: 'ചോദ്യം അയയ്ക്കുക.', sec: '', k: 'question chodyam community' },
   { path: '/kids/games/', title: 'കളികൾ', desc: 'കുട്ടികൾക്കുള്ള കളികൾ: അക്ഷരം, നിറം, ഓർമ്മ എന്നിവ കളിച്ചു പഠിക്കാൻ ലളിതമായ വഴികൾ.', sec: 'കുട്ടികൾക്ക്', k: 'kids games kali' },
-]));
+];
 write('tree/index.html', renderTree());
 write('dua/index.html', renderDua());
 write('saved/index.html', renderSaved());
@@ -1978,6 +2019,10 @@ write('quran/surahs/index.html', renderSurahIndex());
 write('arabi/kors/index.html', renderArabicCourse());
 for (const s of SURAS) write(`${SURA_PATH(s.n)}index.html`, renderSurah(s));
 
+/* Built last, from what is on disk: a URL that was not written cannot be listed. */
+const WRITTEN_PATHS = new Set([...WRITTEN].filter((f) => f.endsWith('index.html')).map((f) => '/' + f.slice(0, f.length - 'index.html'.length)));
+write('search-index.json', JSON.stringify(SEARCH_ENTRIES.filter((e) => WRITTEN_PATHS.has(e.path))));
+
 /* assets */
 fs.cpSync(path.join(ROOT, 'assets'), path.join(DIST, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'assets', 'kids-hub.css'), path.join(DIST, 'assets', 'kids-hub.css'));
@@ -1994,7 +2039,7 @@ fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.
 const HELD = new Set(TREE.filter((t) => !NUM.has(t.dir)).flatMap((t) => [t.dir, ...(t.subs || [])]));
 const INTERNAL = new Set(['adab/elements-demo', 'parichayam']);
 /* redirect stubs: old source-marked URLs that must never appear in the sitemap */
-const REDIRECTS = [['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/']]
+const REDIRECTS = [['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/']]
 const REDIRECT_SET = new Set(REDIRECTS.map(([from]) => from));
 const pageByUrl = new Map(pages.map((p) => [urlOf(p), p]));
 for (const p of kidsPages) pageByUrl.set(`/kids/${p.slug}/`, p);
@@ -2033,6 +2078,10 @@ for (const [from, to] of REDIRECTS) {
   WRITTEN.add(`${from}/index.html`);
   fs.writeFileSync(path.join(DIST, from, 'index.html'), `<!doctype html><html lang="ml"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${BASE}/"><title>${esc(cfg.name)}</title></head><body><p><a href="${to}">${esc(cfg.name)}</a></p></body></html>`);
 }
+/* Cloudflare Pages answers these itself with a 301; the HTML stub above stays for
+   any host that ignores _redirects. Targets resolve against the old URL. */
+const absTarget = (from, to) => new URL(to, `https://x.invalid/${from}/`).pathname;
+write('_redirects', REDIRECTS.map(([from, to]) => `/${from}/ ${absTarget(from, to)} 301\n/${from} ${absTarget(from, to)} 301`).join('\n') + '\n');
 write('.nojekyll', '');
 /* a page this build did not write is a page that no longer exists: a renamed
    slug, a deleted duplicate, a section that moved. Leaving it in dist serves

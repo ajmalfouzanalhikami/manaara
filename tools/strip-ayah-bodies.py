@@ -6,7 +6,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 q=json.load(open('data/quran-full.json'))
 D={f"{v['s']}:{v['a']}":v for v in q['ayahs']}
-for v in json.load(open('data/quran.json')): D[v['ref']]=v
+
 def norm(s):
     s=re.sub(r'[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d\u0640]','',s)
     s=re.sub(r'[\u0622\u0623\u0625\u0627\u0671]','\u0627',s).replace('\u0649','\u064a')

@@ -2,7 +2,6 @@ adab/haya/index.html	dorar
 adab/ikhlas/index.html	dorar
 adab/sidq/index.html	dorar
 aqeeda/aqeeda-jyothisham/index.html	islamqa
-aqeeda/parinamavadam/index.html	islamqa
 fiqh/fiqh-amanath/index.html	dorar
 fiqh/fiqh-aqeeqa/index.html	dorar
 fiqh/fiqh-badal-hajj/index.html	dorar

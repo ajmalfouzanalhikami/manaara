@@ -76,6 +76,39 @@ for i in issues:print(' -',i)
 print('metadata failures',len(fatal))
 for i in fatal:print(' !',i)
 
+def search_index():
+    """Every URL the search index lists must exist as a page in dist."""
+    import json, os
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    idx = json.load(open(os.path.join(root, 'dist', 'search-index.json'), encoding='utf-8'))
+    missing = []
+    for e in idx:
+        rel = e['path'].strip('/')
+        if not os.path.exists(os.path.join(root, 'dist', rel, 'index.html')):
+            missing.append(e['path'])
+    print('search index', len(idx), 'entries, entries with no page', len(missing))
+    for m in missing:
+        print(' - search index lists a page that does not exist:', m)
+    return missing
+
+
+search_missing = search_index()
+
+
+def redirects():
+    """Every old slug must have a stub and a live target, and dist/_redirects
+    must agree with the stub. See tools/check-redirects.py."""
+    import subprocess, sys, os
+    here = os.path.dirname(os.path.abspath(__file__))
+    r = subprocess.run([sys.executable, os.path.join(here, 'check-redirects.py')],
+                       capture_output=True, text=True)
+    print(r.stdout.strip() or r.stderr.strip())
+    return r.returncode
+
+
+redirect_fail = redirects()
+
+
 def tap_targets():
     """Fail loudly if any control outside prose is under 44px."""
     import subprocess, sys, os
@@ -88,6 +121,14 @@ def tap_targets():
             print('FAIL: tap targets under 44 on', page)
 
 tap_targets()
+
+if search_missing:
+    print('FAIL: the search index lists', len(search_missing), 'page(s) that do not exist')
+    raise SystemExit(1)
+
+if redirect_fail:
+    print('FAIL: an old slug does not lead to a page that exists')
+    raise SystemExit(1)
 
 if fatal:
     print('FAIL: page metadata is not unique or missing on', len(fatal), 'page(s)')
