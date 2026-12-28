@@ -10,3 +10,119 @@ content/keralam/zumba-2025-06-27.md	1	bare sunnah.com url given a Malayalam labe
 content/marupadi/jihad-2026-12-28.md	1	labelled
 content/marupadi/women-masjid-2026-12-28.md	2	labelled
 content/hadees/hadees-pareeksha.md	1	faq answer no longer names a site
+content/adab/haya.md	1
+content/adab/ikhlas.md	1
+content/adab/sidq.md	1
+content/fiqh/fiqh-amanath.md	1
+content/fiqh/fiqh-aqeeqa.md	1
+content/fiqh/fiqh-badal-hajj.md	1
+content/fiqh/fiqh-baia.md	1
+content/fiqh/fiqh-bank.md	1
+content/fiqh/fiqh-banking.md	1
+content/fiqh/fiqh-dampathya.md	1
+content/fiqh/fiqh-dath.md	1
+content/fiqh/fiqh-duha.md	1
+content/fiqh/fiqh-eid.md	1
+content/fiqh/fiqh-fatwa-maryada.md	1
+content/fiqh/fiqh-ghusl.md	1
+content/fiqh/fiqh-hajj-nirbandham.md	1
+content/fiqh/fiqh-halal.md	1
+content/fiqh/fiqh-haram-kachavadam.md	1
+content/fiqh/fiqh-hukm.md	1
+content/fiqh/fiqh-ijara.md	1
+content/fiqh/fiqh-ijtihad.md	1
+content/fiqh/fiqh-istinja.md	1
+content/fiqh/fiqh-kadalam.md	1
+content/fiqh/fiqh-kadam.md	1
+content/fiqh/fiqh-khulu-faskh.md	1
+content/fiqh/fiqh-khushu.md	1
+content/fiqh/fiqh-khusuf.md	1
+content/fiqh/fiqh-lailatul-qadr.md	1
+content/fiqh/fiqh-madina.md	1
+content/fiqh/fiqh-madyam.md	1
+content/fiqh/fiqh-mahr.md	1
+content/fiqh/fiqh-makkal.md	1
+content/fiqh/fiqh-maqasid.md	1
+content/fiqh/fiqh-mathapithakkal.md	1
+content/fiqh/fiqh-mayyith.md	1
+content/fiqh/fiqh-mina-arafa.md	1
+content/fiqh/fiqh-miswak.md	1
+content/fiqh/fiqh-nafil-nomb.md	1
+content/fiqh/fiqh-najas.md	1
+content/fiqh/fiqh-namaskaram-muriyunnath.md	1
+content/fiqh/fiqh-nercha.md	1
+content/fiqh/fiqh-qasr.md	1
+content/fiqh/fiqh-qawaid.md	1
+content/fiqh/fiqh-ramadan.md	1
+content/fiqh/fiqh-rawatib.md	1
+content/fiqh/fiqh-rogi-namaskaram.md	1
+content/fiqh/fiqh-rogi-yathra.md	1
+content/fiqh/fiqh-sahw.md	1
+content/fiqh/fiqh-sai.md	1
+content/fiqh/fiqh-sakath-arkku.md	1
+content/fiqh/fiqh-sakath-kachavadam.md	1
+content/fiqh/fiqh-sakath-kadam.md	1
+content/fiqh/fiqh-sakath-krishi.md	1
+content/fiqh/fiqh-sakath-panam.md	1
+content/fiqh/fiqh-shirkath.md	1
+content/fiqh/fiqh-sujud-tilawat.md	1
+content/fiqh/fiqh-swadqa.md	1
+content/fiqh/fiqh-swarna-velli.md	1
+content/fiqh/fiqh-tahajjud.md	1
+content/fiqh/fiqh-talaq.md	1
+content/fiqh/fiqh-taqlid.md	1
+content/fiqh/fiqh-ulhiyya.md	1
+content/fiqh/fiqh-usul.md	1
+content/fiqh/fiqh-vasthram.md	1
+content/fiqh/fiqh-vivaham-ar.md	1
+content/fiqh/fiqh-walima.md	1
+content/fiqh/fiqh-waqf.md	1
+content/fiqh/fiqh-wasiyyat.md	1
+content/marupadi/jihad-2026-12-28.md	1
+content/marupadi/triple-talaq-2017-08-22.md	1
+content/marupadi/women-status-2026-12-28.md	1
+content/sthree/ananthara-svathu.md	1
+content/sthree/aradhana-overview.md	1
+content/sthree/garbha-prasavam.md	1
+content/sthree/khatna.md	2
+content/sthree/manasika-arogyam.md	1
+content/sthree/mulayoottal.md	1
+content/sthree/punarvivaham.md	1
+content/sthree/sahabiyat-sthreekal.md	1
+content/sthree/samakalika-chodyangal.md	1
+content/sthree/sthree-samrambhakathwam.md	1
+content/sthree/vidhavakal.md	1
+content/sthree/vidya-abhyasam.md	1
+content/sthree/vidya-joli.md	1
+content/sthree/vivaham-kudumbam.md	1
+content/tarikh/azhar.md	1
+content/tarikh/bayt-al-hikma.md	1
+content/tarikh/bukhari.md	1
+content/tarikh/hijrah-calendar.md	1
+content/tarikh/tarikh-azhar.md	1
+content/tarikh/tarikh-bayt-al-hikma.md	1
+content/tarikh/tarikh-bukhari.md	1
+content/tarikh/tarikh-hadith-criticism.md	1
+content/tarikh/usul-fiqh-history.md	1
+content/aqeeda/aqeeda-jyothisham.md	pass 2
+content/fiqh/fiqh-chithram.md	pass 2
+content/fiqh/fiqh-kitabum-mathavum.md	pass 2
+content/fiqh/fiqh-palisa.md	pass 2
+content/fiqh/fiqh-sangeetham.md	pass 2
+content/keralam/jihad-2026-12-28-keralam.md	pass 2
+content/keralam/nilavilakku-2026-06-05.md	pass 2
+content/keralam/women-masjid-2026-12-28-keralam.md	pass 2
+content/keralam/women-status-2026-12-28-keralam.md	pass 2
+content/marupadi/namaskaram-muriyunna-hadith.md	pass 2
+content/marupadi/papam-cheyyunnu-kuzhappam-illalo.md	pass 2
+content/marupadi/quran-oru-vari-nanma.md	pass 2
+content/samakalika/painting.md	pass 2
+content/samakalika/tattoo.md	pass 2
+content/sanshayam/bandhu-koode-nirttal.md	pass 2
+content/sanshayam/bhava-ariyan-chodikkal.md	pass 2
+content/sanshayam/kannu-vyabhicharam.md	pass 2
+content/sanshayam/qibla-kaal-neettal.md	pass 2
+content/sanshayam/sadaqa-sakath-vendo.md	pass 2
+content/sanshayam/tasbih-mala-vidhi.md	pass 2
+content/sanshayam/taubah-engane-cheyyam.md	pass 2
+content/sanshayam/vishwasam-hridayathil-mathiyo.md	pass 2

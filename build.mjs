@@ -2154,12 +2154,14 @@ const SKIP_GUARD = !!process.env.SKIP_GUARD;
   }
 })();
 if (SKIP_GUARD) console.log('guard skipped (SKIP_GUARD=1)');
+/* Written on every build, empty when there are no hits: a stale file reads as
+   hits on a clean build, or as a clean build that still has hits. */
+try {
+  fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, 'docs', 'guard-hits.txt'),
+    [...portalHits].sort((a, b) => a[0].localeCompare(b[0])).map(([r, f]) => `${r}\t${f.join(', ')}`).join('\n') + (portalHits.size ? '\n' : ''));
+} catch (e) {}
 if (portalHits.size) {
-  try {
-    fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
-    fs.writeFileSync(path.join(ROOT, 'docs', 'guard-hits.txt'),
-      [...portalHits].sort((a, b) => a[0].localeCompare(b[0])).map(([r, f]) => `${r}\t${f.join(', ')}`).join('\n') + '\n');
-  } catch (e) {}
   console.error(`\nFAIL: ${portalHits.size} page(s) name a website. Kitab, author or scholar only.`);
   for (const [r, f] of [...portalHits].slice(0, 40)) console.error('  -', r, '→', f.join(', '));
   if (process.env.PORTALS_STRICT) throw new Error(`${portalHits.size} page(s) contain a website name`);
