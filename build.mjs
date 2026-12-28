@@ -753,6 +753,7 @@ function kidsFoot() {
 <script src="/assets/kids-games.js" defer></script>
 <script src="/assets/kids-interactive.js" defer></script>
 <script src="/assets/kids-leaderboard.js" defer></script>
+<script src="/assets/kids-path.js" defer></script>
 </body>
 </html>`;
 }
