@@ -122,21 +122,37 @@
   var rp = document.getElementById('s-paths');
   if (rp) {
     var PATHS = [
-      ['അഖീദ പാത', [['സ്ത്രീയുടെ സ്ഥാനം', '../sthreeyude-sthanam/'], ['ഹിജാബ്', '../hijab/'], ['വസ്ത്രം എന്ത്', '../vasthram-enthu/']]],
-      ['സ്ത്രീകളുടെ ഫിഖ്ഹ് പാത', [['ശുദ്ധി എന്ത്', '../shudhi-enthu/'], ['ആർത്തവം: അടിസ്ഥാനം', '../aarthavam/'], ['വുദൂ', '../wudu/'], ['സ്ത്രീയുടെ നമസ്കാരം', '../sthreeyude-namaskaram/'], ['ഖളാ നമസ്കാരവും നോമ്പും', '../qada-namaskaram-nombu/'], ['ഹജ്ജ്', '../hajj/']]],
-      ['സീറത്ത് പാത', [['സഹാബിയ്യാത്ത്', '../sahabiyat-sthreekal/'], ['വനിതാരത്നങ്ങൾ', '../sahabiyat-profiles/'], ['ഹദീസ് പകർന്ന സ്ത്രീകൾ', '../hadith-pakarnna-sthreekal/']]]
+      ['vanitha-fiqh', 'വനിതാ ഫിഖ്ഹ്', 'തുടക്കക്കാർ', '~2.5 മണിക്കൂർ', [['ശുദ്ധി എന്ത്', '../shudhi-enthu/'],['വുദൂ', '../wudu/'],['ആർത്തവം: അടിസ്ഥാനം', '../aarthavam/'],['ആർത്തവകാലത്തെ ആരാധന', '../aarthava-aradhana/'],['സ്ത്രീയുടെ നമസ്കാരം', '../sthreeyude-namaskaram/'],['ഖളാ നമസ്കാരവും നോമ്പും', '../qada-namaskaram-nombu/'],['സ്ത്രീയുടെ സകാത്ത്', '../zakath-swarnam/'],['ഹജ്ജ്', '../hajj/']]],
+      ['kudumbam', 'കുടുംബം', 'തുടക്കക്കാർ', '~2 മണിക്കൂർ', [['വിവാഹത്തിന് മുമ്പ് അറിയേണ്ടത്', '../vivaham-mump/'],['മഹ്‌ർ', '../mahr/'],['ദാമ്പത്യത്തിലെ ആശയവിനിമയം', '../dhampathya-samsaram/'],['വിവാഹ checklist', '../marriage-checklist/'],['മുലയൂട്ടൽ', '../mulayoottal/'],['കുട്ടികളെ വളർത്തൽ', '../parenting-corner/'],['മാതാപിതാക്കളെ പരിചരിക്കൽ', '../mathapithakkal-paricharanam/']]],
+      ['sahabiyat', 'സഹാബിയാത്ത്', 'തുടക്കക്കാർ', '~1.5 മണിക്കൂർ', [['സഹാബിയ്യാത്ത്', '../sahabiyat-sthreekal/'],['വനിതാരത്നങ്ങൾ', '../sahabiyat-profiles/'],['ഹദീസ് പകർന്ന സ്ത്രീകൾ', '../hadith-pakarnna-sthreekal/'],['അറിവ് നേടുന്ന സ്ത്രീ', '../ariv-nedunna-sthree/']]],
+      ['vanitha-aqeeda', 'അഖീദയും ജീവിതവും', 'ഇടത്തരം', '~2 മണിക്കൂർ', [['സ്ത്രീയുടെ സ്ഥാനം', '../sthreeyude-sthanam/'],['ഹിജാബ്', '../hijab/'],['ഹിജാബിന്റെ ഹിക്മത്ത്', '../hijab-hikmath/'],['വസ്ത്രം എന്ത്', '../vasthram-enthu/'],['വിദ്യാഭ്യാസം', '../vidya-abhyasam/'],['സോഷ്യൽ മീഡിയ സുരക്ഷ', '../social-media-suraksha/']]]
     ];
     var state = LS.get('manaara-sthree-paths', {});
-    rp.innerHTML = PATHS.map(function (p) {
-      var done = p[1].filter(function (x) { return state[x[1]]; }).length;
-      return '<section class="s-path"><h3>' + esc(p[0]) + ' <span class="s-path-n">' + done + '/' + p[1].length + '</span></h3>' +
-        '<div class="s-bar"><span style="width:' + Math.round(done * 100 / p[1].length) + '%"></span></div><ul class="s-check">' +
-        p[1].map(function (x) {
+    rp.innerHTML = '<p class="s-course-intro">4 കോഴ്സുകൾ — ക്രമത്തിൽ വായിക്കുക, കഴിഞ്ഞ പാഠം അടയാളപ്പെടുത്തുക. മുഴുവൻ കഴിഞ്ഞാൽ സർട്ടിഫിക്കറ്റ് print ചെയ്യാം.</p>' + PATHS.map(function (p) {
+      var done = p[4].filter(function (x) { return state[x[1]]; }).length;
+      var full = done === p[4].length;
+      return '<section class="s-path" data-course="' + p[0] + '"><h3>' + esc(p[1]) + ' <span class="s-path-n">' + done + '/' + p[4].length + '</span></h3>' +
+        '<p class="s-course-badges"><span>' + esc(p[2]) + '</span><span>' + p[4].length + ' പാഠങ്ങൾ</span><span>' + esc(p[3]) + '</span></p>' +
+        '<div class="s-bar"><span style="width:' + Math.round(done * 100 / p[4].length) + '%"></span></div><ul class="s-check">' +
+        p[4].map(function (x) {
           return '<li><label><input type="checkbox" data-p="' + x[1] + '"' + (state[x[1]] ? ' checked' : '') + '></label> <a href="' + x[1] + '">' + esc(x[0]) + '</a></li>';
-        }).join('') + '</ul></section>';
+        }).join('') + '</ul>' +
+        (full ? '<div class="s-cert"><p>മനാറ വനിതകൾക്ക്</p><h4>കോഴ്സ് പൂർത്തിയാക്കി</h4><p class="s-cert-who">വിദ്യാർത്ഥിനി</p><p>' + esc(p[1]) + ' മുഴുവൻ വായിച്ചു തീർത്തു.</p><p class="s-cert-date"></p></div>' +
+          '<p class="s-cert-actions"><label>പേര്: <input type="text" class="s-cert-name" placeholder="നിങ്ങളുടെ പേര്"></label> ' +
+          '<button type="button" class="s-btn s-cert-print">സർട്ടിഫിക്കറ്റ് print ചെയ്യുക</button></p>' : '') +
+        '</section>';
     }).join('');
     rp.querySelectorAll('input[type=checkbox]').forEach(function (c) {
       c.addEventListener('change', function () { state[c.dataset.p] = c.checked; LS.set('manaara-sthree-paths', state); location.reload(); });
+    });
+    rp.querySelectorAll('.s-cert-print').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var sec = btn.closest('.s-path');
+        var name = (sec.querySelector('.s-cert-name').value || '').trim() || 'വിദ്യാർത്ഥിനി';
+        sec.querySelector('.s-cert-who').textContent = name;
+        sec.querySelector('.s-cert-date').textContent = new Date().toLocaleDateString('ml-IN');
+        window.print();
+      });
     });
   }
 })();

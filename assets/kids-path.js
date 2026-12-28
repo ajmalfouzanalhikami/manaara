@@ -305,6 +305,25 @@
       Object.keys(AGE).map(function (k) { return '<button type="button" class="k-age-btn' + (k === ageKey ? ' is-active' : '') + '" data-age="' + k + '">' + AGE[k].label + '</button>'; }).join('') + '</div></div>';
     week.querySelectorAll('.k-age-btn').forEach(function (b) { b.addEventListener('click', function () { chooseAge(b.getAttribute('data-age')); }); });
     path.appendChild(week);
+    /* unit course cards (parent-visible) */
+    var courses = el('section', 'k-courses');
+    courses.innerHTML = '<h2 class="k-courses-title">' + (KIDS_EN ? 'My courses' : 'എന്റെ കോഴ്സുകൾ') + '</h2>' +
+      '<p class="k-courses-sub">' + (KIDS_EN ? 'Each unit is a course of 10 levels' + (age ? ' for ages ' + age.label : '') + '. Tap a course to jump to it.' : 'ഓരോ യൂണിറ്റും 10 ലെവലുകളുള്ള ഒരു കോഴ്സാണ്' + (age ? ' (' + age.label + ' വയസ്സ്)' : '') + '. തൊട്ടാൽ ആ കോഴ്സിലേക്ക് പോകാം.') + '</p>' +
+      '<div class="k-course-grid">' + UNITS.map(function (u, ui) {
+        var doneU = u.levels.filter(function (_, li) { return st.lvMap[ui * 10 + li + 1]; }).length;
+        return '<button type="button" class="k-course-card" data-unit="' + ui + '" style="--course:' + u.color + '">' +
+          '<span class="k-course-n">' + (KIDS_EN ? 'Course ' : 'കോഴ്സ് ') + (ui + 1) + '</span>' +
+          '<strong>' + esc(u.name) + '</strong>' +
+          '<span class="k-course-meta">' + doneU + '/10 ' + (KIDS_EN ? 'levels' : 'ലെവലുകൾ') + ' · ' + (doneU * 10) + '%</span>' +
+          '<span class="k-course-bar"><i style="width:' + (doneU * 10) + '%"></i></span></button>';
+      }).join('') + '</div>';
+    courses.querySelectorAll('.k-course-card').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var unit = path.querySelectorAll('.k-unit')[Number(btn.getAttribute('data-unit'))];
+        if (unit) unit.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      });
+    });
+    grid.parentNode.insertBefore(courses, grid);
     grid.parentNode.insertBefore(path, grid);
     grid.parentNode.insertBefore(el('h2', 'k-grid-title', 'എല്ലാ പാഠങ്ങളും'), grid);
     if (firstOpen && age) {

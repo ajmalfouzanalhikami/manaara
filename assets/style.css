@@ -751,3 +751,13 @@ input,select,textarea{font-size:16px} /* stops iOS zoom-on-focus */
   .head-actions .btn{padding:.45rem .7rem;font-size:.9rem}
   .brand-name{font-size:1.08rem}
 }
+
+/* Courses catalogue 2026-12-28 */
+.course-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+@media(min-width:760px){.course-grid{grid-template-columns:1fr 1fr}}
+.course-grid .course-card{margin:0}
+.course-badges{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.course-badge{background:var(--surface2,var(--surface));border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem;font-size:.85rem}
+.course-open{margin-inline-start:auto;font-weight:700}
+.course-also{color:var(--muted)}
+.course-done a{opacity:.65;text-decoration:line-through}

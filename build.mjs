@@ -958,7 +958,7 @@ function renderSthreeHub(s) {
       <li><a href="tracker/"><strong>ആർത്തവവും ഖളായും tracker</strong><span>സ്വകാര്യമായി ഈ ഉപകരണത്തിൽ മാത്രം</span></a></li>
       <li><a href="garbha-week-guide/"><strong>ഗർഭകാല വഴികാട്ടി</strong><span>ആഴ്ച തിരിച്ച് ദുആകളും അറിവും</span></a></li>
       <li><a href="sahabiyat-profiles/"><strong>വനിതാരത്നങ്ങൾ</strong><span>ഖദീജ, ആയിഷ, ഫാത്വിമ (റ)…</span></a></li>
-      <li><a href="reading-paths/"><strong>വായനാപാതകൾ</strong><span>ക്രമമായി പഠിക്കാം</span></a></li>
+      <li><a href="reading-paths/"><strong>വനിതാ കോഴ്സുകൾ</strong><span>4 കോഴ്സുകൾ, പുരോഗതിയും സർട്ടിഫിക്കറ്റും</span></a></li>
     </ul>
   </section>
   ${lead ? `<a class="s-lead" href="${lead.slug}/"><span class="s-lead-kicker">ഇവിടെ നിന്ന് തുടങ്ങാം</span><span class="s-lead-title">${esc(lead.title)}</span><span class="s-lead-desc">${esc(lead.desc || '')}</span></a>` : ''}
@@ -1170,22 +1170,29 @@ function renderHijri() {
 ${foot(pseudo)}`;
 }
 function renderCourses() {
-  const pseudo = { slug: 'courses', section: null, depth: 1, title: 'പാഠപരമ്പര', kind: 'page' };
+  const pseudo = { slug: 'courses', section: null, depth: 1, title: 'കോഴ്സുകൾ', kind: 'page' };
   const defs = [
-    ['aqeeda-path', 'അഖീദ പാഠപരമ്പര', 'aqeeda', 'വിശ്വാസത്തിന്റെ അടിത്തറ ക്രമത്തിൽ.'],
-    ['fiqh-path', 'ഫിഖ്ഹ് പാഠപരമ്പര', 'fiqh', 'ദൈനംദിന കർമ്മശാസ്ത്രം ക്രമത്തിൽ.'],
-    ['tarikh-path', 'ചരിത്ര പാഠപരമ്പര', 'tarikh', 'സീറത്തും ചരിത്രവും ക്രമത്തിൽ.'],
+    ['aqeeda-basics', 'അഖീദ അടിസ്ഥാനം', 'തുടക്കക്കാർ', '~2 മണിക്കൂർ', 'വിശ്വാസത്തിന്റെ അടിത്തറ ക്രമത്തിൽ.', [['aqeeda','islam-iman-ihsan'],['aqeeda','tawhid'],['aqeeda','tawhid-vibhagangal'],['aqeeda','allahuvinte-namangalum-viseshanangalum'],['aqeeda','shirk'],['aqeeda','ikhlas-aqeeda'],['aqeeda','sunnath-pinthudaral'],['aqeeda','akhirah']]],
+    ['fiqh-basics', 'ഫിഖ്ഹ് അടിസ്ഥാനം', 'തുടക്കക്കാർ', '~2.5 മണിക്കൂർ', 'ശുദ്ധി മുതൽ ഹജ്ജ് വരെ ദൈനംദിന കർമ്മശാസ്ത്രം.', [['fiqh','fiqh-enthu'],['fiqh','fiqh-tahara'],['fiqh','wudu-nirbandangal'],['fiqh','fiqh-salah'],['fiqh','fiqh-nomb'],['fiqh','fiqh-sakath'],['fiqh','fiqh-hajj'],['fiqh','fiqh-daily']]],
+    ['seerah', 'സീറത്ത്', 'തുടക്കക്കാർ', '~3 മണിക്കൂർ', 'നബി ﷺയുടെ ജീവിതം കഥയായി ക്രമത്തിൽ.', [['tarikh','katha-birth'],['tarikh','katha-halima'],['tarikh','katha-grandfather'],['tarikh','katha-amin'],['tarikh','katha-marriage'],['tarikh','katha-hira'],['tarikh','katha-iqra'],['tarikh','katha-first-believers'],['tarikh','katha-abubakr'],['tarikh','hajjatul-wada']]],
+    ['quran-intro', 'ഖുർആൻ പരിചയം', 'ഇടത്തരം', '~2 മണിക്കൂർ', 'അവതരണം, സമാഹരണം, തഫ്സീർ, പഠനരീതി.', [['quran','quran-enthu'],['quran','quran-avataranam'],['quran','quran-ghatanam'],['quran','quran-samrakshanam'],['quran','quran-ulum'],['quran','quran-tafsir'],['quran','quran-pathanam'],['quran','quran-vishayangal']]],
+    ['hadees-intro', 'ഹദീസ് പരിചയം', 'ഇടത്തരം', '~2 മണിക്കൂർ', 'സമാഹാരങ്ങൾ, ഇസ്നാദ്, ഗ്രേഡിംഗ്, വ്യാജ ഹദീസുകൾ.', [['hadees','hadees-enthu'],['hadees','hadees-samaharangal'],['hadees','hadees-isnad'],['hadees','hadees-grade'],['hadees','hadees-charitram'],['hadees','hadees-mawdu'],['hadees','hadees-bhagangal'],['hadees','hadees-tharangangal']]],
+    ['arabi-start', 'അറബി തുടക്കം', 'തുടക്കക്കാർ', '~1.5 മണിക്കൂർ', 'അക്ഷരങ്ങൾ മുതൽ ആദ്യ പാഠങ്ങൾ വരെ.', [['arabi','arabi-enthu'],['arabi','arabi-aksharangal'],['arabi','arabi-patham-01'],['arabi','arabi-patham-02'],['arabi','arabi-patham-03'],['arabi','arabi-patham-04'],['arabi','arabi-padanam']]],
+    ['kerala-islam', 'കേരള ഇസ്‌ലാം', 'ഇടത്തരം', '~2.5 മണിക്കൂർ', 'മാലിക് ബിൻ ദീനാർ മുതൽ ഗൾഫ് കുടിയേറ്റം വരെ.', [['tarikh','malik-ibn-dinar'],['tarikh','kerala-first-mosques'],['tarikh','kerala-arab-trade'],['tarikh','arabi-malayalam'],['tarikh','vakkom-moulavi'],['tarikh','kerala-organisations'],['tarikh','mappila-1921'],['tarikh','gulf-migration']]],
+    ['adab-course', 'അദബ്', 'തുടക്കക്കാർ', '~2 മണിക്കൂർ', 'ഹൃദയം, നാവ്, സലാം, മാതാപിതാക്കൾ, അയൽക്കാർ.', [['adab','adab-enthu'],['adab','hridayam'],['adab','naav'],['adab','salam'],['adab','mathapithakkal'],['adab','ayalkkar'],['adab','sidq'],['adab','tawba']]]
   ];
-  const cards = defs.map(([id, title, dir, desc]) => {
-    const list = pagesIn(dir).slice(0, 10);
-    const items = list.map((p) => `<li><label><input type="checkbox" class="course-check" value="${esc(p.slug)}"> <a href="../${dir}/${p.slug}/">${esc(p.title)}</a></label></li>`).join('');
-    return `<section class="course-card" data-course="${id}">
+  const cards = defs.map(([id, title, level, dur, desc, lessons]) => {
+    const list = lessons.map(([dir, slug]) => pages.find((p) => p.section === dir && p.slug === slug)).filter(Boolean);
+    const items = list.map((p) => `<li><label><input type="checkbox" class="course-check" value="${esc(p.section)}/${esc(p.slug)}"> <a href="../${p.section}/${p.slug}/">${esc(p.title)}</a></label></li>`).join('');
+    return `<section class="course-card" data-course="${id}" id="course-${id}">
       <h2>${esc(title)}</h2><p>${esc(desc)}</p>
+      <p class="course-badges"><span class="course-badge">${esc(level)}</span><span class="course-badge">${list.length} പാഠങ്ങൾ</span><span class="course-badge">${esc(dur)}</span>
+      <a class="course-open" href="?course=${id}">കോഴ്സ് തുറക്കുക</a></p>
       <div class="nr-progress" aria-hidden="true"><i style="width:0%"></i></div>
       <p class="course-meta nr-meta"></p>
       <ol>${items}</ol>
       <div class="cert-box" hidden>
-        <div class="cert"><p>മനാറ</p><h3>പാഠപരമ്പര പൂർത്തിയാക്കി</h3>
+        <div class="cert"><p>മനാറ</p><h3>കോഴ്സ് പൂർത്തിയാക്കി</h3>
         <p class="cert-who">വിദ്യാർത്ഥി</p><p>${esc(title)} മുഴുവൻ വായിച്ചു തീർത്തു.</p>
         <p class="cert-date"></p></div>
         <p class="no-print"><label>പേര്: <input type="text" class="cert-name" placeholder="നിങ്ങളുടെ പേര്"></label>
@@ -1193,11 +1200,13 @@ function renderCourses() {
       </div>
     </section>`;
   }).join('');
-  return head({ page: pseudo, title: `പാഠപരമ്പര | ${cfg.name}`, desc: 'അഖീദ, ഫിഖ്ഹ്, ചരിത്രം — ക്രമത്തിൽ വായിക്കാനുള്ള പാഠപരമ്പരകൾ, പുരോഗതി സഹിതം.', canonical: BASE + '/courses/' }) + `
+  return head({ page: pseudo, title: `കോഴ്സുകൾ | ${cfg.name}`, desc: 'അഖീദ, ഫിഖ്ഹ്, സീറത്ത്, ഖുർആൻ, ഹദീസ്, അറബി, കേരള ഇസ്‌ലാം, അദബ് — 8 കോഴ്സുകൾ പുരോഗതിയും സർട്ടിഫിക്കറ്റും സഹിതം.', canonical: BASE + '/courses/' }) + `
 <main id="main" class="wrap">
-  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>പാഠപരമ്പര</span></nav>
-  <header class="sec-head"><h1>പാഠപരമ്പര</h1><p class="lede">ഓരോ വിഷയവും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും.</p></header>
-  ${cards}
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>കോഴ്സുകൾ</span></nav>
+  <header class="sec-head"><h1>കോഴ്സുകൾ</h1><p class="lede">8 കോഴ്സുകൾ — ഓരോന്നും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും; മുഴുവൻ കഴിഞ്ഞാൽ സർട്ടിഫിക്കറ്റ് print ചെയ്യാം.</p>
+  <p class="course-also">വനിതകൾക്കുള്ള കോഴ്സുകൾ <a href="../sthree/reading-paths/">വനിതകൾക്ക് വിഭാഗത്തിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="../kids/">കുട്ടികൾക്ക് വിഭാഗത്തിൽ</a></p></header>
+  <p class="course-back" hidden><a href="./">← എല്ലാ കോഴ്സുകളും</a></p>
+  <div class="course-grid">${cards}</div>
 </main>
 ${foot(pseudo)}`;
 }

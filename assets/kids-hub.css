@@ -179,3 +179,16 @@ body.kids .k-overall{background:#fffdf7;color:#26221a}
 body.kids .k-unit-banner{background:linear-gradient(120deg,#083325,#0e7a63);color:#fff}
 body.kids .k-unit-banner h3,body.kids .k-unit-banner p{color:#fff}
 @media (prefers-color-scheme:dark){body.kids .k-grid .k-card,body.kids .k-overall{background:#103428;color:#f3ecd9}}
+
+/* Kids course cards 2026-12-28 */
+.k-courses{margin:1.4rem 0}
+.k-course-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(min-width:760px){.k-course-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.k-course-grid{grid-template-columns:repeat(5,1fr)}}
+.k-course-card{text-align:start;background:#fffdf7;border:3px solid var(--course,#0e7a63);border-radius:18px;padding:.9rem;cursor:pointer;font:inherit;color:#26221a;min-height:44px;transition:transform .18s ease}
+.k-course-card:hover{transform:translateY(-3px)}
+.k-course-n{display:block;font-size:.8rem;font-weight:700;color:var(--course,#0e7a63)}
+.k-course-meta{display:block;font-size:.85rem;color:#4a4335;margin:.3rem 0}
+.k-course-bar{display:block;height:10px;background:rgba(0,0,0,.08);border-radius:999px;overflow:hidden}
+.k-course-bar i{display:block;height:100%;background:var(--course,#0e7a63);border-radius:999px}
+@media(prefers-reduced-motion:reduce){.k-course-card{transition:none}}

@@ -65,4 +65,15 @@
       location.href = 'mailto:?subject=' + encodeURIComponent('മനാറ — ചോദ്യം') + '&body=' + encodeURIComponent(build());
     });
   }
+  /* course detail view ?course=<id> */
+  var wanted = new URLSearchParams(location.search).get('course');
+  if (wanted) {
+    var found = false;
+    document.querySelectorAll('.course-card').forEach(function (card) {
+      var show = card.getAttribute('data-course') === wanted;
+      card.hidden = !show; if (show) found = true;
+    });
+    var back = document.querySelector('.course-back');
+    if (back && found) back.hidden = false;
+  }
 })();
