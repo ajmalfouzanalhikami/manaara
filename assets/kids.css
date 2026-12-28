@@ -148,3 +148,54 @@ h1{line-height:1.3}
 .colour-page{margin:0;text-align:center}
 .colour-page svg{width:100%;max-width:300px;background:#fff;border:2px solid var(--k-line);border-radius:14px}
 @media print{.k-head,.k-foot,.game-box .btn,#memory-game,#letter-game{display:none!important}}
+
+/* ============================================================
+   Responsive layer 2026-12-28: mobile <640 · tablet 640–1023 · desktop ≥1024
+   ============================================================ */
+html,body{overflow-x:clip}
+img,svg,video,iframe{max-width:100%}
+img,video{height:auto}
+.k-wrap{width:100%}
+@media (max-width:639px){.k-wrap{padding-inline:16px}}
+@media (min-width:640px) and (max-width:1023px){.k-wrap{padding-inline:24px}}
+@media (min-width:1024px){.k-wrap{padding-inline:32px}}
+
+/* touch targets: big fingers, small fingers */
+.k-nav a,.k-switch,.k-brand,.k-games-link a{min-height:44px;display:inline-flex;align-items:center}
+.k-pager a{display:inline-flex;align-items:center;min-height:44px}
+.qz-opts label{min-height:48px;align-items:center}
+.qz-opts input{width:20px;height:20px;flex:0 0 auto}
+.game-card{min-height:88px;padding:.4rem;overflow-wrap:break-word}
+.letter-opts button,.letter-opts .btn{min-width:56px;min-height:52px;font-size:1.15rem}
+input,select,textarea{font-size:16px}
+
+/* kids header alignment */
+.k-head-in{row-gap:.4rem}
+@media (max-width:639px){
+  .k-brand{font-size:1.05rem}
+  .k-switch{margin-left:auto}
+  .k-nav{gap:.4rem}
+  .k-hero{padding-block:1.7rem .9rem}
+  .k-article{padding-block:1.1rem 2.4rem}
+  .k-pager{flex-direction:column;gap:.4rem}
+  .k-pager .k-next{text-align:left;margin-left:0}
+  .quiz{padding:1rem .9rem 1.1rem}
+  .game-box{padding:.95rem .85rem}
+  .letter-big{font-size:4rem}
+  .memory-grid{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .colour-grid{grid-template-columns:1fr}
+}
+@media (min-width:640px) and (max-width:1023px){
+  .k-grid{grid-template-columns:1fr 1fr;gap:1.1rem}
+  .colour-grid{grid-template-columns:1fr 1fr}
+  .memory-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:1024px){
+  .k-grid{grid-template-columns:repeat(3,1fr)}
+  .colour-grid{grid-template-columns:repeat(3,1fr)}
+}
+.k-card a{height:100%}
+.k-grid{align-items:stretch}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}

@@ -650,3 +650,104 @@ body{font-size:calc(1rem * var(--font-scale))}
 @media print{header.site-head,footer.site-foot,.no-print{display:none!important}.cert{border-color:#a07a34}}
 .ask-form{display:grid;gap:.7rem;max-width:36rem}
 .ask-form input,.ask-form textarea,.ask-form select{font:inherit;padding:.6rem .8rem;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);color:var(--ink)}
+
+/* ============================================================
+   Responsive layer 2026-12-28 (sundus: mobile / tablet / PC)
+   Breakpoints: mobile <640 · tablet 640–1023 · desktop ≥1024
+   Appended last so it wins over earlier layers without edits.
+   ============================================================ */
+html,body{overflow-x:clip}
+img,svg,video,iframe{max-width:100%}
+img,video{height:auto}
+pre{overflow-x:auto;max-width:100%}
+code{overflow-wrap:anywhere}
+.article a{overflow-wrap:break-word}
+.table-wrap{-webkit-overflow-scrolling:touch}
+.table-wrap table{min-width:0}
+@media (max-width:639px){.table-wrap table{font-size:.92rem}.table-wrap th,.table-wrap td{padding:.5rem .55rem}}
+
+/* touch targets ≥44px */
+.btn,.menu-btn,.search-link,.kids-link,.dua-chip,.subnav a,.era-nav a,
+.font-dec,.font-inc,.prayer-head select,.share-row button,.share-row a,
+.d-all a,.sura-link a{min-height:44px}
+.btn,.menu-btn,.search-link,.kids-link,.dua-chip,.subnav a,.era-nav a,
+.font-dec,.font-inc{display:inline-flex;align-items:center;justify-content:center}
+.theme-btn{width:44px;height:44px}
+.nav a{display:inline-flex;align-items:center;min-height:40px}
+.d-list > li > a{min-height:44px;align-items:center}
+.d-subs a{display:flex;align-items:center;min-height:40px}
+.site-foot ul a{display:inline-flex;align-items:center;min-height:36px}
+.sec-card li a{padding-block:11px}
+.story-list a,.sura-list a,.lesson-list a,.tr-subs a{min-height:44px;align-items:center}
+.faq summary{min-height:44px;align-items:center}
+.qz-opts label,.ex-o{min-height:44px}
+input,select,textarea{font-size:16px} /* stops iOS zoom-on-focus */
+
+/* header: drawer on mobile AND tablet, full nav on desktop */
+@media (max-width:1023px){
+  .head-in{grid-template-columns:1fr auto;grid-template-areas:"brand actions" "drawer drawer";row-gap:0}
+  .brand{grid-area:brand}.head-actions{grid-area:actions}
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+  .drawer{grid-area:drawer}
+  .search-link{display:inline-flex}
+}
+@media (max-width:430px){
+  .menu-txt{display:none}
+  .head-actions{gap:.3rem}
+  .font-dec,.font-inc{padding:.35rem .45rem}
+}
+@media (min-width:1024px){
+  .nav{flex-wrap:wrap;overflow:visible;mask-image:none;justify-content:center}
+  .drawer{display:none!important}
+}
+
+/* container + grids per breakpoint */
+.wrap{width:100%}
+@media (max-width:639px){.wrap{padding-inline:16px}}
+@media (min-width:640px) and (max-width:1023px){.wrap{padding-inline:24px}}
+@media (min-width:1024px){.wrap{padding-inline:32px}}
+.sec-grid,.cards,.dua-grid,.other-secs ul,.tr-subs,.story-list{gap:1rem}
+@media (min-width:1024px){
+  main.wrap:not(.article) .cards{grid-template-columns:repeat(3,1fr)}
+  .other-secs ul{grid-template-columns:repeat(3,1fr)}
+  .foot-in{grid-template-columns:1.3fr 1fr;gap:2.5rem}
+}
+@media (min-width:640px) and (max-width:1023px){
+  .dua-grid{grid-template-columns:1fr 1fr}
+  .prayer-list{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:639px){
+  .prayer-list{grid-template-columns:1fr 1fr}
+  .prayer-head{align-items:flex-start;flex-direction:column;gap:.5rem}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+  .share-row .btn,.share-row button{flex:1 1 auto;justify-content:center}
+  .series-nav,.lesson-pager,.sura-nav{gap:.6rem}
+  .series-nav a,.lesson-pager a{max-width:100%}
+  .cert{padding:1.2rem .9rem}
+  .quiz{padding:1.1rem .95rem 1.2rem}
+  figure.quote{padding:14px 15px 12px}
+  figure.quote .ar{font-size:1.38rem}
+  .ayah-ar{font-size:1.3rem}
+  .dua-card .ar{font-size:1.35rem}
+  .timeline{padding-left:1.1rem}
+  .tl-dot{left:-1.65rem}
+}
+
+/* forms never overflow */
+.ask-form{width:100%}
+.ask-form label{display:grid;gap:.3rem}
+.ask-form input,.ask-form textarea,.ask-form select{width:100%;max-width:100%;min-height:44px}
+.search-form input{min-height:48px}
+
+/* smooth, aligned motion */
+.card,.sec-card,.btn,.dua-chip,.subnav a,.era-nav a{transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
+@media (max-width:639px){
+  .head-actions{gap:.3rem;flex-wrap:wrap;justify-content:flex-end}
+  .head-actions .btn{padding:.45rem .7rem;font-size:.9rem}
+  .brand-name{font-size:1.08rem}
+}

@@ -40,3 +40,20 @@
   .k-grid .k-card{background:var(--k-surface)}
   .k-grid .k-card:nth-child(n) .k-card-title{color:var(--k-ink)}
 }
+
+/* ============================================================
+   Responsive layer 2026-12-28 (hub): mobile <640 · tablet 640–1023 · desktop ≥1024
+   ============================================================ */
+@media (max-width:639px){
+  .k-hero{border-radius:20px;padding-inline:1rem;margin-top:.7rem}
+  .k-hero::after{border-radius:22px;padding:.75rem 1rem;font-size:.98rem;max-width:100%}
+  .k-grid{gap:.85rem}
+  .k-card a{padding:1.1rem 1rem 1rem}
+}
+@media (min-width:640px) and (max-width:1023px){
+  .k-hero{padding-inline:1.6rem}
+  .k-grid{gap:1.1rem}
+}
+@media (min-width:1024px){
+  .k-grid{gap:1.25rem}
+}
