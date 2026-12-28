@@ -58,7 +58,7 @@
     };
     form.querySelector('#ask-wa').addEventListener('click', function () {
       if (!form.querySelector('#ask-q').value.trim()) { alert('ചോദ്യം എഴുതുക'); return; }
-      window.open('https://wa.me/?text=' + encodeURIComponent(build()), '_blank', 'noopener');
+      window.open('https://wa.me/918592889845?text=' + encodeURIComponent(build()), '_blank', 'noopener');
     });
     form.querySelector('#ask-mail').addEventListener('click', function () {
       if (!form.querySelector('#ask-q').value.trim()) { alert('ചോദ്യം എഴുതുക'); return; }
