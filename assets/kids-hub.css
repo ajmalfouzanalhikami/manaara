@@ -60,3 +60,13 @@
 
 /* Interactive layer 2026-12-28: real dua bubble replaces CSS ::after */
 .k-hero::after{display:none}
+
+/* Colourful entertainer UI (sundus, 2026-12-28) */
+.k-hero{background:linear-gradient(135deg,#ffe6e6 0%,#fff2cd 30%,#e2f5e9 55%,#e3ecfd 80%,#f3e8fd 100%);border-radius:36px 36px 36px 12px;border:3px solid #fff;box-shadow:0 10px 30px rgba(38,34,26,.12);position:relative;overflow:hidden}
+.k-hero::before{content:"★ ☾ ★ ☾ ★";position:absolute;top:.6rem;right:1rem;color:rgba(185,122,16,.55);font-size:1.3rem;letter-spacing:.6rem;animation:k-float 3.2s ease-in-out infinite}
+.k-grid .k-card{border-radius:28px 28px 28px 10px;border-width:3px;transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s}
+.k-grid .k-card:hover{transform:translateY(-6px) rotate(-1deg) scale(1.02);box-shadow:0 14px 28px rgba(38,34,26,.16)}
+.k-grid .k-card:active{transform:scale(.98)}
+.k-games-link a{display:inline-block;background:linear-gradient(90deg,#e65a5a,#e6a028);color:#fff!important;border-radius:999px;padding:.7rem 1.6rem;font-family:var(--k-head);font-size:1.15rem;text-decoration:none;box-shadow:0 5px 0 rgba(38,34,26,.2);margin:.3rem}
+.k-games-link a:nth-child(2){background:linear-gradient(90deg,#3aa655,#4a7dd6)}
+@media(prefers-reduced-motion:reduce){.k-hero::before{animation:none}.k-grid .k-card{transition:none}}

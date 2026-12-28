@@ -770,7 +770,7 @@ function renderKidsHome() {
     <p class="k-lede">ഇവിടെ ഓരോ പേജിലും ഒരു കാര്യം മാത്രം. വായിച്ചു തുടങ്ങാം.</p>
     <span class="k-hero-rule" aria-hidden="true">${MOTIF.rule()}</span>
   </section>
-  <p class="k-games-link"><a href="games/">കളികൾ കളിക്കാം ★</a></p>
+  <p class="k-games-link"><a href="games/">കളികൾ കളിക്കാം ★</a> <a href="letters/">അറബി അക്ഷരങ്ങൾ</a></p>
   <ul class="k-grid">${cards}</ul>
 </main>
 ${kidsFoot()}`;
@@ -1226,6 +1226,19 @@ function renderKidsGames() {
 ${kidsFoot()}`;
 }
 
+
+function renderKidsLetters() {
+  const pseudo = { slug: 'letters', section: 'kids', depth: 2, title: 'അറബി അക്ഷരങ്ങൾ' };
+  return kidsHead({ page: pseudo, title: 'അറബി അക്ഷരങ്ങൾ | മനാറ കുട്ടികൾക്ക്', desc: '28 അറബി അക്ഷരങ്ങൾ: പേര്, ശബ്ദം, ഉദാഹരണ വാക്ക്, വരച്ചു പഠിക്കാം.', canonical: BASE + '/kids/letters/' }) + `
+<main id="main" class="k-wrap">
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>അറബി അക്ഷരങ്ങൾ</span></nav>
+  <h1 class="k-games-title">അറബി അക്ഷരങ്ങൾ</h1>
+  <p>ഒരു അക്ഷരം തൊടൂ. പേരും ശബ്ദവും വാക്കും കാണാം. താഴെ വിരൽ കൊണ്ട് വരച്ചു പഠിക്കാം.</p>
+  <div id="kids-letters"></div>
+</main>
+${kidsFoot()}`;
+}
+
 /* ---------- write ---------- */
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
@@ -1335,6 +1348,7 @@ write('search-index.json', JSON.stringify([
   { path: '/courses/', title: 'പാഠപരമ്പര', desc: 'അഖീദ, ഫിഖ്ഹ്, ചരിത്രം ക്രമത്തിൽ വായിക്കാം.', sec: '', k: 'course patham padam' },
   { path: '/community/', title: 'ചോദ്യങ്ങളും ഉത്തരങ്ങളും', desc: 'ചോദ്യം അയയ്ക്കുക.', sec: '', k: 'question chodyam community' },
   { path: '/kids/games/', title: 'കളികൾ', desc: 'കുട്ടികൾക്കുള്ള കളികൾ.', sec: 'കുട്ടികൾക്ക്', k: 'kids games kali' },
+  { path: '/kids/letters/', title: 'അറബി അക്ഷരങ്ങൾ', desc: '28 അറബി അക്ഷരങ്ങൾ വരച്ചു പഠിക്കാം.', sec: 'കുട്ടികൾക്ക്', k: 'kids arabic letters aksharam alphabet' },
 ]));
 write('tree/index.html', renderTree());
 write('dua/index.html', renderDua());
@@ -1344,6 +1358,7 @@ write('hijri/index.html', renderHijri());
 write('courses/index.html', renderCourses());
 write('community/index.html', renderCommunity());
 write('kids/games/index.html', renderKidsGames());
+write('kids/letters/index.html', renderKidsLetters());
 for (const s of SECTIONS) write(`${s.dir}/index.html`, s.shell === 'sthree' ? renderSthreeHub(s) : renderSection(s));
 for (const s of SECTIONS) if (s.shell === 'sthree') for (const sub of (s.subsections || [])) write(`${s.dir}/${sub.key}/index.html`, renderSthreeSub(s, sub));
 for (const p of pages) write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, p.section === 'sthree' ? renderSthreePage(p) : (p.kind === 'article' ? renderArticle(p) : renderPage(p)));

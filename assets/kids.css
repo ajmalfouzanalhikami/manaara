@@ -253,3 +253,75 @@ input,select,textarea{font-size:16px}
 .k-match-hint,.k-match-status{text-align:center}
 @media(max-width:639px){.k-mascot{width:62px;height:62px}.k-mascot-bubble{right:70px}}
 @media(prefers-reduced-motion:reduce){.k-mascot.bounce,.k-mascot.wiggle,.k-match-sound.shake{animation:none}.k-flash-inner,.k-dua-bubble,.k-step a{transition:none}}
+
+/* Kids interactive 2 (2026-12-28): letters, numbers, puzzle, story, challenge, parent */
+.k-letters-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1rem 0}
+@media(min-width:640px){.k-letters-grid{grid-template-columns:repeat(7,1fr)}}
+.k-letter-btn{min-height:64px;border:2px solid var(--k-line);border-radius:16px;background:var(--k-surface);color:var(--k-ink);cursor:pointer;font-size:1.7rem;line-height:1.2}
+.k-letter-btn small{display:block;font-size:.8rem;color:var(--k-muted)}
+.k-letter-btn.picked{border-color:var(--k-accent);background:var(--k-bg2)}
+.k-letter-panel{background:var(--k-surface);border:2px solid var(--k-line);border-radius:20px;padding:1.2rem;text-align:center;margin-bottom:2rem}
+.k-letter-big{font-size:6rem;line-height:1.2;color:var(--k-accent)}
+.k-letter-name{font-family:var(--k-head);margin:.2rem 0}
+.k-letter-word{font-size:2.6rem;margin:.4rem 0}
+.k-trace{width:min(320px,90vw);height:auto;aspect-ratio:1;border:2px dashed var(--k-accent2);border-radius:16px;background:#fff;touch-action:none}
+.k-num-stage{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;min-height:64px;margin:1rem 0}
+.k-num-obj svg{width:52px;height:52px}
+.k-num-opts{display:flex;gap:.8rem;justify-content:center}
+.k-num-btn{min-width:72px;min-height:72px;font-size:2.2rem;border:2px solid var(--k-line);border-radius:18px;background:var(--k-surface);color:var(--k-ink);cursor:pointer}
+.k-num-btn.right{border-color:#2e7d32;background:#e3f2e3}.k-num-btn.wrong{border-color:#b3261e;background:#fbe7e5}
+.k-puzzle-board{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:420px;margin:1rem auto}
+.k-puzzle-tile{position:relative;aspect-ratio:1;overflow:hidden;border:2px solid var(--k-line);border-radius:8px;padding:0;background:#fff;cursor:pointer;min-height:44px}
+.k-puzzle-tile.picked{border-color:var(--k-accent2);outline:3px solid var(--k-accent2)}
+.k-puzzle-inner{position:absolute;inset:0;width:300%;height:300%;display:block}
+.k-puzzle-inner svg{width:100%;height:100%;display:block}
+.k-story{position:fixed;inset:0;background:rgba(20,30,25,.72);display:flex;align-items:center;justify-content:center;z-index:60;padding:1rem}
+.k-story-card{background:var(--k-bg);color:var(--k-ink);border-radius:24px;max-width:560px;width:100%;padding:1.6rem;max-height:88vh;overflow:auto}
+.k-story-text{font-size:1.35rem;line-height:2;min-height:8rem}
+.k-story-dots{display:flex;gap:.35rem;justify-content:center;margin:1rem 0;flex-wrap:wrap}
+.k-story-dots span{width:10px;height:10px;border-radius:50%;background:var(--k-line)}
+.k-story-dots span.on{background:var(--k-accent)}
+.k-story-nav{display:flex;gap:.6rem;justify-content:space-between;flex-wrap:wrap}
+.k-story-nav .btn{min-height:48px}
+.k-story-open{margin-bottom:1rem;min-height:48px}
+.k-challenge{background:linear-gradient(135deg,var(--k-bg2),var(--k-surface));border:2px solid var(--k-accent2);border-radius:20px;padding:1.1rem 1.3rem;margin:1.2rem 0;display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.k-challenge h2{font-family:var(--k-head);margin:0;width:100%}
+.k-challenge p{margin:0;flex:1 1 200px;font-size:1.15rem}
+.k-challenge .btn{min-height:48px}
+.k-parent{background:var(--k-surface);border:2px solid var(--k-line);border-radius:20px;padding:1.2rem 1.4rem;margin:2rem 0 3rem}
+.k-parent h2{font-family:var(--k-head)}
+.k-parent-stats{line-height:2}
+@media print{body.kids .k-head,body.kids .k-foot,body.kids .k-grid,body.kids .k-hero,body.kids .k-challenge,body.kids .k-stickers{display:none!important}.k-parent{border:none}}
+
+/* Colourful entertainer UI (sundus, 2026-12-28) */
+body.kids{background:
+ radial-gradient(circle at 12% 8%,rgba(242,193,78,.35) 0 90px,transparent 91px),
+ radial-gradient(circle at 88% 22%,rgba(230,90,90,.22) 0 70px,transparent 71px),
+ radial-gradient(circle at 78% 78%,rgba(90,140,230,.20) 0 100px,transparent 101px),
+ radial-gradient(circle at 8% 86%,rgba(90,190,140,.24) 0 80px,transparent 81px),
+ var(--k-bg)}
+body.kids .k-head{background:linear-gradient(90deg,#ffe6e6,#fff2cd,#e2f5e9,#e3ecfd,#f3e8fd);border-bottom:4px solid transparent;border-image:linear-gradient(90deg,#e65a5a,#e6a028,#3aa655,#4a7dd6,#9b59d0) 1}
+body.kids h1,body.kids .k-games-title{background:linear-gradient(90deg,#c23b3b,#b97a10,#1f6b5e,#3559a8,#7d3fa3);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.kids .btn{border-radius:999px;min-height:48px;padding:.6rem 1.4rem;font-family:var(--k-head);font-size:1.05rem;box-shadow:0 4px 0 rgba(38,34,26,.18);transition:transform .18s cubic-bezier(.34,1.56,.64,1),box-shadow .18s}
+body.kids .btn:hover{transform:translateY(-3px) scale(1.03)}
+body.kids .btn:active{transform:translateY(2px) scale(.98);box-shadow:0 1px 0 rgba(38,34,26,.18)}
+body.kids .game-box{border-radius:28px;border-width:3px;box-shadow:0 8px 24px rgba(38,34,26,.10)}
+body.kids .game-box:nth-of-type(4n+1){border-color:#e65a5a;background:linear-gradient(180deg,#fff5f5,var(--k-surface))}
+body.kids .game-box:nth-of-type(4n+2){border-color:#e6a028;background:linear-gradient(180deg,#fffaf0,var(--k-surface))}
+body.kids .game-box:nth-of-type(4n+3){border-color:#3aa655;background:linear-gradient(180deg,#f2fbf4,var(--k-surface))}
+body.kids .game-box:nth-of-type(4n+4){border-color:#4a7dd6;background:linear-gradient(180deg,#f2f6fe,var(--k-surface))}
+body.kids .k-nav a{border-radius:999px;border-width:2px}
+body.kids .k-nav a:nth-child(4n+1){border-color:#e65a5a}body.kids .k-nav a:nth-child(4n+2){border-color:#e6a028}
+body.kids .k-nav a:nth-child(4n+3){border-color:#3aa655}body.kids .k-nav a:nth-child(4n+4){border-color:#4a7dd6}
+.k-mascot{width:96px;height:96px;animation:k-float 3.2s ease-in-out infinite}
+@keyframes k-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+.k-letter-btn{border-radius:22px 22px 22px 6px;transition:transform .18s cubic-bezier(.34,1.56,.64,1)}
+.k-letter-btn:nth-child(7n+1){background:#ffe6e6}.k-letter-btn:nth-child(7n+2){background:#fff2cd}
+.k-letter-btn:nth-child(7n+3){background:#e2f5e9}.k-letter-btn:nth-child(7n+4){background:#e3ecfd}
+.k-letter-btn:nth-child(7n+5){background:#f3e8fd}.k-letter-btn:nth-child(7n+6){background:#ffe9f3}
+.k-letter-btn:nth-child(7n+7){background:#e0f5f2}
+.k-letter-btn:hover{transform:translateY(-4px) rotate(-2deg) scale(1.06)}
+.k-num-btn{border-radius:24px 24px 24px 8px}
+.k-num-btn:nth-child(1){background:#ffe6e6}.k-num-btn:nth-child(2){background:#e2f5e9}.k-num-btn:nth-child(3){background:#e3ecfd}
+@media(max-width:639px){.k-mascot{width:76px;height:76px}}
+@media(prefers-reduced-motion:reduce){.k-mascot{animation:none}body.kids .btn,body.kids .k-letter-btn{transition:none}}
