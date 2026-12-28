@@ -124,7 +124,10 @@ def main(argv):
             continue
         slug = str(meta.get('slug') or '').strip()
         if not slug:
-            slug = re.sub(r'\.md$', '', os.path.basename(f)).rsplit('-', 1)[0]
+            stem = re.sub(r'\.md$', '', os.path.basename(f))
+            # a desk file may carry an 8-hex hash suffix; drop only that, never
+            # the last word of a real slug (aqeeda-athisthanam must stay whole)
+            slug = re.sub(r'-[0-9a-f]{8}$', '', stem)
         slug = slug.split('/')[-1].strip()
         if not slug:
             skipped.append((os.path.basename(f), 'no slug'))
