@@ -2048,7 +2048,7 @@ fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.
 const HELD = new Set(TREE.filter((t) => !NUM.has(t.dir)).flatMap((t) => [t.dir, ...(t.subs || [])]));
 const INTERNAL = new Set(['adab/elements-demo', 'parichayam']);
 /* redirect stubs: old source-marked URLs that must never appear in the sitemap */
-const REDIRECTS = [['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/']]
+const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/']]
 const REDIRECT_SET = new Set(REDIRECTS.map(([from]) => from));
 const pageByUrl = new Map(pages.map((p) => [urlOf(p), p]));
 for (const p of kidsPages) pageByUrl.set(`/kids/${p.slug}/`, p);
@@ -2137,6 +2137,11 @@ const PORTALS = ['islamqa', 'dorar', 'binbaz', 'alukah', 'sunnah.com', 'sultan.o
   'islamweb', 'fatwa-online', 'islamway', 'albayan', 'almeshkat', 'hadith.islam', 'shamela',
   'islamport', 'rasoulallah', 'kalemasunnah', 'islamhouse', 'archive.org', 'youtube.com',
   'facebook.com', 'twitter.com', 'x.com', 'wikipedia'];
+/* Two sibling projects of the same institute are named on purpose: the women's
+   course (സിദ്ര) and the kids' course (റുമ്മാൻ), both Rushd sites. Their domains
+   are allowed where the build links them, and only there. Everything else in
+   PORTALS stays forbidden. */
+const ALLOWED_HOSTS = ['sidra-women.pages.dev', 'rumman-kids.pages.dev'];
 const portalHits = new Map();
 const SKIP_GUARD = !!process.env.SKIP_GUARD;
 (function scanPortals(dir = DIST, rel = '') {
@@ -2149,7 +2154,8 @@ const SKIP_GUARD = !!process.env.SKIP_GUARD;
     let raw = fs.readFileSync(full, 'utf8');
     raw = raw.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
     const text = raw.replace(/<[^>]*>/g, ' ').replace(/&[a-z]+;/gi, ' ').toLowerCase();
-    const found = PORTALS.filter((p) => text.includes(p));
+    const scanned = ALLOWED_HOSTS.reduce((acc, h) => acc.split(h).join(' '), text);
+    const found = PORTALS.filter((p) => scanned.includes(p));
     const TLD = /\.(?:com|org|net|sa|ae|cloud|io|dev|co|in|info|edu|me|app|site|xyz|tv)$/;
     const domains = [...new Set(text.split(/[^a-z0-9.-]+/).filter((t) => t.includes('.') && TLD.test(t)))].slice(0, 8);
     if (found.length) portalHits.set(r, found);
