@@ -48,6 +48,18 @@ ERAS = [('സ്വഹാബ', 'sahabah'), ('താബിഉ', 'tabiun'), ('ത�
         ('പണ്ഡിത', 'ulama'), ('ഉലമ', 'ulama')]
 KNOWN_ERAS = {'seerah', 'sahabah', 'tabiun', 'ulama', 'kerala', 'india', 'islamic'}
 
+# Slugs retired on purpose (duplicates merged, or old source-marked URLs).
+# Each has a redirect in build.mjs. The placer must never bring one back.
+RETIRED = {
+    'aqeeda-parinamavadam', 'pariharam-mathalayanamo-ep110', 'swargathil-aar',
+    'fiqh-drushti-corrected', 'bahubharyathvam-charcha-cheyyappedumbol-ep110',
+    'ep163-janassankhya-vazhapazham-full', 'janassankhya-vazhapazham-full',
+    'quran-vivadangal-spotlight-157', 'kerala-social-history-20c',
+    'kerala-milad-2026-12-28', 'kerala-music-2026-12-28', 'tarikh-baghdad',
+    'tarikh-birmingham-quran', 'tarikh-hijrah', 'tarikh-usul-fiqh',
+    'hiv-bhayappeduthunna-kanakkukal-ep122', 'ella-mathangalum',
+}
+
 
 def parse(src):
     t = open(src, encoding='utf-8').read()
@@ -68,13 +80,25 @@ def parse(src):
     return meta, body
 
 
-def main():
-    placed, skipped, received = {}, [], 0
-    files = sorted(glob.glob(DL + '*.md'), key=os.path.getmtime)
-    cutoff = datetime.datetime(2026, 12, 28, 0, 0).timestamp()
-    for f in files:
-        if os.path.getmtime(f) < cutoff:
-            continue
+def main(argv):
+    """Place pages. One path means one page; the whole folder needs --all.
+
+    Nothing is overwritten unless --replace is passed, and nothing is written
+    at all under --dry-run, which lists what would happen instead."""
+    paths = [a for a in argv if not a.startswith('-')]
+    dry = '--dry-run' in argv
+    replace = '--replace' in argv
+    all_mode = '--all' in argv
+    if not paths and not all_mode:
+        print('usage: place-pages.py FILE [FILE...] [--dry-run] [--replace]')
+        print('       place-pages.py --all [--dry-run] [--replace]   # whole delivery folder')
+        return 2
+    if all_mode and not paths:
+        cutoff = datetime.datetime(2026, 12, 28, 0, 0).timestamp()
+        paths = [f for f in sorted(glob.glob(DL + '*.md'), key=os.path.getmtime)
+                 if os.path.getmtime(f) >= cutoff]
+    placed, skipped, touched, overwritten, received = {}, [], [], [], 0
+    for f in paths:
         received += 1
         p = parse(f)
         if not p:
@@ -86,14 +110,14 @@ def main():
         if not sec and meta.get('era'):
             sec = 'tarikh'
         if sec not in SECTIONS:
-            if sec:
-                skipped.append((os.path.basename(f), sec))
+            skipped.append((os.path.basename(f), sec or 'no section'))
             continue
         slug = str(meta.get('slug') or '').strip()
         if not slug:
             slug = re.sub(r'\.md$', '', os.path.basename(f)).rsplit('-', 1)[0]
         slug = slug.split('/')[-1].strip()
         if not slug:
+            skipped.append((os.path.basename(f), 'no slug'))
             continue
         meta['slug'] = slug
         meta.setdefault('seoTitle', meta.get('title', ''))
@@ -109,19 +133,41 @@ def main():
         if others:
             slug += '-' + sec
             meta['slug'] = slug
+        if slug in RETIRED:
+            skipped.append((os.path.basename(f), 'retired slug ' + slug))
+            continue
         dest = os.path.join(ROOT, 'content', sec, slug + '.md')
+        rel = os.path.relpath(dest, ROOT)
+        if os.path.exists(dest) and not replace:
+            overwritten.append(rel)
+            print('  would overwrite, left alone:', rel)
+            continue
+        if dry:
+            placed.setdefault(sec, []).append(slug)
+            print('  would place:', rel)
+            continue
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
         open(dest, 'w', encoding='utf-8').write(
             '---\n' + json.dumps(meta, ensure_ascii=False) + '\n---\n' + body + '\n')
         placed.setdefault(sec, []).append(slug)
-    for s in sorted(placed):
-        print(s, len(placed[s]))
+        touched.append(rel)
+    print()
+    for s2 in sorted(placed):
+        print(' ', s2, len(placed[s2]))
     total = sum(len(v) for v in placed.values())
-    print('RECEIVED', received, 'PLACED', total, 'SKIPPED', len(skipped))
+    mode = 'DRY RUN' if dry else 'WROTE'
+    print(f'{mode}: received {received}, placed {total}, left alone {len(overwritten)}, skipped {len(skipped)}')
+    if touched:
+        print('files written:')
+        for t in touched:
+            print('  ', t)
     for name, why in skipped[:20]:
         print('  skipped', name, '->', why)
     if len(skipped) > 20:
         print('  ... and', len(skipped) - 20, 'more')
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    import sys
+    raise SystemExit(main(sys.argv[1:]))
