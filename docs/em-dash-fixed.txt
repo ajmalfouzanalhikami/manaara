@@ -44,8 +44,8 @@ arabi/arabi-patham-27:seoTitle	1
 arabi/arabi-patham-28	4
 arabi/arabi-patham-29	1
 arabi/arabi-patham-32	2
-arabi/arabi-patham-35	2
-arabi/arabi-patham-40	3
+arabi/arabi-patham-33	2
+arabi/arabi-patham-36	3
 sthree/aarthava-aradhana	1
 sthree/ariv-nedunna-sthree	1
 sthree/garbha-week-guide	1
