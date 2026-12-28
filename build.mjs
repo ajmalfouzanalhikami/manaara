@@ -58,7 +58,7 @@ for (const s of SECTIONS) {
   }
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
-for (const f of (fs.existsSync(pagesDir) ? fs.readdirSync(pagesDir) : []).filter((f) => f.endsWith('.md'))) {
+for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
   const { meta, body } = parseFile(path.join(pagesDir, f));
   pages.push({ ...meta, body, section: null, kind: 'page' });
 }
@@ -81,7 +81,7 @@ for (const p of pages) {
 
 const bySlug = new Map();
 for (const p of pages) {
-  if (!p.slug) throw new Error('Page without slug: ' + p.title);
+  if (!p.slug) { p.slug = path.basename(p.file || '', '.md'); console.warn('slug derived for', p.title, '->', p.slug); }
   if (bySlug.has(p.slug)) throw new Error('Duplicate slug: ' + p.slug);
   bySlug.set(p.slug, p);
 }
@@ -690,6 +690,7 @@ function kidsFoot() {
     <p><a href="../">വലിയവർക്കുള്ള സൈറ്റിലേക്ക് മടങ്ങുക</a></p>
   </div>
 </footer>
+<script src="../assets/app.js" defer></script>
 </body>
 </html>`;
 }
@@ -733,7 +734,9 @@ function exerciseHtml(key, items, kids = false) {
 }
 
 function quizHtml(key, items, kids) {
-  return exerciseHtml(key, items, kids);
+  const data = (items && items.length) ? items : ((QUIZ.kids || {})[key] || []);
+  if (!data.length) return '';
+  return exerciseHtml(key, data, kids);
 }
 function _oldQuiz(key, items, kids) {
   if (!items || !items.length) return '';
@@ -1107,42 +1110,6 @@ for (const [from, to] of [['uruvikal', '../'], ['parichayam', '../']]) {
   fs.mkdirSync(path.join(DIST, from), { recursive: true });
   fs.writeFileSync(path.join(DIST, from, 'index.html'), `<!doctype html><html lang="ml"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${BASE}/"><title>${esc(cfg.name)}</title></head><body><p><a href="${to}">${esc(cfg.name)}</a></p></body></html>`);
 }
-/* ---------- static passthrough ----------
-   Files under static/ are copied into dist/ verbatim, after the generated
-   pages. This carries pages that exist on the live site but have not yet been
-   added to content/ as markdown, so a migration build cannot drop them. */
-const STATIC_DIR = path.join(ROOT, 'static');
-if (fs.existsSync(STATIC_DIR)) fs.cpSync(STATIC_DIR, DIST, { recursive: true });
-/* keep passthrough pages in the sitemap so a migration does not drop them from search */
-if (fs.existsSync(STATIC_DIR)) {
-  const smPath = path.join(DIST, 'sitemap.xml');
-  let sm = fs.readFileSync(smPath, 'utf8');
-  const extra = [];
-  for (const dir of fs.readdirSync(STATIC_DIR, { withFileTypes: true })) {
-    if (!dir.isDirectory()) continue;
-    const walk = (rel) => {
-      for (const e of fs.readdirSync(path.join(STATIC_DIR, rel), { withFileTypes: true })) {
-        const r = rel + '/' + e.name;
-        if (e.isDirectory()) walk(r);
-        else if (e.name === 'index.html') {
-          const loc = BASE + '/' + r.replace(/index\.html$/, '');
-          if (!sm.includes('<loc>' + loc + '</loc>')) extra.push(loc);
-        }
-      }
-    };
-    walk(dir.name);
-  }
-  for (const hub of ['kids']) {
-    const loc = BASE + '/' + hub + '/';
-    if (fs.existsSync(path.join(DIST, hub, 'index.html')) && !sm.includes('<loc>' + loc + '</loc>')) extra.push(loc);
-  }
-  if (extra.length) {
-    sm = sm.replace('</urlset>', extra.map((l) => `  <url><loc>${l}</loc><lastmod>${BUILD_DATE}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`).join('\n') + '\n</urlset>');
-    fs.writeFileSync(smPath, sm);
-    console.log(`sitemap: added ${extra.length} passthrough URLs`);
-  }
-}
-
 write('.nojekyll', '');
 
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
