@@ -381,6 +381,7 @@ function foot(page) {
 <script src="${r}assets/prayer.js" defer></script>
 <script src="${r}assets/dua.js" defer></script>
 <script src="${r}assets/courses.js" defer></script>
+<script src="${r}assets/course-exam.js" defer></script>
 <script>(function(){var b=document.querySelector('.theme-btn');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement;var cur=d.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var next=cur==='dark'?'light':'dark';d.dataset.theme=next;try{localStorage.setItem('ik-theme',next)}catch(e){}});})();</script>
 </body>
 </html>`;
@@ -756,6 +757,7 @@ function kidsFoot() {
 <script src="/assets/kids-interactive.js" defer></script>
 <script src="/assets/kids-leaderboard.js" defer></script>
 <script src="/assets/kids-path.js" defer></script>
+<script src="/assets/course-exam.js" defer></script>
 </body>
 </html>`;
 }
@@ -897,6 +899,7 @@ function sthreeFoot() {
 </div></footer>
 <script src="/assets/app.js" defer></script>
 <script src="/assets/sthree.js" defer></script>
+<script src="/assets/course-exam.js" defer></script>
 </body></html>`;
 }
 
@@ -1203,7 +1206,7 @@ function renderCourses() {
   return head({ page: pseudo, title: `കോഴ്സുകൾ | ${cfg.name}`, desc: 'അഖീദ, ഫിഖ്ഹ്, സീറത്ത്, ഖുർആൻ, ഹദീസ്, അറബി, കേരള ഇസ്‌ലാം, അദബ് — 8 കോഴ്സുകൾ പുരോഗതിയും സർട്ടിഫിക്കറ്റും സഹിതം.', canonical: BASE + '/courses/' }) + `
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>കോഴ്സുകൾ</span></nav>
-  <header class="sec-head"><h1>കോഴ്സുകൾ</h1><p class="lede">8 കോഴ്സുകൾ — ഓരോന്നും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും; മുഴുവൻ കഴിഞ്ഞാൽ സർട്ടിഫിക്കറ്റ് print ചെയ്യാം.</p>
+  <header class="sec-head"><h1>കോഴ്സുകൾ</h1><p class="lede">8 കോഴ്സുകൾ — ഓരോന്നും ക്രമത്തിൽ വായിക്കുക. വായിച്ചു തീർന്ന പാഠം അടയാളപ്പെടുത്തിയാൽ പുരോഗതി ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും; മുഴുവൻ കഴിഞ്ഞാൽ അവസാന പരീക്ഷ; 90%-ന് മുകളിൽ മാർക്ക് കിട്ടിയാൽ സർട്ടിഫിക്കറ്റ് download ചെയ്യാം.</p>
   <p class="course-also">വനിതകൾക്കുള്ള കോഴ്സുകൾ <a href="../sthree/reading-paths/">വനിതകൾക്ക് വിഭാഗത്തിൽ</a> · കുട്ടികളുടെ 100-level കോഴ്സുകൾ <a href="../kids/">കുട്ടികൾക്ക് വിഭാഗത്തിൽ</a></p></header>
   <p class="course-back" hidden><a href="./">← എല്ലാ കോഴ്സുകളും</a></p>
   <div class="course-grid">${cards}</div>

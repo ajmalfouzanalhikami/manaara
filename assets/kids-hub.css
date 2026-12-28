@@ -192,3 +192,18 @@ body.kids .k-unit-banner h3,body.kids .k-unit-banner p{color:#fff}
 .k-course-bar{display:block;height:10px;background:rgba(0,0,0,.08);border-radius:999px;overflow:hidden}
 .k-course-bar i{display:block;height:100%;background:var(--course,#0e7a63);border-radius:999px}
 @media(prefers-reduced-motion:reduce){.k-course-card{transition:none}}
+
+/* Course final exam + 90% certificate 2026-12-28 */
+.exam-box{margin-top:1.2rem;border:2px dashed var(--gold,#c9a24b);border-radius:14px;padding:1rem 1.1rem;background:var(--surface,#fffdf7)}
+.exam-box h3{margin:.2rem 0 .5rem}
+.exam-q{border:1px solid var(--line,#e3dcc8);border-radius:12px;padding:.8rem 1rem;margin:.8rem 0}
+.exam-q legend{font-weight:700;padding:0 .4rem}
+.exam-opt{display:block;padding:.55rem .7rem;margin:.35rem 0;border-radius:10px;cursor:pointer;min-height:44px}
+.exam-opt:hover{background:rgba(201,162,75,.12)}
+.exam-mistakes li{margin-bottom:1rem}
+.exam-cert{border:2px solid var(--gold,#c9a24b);border-radius:12px;padding:1rem;margin:1rem 0;text-align:center}
+.exam-name{min-height:44px;padding:.4rem .6rem}
+@media print{.exam-box{display:none!important}}
+
+.k-exam-wrap{grid-column:1/-1}
+.k-exam-wrap .exam-box{background:#fffdf7;color:#26221a}

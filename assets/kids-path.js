@@ -50,6 +50,7 @@
   }
   var ageKey = get('manaara-kids-age', null);
   var UNITS = buildBand(ageKey || '7-8');
+  window.ManaaraKidsUnits = UNITS;
   var age = AGE[ageKey] || null;
   var startLevel = get('manaara-kids-start-level', 1);
   var LEVELS_XP = [[0, 'തുടക്കക്കാരൻ'], [100, 'പഠിതാവ്'], [300, 'നക്ഷത്രം'], [600, 'ചന്ദ്രൻ'], [1000, 'വിളക്ക്'], [1500, 'മനാറ താരം']];
