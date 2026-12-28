@@ -904,7 +904,6 @@ function foot(page) {
 </footer>
 <script src="${r}assets/app.js" defer></script>
 <script src="${r}assets/bookmarks.js" defer></script>
-<script src="${r}assets/prayer.js" defer></script>
 <script src="${r}assets/dua.js" defer></script>
 <script src="${r}assets/courses.js" defer></script>
 <script src="${r}assets/course-exam.js" defer></script>
@@ -1190,15 +1189,6 @@ function renderHome() {
       </aside>
     </div>
   </section>
-  <section class="wrap prayer-wrap"><div class="prayer-widget" data-prayer>
-    <div class="prayer-head"><h2>നമസ്കാര സമയം</h2>
-    <label class="sr-only" for="prayer-city">ജില്ല</label>
-    <select id="prayer-city" data-prayer-city></select>
-    <button type="button" class="prayer-geo" data-prayer-geo hidden>എന്റെ സ്ഥലം</button></div>
-    <p class="prayer-next" role="status" data-prayer-next></p>
-    <ul class="prayer-list" data-prayer-list></ul>
-    <p class="prayer-note">സമയങ്ങൾ കണക്കുകൂട്ടിയതാണ്; പ്രാദേശിക പള്ളിയിലെ സമയം ഉറപ്പാക്കുക. <a href="namaskaram-samayam/">ജില്ല തിരിച്ചുള്ള സമയങ്ങൾ</a></p>
-  </div></section>
   <section class="wrap home-secs">
     <h2 class="sr-only">വിഭാഗങ്ങൾ</h2>
     <ul class="sec-grid">${secCards}</ul>
@@ -2061,7 +2051,6 @@ function sitemapDirs(dir = DIST, rel = '') {
     return e.name === 'index.html' && !HELD.has(rel.replace(/\/$/, '')) && !INTERNAL.has(rel.replace(/\/$/, '')) && !REDIRECT_SET.has(rel.replace(/\/$/, '')) ? [rel] : [];
   });
 }
-write('namaskaram-samayam/index.html', renderPrayerPage());
 const urls = [
   { loc: BASE + '/', lastmod: BUILD_DATE, priority: '1.0' },
   ...sitemapDirs().map((d) => {

@@ -927,13 +927,108 @@ input,select,textarea{font-size:16px} /* stops iOS zoom-on-focus */
 .course-card li label{display:flex;align-items:center;gap:.55rem;min-height:44px}
 .course-card li label a{display:inline-flex;align-items:center;min-height:44px;flex:1}
 
-/* About page: the Institute's mark, once, centred, with the kit's clear space
-   (letter R height = 0.41 of the displayed width) on all four sides. In dark
-   theme the mark keeps the kit's cream ground so the colour version is never on
-   a dark surface. */
-.about-logo{display:block;text-align:center;margin:0}
-.about-logo img{display:inline-block;box-sizing:content-box;width:180px;height:auto;padding:74px;background:transparent}
-@media (min-width:561px){.about-logo img{width:230px;padding:94px}}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .about-logo img{background:#F7F3EB}}
-html[data-theme="dark"] .about-logo img{background:#F7F3EB}
+/* ============================================================
+   Alignment layer 2026-12-28
+   One centred container, compact sticky header, equal cards,
+   no horizontal overflow, anchors clear of the header.
+   ============================================================ */
+:root{--container:74rem;--gutter:1.15rem;--header-h:7.5rem}
+@media(min-width:760px){:root{--gutter:1.75rem}}
+html{scroll-padding-top:calc(var(--header-h) + 1rem)}
+body{overflow-x:clip;min-width:0}
+main,section,header,footer,article,aside,nav,div,li{min-width:0}
+img,svg,video,iframe,table{max-width:100%}
+img,svg{display:block}
+.wrap{width:min(100%,var(--container));max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+p,li,dd{max-width:none}
+.article p,.article li,.art-body p,.art-body li{max-width:var(--measure)}
+h1,h2,h3,h4,[id]{scroll-margin-top:calc(var(--header-h) + 1rem)}
 
+/* compact sticky header: brand and actions first row, nav second row */
+.site-head{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(6px)}
+.head-in{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"brand actions" "nav nav";align-items:center;column-gap:1rem;row-gap:.15rem;min-height:0;padding-block:.45rem .35rem}
+.brand{grid-area:brand;white-space:nowrap}
+.head-actions{grid-area:actions;display:flex;align-items:center;justify-content:flex-end;gap:.4rem;flex-wrap:nowrap;background:transparent;padding:0}
+.head-actions .btn{padding:.45rem .75rem;white-space:nowrap}
+.nav{grid-area:nav;display:flex;flex-wrap:wrap;justify-content:center;gap:.1rem .15rem;overflow:visible;mask-image:none;padding:.15rem 0 .3rem;border-top:1px solid var(--line-2)}
+.nav a{min-height:38px;padding:.28rem .55rem;font-size:.9rem;white-space:nowrap}
+.drawer{width:min(100%,var(--container));margin-inline:auto;padding-inline:var(--gutter);max-height:calc(100dvh - var(--header-h));overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:1023px){
+  :root{--header-h:4.5rem}
+  .head-in{grid-template-areas:"brand actions"}
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+  .drawer{grid-column:1/-1}
+}
+@media(max-width:720px){
+  .saved-link{display:none}
+  .head-actions .btn{padding:.42rem .6rem;font-size:.9rem}
+}
+@media(max-width:520px){
+  :root{--gutter:1rem}
+  .font-dec,.font-inc{display:none}
+  .search-link{display:none}
+  .brand-name{font-size:1.05rem}
+  .head-actions{gap:.3rem}
+}
+
+/* hero aligned at every width */
+.hero-in{display:grid;grid-template-columns:1fr;gap:1.4rem;align-items:center;padding-block:clamp(2rem,5vw,3.6rem)}
+.hero-copy{max-width:42rem}
+.hero h1{max-width:22ch}
+.hero-lede{max-width:52ch}
+.hero-actions{align-items:center}
+.hero-panel{background:var(--surface);border:1px solid var(--line-2);border-radius:16px;padding:1rem 1.1rem;box-shadow:var(--shadow);width:100%}
+.hero-panel p{margin:0 0 .5rem;font-size:.85rem;letter-spacing:.08em;color:var(--muted);font-weight:700}
+.hero-panel ul{list-style:none;margin:0;padding:0;display:grid}
+.hero-panel li{margin:0}
+.hero-panel a{display:flex;justify-content:space-between;align-items:center;gap:.8rem;min-height:44px;padding:.45rem .15rem;border-bottom:1px solid var(--line-2);color:var(--ink-2);text-decoration:none}
+.hero-panel li:last-child a{border-bottom:0}
+.hero-panel a:hover{color:var(--accent)}
+@media(min-width:940px){.hero-in{grid-template-columns:minmax(0,1.15fr) minmax(18rem,.85fr);column-gap:2.5rem}}
+
+/* sections and equal height cards */
+.home-secs{padding-block:clamp(1.6rem,4vw,2.8rem) clamp(2.4rem,6vw,4rem)}
+.sec-grid,.cards,.course-grid,.dua-grid{align-items:stretch}
+.sec-grid>li,.cards>li,.course-grid>*{height:100%}
+.sec-card{height:100%}
+.sec-card-head{display:block}
+.sec-card p{min-height:0}
+.sec-card ul{margin-top:auto;width:100%}
+.sec-card li a{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:44px;padding-block:.45rem}
+.sec-card li a::after{float:none;flex:0 0 auto}
+.card{height:100%}
+.card a{height:100%;display:flex;flex-direction:column}
+.card-desc{margin-top:.35rem}
+.course-card{height:100%;display:flex;flex-direction:column}
+@media(min-width:1000px){.sec-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:640px) and (max-width:999px){.sec-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:639px){.sec-grid,.cards,.course-grid,.dua-grid{grid-template-columns:1fr}}
+
+/* article and section pages centred, consistent rhythm */
+main.wrap{padding-block:clamp(1.4rem,3.5vw,2.6rem) clamp(2.4rem,6vw,4rem)}
+main.wrap.article{width:min(100%,calc(var(--measure) + var(--gutter) * 2));margin-inline:auto}
+.sec-head{max-width:52rem;padding-block:0 1.6rem}
+.other-secs{margin-top:2.8rem}
+.foot-in{align-items:start}
+.site-foot ul{align-content:start}
+.foot-brand p{max-width:34ch}
+@media(min-width:1024px){.site-foot ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* lists, tables and long words never push the page sideways */
+.table-wrap,.prayer-table-wrap{overflow-x:auto;max-width:100%}
+pre{overflow-x:auto}
+code,a{overflow-wrap:anywhere}
+.sura-list a{grid-template-columns:2.4em minmax(0,1fr) auto auto}
+@media(max-width:520px){
+  .sura-list a{grid-template-columns:2.2em minmax(0,1fr) auto;gap:.5rem}
+  .sn-a{display:none}
+  .series-nav,.lesson-pager,.sura-nav{flex-direction:column;align-items:stretch}
+  .series-nav a,.lesson-pager a{max-width:100%}
+  .series-nav .next{text-align:start;margin-inline-start:0}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+}
