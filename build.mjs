@@ -752,6 +752,7 @@ function kidsFoot() {
 <script src="/assets/kids-quiz.js" defer></script>
 <script src="/assets/kids-games.js" defer></script>
 <script src="/assets/kids-interactive.js" defer></script>
+<script src="/assets/kids-leaderboard.js" defer></script>
 </body>
 </html>`;
 }
@@ -1239,6 +1240,18 @@ function renderKidsLetters() {
 ${kidsFoot()}`;
 }
 
+function renderKidsLeaderboard() {
+  const pseudo = { slug: 'leaderboard', section: 'kids', depth: 2, title: 'Leaderboard' };
+  return kidsHead({ page: pseudo, title: 'Leaderboard | മനാറ കുട്ടികൾക്ക്', desc: 'കുട്ടികളുടെ പോയിന്റുകളും മുന്നിൽ നിൽക്കുന്നവരും.', canonical: BASE + '/kids/leaderboard/' }) + `
+<main id="main" class="k-wrap">
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">കുട്ടികൾക്ക്</a> <span aria-hidden="true">›</span> <span>Leaderboard</span></nav>
+  <h1 class="k-games-title">🏆 Leaderboard</h1>
+  <p>Quiz, കളികൾ, അക്ഷരങ്ങൾ, സ്റ്റിക്കറുകൾ — എല്ലാം ചേർത്ത് പോയിന്റുകൾ. ആരാണ് മുന്നിൽ?</p>
+  <div id="kids-leaderboard"></div>
+</main>
+${kidsFoot()}`;
+}
+
 /* ---------- write ---------- */
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
@@ -1359,6 +1372,7 @@ write('courses/index.html', renderCourses());
 write('community/index.html', renderCommunity());
 write('kids/games/index.html', renderKidsGames());
 write('kids/letters/index.html', renderKidsLetters());
+write('kids/leaderboard/index.html', renderKidsLeaderboard());
 for (const s of SECTIONS) write(`${s.dir}/index.html`, s.shell === 'sthree' ? renderSthreeHub(s) : renderSection(s));
 for (const s of SECTIONS) if (s.shell === 'sthree') for (const sub of (s.subsections || [])) write(`${s.dir}/${sub.key}/index.html`, renderSthreeSub(s, sub));
 for (const p of pages) write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, p.section === 'sthree' ? renderSthreePage(p) : (p.kind === 'article' ? renderArticle(p) : renderPage(p)));
