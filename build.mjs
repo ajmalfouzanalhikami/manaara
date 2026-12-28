@@ -10,6 +10,15 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.json'), 'utf8'));
 
+/* Every key a section carries must be one the build reads. "empty": true used to
+   sit on five sections and was read nowhere; this refuses that class of key. */
+const SECTION_KEYS = new Set(['dir', 'title', 'short', 'desc', 'intro', 'eras', 'course', 'shell', 'topics', 'subsections', 'heroButton']);
+for (const s of (cfg.sections || [])) {
+  for (const k of Object.keys(s)) {
+    if (!SECTION_KEYS.has(k)) throw new Error(`site.json: section "${s.dir}" carries the key "${k}", which the build does not read. Add it to the build or remove it.`);
+  }
+}
+
 /* ---------- one ordered tree: 13 top-level sections, subsections under them ---------- */
 const TREE = cfg.tree || [];
 const PARENT = (() => {
