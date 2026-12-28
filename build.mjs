@@ -21,7 +21,8 @@ let TOP = [];            /* visible sections, in order; filled once pages are lo
 let NUM = new Map();     /* dir -> its number among visible sections */
 const sectionByDir = (d) => SECTIONS.find((x) => x.dir === d);
 function topOf(dir) { return PARENT.get(dir) || dir; }
-function treeNumber(dir) { return NUM.get(topOf(dir)) || 99; }
+const AUDIENCE = new Set(['sthree', 'kids']);
+function treeNumber(dir) { return AUDIENCE.has(topOf(dir)) ? '' : (NUM.get(topOf(dir)) || 99); }
 function treeLabel(dir) { if (dir === 'kids') return 'കുട്ടികൾക്ക്'; const s = sectionByDir(dir); return s ? s.title : dir; }
 function treeShort(dir) { if (dir === 'kids') return 'കുട്ടികൾക്ക്'; const s = sectionByDir(dir); return s ? s.short : dir; }
 function treeCount(dir) { if (dir === 'kids') return kidsPages.length; return pagesIn(dir).length; }
@@ -777,7 +778,7 @@ function renderBlocks(md, page, state = { toc: [] }) {
 function drawerHtml(r) {
   const rows = TOP.map((t) => {
     const subs = (t.subs || []).map((d) => sectionByDir(d)).filter(Boolean);
-    return `<li><a href="${r}${t.dir}/"><span class="d-n" aria-hidden="true">${NUM.get(t.dir)}</span>${esc(treeShort(t.dir))}</a>${subs.length ? `<ul class="d-subs">${subs.map((sd) => `<li><a href="${r}${sd.dir}/">${esc(sd.short)}</a></li>`).join('')}</ul>` : ''}</li>`;
+    return `<li><a href="${r}${t.dir}/">${NUM.has(t.dir) ? `<span class="d-n" aria-hidden="true">${NUM.get(t.dir)}</span>` : ''}${esc(treeShort(t.dir))}</a>${subs.length ? `<ul class="d-subs">${subs.map((sd) => `<li><a href="${r}${sd.dir}/">${esc(sd.short)}</a></li>`).join('')}</ul>` : ''}</li>`;
   }).join('');
   return `<div class="drawer" id="tree-drawer" hidden><nav aria-label="ഉള്ളടക്കക്രമം"><ol class="d-list">${rows}</ol><p class="d-all"><a href="${r}tree/">ഉള്ളടക്കക്രമം മുഴുവൻ</a></p></nav></div>`;
 }
@@ -786,7 +787,7 @@ function navHtml(page) {
   const r = rel(depthOf(page));
   const items = TOP.map((t) => {
     const active = topOf(page.section) === t.dir ? ' class="active" aria-current="page"' : '';
-    return `<a href="${r}${t.dir}/"${active}><span class="nav-n" aria-hidden="true">${NUM.get(t.dir)}</span>${esc(treeShort(t.dir))}</a>`;
+    return `<a href="${r}${t.dir}/"${active}>${NUM.has(t.dir) ? `<span class="nav-n" aria-hidden="true">${NUM.get(t.dir)}</span>` : ''}${esc(treeShort(t.dir))}</a>`;
   }).join('');
   return `<nav class="nav" aria-label="വിഭാഗങ്ങൾ">${items}</nav>`;
 }
@@ -884,7 +885,7 @@ function breadcrumbs(page, label) {
   }
   items.push({ name: label, url: urlOf(page) });
   const trail = parts.length ? ` <span aria-hidden="true">›</span> ${parts.join(' <span aria-hidden="true">›</span> ')}` : '';
-  const num = page.section ? `<span class="crumb-n" aria-hidden="true">${treeNumber(page.section)}</span> ` : '';
+  const num = page.section && treeNumber(page.section) !== '' ? `<span class="crumb-n" aria-hidden="true">${treeNumber(page.section)}</span> ` : '';
   const html = `<nav class="crumbs" aria-label="പാത">${num}<a href="${r}">ഹോം</a>${trail} <span aria-hidden="true">›</span> <span>${esc(label)}</span></nav>`;
   return { html, items };
 }
@@ -1050,7 +1051,7 @@ function renderSection(s) {
   const others = visibleSections().filter((x) => x.dir !== s.dir);
   return head({ page: pseudo, title: `${s.title} | ${cfg.name}`, desc: s.desc, canonical, jsonld, noindex: !NUM.has(s.dir) }) + `
 <main id="main" class="wrap">
-  <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber(s.dir)}</span><a href="../">ഹോം</a>${topOf(s.dir) !== s.dir && sectionByDir(topOf(s.dir)) ? ` <span aria-hidden="true">›</span> <a href="../${topOf(s.dir)}/">${esc(sectionByDir(topOf(s.dir)).short)}</a>` : ''} <span aria-hidden="true">›</span> <span>${esc(s.title)}</span></nav>
+  <nav class="crumbs" aria-label="പാത">${treeNumber(s.dir) !== '' ? `<span class="crumb-n" aria-hidden="true">${treeNumber(s.dir)}</span>` : ''}<a href="../">ഹോം</a>${topOf(s.dir) !== s.dir && sectionByDir(topOf(s.dir)) ? ` <span aria-hidden="true">›</span> <a href="../${topOf(s.dir)}/">${esc(sectionByDir(topOf(s.dir)).short)}</a>` : ''} <span aria-hidden="true">›</span> <span>${esc(s.title)}</span></nav>
   <header class="sec-head">
     ${sectionIcon(s.dir)}
     <h1>${esc(s.title)}</h1>
@@ -1252,7 +1253,7 @@ assignMeta(kidsPages, () => 'കുട്ടികൾക്ക്');
 const sectionPages = (dir) => (dir === 'kids' ? kidsPages.length : pagesIn(dir).length);
 const treeHasPages = (t) => sectionPages(t.dir) > 0 || (t.subs || []).some((d) => pagesIn(d).length > 0);
 TOP = TREE.filter((t) => !t.hidden && (treeHasPages(t) || t.showWhenEmpty));
-NUM = new Map(TOP.map((t, i) => [t.dir, i + 1]));
+NUM = new Map(); { let n = 0; for (const t of TOP) { if (!AUDIENCE.has(t.dir)) NUM.set(t.dir, ++n); } }
 const visibleSections = () => TOP.map((t) => sectionByDir(t.dir)).filter(Boolean);
 const ML_COUNT = ['പൂജ്യം', 'ഒന്ന്', 'രണ്ട്', 'മൂന്ന്', 'നാല്', 'അഞ്ച്', 'ആറ്', 'ഏഴ്', 'എട്ട്', 'ഒമ്പത്', 'പത്ത്', 'പതിനൊന്ന്', 'പന്ത്രണ്ട്', 'പതിമൂന്ന്', 'പതിനാല്', 'പതിനഞ്ച്', 'പതിനാറ്', 'പതിനേഴ്', 'പതിനെട്ട്', 'പത്തൊമ്പത്', 'ഇരുപത്'];
 const mlCount = (n) => ML_COUNT[n] || String(n);
@@ -1319,7 +1320,7 @@ function renderKidsHome() {
   const cards = kidsPages.map((p) => `<li class="k-card"><a href="${p.slug}/"><span class="k-card-star" aria-hidden="true">${MOTIF.star()}</span><svg class="k-motif" aria-hidden="true"><use href="#${MOTIFS[(p.order ?? 0) % MOTIFS.length]}"/></svg><span class="k-card-title">${esc(p.title)}</span><span class="k-card-desc">${esc(p.desc)}</span></a></li>`).join('');
   return kidsHead({ page: pseudo, title: 'മനാറ കുട്ടികൾക്ക് | മനാറ', desc: 'കുട്ടികൾക്കായി ലളിതമായ ഇസ്‌ലാം പാഠങ്ങൾ: അല്ലാഹു, പ്രവാചകൻ, അഞ്ച് സ്തംഭങ്ങൾ, ഖുർആൻ, നമസ്കാരം, നല്ല സ്വഭാവം.', canonical, jsonld }).replace('</head>', `<link rel="stylesheet" href="/assets/kids-hub.css"></head>`) + `
 <main id="main" class="k-wrap">
-  <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber('kids')}</span><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>മനാറ കുട്ടികൾക്ക്</span></nav>
+  <nav class="crumbs" aria-label="പാത"><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>മനാറ കുട്ടികൾക്ക്</span></nav>
   <section class="k-hero">
     <span class="k-hero-arch" aria-hidden="true">${MOTIF.arch()}</span>
     <h1>ചെറിയ കഥകളിൽ, ചെറിയ വാക്കുകളിൽ</h1>
@@ -1498,7 +1499,7 @@ function renderSthreeHub(s) {
   }).join('');
   return sthreeHead({ title: `${s.title} | ${cfg.name}`, desc: s.desc, canonical, jsonld }) + `
 <main id="main" class="wrap s-main">
-  <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber(s.dir)}</span><a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>${esc(s.title)}</span></nav>
+  <nav class="crumbs" aria-label="പാത">${treeNumber(s.dir) !== '' ? `<span class="crumb-n" aria-hidden="true">${treeNumber(s.dir)}</span>` : ''}<a href="../">ഹോം</a> <span aria-hidden="true">›</span> <span>${esc(s.title)}</span></nav>
   <header class="s-hero">
     <span class="s-hero-arch" aria-hidden="true">${MOTIF.arch()}</span>
     <p class="s-kicker">വനിതകൾക്കായുള്ള വിഭാഗം</p>
@@ -1532,7 +1533,7 @@ function renderSthreeSub(s, sub) {
   const items = pagesIn(s.dir).filter((p) => p.sub === sub.key).sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
   return sthreeHead({ title: `${sub.title} | ${s.title} | ${cfg.name}`, desc: sub.desc, canonical, jsonld, slug: sub.key }) + `
 <main id="main" class="wrap s-main">
-  <nav class="crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber(s.dir)}</span><a href="../">${esc(s.title)}</a> <span aria-hidden="true">›</span> <span>${esc(sub.title)}</span></nav>
+  <nav class="crumbs" aria-label="പാത">${treeNumber(s.dir) !== '' ? `<span class="crumb-n" aria-hidden="true">${treeNumber(s.dir)}</span>` : ''}<a href="../">${esc(s.title)}</a> <span aria-hidden="true">›</span> <span>${esc(sub.title)}</span></nav>
   <header class="s-subhead">
     <h1>${esc(sub.title)}</h1>
     <span class="s-hero-rule" aria-hidden="true">${MOTIF.rule()}</span>
@@ -1614,7 +1615,7 @@ function renderKidsPage(p) {
   const bodyHtml = renderBlocks(p.body, p, state);
   return kidsHead({ page: p, title: `${p.title} | മനാറ കുട്ടികൾക്ക്`, desc: p.desc, canonical, jsonld }) + `
 <main id="main" class="k-wrap k-article">
-  <nav class="k-crumbs" aria-label="പാത"><span class="crumb-n" aria-hidden="true">${treeNumber('kids')}</span><a href="../">ചെറിയവർക്ക്</a> <span aria-hidden="true">›</span> <span>${esc(p.title)}</span></nav>
+  <nav class="k-crumbs" aria-label="പാത"><a href="../">ചെറിയവർക്ക്</a> <span aria-hidden="true">›</span> <span>${esc(p.title)}</span></nav>
   <h1>${esc(p.title)}</h1>
   ${bodyHtml}
   ${EXERCISES[p.slug] ? exerciseHtml(p.slug, EXERCISES[p.slug]) : quizHtml(p.slug, (QUIZ.kids || {})[p.slug], true)}
