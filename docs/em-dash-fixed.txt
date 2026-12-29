@@ -30,6 +30,7 @@ tarikh/katha-zamzam:desc	1
 tarikh/katha-zamzam	1
 fiqh/fiqh-dath	4
 fiqh/fiqh-makkal	1
+fiqh/fiqh-nisab	2
 fiqh/fiqh-sakath-arkku	1
 fiqh/fiqh-sakath-kachavadam	2
 fiqh/fiqh-sakath-panam	2
