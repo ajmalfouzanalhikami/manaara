@@ -46,6 +46,7 @@ arabi/arabi-patham-29	1
 arabi/arabi-patham-32	2
 arabi/arabi-patham-33	2
 arabi/arabi-patham-36	3
+arabi/arabi-patham-37	1
 sthree/aarthava-aradhana	1
 sthree/ariv-nedunna-sthree	1
 sthree/garbha-week-guide	1
@@ -56,6 +57,10 @@ sthree/mathapithakkal-paricharanam	1
 sthree/mulayoottal	1
 sthree/nifas-vidhikal	2
 sthree/safar	2
+sthree/sahabiyat-dhairyam	2
+sthree/sahabiyat-rogi-paricharanam	1
+sthree/sahabiyat-vidyabhyasam	1
+sthree/sahabiyat-vyaparam	1
 sthree/samakalika-chodyangal	1
 sthree/vidhavakal	1
 sthree/vidya-joli	2
@@ -68,4 +73,3 @@ granthalayam/fiqh	11
 granthalayam/hadees	11
 granthalayam/quran	5
 granthalayam/tarikh	10
-adab/elements-demo	6
