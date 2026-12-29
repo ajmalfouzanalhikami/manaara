@@ -3098,6 +3098,115 @@ if (missingRefs.length) {
   for (const p of missingRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
   throw new Error(`${missingRefs.length} page(s) carry sources that nothing renders`);
 }
+
+/* ---------- refs guard: a verse a page cites must be on the page ---------- */
+/* Every source-level version of this check has been wrong: a reference-only
+   :::ayah fence fills itself in from the data, a plain Arabic quote is a verse
+   shown in the old convention, and a doubled ">" quote is the same thing again.
+   The built page cannot lie about whether the Arabic is there, so this reads
+   dist/ and asks one question per cited verse: can the reader see it? Pages
+   already failing are listed in data/refs-baseline.json, so the class cannot
+   grow and shrinks as pages are fixed. */
+function refsGuard() {
+  const baselinePath = path.join(ROOT, 'data', 'refs-baseline.json');
+  let baseline = {};
+  try { baseline = JSON.parse(fs.readFileSync(baselinePath, 'utf-8')); } catch { baseline = {}; }
+  const qData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quran-full.json'), 'utf-8'));
+  const ar = new Map();
+  for (const a of qData.ayahs) ar.set(`${a.s}:${a.a}`, a.ar || '');
+  const normAr = (s) => s
+    .replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640\u200c\u200d]/g, '')
+    .replace(/[\u0622\u0623\u0625\u0627\u0671]/g, '\u0627')
+    .replace(/\u0649/g, '\u064a').replace(/\u06a9/g, '\u0643').replace(/\u06cc/g, '\u064a')
+    .replace(/[^\u0600-\u06ff ]+/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+  const words = (s) => normAr(s).split(' ').filter(Boolean);
+  const verses = [];                       // [slug, rel, cited verses]
+  for (const p of pages.filter(notRedirect)) {
+    const m = String(p.body || '').match(/:::refs\n([\s\S]*?)\n:::/);
+    if (!m) continue;
+    const cited = new Set(), ranges = [];
+    for (const line of m[1].split('\n')) {
+      if (!line.startsWith('- ')) continue;
+      const lineQuran = /ഖുർആൻ/.test(line);
+      for (const mm of line.matchAll(/(\d{1,3})\s*:\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?/g)) {
+        const s = +mm[1], a = +mm[2];
+        const head = line.slice(0, mm.index).slice(-32);
+        if (!lineQuran && !/\d$/.test(head.trim()) && !/(അൽ|അൻ|അശ്|അസ്|ആലു)/.test(head)) continue;
+        cited.add(`${s}:${a}`);
+        if (mm[3]) { const hi = +mm[3]; ranges.push([s, a, hi]); for (let x = a + 1; x <= hi; x++) cited.add(`${s}:${x}`); }
+      }
+    }
+    verses.push([p.slug, p.section ? `${p.section}/${p.slug}` : p.slug, cited, ranges]);
+  }
+  const violations = [];
+  for (const [slug, rel, cited, ranges] of verses) {
+    const file = path.join(DIST, rel, 'index.html');
+    if (!fs.existsSync(file)) continue;
+    const html = fs.readFileSync(file, 'utf-8')
+      .replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
+    const text = words(html.replace(/<[^>]*>/g, ' ')).join(' ');
+    const shown = new Set();
+    for (const key of cited) {
+      const a = ar.get(key);
+      if (!a) continue;
+      const w = words(a);
+      const n = Math.min(4, w.length);
+      let ok = false;
+      for (let i = 0; i + n <= w.length; i++) {
+        const run = w.slice(i, i + n).join(' ');
+        if (run.replace(/ /g, '').length >= 15 && text.includes(run)) { ok = true; break; }
+      }
+      if (ok) shown.add(key);
+    }
+    // a cited range is satisfied when the page shows any verse inside it
+    const covered = new Set();
+    for (const [s, lo, hi] of ranges) {
+      let any = false;
+      for (let x = lo; x <= hi; x++) if (shown.has(`${s}:${x}`)) any = true;
+      if (any) for (let x = lo; x <= hi; x++) covered.add(`${s}:${x}`);
+    }
+    const missing = [...cited].filter((k) => !shown.has(k) && !covered.has(k) && ar.has(k));
+    if (missing.length) violations.push([rel, missing]);
+  }
+  const known = new Set(Object.entries(baseline).flatMap(([rel, list]) => list.map((v) => `${rel} ${v}`)));
+  const fresh = violations.flatMap(([rel, list]) => list.filter((v) => !known.has(`${rel} ${v}`)).map((v) => `${rel} ${v}`));
+  return { violations, fresh, baselinePath };
+}
+const refsResult = refsGuard();
+if (process.env.REFS_BASELINE_WRITE) {
+  const out = {};
+  for (const [rel, list] of refsResult.violations) out[rel] = list.sort();
+  fs.writeFileSync(refsResult.baselinePath, JSON.stringify(out, null, 1) + '\n');
+  console.log(`refs: baseline written, ${refsResult.violations.length} page(s), ${refsResult.violations.reduce((n, [, l]) => n + l.length, 0)} entr(ies) grandfathered`);
+}
+const refsTotal = refsResult.violations.reduce((n, [, l]) => n + l.length, 0);
+if (!SKIP_GUARD) console.log(`refs: ${refsTotal} cited verse(s) on ${refsResult.violations.length} page(s) that the reader cannot see, ${refsResult.fresh.length} not in the baseline`);
+if (refsResult.fresh.length) {
+  console.error(`\nFAIL: ${refsResult.fresh.length} cited verse(s) not on the page and not in data/refs-baseline.json.`);
+  for (const v of refsResult.fresh.slice(0, 40)) console.error('  -', v);
+  throw new Error(`${refsResult.fresh.length} new cited-but-unshown verse(s): show what the page cites, or take the citation out`);
+}
+
+
+/* ---------- working-note guard ---------- */
+/* "പരിശോധന:" is how we write a note to ourselves. It reached readers on 28
+   pages, because nothing refused it. A body line that opens with the marker
+   does not ship; the pages that carried one when the rule was written are in
+   data/notes-baseline.json so the class cannot grow. */
+const NOTE_MARK = /^പരിശോധന:/m;
+const notesBaselinePath = path.join(ROOT, 'data', 'notes-baseline.json');
+let notesBaseline = [];
+try { notesBaseline = JSON.parse(fs.readFileSync(notesBaselinePath, 'utf-8')); } catch { notesBaseline = []; }
+const notePages = pages.filter(notRedirect).filter((p) => NOTE_MARK.test(String(p.body || '')));
+const noteFresh = notePages.filter((p) => !notesBaseline.includes(p.section ? `${p.section}/${p.slug}` : p.slug));
+if (!SKIP_GUARD) console.log(`notes: ${notePages.length} page(s) still print a working note, ${noteFresh.length} not in the baseline`);
+if (noteFresh.length) {
+  console.error(`\nFAIL: ${noteFresh.length} page(s) print a working note ("പരിശോധന:") to the reader.`);
+  for (const p of noteFresh.slice(0, 40)) console.error('  -', p.section ? `${p.section}/${p.slug}` : p.slug);
+  throw new Error(`${noteFresh.length} page(s) print a note written for us, not for a reader`);
+}
+
 const emdashPlaces = new Set(EMDASH_LOG.map((l) => l.split('\t')[0]));
 const emdashTotal = EMDASH_LOG.reduce((n, l) => n + Number(l.split('\t')[1] || 0), 0);
 console.log(`em-dash: ${emdashTotal} dash(es) rewritten in ${emdashPlaces.size} place(s), listed in docs/em-dash-fixed.txt`);

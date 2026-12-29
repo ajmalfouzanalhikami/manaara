@@ -162,6 +162,7 @@ def check(p):
     # 35:1 (1975)") or a lecture timestamp ("25:38") far more often than it is a
     # verse. A verse only counts when the line names a surah or says ഖുർആൻ.
     cited = []
+    ranges = []          # (surah, lo, hi) for every cited range
     for line in refs:
         # A line that says ഖുർആൻ is a Quran citation for every number on it,
         # however long the list. Only a line without that word needs the surah
@@ -178,10 +179,19 @@ def check(p):
             s, a = int(m.group(1)), int(m.group(2))
             cited.append((s, a))
             if m.group(3):
-                for extra in range(a + 1, int(m.group(3)) + 1):
+                hi = int(m.group(3))
+                ranges.append((s, a, hi))
+                for extra in range(a + 1, hi + 1):
                     cited.append((s, extra))
+    # A range is a citation of a passage, not a claim that every verse in it is
+    # displayed. It counts as satisfied when the body shows any verse inside it;
+    # demanding all four measured the checker's assumption, not the page.
+    covered = set()
+    for s, lo, hi in ranges:
+        if any((s, a) in shown for a in range(lo, hi + 1)):
+            covered |= {(s, a) for a in range(lo, hi + 1)}
     for s, a in cited:
-        if (s, a) not in shown:
+        if (s, a) not in shown and (s, a) not in covered:
             errs.append(f'refs cite {s}:{a} but the body never uses it')
     cited_set = set(cited)
     for a, b in shown:
