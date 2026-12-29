@@ -68,6 +68,17 @@ def check(p):
             j = json.loads(m.group(1))
         except Exception as e:
             errs.append(f'frontmatter is not valid JSON: {e}')
+    # A verse printed twice is a reader-visible duplicate: the same reference in
+    # two fences prints the same text twice. The arabi grammar lessons reuse a
+    # verse on purpose, so this reports rather than guesses; the list is short.
+    seen = {}
+    exempt = str(j.get('repeat_verse', '')).lower() == 'ok'
+    for v in ([] if exempt else body_verses(body)):
+        seen[v] = seen.get(v, 0) + 1
+    for v, c in sorted(seen.items()):
+        if c > 1:
+            errs.append(f'same verse fenced {c} times: {v[0]}:{v[1]}')
+
     slug = os.path.basename(p)[:-3]
     if j.get('slug') != slug:
         errs.append(f"slug '{j.get('slug')}' does not match filename '{slug}'")
