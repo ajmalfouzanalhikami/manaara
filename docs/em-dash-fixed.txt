@@ -10,8 +10,6 @@ aashayangal/rabb-ilah-allah	1
 aashayangal/sirath	1
 aashayangal/ubudiyya	1
 aashayangal/ummath	1
-aqeeda/allahu-evide-isthivaa	2
-aqeeda/allahuvinte-namangalum-viseshanangalum	2
 aqeeda/aqeedayil-madhyamargam	3
 aqeeda/ashariyya-maturidiyya	3
 aqeeda/auliyakal-karamath	2
@@ -27,7 +25,6 @@ aqeeda/khabarukalum-pallikalum	1
 aqeeda/shirk-valuthum-cheruthum	2
 aqeeda/sunnath-pinthudaral	3
 aqeeda/tawakkul-aqeeda	3
-aqeeda/tawassul	1
 aqeeda/tawhid-vibhagangal	3
 quran/quran-padippikkal	1
 hadees/kuthubussittha	8
