@@ -1,5 +1,5 @@
 ---
-{"title": "കലിമകൾ", "description": "# കലിമകൾ", "slug": "kalima", "order": 10, "updated": "2026-12-28", "seoTitle": "കലിമകൾ", "short": "കലിമകൾ", "desc": "# കലിമകൾ"}
+{"title": "കലിമകൾ", "description": "# കലിമകൾ", "slug": "kalima", "order": 11, "updated": "2026-12-28", "seoTitle": "കലിമകൾ", "short": "കലിമകൾ", "desc": "# കലിമകൾ"}
 ---
 # കലിമകൾ
 
