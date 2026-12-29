@@ -2146,6 +2146,13 @@ const PORTALS = ['islamqa', 'dorar', 'binbaz', 'alukah', 'sunnah.com', 'sultan.o
    are allowed where the build links them, and only there. Everything else in
    PORTALS stays forbidden. */
 const ALLOWED_HOSTS = ['sidra-women.pages.dev', 'rumman-kids.pages.dev'];
+/* The same portals spelled in Malayalam. A desk that transliterates the site
+   name instead of pasting its URL would otherwise walk straight through a
+   Latin-only check. Kitab names that resemble a portal (ദുറർ അസ്സുന്നിയ്യ)
+   and scholars (ഇബ്നു ബാസ്) are deliberately absent from this list. */
+const PORTALS_ML = ['ഇസ്ലാം ക്വ', 'ഇസ്ലാംവെബ്', 'ഇസ്ലാം ഹൗസ്', 'ഫത്‌വ ഓൺലൈൻ', 'വിക്കിപീഡിയ',
+  'യൂട്യൂബ്', 'ഫേസ്ബുക്ക്', 'ട്വിറ്റർ', 'സുന്നഹ്.കോം'];
+const stripZw = (s) => s.replace(/[\u200c\u200d]/g, '');
 const portalHits = new Map();
 const SKIP_GUARD = !!process.env.SKIP_GUARD;
 (function scanPortals(dir = DIST, rel = '') {
@@ -2159,7 +2166,7 @@ const SKIP_GUARD = !!process.env.SKIP_GUARD;
     raw = raw.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
     const text = raw.replace(/<[^>]*>/g, ' ').replace(/&[a-z]+;/gi, ' ').toLowerCase();
     const scanned = ALLOWED_HOSTS.reduce((acc, h) => acc.split(h).join(' '), text);
-    const found = PORTALS.filter((p) => scanned.includes(p));
+    const found = [...PORTALS, ...PORTALS_ML].filter((p) => stripZw(scanned).includes(stripZw(p)));
     const TLD = /\.(?:com|org|net|sa|ae|cloud|io|dev|co|in|info|edu|me|app|site|xyz|tv)$/;
     const domains = [...new Set(text.split(/[^a-z0-9.-]+/).filter((t) => t.includes('.') && TLD.test(t)))].slice(0, 8);
     if (found.length) portalHits.set(r, found);
