@@ -2448,7 +2448,12 @@ for (const p of bandPages) {
   let before = null;
   try {
     const oldRaw = execSync(`git show HEAD:${p.rel}`, { cwd: ROOT, encoding: 'utf-8', stdio: ['pipe', 'pipe', 'ignore'] });
-    before = bandProse(oldRaw);
+    // A page whose sources sat in plain paragraphs was over-counted by exactly
+    // its source list. Comparing the two numbers would call the repair thinner,
+    // so the old count is not a baseline when the old shape had no refs fence.
+    const oldHadFence = /^:::refs\b/m.test(oldRaw);
+    const oldHadSourcesHeading = /^#{1,6}\s.*(അവലംബ|ഉറവിടങ്ങൾ|refs)/m.test(oldRaw);
+    before = (oldHadFence || !oldHadSourcesHeading) ? bandProse(oldRaw) : null;
   } catch { before = null; }
   if (p.cls === 'reference' && !p.structured) {
     bandFail.push({ ...p, why: 'reference class with no table or figure block' });
