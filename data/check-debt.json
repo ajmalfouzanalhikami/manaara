@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-12-29T20:03:44+03:00",
+ "generated_at": "2026-12-29T20:06:51+03:00",
  "pages_checked": 1255,
- "pages_pass": 895,
- "pages_fail": 360,
+ "pages_pass": 899,
+ "pages_fail": 356,
  "classes": {
-  "refs cite a verse the body omits": 271,
+  "refs cite a verse the body omits": 267,
   "Arabic in body, no refs fence": 133,
   "verse in body, not in refs": 118,
   "no refs fence (no scriptural claim)": 73,
-  "Arabic blockquote outside a fence": 47,
   "verse reference in body, no refs fence": 46,
+  "Arabic blockquote outside a fence": 46,
   "same verse fenced twice": 2,
   "ligature in title/desc": 2,
-  "slug mismatch": 1,
-  "ZWNJ missing": 1
+  "slug mismatch": 1
  },
  "pages": {
   "content/mathangal/ahlulkitab.md": [
@@ -1240,32 +1239,6 @@
     "detail": "refs cite 9:60 but the body never uses it"
    }
   ],
-  "content/sanshayam/allahuvine-pedikkal.md": [
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 35:28 but the body never uses it"
-   }
-  ],
-  "content/sanshayam/mathangal-ellam-orupoleyo.md": [
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 2:256 but the body never uses it"
-   }
-  ],
-  "content/sanshayam/seeing-god.md": [
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 75:22 but the body never uses it"
-   },
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 75:23 but the body never uses it"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
   "content/vibhagangal/sufi-islam.md": [
    {
     "rule": "no refs fence (no scriptural claim)",
@@ -2182,12 +2155,6 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 2:282 but the body never uses it"
-   }
-  ],
-  "content/marupadi/santhosham-vilakkunnuvo.md": [
-   {
-    "rule": "ZWNJ missing",
-    "detail": "ZWNJ missing in ഇസ്ലാം (write ഇസ്‌ലാം)"
    }
   ],
   "content/marupadi/sthree-adhikaram.md": [
