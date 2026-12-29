@@ -2419,7 +2419,8 @@ const REDIRECTS = [['rashtreeyam/ramakshetra-prasangam-swadiquali-thangal', '../
  ['rashtreeyam/janakshemam-bharanam', '../bharana-neethi/'],
  ['samooham/jeevanedukkunna-vanyamrugangal', '../aanayum-padakkavum-aaranu-vila-nalkunnathu/'],
  ['samooham/kovid-vitttechu-poyathu', '../rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham/'],
- ['samooham/veluppikkan-visham', '../oru-mukhathekurichu-oru-chattam/']]
+ ['samooham/veluppikkan-visham', '../oru-mukhathekurichu-oru-chattam/'],
+ ['samooham/eedil-mulakkunna-mrugasneham', '../puthuvarshathil-kandathu/']]
 const REDIRECT_SET = new Set(REDIRECTS.map(([from]) => from));
 const pageByUrl = new Map(pages.map((p) => [urlOf(p), p]));
 for (const p of kidsPages) pageByUrl.set(`/kids/${p.slug}/`, p);
