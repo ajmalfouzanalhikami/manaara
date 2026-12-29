@@ -1,6 +1,7 @@
 ---
-{"title": "ഡൽഹി സുൽത്താനത്ത്: ഒരു രാജ്യവും പണ്ഡിതന്മാരും", "slug": "delhi-sultanate", "desc": "1206 മുതൽ 1526 വരെ ഡൽഹി ഭരിച്ച അഞ്ചു രാജവംശങ്ങൾ, അവയുടെ ഭരണരീതി, ഉലമാമാർ, സൂഫികൾ, ക്ഷേത്രങ്ങളെക്കുറിച്ചുള്ള ചർച്ച, മതപരിവർത്തനത്തിന്റെ ചരിത്രം.", "seoTitle": "ഡൽഹി സുൽത്താനത്ത്: ഒരു രാജ്യവും പണ്ഡിതന്മാരും", "era": "india", "order": "2", "updated": "2026-12-29"}
+{"title": "ഡൽഹി സുൽത്താനത്ത്: ഒരു രാജ്യവും പണ്ഡിതന്മാരും", "slug": "delhi-sultanate", "desc": "1206 മുതൽ 1526 വരെ ഡൽഹി ഭരിച്ച അഞ്ചു രാജവംശങ്ങൾ, അവയുടെ ഭരണരീതി, ഉലമാമാർ, സൂഫികൾ, ക്ഷേത്രങ്ങളെക്കുറിച്ചുള്ള ചർച്ച, മതപരിവർത്തനത്തിന്റെ ചരിത്രം.", "seoTitle": "ഡൽഹി സുൽത്താനത്ത്: ഒരു രാജ്യവും പണ്ഡിതന്മാരും", "era": "india", "order": "2", "updated": "2026-12-29", "sources": ["Peter Jackson, *The Delhi Sultanate: A Political and Military History* (Cambridge, 1999).", "Richard M. Eaton, \"Temple Desecration and Indo-Muslim States\", *Journal of Islamic Studies* 11/3 (2000), 283-319.", "Richard M. Eaton, *The Rise of Islam and the Bengal Frontier, 1204-1760* (California, 1993).", "K. A. Nizami, *Some Aspects of Religion and Politics in India during the Thirteenth Century* (1961).", "Carl W. Ernst, *Eternal Garden: Mysticism, History, and Politics at a South Asian Sufi Center* (1992).", "സിയാഉദ്ദീൻ ബറാനി, *താരീഖെ ഫിറോസ്‌ഷാഹി*."]}
 ---
+
 **ചുരുക്കത്തിൽ:** 1206 മുതൽ 1526 വരെ ഡൽഹിയിൽ ഭരിച്ച മുസ്‌ലിം രാജവംശങ്ങളെ ഒരുമിച്ച് ഡൽഹി സുൽത്താനത്ത് എന്നു വിളിക്കുന്നു. അത് ഒരു രാജ്യമായിരുന്നു, ഒരു മതസ്ഥാപനമായിരുന്നില്ല. ഒരു ന്യൂനപക്ഷം ഒരു ഭൂരിപക്ഷത്തെ ഭരിച്ചു, അതിന് ഒരു ഭാഷ്യം വേണമായിരുന്നു. ആ ഭാഷ്യം ഉണ്ടാക്കിയത് പണ്ഡിതന്മാരും സൂഫികളും രാജാവിന്റെ അധികാരവുമാണ്.
 
 ## അഞ്ചു രാജവംശങ്ങൾ
