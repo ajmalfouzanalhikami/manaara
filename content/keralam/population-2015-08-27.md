@@ -1,7 +1,10 @@
 ---
-{"title": "ജനസംഖ്യ: ഒരു കണക്കും അതിന്റെ വായനയും", "original_date": "2015-08-27", "source_name": "പത്ര റിപ്പോർട്ട്", "source_url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/muslims-grow-10-more-than-hindus-and-christians-in-kerala/articleshow/48690185.cms", "claim": "മുസ്‌ലിംകളുടെ ജനസംഖ്യ കൂടുന്നു, അവർ ഭൂരിപക്ഷമാകാൻ പോകുന്നു; ഇത് മതം മാറ്റത്തിലൂടെയുള്ള ഒരു ഏറ്റെടുക്കലാണ്.", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "page_date": "2026-12-28", "tags": "[ജനസംഖ്യ, സെൻസസ്, കേരളം, മതം മാറ്റം]", "slug": "population-2015-08-27", "seoTitle": "ജനസംഖ്യ: ഒരു കണക്കും അതിന്റെ വായനയും", "updated": "2026-12-28", "date": "2026-12-28"}
+{"title": "ജനസംഖ്യ: ഒരു കണക്കും അതിന്റെ വായനയും", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "slug": "population-2015-08-27", "seoTitle": "ജനസംഖ്യ: ഒരു കണക്കും അതിന്റെ വായനയും", "updated": "2026-12-29", "desc": "2001-2011ൽ മുസ്‌ലിം ജനസംഖ്യ 12.8 ശതമാനം വളർന്നു; കാരണം ജനനനിരക്കാണ്, മതം മാറ്റമല്ല. ഭൂരിപക്ഷം മാറുന്നത് ഒരു പ്രശ്നമല്ല എന്നതിന്റെ കണക്കും വായനയും."}
 ---
-**ചുരുക്കം:** കണക്കിൽ ഒരു വ്യത്യാസമുണ്ട്, അത് മറച്ചുവയ്ക്കേണ്ടതില്ല.
+:::answer
+കണക്കിൽ ഒരു വ്യത്യാസമുണ്ട്, അത് മറച്ചുവയ്ക്കേണ്ടതില്ല.
+:::
+
 
 2001-2011 കാലയളവിൽ കേരളത്തിൽ മുസ്‌ലിം ജനസംഖ്യ 12.8 ശതമാനം വളർന്നു; ഹിന്ദുക്കൾ 2.2 ശതമാനവും ക്രിസ്ത്യാനികൾ 1.4 ശതമാനവും.
 
@@ -72,8 +75,9 @@ values: [12.8, 2.2, 1.4]
 **യഥാർഥ പ്രശ്നം എന്താണ്?**
 ജനസംഖ്യയല്ല, വിഭവങ്ങളുടെ വിതരണമാണ്: സ്കൂൾ, ആശുപത്രി, ജോലി, ഭൂമി.
 
-## സ്രോതസ്സുകൾ
 
-- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 26 (2011 സെൻസസ്, കേരളം): [ഉറവിടം](https://www.thehindu.com/news/cities/Thiruvananthapuram/5472-of-population-in-kerala-are-hindus/article7581145.ece)
-- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 27 (2001-2011 വളർച്ചാ നിരക്ക്): [ഉറവിടം](https://timesofindia.indiatimes.com/city/thiruvananthapuram/muslims-grow-10-more-than-hindus-and-christians-in-kerala/articleshow/48690185.cms)
-- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (മതാടിസ്ഥാനത്തിലുള്ള ജനസംഖ്യ): [ഉറവിടം](https://censusindia.mha.gov.in/nada/index.php/catalog/11379)
+:::refs
+- 1. പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 26 (2011 സെൻസസ്, കേരളം): [ഉറവിടം](https://www.thehindu.com/news/cities/Thiruvananthapuram/5472-of-population-in-kerala-are-hindus/article7581145.ece)
+- 2. പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 27 (2001-2011 വളർച്ചാ നിരക്ക്): [ഉറവിടം](https://timesofindia.indiatimes.com/city/thiruvananthapuram/muslims-grow-10-more-than-hindus-and-christians-in-kerala/articleshow/48690185.cms)
+- 3. ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (മതാടിസ്ഥാനത്തിലുള്ള ജനസംഖ്യ): [ഉറവിടം](https://censusindia.mha.gov.in/nada/index.php/catalog/11379)
+:::
