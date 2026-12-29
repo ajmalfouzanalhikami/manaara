@@ -42,7 +42,6 @@ fiqh/fiqh-sakath-arkku	1
 fiqh/fiqh-sakath-kachavadam	2
 fiqh/fiqh-sakath-panam	2
 fiqh/fiqh-waqf	1
-arabi/arabi-patham-82	15
 sthree/aarthava-aradhana	1
 sthree/ariv-nedunna-sthree	1
 sthree/garbha-week-guide	1
