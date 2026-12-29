@@ -2075,6 +2075,38 @@ const write = (relPath, html) => {
   fs.writeFileSync(full, out);
 };
 
+/* ---------- two pages on one topic ----------
+   One page named after its subject and a second with the section name glued to
+   the front is not two articles that collided, it is the same subject placed
+   twice: tarikh/azhar and tarikh/tarikh-azhar, fiqh/palisa and fiqh/fiqh-palisa.
+   The body guard cannot see it, because the two arguments differ enough, so the
+   slug is the key. A full date is stripped and a leading section name or
+   kerala/keralam is stripped; numbers are kept, so patham-01 and patham-02 stay
+   two lessons. Two pages in one section with one key fail the build by name. */
+function topicKey(slug, section) {
+  const toks = String(slug || '').replace(/\d{4}-\d{2}-\d{2}/g, '').split('-').filter(Boolean);
+  if (toks.length && (toks[0] === section || toks[0] === 'kerala' || toks[0] === 'keralam')) toks.shift();
+  return toks.join('-');
+}
+function checkTopics() {
+  const seen = new Map();
+  const pairs = [];
+  for (const p of pages) {
+    const section = p.section || 'pages';
+    const key = topicKey(p.slug, section);
+    if (!key) continue;
+    const id = section + '/' + key;
+    if (seen.has(id)) pairs.push([seen.get(id), `${section}/${p.slug}`, id]);
+    else seen.set(id, `${section}/${p.slug}`);
+  }
+  if (pairs.length) {
+    console.error(`\nFAIL: ${pairs.length} pair(s) of pages in one section cover one topic. Merge the pair and redirect the URL that goes.`);
+    for (const [a, b, id] of pairs.slice(0, 40)) console.error(`  - ${a} and ${b} (both key "${id}")`);
+    throw new Error(`${pairs.length} pair(s) of pages cover one topic: merge the pair and redirect one URL`);
+  }
+  console.log(`topics: checked ${pages.length} page(s), ${seen.size} topic(s), 0 with two pages`);
+}
+
 /* ---------- dates that disagree with themselves ----------
    The visible "പുതുക്കിയത്" line and the structured data both come from
    `updated`. The desk also writes `page_date` on many pages, which this build
@@ -2099,6 +2131,7 @@ function checkDates() {
 
 checkNearDuplicates();
 checkDates();
+checkTopics();
 write('index.html', renderHome());
 write('search/index.html', renderSearch());
 write('kids/index.html', renderKidsHome());
@@ -2177,6 +2210,12 @@ const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte
 ['keralam/kerala-zumba-2025-06-27', '../../keralam/zumba-2025-06-27/'],
 ['keralam/kerala-nilavilakku-2026-06-05', '../../keralam/nilavilakku-2026-06-05/'],
 ['keralam/kerala-vande-mataram-2026-08-20', '../../keralam/vande-mataram-2026-08-20/'],
+/* five pairs merged into the longer page of each; the shorter URL 301s */
+['aqeeda/aqeeda-jyothisham', '../../aqeeda/jyothisham/'],
+['fiqh/palisa', '../../fiqh/fiqh-palisa/'],
+['tarikh/tarikh-azhar', '../../tarikh/azhar/'],
+['tarikh/ibn-khaldun', '../../tarikh/tarikh-ibn-khaldun/'],
+['tarikh/al-khwarizmi', '../../tarikh/tarikh-al-khwarizmi/'],
 ['marupadi/halal', '../../keralam/halal-2022-03-30/'],
 ['keralam/kerala-hijab-2022-10-13', '../../keralam/hijab-2022-10-13/'],
 ['marupadi/hijab-marupadi', '../../keralam/hijab-2022-10-13/'],
