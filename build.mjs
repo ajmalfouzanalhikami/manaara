@@ -2172,6 +2172,11 @@ const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte
 ['marupadi/conversion', '../../keralam/conversion-2026-12-28/'],
 ['marupadi/graves-istighasa', '../../keralam/graves-istighasa-2026-12-28/'],
 ['keralam/kerala-halal-2022-03-30', '../../keralam/halal-2022-03-30/'],
+/* four keralam pairs merged into the longer page of each; the shorter URL 301s */
+['keralam/kerala-madrasa-2024-10-16', '../../keralam/madrasa-2024-10-16/'],
+['keralam/kerala-zumba-2025-06-27', '../../keralam/zumba-2025-06-27/'],
+['keralam/kerala-nilavilakku-2026-06-05', '../../keralam/nilavilakku-2026-06-05/'],
+['keralam/kerala-vande-mataram-2026-08-20', '../../keralam/vande-mataram-2026-08-20/'],
 ['marupadi/halal', '../../keralam/halal-2022-03-30/'],
 ['keralam/kerala-hijab-2022-10-13', '../../keralam/hijab-2022-10-13/'],
 ['marupadi/hijab-marupadi', '../../keralam/hijab-2022-10-13/'],
