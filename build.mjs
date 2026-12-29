@@ -2238,7 +2238,6 @@ const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte
 ['marupadi/hijab-marupadi', '../../keralam/hijab-2022-10-13/'],
 ['keralam/kerala-inheritance-2024-02-07', '../../keralam/inheritance-2024-02-07/'],
 ['marupadi/inheritance', '../../keralam/inheritance-2024-02-07/'],
-['marupadi/jihad', '../../keralam/jihad-2026-12-28-keralam/'],
 ['keralam/kerala-love-jihad-2020-01-15', '../../keralam/love-jihad-2020-01-15/'],
 ['marupadi/love-jihad', '../../keralam/love-jihad-2020-01-15/'],
 ['keralam/kerala-polygamy-2024-02-10', '../../keralam/polygamy-2024-02-10/'],
