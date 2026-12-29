@@ -2273,6 +2273,33 @@ function checkDates() {
     throw new Error(`${bad.length} page(s) carry a date that disagrees with its own frontmatter`);
   }
   console.log(`dates: checked ${pages.length} page(s), 0 without updated, 0 disagreeing with page_date`);
+  /* A patch that rewrites original_date on an existing page leaves no trace on
+     the page: it looks the same and its record changes. The baseline holds the
+     date each page carried, so a change has to say why ("date_correction"). */
+  const origPath = path.join(ROOT, 'data', 'orig-dates.json');
+  let orig = {};
+  try { orig = JSON.parse(fs.readFileSync(origPath, 'utf-8')); } catch { orig = {}; }
+  if (process.env.ORIG_BASELINE_WRITE) {
+    for (const p of pages) orig[`${p.section ? p.section + '/' : ''}${p.slug}`] = p.original_date || '';
+    fs.writeFileSync(origPath, JSON.stringify(orig, null, 1) + '\n');
+    console.log(`dates: original-date baseline written for ${Object.keys(orig).length} page(s)`);
+    return;
+  }
+  const moved = [];
+  for (const p of pages) {
+    const name = `${p.section ? p.section + '/' : ''}${p.slug}`;
+    if (!(name in orig)) continue;
+    const now = p.original_date || '';
+    if (orig[name] && now && now !== orig[name] && !p.date_correction) {
+      moved.push(`${name}: original_date ${orig[name]} -> ${now} with no date_correction`);
+    }
+  }
+  if (moved.length) {
+    console.error(`\nFAIL: ${moved.length} page(s) had their original_date changed without saying why.`);
+    for (const m of moved.slice(0, 40)) console.error('  -', m);
+    throw new Error(`${moved.length} original_date change(s): restore the date, or declare date_correction with the reason`);
+  }
+  console.log(`dates: ${Object.keys(orig).length} original date(s) held, 0 changed without a reason`);
 }
 
 checkNearDuplicates();
