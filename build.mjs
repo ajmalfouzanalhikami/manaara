@@ -2420,6 +2420,7 @@ const emptyCounts = { checked: 0, refs: 0, faq: 0 };
     const rel = p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`;
     const file = path.join(DIST, rel);
     if (!fs.existsSync(file)) continue;
+    if (REDIRECT_SET.has(`${p.section || ''}/${p.slug}`)) continue; /* a redirect stub renders no article */
     const wantsFaq = Array.isArray(p.faq) && p.faq.length > 0;
     const wantsRefs = /(^|\n):::refs\b/.test(p.body || '');
     if (!wantsFaq && !wantsRefs) continue;
@@ -2453,14 +2454,15 @@ if (emptyBlocks.size) {
    citations were invisible. */
 const sourcesOf = (p) => (Array.isArray(p.sources) ? p.sources : []);
 const flatSourcesOf = (p) => Object.keys(p).filter((k) => k.startsWith('- ') && k !== '- q');
-const withSources = pages.filter((p) => sourcesOf(p).length > 0);
+const notRedirect = (p) => !REDIRECT_SET.has(`${p.section || ''}/${p.slug}`);
+const withSources = pages.filter((p) => notRedirect(p) && sourcesOf(p).length > 0);
 const missingRefs = withSources.filter((p) => !/(^|\n):::refs\b/.test(p.body || ''));
 if (!SKIP_GUARD) console.log(`refs: checked ${withSources.length} page(s) with sources in frontmatter, ${missingRefs.length} without a refs block`);
 /* The same fault in the other shape: an older conversion left sources as
    flattened "- Author" keys instead of a sources array. All 89 pages that had
    them were repaired and their keys converted, so this now holds the line
    against a patch that ships the old shape again. */
-const flatNoRefs = pages.filter((p) => flatSourcesOf(p).length > 0 && !/(^|\n):::refs\b/.test(p.body || ''));
+const flatNoRefs = pages.filter((p) => notRedirect(p) && flatSourcesOf(p).length > 0 && !/(^|\n):::refs\b/.test(p.body || ''));
 if (!SKIP_GUARD) console.log(`refs: ${flatNoRefs.length} page(s) with flattened source keys and no refs block`);
 if (flatNoRefs.length) {
   console.error(`\nFAIL: ${flatNoRefs.length} page(s) carry flattened source keys and no :::refs block.`);
@@ -2472,7 +2474,7 @@ if (flatNoRefs.length) {
    nothing. 83 pages did this; all of them are repaired, so it is fatal like the
    other two. */
 const ITALIC_SOURCE = /(^|\n)[ \t]*\*+[^*\n]*ഉറവിട/;
-const italicNoRefs = pages.filter((p) => ITALIC_SOURCE.test(p.body || '') && !/(^|\n):::refs\b/.test(p.body || ''));
+const italicNoRefs = pages.filter((p) => notRedirect(p) && ITALIC_SOURCE.test(p.body || '') && !/(^|\n):::refs\b/.test(p.body || ''));
 if (!SKIP_GUARD) console.log(`refs: ${italicNoRefs.length} page(s) carry an italic source line and no refs block`);
 if (italicNoRefs.length) {
   console.error(`\nFAIL: ${italicNoRefs.length} page(s) carry an italic source line and no :::refs block, so the citations never reach the page.`);
@@ -2486,7 +2488,7 @@ if (italicNoRefs.length) {
    emptied it, and the page looks like it cites while showing nothing. Checked on
    the rendered page, the same way the empty-block guard checks a fence. */
 const SOURCES_HEADING = /(^|\n)#{2,3}[ \t]*ഉറവിടങ്ങൾ[ \t]*(\n|$)/;
-const headingPages = pages.filter((p) => SOURCES_HEADING.test(p.body || ''));
+const headingPages = pages.filter((p) => notRedirect(p) && SOURCES_HEADING.test(p.body || ''));
 const emptyHeading = [];
 if (!SKIP_GUARD) {
   for (const p of headingPages) {
