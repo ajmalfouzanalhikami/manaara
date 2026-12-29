@@ -49,9 +49,6 @@ sthree/mulayoottal	1
 sthree/nifas-vidhikal	2
 sthree/safar	2
 sthree/sahabiyat-dhairyam	2
-sthree/sahabiyat-rogi-paricharanam	1
-sthree/sahabiyat-vidyabhyasam	1
-sthree/sahabiyat-vyaparam	1
 sthree/samakalika-chodyangal	1
 sthree/vidhavakal	1
 sthree/vidya-joli	2
