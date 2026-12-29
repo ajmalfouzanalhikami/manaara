@@ -6,6 +6,19 @@ under it, sometimes a bare caption, and no fence. The site has one standard
 translation and every fenced verse uses it, so the page's rendering is replaced
 by the fence: same verse, the site's words, and a citation the reader can see.
 
+Two rules for the matching, learned the hard way:
+
+1. A caption the page already carries outranks any match this script makes.
+   The author knew which verse they meant; the script is guessing from letters.
+   On mutual-fund and youtube the same Arabic sits in both 2:188 and 4:29, the
+   script said 2:188, and the page's own caption said 4:29 - the caption was
+   right. Read the caption before trusting a score.
+
+2. Never attach a verse on a weak score. Below 0.90, or when the page's wording
+   differs from the collection's by more than the diacritics, the page goes to
+   a desk as a named page. A wrong citation that a guard cannot see is worse
+   than a missing one.
+
   python3 tools/fence-inline-verses.py           # report
   python3 tools/fence-inline-verses.py --write   # apply
 """
