@@ -2329,13 +2329,13 @@ fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.
 const HELD = new Set(TREE.filter((t) => !NUM.has(t.dir)).flatMap((t) => [t.dir, ...(t.subs || [])]));
 const INTERNAL = new Set(['adab/elements-demo', 'parichayam']);
 /* redirect stubs: old source-marked URLs that must never appear in the sitemap */
-const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'],
+const REDIRECTS = [['rashtreeyam/ramakshetra-prasangam-swadiquali-thangal', '../aradhana-sthalangale-kurichu-rashtram/'], ['rashtreeyam/abdulrahiminte-mochanam-vivadangal', '../rajyam-paurane-vittukodukkumbol/'], ['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'],
  ['marupadi/jihad-2026-12-28', '../jihad/'], ['marupadi/triple-talaq-2017-08-22', '../triple-talaq/'], ['marupadi/women-masjid-2026-12-28', '../women-masjid/'], ['marupadi/women-status-2026-12-28', '../women-status/'],
  ['marupadi/foreign-funding', '../../keralam/foreign-funding-2021-09-13/'],
  /* merged duplicates and one moved page: every old URL 301s to the page that survived */
 ['tarikh/al-bukhari', '../bukhari/'],
 ['tarikh/thabieen-hasan-basri', '../hasan-al-basri/'],
-['tarikh/thabieen-umar-ibn-abdulaziz', '../umar-ibn-abdulaziz/'],
+['tarikh/thabieen-umar-ibn-abdulaziz', '../umar-ibn-abdul-aziz/'],
 ['tarikh/katha-hira', '../katha-iqra/'],
 ['tarikh/zayd', '../zayd-ibn-haritha/'],
  ['adab/mathruka-bharthavu', '../../sthree/veettile-perumattam/'],
