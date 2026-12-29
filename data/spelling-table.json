@@ -1,0 +1,141 @@
+{
+ "abu-sufyan": {
+  "forms": {
+   "അബൂ സുഫ്‍യാൻ": {
+    "count": 0,
+    "pages": 0
+   },
+   "അബൂസുഫ്യാൻ": {
+    "count": 9,
+    "pages": 3
+   },
+   "അബൂ സുഫ്യാൻ": {
+    "count": 2,
+    "pages": 2
+   }
+  },
+  "total": 11,
+  "house": "അബൂസുഫ്യാൻ"
+ },
+ "abu-jahl": {
+  "forms": {
+   "അബൂ ജഹ്‍ൽ": {
+    "count": 0,
+    "pages": 0
+   },
+   "അബൂജഹ്ൽ": {
+    "count": 2,
+    "pages": 1
+   }
+  },
+  "total": 2,
+  "house": "അബൂജഹ്ൽ"
+ },
+ "abu-bakr": {
+  "forms": {
+   "അബൂബക്ർ": {
+    "count": 36,
+    "pages": 16
+   },
+   "അബൂ ബക്ർ": {
+    "count": 2,
+    "pages": 2
+   },
+   "അബൂബക്കർ": {
+    "count": 32,
+    "pages": 14
+   },
+   "അബൂ ബക്കർ": {
+    "count": 0,
+    "pages": 0
+   }
+  },
+  "total": 70,
+  "house": "അബൂബക്ർ"
+ },
+ "ikhlas": {
+  "forms": {
+   "ഇഖ്‌ലാസ്": {
+    "count": 18,
+    "pages": 8
+   },
+   "ഇഖ്ലാസ്": {
+    "count": 18,
+    "pages": 9
+   }
+  },
+  "total": 36,
+  "house": "ഇഖ്‌ലാസ്"
+ },
+ "pradhanikal": {
+  "forms": {
+   "പ്രമാണികൾ": {
+    "count": 2,
+    "pages": 1
+   },
+   "പ്രധാനികൾ": {
+    "count": 1,
+    "pages": 1
+   }
+  },
+  "total": 3,
+  "house": "പ്രമാണികൾ"
+ },
+ "ibn-kathir": {
+  "forms": {
+   "ഇബ്നു കഥീർ": {
+    "count": 167,
+    "pages": 72
+   },
+   "ഇബ്‌നു കഥീർ": {
+    "count": 0,
+    "pages": 0
+   }
+  },
+  "total": 167,
+  "house": "ഇബ്നു കഥീർ"
+ },
+ "ibn-taymiyya": {
+  "forms": {
+   "ഇബ്നു തൈമിയ്യ": {
+    "count": 117,
+    "pages": 59
+   },
+   "ഇബ്‌നു തൈമിയ്യ": {
+    "count": 0,
+    "pages": 0
+   }
+  },
+  "total": 117,
+  "house": "ഇബ്നു തൈമിയ്യ"
+ },
+ "islam-zwnj": {
+  "forms": {
+   "ഇസ്‌ലാം": {
+    "count": 672,
+    "pages": 285
+   },
+   "ഇസ്ലാം": {
+    "count": 0,
+    "pages": 0
+   }
+  },
+  "total": 672,
+  "house": "ഇസ്‌ലാം"
+ },
+ "muslim-zwnj": {
+  "forms": {
+   "മുസ്‌ലിം": {
+    "count": 1048,
+    "pages": 370
+   },
+   "മുസ്ലിം": {
+    "count": 0,
+    "pages": 0
+   }
+  },
+  "total": 1048,
+  "house": "മുസ്‌ലിം"
+ },
+ "_notes": "Counted from the tree on 2026-12-29, before enforcement. house is the majority form. അബൂബക്ർ is run-together on purpose: the tree is internally consistent and the owner ruled it house style, so it is not swept."
+}
