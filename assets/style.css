@@ -664,7 +664,7 @@ body{font-size:calc(1rem * var(--font-scale))}
 .fig-table{width:100%;border-collapse:collapse;font-size:.92rem}
 .fig-table th,.fig-table td{border:1px solid var(--line);padding:.45rem .55rem;text-align:start}
 .fig-table thead th{background:var(--accent-soft, #f3efe6);font-weight:700}
-.fig-list{margin:0;padding-inline-start:1.1rem}
+.fig-list{margin:0 auto;padding-inline-start:1.1rem;text-align:start;width:fit-content;max-width:100%}
 .fig-list li{margin:.3rem 0}
 .fig-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
 .fig-flow li{position:relative}
