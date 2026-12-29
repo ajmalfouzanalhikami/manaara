@@ -23,25 +23,26 @@
      "title": "നിയമവും ശിക്ഷകളും",
      "slugs": [
             "sword",
+            "apostasy",
+            "slavery",
+            "hudud",
+            "pork",
+            "images",
+            "halal-food-samshayangal",
             "jizya",
+            "dhimma",
             "kai-murikkal",
             "kall-eriyal",
             "mathanindha",
             "hudud-inn",
-            "dhimma",
-            "hudud",
-            "slavery",
+            "jihad",
             "manushyavakasham",
             "veppatti",
-            "apostasy",
-            "pork",
-            "halal-food-samshayangal",
-            "images",
             "matham-maattam-nirodhicho",
             "sangeetham-vilakkunnuvo",
-            "jihad",
             "yuddha-thadavukar",
-            "janadhipathyam"
+            "janadhipathyam",
+            "sthree-vidyabhyasam"
           ]
     },
     {
@@ -527,8 +528,12 @@
      "key": "hindutva",
      "title": "ഹിന്ദുത്വ രാഷ്ട്രീയം",
      "slugs": [
-      "shuddhivadavum-muslimgalum"
-     ]
+            "shuddhivadavum-muslimgalum",
+            "govu-samrakshanam-rashtreeyam",
+            "aradhana-sthalangale-kurichu-rashtram",
+            "bengalile-pashukkazhcha",
+            "ramakshetra-prasangam-swadiquali-thangal"
+          ]
     },
     {
      "key": "bharana-neethi",
