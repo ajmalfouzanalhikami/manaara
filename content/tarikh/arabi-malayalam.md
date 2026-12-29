@@ -1,5 +1,5 @@
 ---
-{"title": "അറബി-മലയാളം: ഒരു ലിപിയുടെ ചരിത്രം", "slug": "arabi-malayalam", "desc": "അറബി ലിപിയിൽ എഴുതിയ മലയാളം, അതിന്റെ ഉത്ഭവം, മുഹിയുദ്ദീൻ മാല, മാപ്പിള പാട്ടുകൾ, അച്ചടി, ഇരുപതാം നൂറ്റാണ്ടിലെ ക്ഷയം.", "seoTitle": "അറബി-മലയാളം: ഒരു ലിപിയുടെ ചരിത്രം", "era": "kerala", "order": "12", "updated": "2026-12-28"}
+{"title": "അറബി-മലയാളം: ഒരു ലിപിയുടെ ചരിത്രം", "slug": "arabi-malayalam", "desc": "അറബി ലിപിയിൽ എഴുതിയ മലയാളം, അതിന്റെ ഉത്ഭവം, മുഹിയുദ്ദീൻ മാല, മാപ്പിള പാട്ടുകൾ, അച്ചടി, ഇരുപതാം നൂറ്റാണ്ടിലെ ക്ഷയം.", "seoTitle": "അറബി-മലയാളം: ഒരു ലിപിയുടെ ചരിത്രം", "era": "kerala", "order": "12", "updated": "2026-12-29"}
 ---
 **ചുരുക്കത്തിൽ:** അറബി ലിപിയിൽ എഴുതിയ മലയാളമാണ് അറബി-മലയാളം. പതിനേഴാം നൂറ്റാണ്ടു മുതൽ ഇരുപതാം നൂറ്റാണ്ടിന്റെ മധ്യം വരെ കേരളത്തിലെ മുസ്‌ലിംകളുടെ ഒരു പ്രധാന എഴുത്തുലിപിയായിരുന്നു അത്. അതിൽ ഒരു സാഹിത്യം ഉണ്ടായി: മാല, പാട്ട്, കിസ്സ. ഈ ലിപി ഒരു സമുദായത്തിന്റെ ഇരുഭാഷാ ജീവിതത്തിന്റെ ഏറ്റവും വ്യക്തമായ അടയാളമാണ്.
 
@@ -67,10 +67,14 @@
 
 ഈ ലിപിയുടെ അച്ചടി ചരിത്രം [അച്ചടി വന്ന വഴി](/tarikh/arabi-malayalam-presses/) എന്ന പേജിലുണ്ട്.
 
-## ഉറവിടങ്ങൾ
+:::refs
+- P. K. Yasser Arafath, "Polyglossic Malabar: Arabi-Malayalam and the Muhiyuddinmala in the age of transition (1600s-1750s)", *Journal of the Royal Asiatic Society* (2020).
 
-1. P. K. Yasser Arafath, "Polyglossic Malabar: Arabi-Malayalam and the Muhiyuddinmala in the age of transition (1600s-1750s)", *Journal of the Royal Asiatic Society* (2020).
-2. M. Keely Sutton, "Contested Devotion: The Praise of Sufi Saints in Three Māla Pāṭṭŭs", *Asian Ethnology* 81 (2022), 149-171.
-3. "Arabic-Malayalam Texts at the British Library: Themes, Genres, and Production", *Journal of Islamic Manuscripts* (2023).
-4. വക്കം മൗലവിയുടെ *അൽ ഇസ്‌ലാം* മാസികയെക്കുറിച്ച്: N. A. Karim, "Vakkom Mohammad Abdul Khadir: A Bio-Sketch".
-5. Yoonus Kozhisseri, "Language and Lesser Forms of Language: Arabi-Malayalam Negotiating the Canon with Malayalam Literary Historiographies", *ICLA* ലേഖനം.
+- M. Keely Sutton, "Contested Devotion: The Praise of Sufi Saints in Three Māla Pāṭṭŭs", *Asian Ethnology* 81 (2022), 149-171.
+
+- "Arabic-Malayalam Texts at the British Library: Themes, Genres, and Production", *Journal of Islamic Manuscripts* (2023).
+
+- വക്കം മൗലവിയുടെ *അൽ ഇസ്‌ലാം* മാസികയെക്കുറിച്ച്: N. A. Karim, "Vakkom Mohammad Abdul Khadir: A Bio-Sketch".
+
+- Yoonus Kozhisseri, "Language and Lesser Forms of Language: Arabi-Malayalam Negotiating the Canon with Malayalam Literary Historiographies", *ICLA* ലേഖനം.
+:::

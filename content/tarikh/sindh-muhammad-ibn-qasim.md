@@ -1,5 +1,5 @@
 ---
-{"title": "സിന്ധ്: ഇന്ത്യയിലേക്കുള്ള ആദ്യ വാതിൽ", "slug": "sindh-muhammad-ibn-qasim", "desc": "711-712-ൽ മുഹമ്മദ് ബിൻ ഖാസിമിന്റെ സിന്ധ് പടയെടുപ്പ്: രണ്ടു വ്യത്യസ്ത ഉറവിടങ്ങൾ, അവ യോജിക്കുന്നതും വിയോജിക്കുന്നതും, ചരിത്രകാരന്മാരുടെ തർക്കം.", "seoTitle": "സിന്ധ്: ഇന്ത്യയിലേക്കുള്ള ആദ്യ വാതിൽ", "era": "india", "order": "1", "updated": "2026-12-28"}
+{"title": "സിന്ധ്: ഇന്ത്യയിലേക്കുള്ള ആദ്യ വാതിൽ", "slug": "sindh-muhammad-ibn-qasim", "desc": "711-712-ൽ മുഹമ്മദ് ബിൻ ഖാസിമിന്റെ സിന്ധ് പടയെടുപ്പ്: രണ്ടു വ്യത്യസ്ത ഉറവിടങ്ങൾ, അവ യോജിക്കുന്നതും വിയോജിക്കുന്നതും, ചരിത്രകാരന്മാരുടെ തർക്കം.", "seoTitle": "സിന്ധ്: ഇന്ത്യയിലേക്കുള്ള ആദ്യ വാതിൽ", "era": "india", "order": "1", "updated": "2026-12-29"}
 ---
 **ചുരുക്കത്തിൽ:** ഇന്നത്തെ പാകിസ്താനിലെ സിന്ധ് പ്രവിശ്യയിലേക്ക് ഉമവി സാമ്രാജ്യത്തിന്റെ ഒരു സൈന്യം 711-712-ൽ കടന്നുകയറി. അതിന്റെ നേതാവ് മുഹമ്മദ് ബിൻ ഖാസിം. ഇന്ത്യൻ ഉപഭൂഖണ്ഡത്തിൽ ഒരു മുസ്‌ലിം ഭരണം സ്ഥാപിതമായത് ഇവിടെയാണ്. ഈ സംഭവത്തെക്കുറിച്ച് നമുക്കുള്ള വിവരങ്ങൾ രണ്ടു വളരെ വ്യത്യസ്തമായ ഗ്രന്ഥങ്ങളിൽനിന്നാണ് വരുന്നത്, അവ തമ്മിൽ ചിലയിടത്ത് യോജിക്കുന്നു, ചിലയിടത്ത് വഴിമാറുന്നു. ഈ പേജ് ആ വ്യത്യാസം മറച്ചുവയ്ക്കുന്നില്ല.
 
@@ -81,10 +81,14 @@
 
 സിന്ധിൽ നിന്ന് ഡൽഹിയിലേക്കുള്ള ദൂരം അടുത്ത പേജിൽ തുടങ്ങുന്നു: [ഡൽഹി സുൽത്താനത്ത്](/tarikh/delhi-sultanate/).
 
-## ഉറവിടങ്ങൾ
+:::refs
+- അൽ ബലാദുരി, *ഫുതൂഹുൽ ബുൽദാൻ*, സിന്ധ് അധ്യായം; ഇംഗ്ലീഷ് പരിഭാഷ H. M. Elliot, *The History of India as told by its own Historians*, വോള്യം I (1867).
 
-1. അൽ ബലാദുരി, *ഫുതൂഹുൽ ബുൽദാൻ*, സിന്ധ് അധ്യായം; ഇംഗ്ലീഷ് പരിഭാഷ H. M. Elliot, *The History of India as told by its own Historians*, വോള്യം I (1867).
-2. അലി കൂഫി, *ചച്നാമ*, ഇംഗ്ലീഷ് പരിഭാഷ Mirza Kalichbeg Fredunbeg (1900).
-3. Manan Ahmed Asif, *A Book of Conquest: The Chachnama and Muslim Origins in South Asia* (Harvard University Press, 2016).
-4. J. Hämeen-Anttila, *A Book of Conquest* എന്ന ഗ്രന്ഥത്തിന്റെ സമീക്ഷ (2018).
-5. Derryl N. MacLean, *Religion and Society in Arab Sind* (Brill, 1989).
+- അലി കൂഫി, *ചച്നാമ*, ഇംഗ്ലീഷ് പരിഭാഷ Mirza Kalichbeg Fredunbeg (1900).
+
+- Manan Ahmed Asif, *A Book of Conquest: The Chachnama and Muslim Origins in South Asia* (Harvard University Press, 2016).
+
+- J. Hämeen-Anttila, *A Book of Conquest* എന്ന ഗ്രന്ഥത്തിന്റെ സമീക്ഷ (2018).
+
+- Derryl N. MacLean, *Religion and Society in Arab Sind* (Brill, 1989).
+:::

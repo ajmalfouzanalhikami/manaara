@@ -1,5 +1,5 @@
 ---
-{"title": "1857: പണ്ഡിതന്മാരും ഒരു സാമ്രാജ്യത്തിന്റെ അവസാനവും", "slug": "1857-scholars", "desc": "1857-ലെ കലാപത്തിൽ ഡൽഹിയിലെ പണ്ഡിതന്മാരുടെ പങ്ക്, ജിഹാദ് ഫത്‌വ, കലാപത്തിന്റെ പരാജയം, അതിൽനിന്ന് ഉടലെടുത്ത ദിയോബന്ധും അലിഗഡും.", "seoTitle": "1857: പണ്ഡിതന്മാരും ഒരു സാമ്രാജ്യത്തിന്റെ അവസാനവും", "era": "india", "order": "6", "updated": "2026-12-28"}
+{"title": "1857: പണ്ഡിതന്മാരും ഒരു സാമ്രാജ്യത്തിന്റെ അവസാനവും", "slug": "1857-scholars", "desc": "1857-ലെ കലാപത്തിൽ ഡൽഹിയിലെ പണ്ഡിതന്മാരുടെ പങ്ക്, ജിഹാദ് ഫത്‌വ, കലാപത്തിന്റെ പരാജയം, അതിൽനിന്ന് ഉടലെടുത്ത ദിയോബന്ധും അലിഗഡും.", "seoTitle": "1857: പണ്ഡിതന്മാരും ഒരു സാമ്രാജ്യത്തിന്റെ അവസാനവും", "era": "india", "order": "6", "updated": "2026-12-29"}
 ---
 **ചുരുക്കത്തിൽ:** 1857-ലെ കലാപം ഒരു പട്ടാളക്കലാപം മാത്രമായിരുന്നില്ല. അതിൽ ഡൽഹിയിലെ പണ്ഡിതന്മാർ ഇടപെട്ടു, ഒരു ജിഹാദ് ഫത്‌വ പുറപ്പെട്ടു, മുഗൾ ചക്രവർത്തി വീണ്ടും രാജ്യത്തിന്റെ പ്രതീകമായി. പരാജയത്തിനുശേഷം ഒരു ലോകം അവസാനിച്ചു. അതിൽനിന്നാണ് ദിയോബന്ധും അലിഗഡും പോലുള്ള രണ്ടു വ്യത്യസ്ത വഴികൾ ഉടലെടുത്തത്.
 
@@ -57,11 +57,12 @@
 
 കലാപത്തിനുശേഷമുള്ള നൂറ്റാണ്ട് [സ്വാതന്ത്ര്യ സമരത്തിലെ പണ്ഡിതന്മാർ](/tarikh/freedom-struggle-scholars/) എന്ന പേജിലാണ്.
 
-## ഉറവിടങ്ങൾ
+:::refs
 
-1. William Dalrymple, *The Last Mughal: The Fall of a Dynasty, Delhi 1857* (2006).
-2. Barbara D. Metcalf, *Islamic Revival in British India: Deoband, 1860-1900* (Princeton, 1982).
-3. Ayesha Jalal, *Partisans of Allah: Jihad in South Asia* (Harvard, 2008).
-4. "Letters, prison sketches and autobiographical literature: The case of Fadl-e Haqq Khairabadi in the Andaman Penal Colony", *Indian Economic and Social History Review* 43/1 (2006).
-5. ദിയോബന്ധിന്റെ സ്ഥാപനം: ദാറുൽ ഉലൂം ദിയോബന്ധിന്റെ സ്വന്തം രേഖകൾ (15 മുഹർറം 1283).
-6. *ദെഹ്‌ലി ഉർദു അഖ്ബാർ*, 1857 മേയ്-സെപ്റ്റംബർ ലക്കങ്ങൾ.
+- William Dalrymple, *The Last Mughal: The Fall of a Dynasty, Delhi 1857* (2006).
+- Barbara D. Metcalf, *Islamic Revival in British India: Deoband, 1860-1900* (Princeton, 1982).
+- Ayesha Jalal, *Partisans of Allah: Jihad in South Asia* (Harvard, 2008).
+- "Letters, prison sketches and autobiographical literature: The case of Fadl-e Haqq Khairabadi in the Andaman Penal Colony", *Indian Economic and Social History Review* 43/1 (2006).
+- ദിയോബന്ധിന്റെ സ്ഥാപനം: ദാറുൽ ഉലൂം ദിയോബന്ധിന്റെ സ്വന്തം രേഖകൾ (15 മുഹർറം 1283).
+- *ദെഹ്‌ലി ഉർദു അഖ്ബാർ*, 1857 മേയ്-സെപ്റ്റംബർ ലക്കങ്ങൾ.
+:::

@@ -1,5 +1,5 @@
 ---
-{"title": "വിഭജനം: 1947-ലെ ഒരു ഉപഭൂഖണ്ഡത്തിന്റെ പിളർപ്പ്", "slug": "partition-1947", "desc": "1947-ലെ ഇന്ത്യ-പാകിസ്താൻ വിഭജനം: രാഷ്ട്രീയ വഴി, അതിർത്തി, കലാപം, കുടിയേറ്റം, കേരളത്തിന്റെ അവസ്ഥ, ചരിത്രകാരന്മാരുടെ തർക്കം.", "seoTitle": "വിഭജനം: 1947-ലെ ഒരു ഉപഭൂഖണ്ഡത്തിന്റെ പിളർപ്പ്", "era": "india", "order": "8", "updated": "2026-12-28"}
+{"title": "വിഭജനം: 1947-ലെ ഒരു ഉപഭൂഖണ്ഡത്തിന്റെ പിളർപ്പ്", "slug": "partition-1947", "desc": "1947-ലെ ഇന്ത്യ-പാകിസ്താൻ വിഭജനം: രാഷ്ട്രീയ വഴി, അതിർത്തി, കലാപം, കുടിയേറ്റം, കേരളത്തിന്റെ അവസ്ഥ, ചരിത്രകാരന്മാരുടെ തർക്കം.", "seoTitle": "വിഭജനം: 1947-ലെ ഒരു ഉപഭൂഖണ്ഡത്തിന്റെ പിളർപ്പ്", "era": "india", "order": "8", "updated": "2026-12-29"}
 ---
 **ചുരുക്കത്തിൽ:** 1947 ഓഗസ്റ്റിൽ ബ്രിട്ടീഷ് ഇന്ത്യ രണ്ടു രാജ്യങ്ങളായി പിരിഞ്ഞു: ഇന്ത്യയും പാകിസ്താനും. അതിനൊപ്പം ചരിത്രത്തിലെ ഏറ്റവും വലിയ കുടിയേറ്റങ്ങളിൽ ഒന്ന് നടന്നു: ഏകദേശം ഒരു കോടി ഇരുപതു ലക്ഷം ആളുകൾ. മരണസംഖ്യ ഇന്നും തർക്കത്തിലാണ്: രണ്ടു ലക്ഷം മുതൽ ഒരു മില്യണിലധികം വരെ. ഇത് ഒരു രാഷ്ട്രീയ തീരുമാനത്തിന്റെ കഥയാണ്, ഒപ്പം ഒരു ജനതയുടെ ദുരന്തത്തിന്റെ കഥയും.
 
@@ -65,10 +65,14 @@
 
 വിഭജനം ഒരു രാഷ്ട്രീയ തീരുമാനമായിരുന്നു, പക്ഷേ അതിന്റെ വില രാഷ്ട്രീയക്കാർ അല്ല കൊടുത്തത്. അതിന്റെ ചരിത്രം എഴുതുമ്പോൾ ഒരു കാര്യം ഓർക്കണം: ഒരു രാജ്യത്തിന്റെ ഭൂപടം മാറുമ്പോൾ ആളുകളുടെ വീടുകൾ മാറുന്നു. ആ വീടുകളുടെ കഥയാണ് യഥാർഥ ചരിത്രം.
 
-## ഉറവിടങ്ങൾ
+:::refs
+- Yasmin Khan, *The Great Partition: The Making of India and Pakistan* (Yale, 2007).
 
-1. Yasmin Khan, *The Great Partition: The Making of India and Pakistan* (Yale, 2007).
-2. Ayesha Jalal, *The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan* (Cambridge, 1985).
-3. Abul Kalam Azad, *India Wins Freedom* (1959).
-4. Vazira Fazila-Yacoobali Zamindar, "India-Pakistan Partition 1947 and forced migration", *The Encyclopedia of Global Human Migration* (2013).
-5. ലാഹോർ പ്രമേയം (1940 മാർച്ച് 23), കാബിനറ്റ് മിഷൻ പ്ലാൻ (1946), ജൂൺ 3 പ്ലാൻ (1947), റാഡ്ക്ലിഫ് റിപ്പോർട്ട് (1947).
+- Ayesha Jalal, *The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan* (Cambridge, 1985).
+
+- Abul Kalam Azad, *India Wins Freedom* (1959).
+
+- Vazira Fazila-Yacoobali Zamindar, "India-Pakistan Partition 1947 and forced migration", *The Encyclopedia of Global Human Migration* (2013).
+
+- ലാഹോർ പ്രമേയം (1940 മാർച്ച് 23), കാബിനറ്റ് മിഷൻ പ്ലാൻ (1946), ജൂൺ 3 പ്ലാൻ (1947), റാഡ്ക്ലിഫ് റിപ്പോർട്ട് (1947).
+:::

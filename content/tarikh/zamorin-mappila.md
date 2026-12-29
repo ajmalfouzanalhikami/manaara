@@ -1,5 +1,5 @@
 ---
-{"title": "സാമൂതിരിയും മാപ്പിള സമുദായവും: ഒരു തുറമുഖത്തിന്റെ രാഷ്ട്രീയം", "slug": "zamorin-mappila", "desc": "കോഴിക്കോട്ടെ സാമൂതിരിയുടെ ഭരണത്തിൽ മുസ്‌ലിം കച്ചവട സമുദായം എങ്ങനെ ജീവിച്ചു: സ്വന്തം ഖാജിയും ഷാബന്ദറും, കുഞ്ഞാലി മരയ്ക്കാർമാരുടെ കപ്പൽപ്പട, ഒടുവിൽ സാമൂതിരി തന്നെ അവരെ ഉപേക്ഷിച്ച കഥ.", "seoTitle": "സാമൂതിരിയും മാപ്പിള സമുദായവും: ഒരു തുറമുഖത്തിന്റെ രാഷ്ട്രീയം", "era": "kerala", "order": "4", "updated": "2026-12-28"}
+{"title": "സാമൂതിരിയും മാപ്പിള സമുദായവും: ഒരു തുറമുഖത്തിന്റെ രാഷ്ട്രീയം", "slug": "zamorin-mappila", "desc": "കോഴിക്കോട്ടെ സാമൂതിരിയുടെ ഭരണത്തിൽ മുസ്‌ലിം കച്ചവട സമുദായം എങ്ങനെ ജീവിച്ചു: സ്വന്തം ഖാജിയും ഷാബന്ദറും, കുഞ്ഞാലി മരയ്ക്കാർമാരുടെ കപ്പൽപ്പട, ഒടുവിൽ സാമൂതിരി തന്നെ അവരെ ഉപേക്ഷിച്ച കഥ.", "seoTitle": "സാമൂതിരിയും മാപ്പിള സമുദായവും: ഒരു തുറമുഖത്തിന്റെ രാഷ്ട്രീയം", "era": "kerala", "order": "4", "updated": "2026-12-29"}
 ---
 **ചുരുക്കത്തിൽ:** കോഴിക്കോട്ടെ സാമൂതിരി ഒരിക്കലും മുസ്‌ലിം രാജാവായിരുന്നില്ല, മുസ്‌ലിം സമുദായം ഒരിക്കലും ഭരണാധികാരികളായിരുന്നുമില്ല. എന്നിട്ടും നാലു നൂറ്റാണ്ടോളം ആ തുറമുഖത്ത് ഒരു മുസ്‌ലിം സമുദായം സ്വന്തം ഖാജിയെയും സ്വന്തം കച്ചവടത്തലവനെയും സ്വന്തം പള്ളികളെയും വെച്ച് ജീവിച്ചു. അതിന്റെ അടിസ്ഥാനം വിശ്വാസമല്ല, കരാർ ആയിരുന്നു: കപ്പൽ ചരക്കും കപ്പം കിട്ടുന്ന വരുമാനവും രാജാവിന്, സംരക്ഷണവും സ്വന്തം കാര്യങ്ങൾ നടത്താനുള്ള സ്വാതന്ത്ര്യവും സമുദായത്തിന്. ഈ കരാർ എവിടെ തകർന്നു എന്നതാണ് കുഞ്ഞാലി മരയ്ക്കാർമാരുടെ കഥ: സാമൂതിരി സ്വന്തം കപ്പൽപ്പടയുടെ തലവനെ പോർച്ചുഗീസുകാർക്ക് ഏൽപ്പിച്ചു കൊടുത്തു.
 
@@ -53,11 +53,12 @@
 
 ഈ ക്രമം അവസാനിക്കുന്നത് 1766-ൽ ആണ്; അതിന്റെ കഥ [മൈസൂരും മലബാറും](/tarikh/mysore-malabar/) എന്ന പേജിലാണ്.
 
-## ഉറവിടങ്ങൾ
+:::refs
 
-1. Ibn Battuta, *Travels in Asia and Africa*, vol. IV (H.A.R. Gibb tr.), Calicut section, pp. 811-815.
-2. Zainuddin Makhdum II, *Tuhfat al-Mujahidin* (S. Muhammad Husayn Nainar tr.), chapters on the Zamorin's treaties and the Kunhalis, and the translator's notes on the Kunhali family.
-3. Keralolpatti tradition, as quoted in the Tuhfat translation, with the editor's note on the sword.
-4. Tuhfat translation, introduction, on Zainuddin Makhdum II as the Zamorin's envoy to Egypt and Turkey.
+- Ibn Battuta, *Travels in Asia and Africa*, vol. IV (H.A.R. Gibb tr.), Calicut section, pp. 811-815.
+- Zainuddin Makhdum II, *Tuhfat al-Mujahidin* (S. Muhammad Husayn Nainar tr.), chapters on the Zamorin's treaties and the Kunhalis, and the translator's notes on the Kunhali family.
+- Keralolpatti tradition, as quoted in the Tuhfat translation, with the editor's note on the sword.
+- Tuhfat translation, introduction, on Zainuddin Makhdum II as the Zamorin's envoy to Egypt and Turkey.
 
 **ഒരു കുറിപ്പ്:** തുഹ്ഫത്തിന്റെ ഇംഗ്ലീഷ് പരിഭാഷയിൽ ഒരു കരാറിന്റെ തീയതി "12 January 1340" എന്ന് അച്ചടിച്ചിട്ടുണ്ട്. ആ കരാർ ഒപ്പിട്ട വൈസ്രോയി ഗാർസിയ ഡി നൊറോന്യ 1538 മുതൽ 1540 വരെയാണ് അധികാരത്തിലിരുന്നത്; അതിനാൽ അത് 1540 ആയിരിക്കണം, 1340 അച്ചടിപ്പിഴയാണ്. ഈ പേജിൽ 1540 എന്നാണ് എടുത്തിട്ടുള്ളത്.
+:::
