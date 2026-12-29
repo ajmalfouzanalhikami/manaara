@@ -2457,12 +2457,16 @@ const withSources = pages.filter((p) => sourcesOf(p).length > 0);
 const missingRefs = withSources.filter((p) => !/(^|\n):::refs\b/.test(p.body || ''));
 if (!SKIP_GUARD) console.log(`refs: checked ${withSources.length} page(s) with sources in frontmatter, ${missingRefs.length} without a refs block`);
 /* The same fault in the other shape: an older conversion left sources as
-   flattened "- Author" keys instead of a sources array. 86 pages carry them and
-   none renders a refs block, which is far too many to make fatal in one go, so
-   they are counted on every build until they are repaired; then this becomes a
-   throw like the one below. */
+   flattened "- Author" keys instead of a sources array. All 89 pages that had
+   them were repaired and their keys converted, so this now holds the line
+   against a patch that ships the old shape again. */
 const flatNoRefs = pages.filter((p) => flatSourcesOf(p).length > 0 && !/(^|\n):::refs\b/.test(p.body || ''));
-if (!SKIP_GUARD && flatNoRefs.length) console.warn(`refs-debt: ${flatNoRefs.length} page(s) carry flattened source keys and no refs block, so their citations never reach the page`);
+if (!SKIP_GUARD) console.log(`refs: ${flatNoRefs.length} page(s) with flattened source keys and no refs block`);
+if (flatNoRefs.length) {
+  console.error(`\nFAIL: ${flatNoRefs.length} page(s) carry flattened source keys and no :::refs block.`);
+  for (const p of flatNoRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
+  throw new Error(`${flatNoRefs.length} page(s) carry flattened sources that nothing renders`);
+}
 if (missingRefs.length) {
   console.error(`\nFAIL: ${missingRefs.length} page(s) carry sources in frontmatter and no :::refs block, so the citations never reach the page.`);
   for (const p of missingRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
