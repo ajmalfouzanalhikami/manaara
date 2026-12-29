@@ -2355,7 +2355,10 @@ fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.
      - a hard failure for any page this commit touches, so a thin page cannot
        land by accident. A page may still be published thin, but only by someone
        who changes this rule. */
-const BAND_FLOOR = { article: 1500, answer: 300, lesson: 200 };
+const BAND_FLOOR = { article: 1500, answer: 300, lesson: 200, reference: 600 };
+/* A reference page is mostly tables, and tables are not prose, so the article
+   floor would call the most useful page in a section thin. Its own floor is
+   lower and it must carry structure: a table or a figure block. */
 const BAND_EVIDENCE = new Set(['ayah', 'hadith', 'quote', 'refs', 'figure', 'chart', 'map', 'icons', 'aboutlogo']);
 const BAND_PROSE = new Set(['answer', 'note', 'callout']);
 
@@ -2396,6 +2399,7 @@ function bandClass(page, raw) {
   if (BAND_FLOOR[declared]) return declared;
   if (/^:::answer\b/m.test(raw)) return 'answer';
   if (page.section === 'arabi') return 'lesson';
+  if (page.part === 'reference') return 'reference';
   return 'article';
 }
 
@@ -2410,7 +2414,8 @@ for (const s of SECTIONS) {
     if (INTERNAL_SLUGS.has(slug)) continue;
     const cls = bandClass({ ...meta, section: s.dir }, raw);
     const prose = bandProse(raw);
-    bandPages.push({ rel: `content/${s.dir}/${f}`, section: s.dir, slug, cls, prose, floor: BAND_FLOOR[cls] });
+    const structured = /^\s*\|.*\|\s*$/m.test(raw) || /^:::(figure|chart|map)\b/m.test(raw);
+    bandPages.push({ rel: `content/${s.dir}/${f}`, section: s.dir, slug, cls, prose, floor: BAND_FLOOR[cls], structured });
   }
 }
 const bandUnder = bandPages.filter((p) => p.prose < p.floor);
@@ -2445,7 +2450,9 @@ for (const p of bandPages) {
     const oldRaw = execSync(`git show HEAD:${p.rel}`, { cwd: ROOT, encoding: 'utf-8', stdio: ['pipe', 'pipe', 'ignore'] });
     before = bandProse(oldRaw);
   } catch { before = null; }
-  if (before !== null && p.prose < before) {
+  if (p.cls === 'reference' && !p.structured) {
+    bandFail.push({ ...p, why: 'reference class with no table or figure block' });
+  } else if (before !== null && p.prose < before) {
     bandFail.push({ ...p, why: `thinner than HEAD: ${before} prose before, ${p.prose} now` });
   } else if (before === null || p.prose >= p.floor) {
     if (p.prose < p.floor) bandThinTouched.push(p);
