@@ -132,7 +132,9 @@
 (function(){
   var btn = document.querySelector('.menu-btn'), drawer = document.getElementById('tree-drawer');
   if (!btn || !drawer) return;
-  function set(open){ drawer.hidden = !open; btn.setAttribute('aria-expanded', String(open)); }
+  var head = btn.closest('.site-head');
+  function set(open){ drawer.hidden = !open; btn.setAttribute('aria-expanded', String(open));
+    if (head) head.classList.toggle('menu-open', open); }
   btn.addEventListener('click', function(){ set(drawer.hidden); });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !drawer.hidden) set(false); });
 })();
