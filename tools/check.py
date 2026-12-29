@@ -36,6 +36,28 @@ def load():
 
 VERSES, HADITHS = load()
 
+
+def surah_names():
+    """Every Malayalam spelling of a surah name the tree uses."""
+    names = set()
+    for path, key in (('data/surah-canonical.json', 'dominant'), ('data/quran-full.json', None)):
+        try:
+            d = json.load(open(path, encoding='utf-8'))
+        except Exception:
+            continue
+        rows = d if isinstance(d, list) else d.get('suras', [])
+        for r in rows:
+            if key:
+                if r.get(key):
+                    names.add(r[key])
+                for v in r.get('variants', []):
+                    names.add(v['spelling'])
+            elif r.get('name_ml'):
+                names.add(r['name_ml'])
+    return names
+
+SURAH_NAMES = surah_names()
+
 AYAH_DIRECTIVE = re.compile(r'^:::[ \t]*ayah\b[^\n]*', re.M)
 
 def body_verses(body):
@@ -111,6 +133,11 @@ def check(p):
     for k in re.findall(r'>\s*H:([a-z]+\d+)', body):
         if k not in HADITHS:
             errs.append(f'hadith key {k} is not in data/hadith.json')
+    # The arabi section teaches the language; the Arabic on those pages is the
+    # subject, not a citation, and a refs fence on a nahw lesson is noise. The
+    # exemption is a rule here so it can be read, not a footnote in a report.
+    if '/arabi/' in p.replace('\\', '/'):
+        return errs
     refs = []
     r = re.search(r':::refs\n(.*?)\n:::', body, re.S)
     if not r:
@@ -126,13 +153,28 @@ def check(p):
     # word ഖുർആൻ. Desks group them: "ഖുർആൻ: അൽഅൻആം 6:108, 6:118-121" and
     # "അൽ-മാഇദ 5:35; അൽ-ഇസ്റാഅ് 17:57". A checker that reads one shape reports
     # silence on the rest, which is how a page passes with refs nobody tested.
+    # A bare 35:1 in a refs line is a journal volume ("Journal of Asian Studies
+    # 35:1 (1975)") or a lecture timestamp ("25:38") far more often than it is a
+    # verse. A verse only counts when the line names a surah or says ഖുർആൻ.
     cited = []
-    for m in re.finditer(r'(\d{1,3})\s*:\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?', joined):
-        s, a = int(m.group(1)), int(m.group(2))
-        cited.append((s, a))
-        if m.group(3):
-            for extra in range(a + 1, int(m.group(3)) + 1):
-                cited.append((s, extra))
+    for line in refs:
+        # A line that says ഖുർആൻ is a Quran citation for every number on it,
+        # however long the list. Only a line without that word needs the surah
+        # name sitting next to the number.
+        line_quran = 'ഖുർആൻ' in line
+        for m in re.finditer(r'(\d{1,3})\s*:\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?', line):
+            # The surah name has to be next to the number. "മുഹമ്മദ്" is also the
+            # name of surah 47 and the Prophet's name, and a name anywhere on the
+            # line put a lecture timestamp back in the verse column.
+            head = line[:m.start()][-32:]
+            near = line_quran or any(re.search(re.escape(n) + r'[^\d]{0,12}$', head) for n in SURAH_NAMES)
+            if not near:
+                continue
+            s, a = int(m.group(1)), int(m.group(2))
+            cited.append((s, a))
+            if m.group(3):
+                for extra in range(a + 1, int(m.group(3)) + 1):
+                    cited.append((s, extra))
     for s, a in cited:
         if (s, a) not in shown:
             errs.append(f'refs cite {s}:{a} but the body never uses it')
