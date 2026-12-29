@@ -1,34 +1,33 @@
 #!/usr/bin/env python3
-"""Key Sahih al-Bukhari 5951 and 5954 into data/hadith.json.
+"""Key Sahih al-Bukhari 5376 and 172 into data/hadith.json.
 
 Run from the repo root:
 
     python3 tools/add-hadith-keys.py
 
-Same method as tools/add-hadith-key.py (patch 70): inserts the keys textually, keeps the file's
-formatting and every other key untouched, refuses to write unless the result parses and both entries
-land, and is safe to run twice.
+Same method as patches 70 and 73: textual insertion, formatting and other keys untouched, refuses to
+write unless both entries land and the result parses, no-op on a second run.
 
-Where the text came from: sunnah.com/bukhari:5951 and sunnah.com/bukhari:5954, Book 77 (Dress),
-hadith 167 and 170. Read with their Arabic on those pages on 2026-12-29.
+Where the text came from: sunnah.com/bukhari:5376 (Book 70, Food, hadith 2, Umar bin Abi Salama) and
+sunnah.com/bukhari:172 (Book 4, Wudu, hadith 33, Abu Huraira), read with their Arabic on 2026-12-29.
 """
 import json, sys
 
 ENTRIES = {
-    "b5951": {
+    "b5376": {
         "collection": "ബുഖാരി",
-        "number": 5951,
-        "ar": "إِنَّ الَّذِينَ يَصْنَعُونَ هَذِهِ الصُّوَرَ يُعَذَّبُونَ يَوْمَ الْقِيَامَةِ، يُقَالُ لَهُمْ أَحْيُوا مَا خَلَقْتُمْ",
-        "ml": "അബ്ദുല്ലാഹ് ഇബ്നു ഉമർ (റ) പറയുന്നു: ഈ ചിത്രങ്ങൾ ഉണ്ടാക്കുന്നവരെ ഉയിർത്തെഴുന്നേൽപ്പിന്റെ നാളിൽ ശിക്ഷിക്കും; അവരോട് പറയും: നിങ്ങൾ സൃഷ്ടിച്ചതിന് ജീവൻ നൽകൂ.",
-        "source": "https://sunnah.com/bukhari:5951",
+        "number": 5376,
+        "ar": "يَا غُلَامُ سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+        "ml": "ഉമർ ഇബ്നു അബീ സലമ (റ) പറയുന്നു: ഞാൻ നബി (സ) യുടെ സംരക്ഷണത്തിൽ ഒരു ബാലനായിരുന്നു; ഭക്ഷണം കഴിക്കുമ്പോൾ എന്റെ കൈ പാത്രത്തിൽ ചുറ്റും പോകുമായിരുന്നു. അപ്പോൾ നബി (സ) എന്നോട് പറഞ്ഞു: ബാലനേ, അല്ലാഹുവിന്റെ നാമം ഉച്ചരിക്കുക, വലതു കൈകൊണ്ട് കഴിക്കുക, നിനക്ക് അടുത്തുള്ള ഭാഗത്തുനിന്ന് കഴിക്കുക. അതിനുശേഷം ഞാൻ ആ നിർദ്ദേശങ്ങൾ പാലിച്ചുപോന്നു.",
+        "source": "https://sunnah.com/bukhari:5376",
         "grade": "സ്വഹീഹ് (ബുഖാരി)"
     },
-    "b5954": {
+    "b172": {
         "collection": "ബുഖാരി",
-        "number": 5954,
-        "ar": "قَدِمَ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنْ سَفَرٍ وَقَدْ سَتَرْتُ بِقِرَامٍ لِي عَلَى سَهْوَةٍ لِي فِيهَا تَمَاثِيلُ، فَلَمَّا رَآهُ رَسُولُ اللَّهِ صلى الله عليه وسلم هَتَكَهُ وَقَالَ أَشَدُّ النَّاسِ عَذَابًا يَوْمَ الْقِيَامَةِ الَّذِينَ يُضَاهُونَ بِخَلْقِ اللَّهِ",
-        "ml": "ആയിഷ (റ) പറയുന്നു: നബി (സ) ഒരു യാത്രയിൽനിന്ന് മടങ്ങിയപ്പോൾ, ചിത്രങ്ങളുള്ള ഒരു തിരശ്ശീല ഞാൻ എന്റെ ഒരു മുറിയുടെ വാതിലിൽ തൂക്കിയിരുന്നു. അത് കണ്ടപ്പോൾ അവിടുന്ന് അത് കീറി പറഞ്ഞു: ഉയിർത്തെഴുന്നേൽപ്പിന്റെ നാളിൽ ഏറ്റവും കഠിനമായ ശിക്ഷ ലഭിക്കുന്നവർ, അല്ലാഹുവിന്റെ സൃഷ്ടിയോട് സാദൃശ്യം ഉണ്ടാക്കാൻ ശ്രമിക്കുന്നവരാണ്. അങ്ങനെ ഞങ്ങൾ അത് ഒന്നോ രണ്ടോ തലയിണയാക്കി.",
-        "source": "https://sunnah.com/bukhari:5954",
+        "number": 172,
+        "ar": "إِذَا شَرِبَ الْكَلْبُ فِي إِنَاءِ أَحَدِكُمْ فَلْيَغْسِلْهُ سَبْعًا",
+        "ml": "അബൂഹുറൈറ (റ) പറയുന്നു: നിങ്ങളിൽ ഒരാളുടെ പാത്രത്തിൽനിന്ന് ഒരു നായ കുടിച്ചാൽ അത് ഏഴു പ്രാവശ്യം കഴുകണം എന്ന് നബി (സ) പറഞ്ഞു.",
+        "source": "https://sunnah.com/bukhari:172",
         "grade": "സ്വഹീഹ് (ബുഖാരി)"
     }
 }
