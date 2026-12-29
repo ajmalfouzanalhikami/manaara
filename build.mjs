@@ -2066,7 +2066,30 @@ const write = (relPath, html) => {
   fs.writeFileSync(full, out);
 };
 
+/* ---------- dates that disagree with themselves ----------
+   The visible "പുതുക്കിയത്" line and the structured data both come from
+   `updated`. The desk also writes `page_date` on many pages, which this build
+   never read, so the two could drift apart and the page would print a date the
+   desk did not intend. A page with no `updated` at all falls back to the build
+   date, which reads as today and is wrong from tomorrow on. Both fail the build
+   by name rather than letting the build choose between two dates. */
+function checkDates() {
+  const bad = [];
+  for (const p of pages) {
+    const name = `${p.section ? p.section + '/' : ''}${p.slug}`;
+    if (!p.updated) bad.push(`${name}: no updated date, so the page prints today's date`);
+    else if (p.page_date && p.page_date !== p.updated) bad.push(`${name}: updated ${p.updated}, page_date ${p.page_date}`);
+  }
+  if (bad.length) {
+    console.error(`\nFAIL: ${bad.length} page(s) carry a date that disagrees with its own frontmatter.`);
+    for (const b of bad.slice(0, 40)) console.error('  -', b);
+    throw new Error(`${bad.length} page(s) carry a date that disagrees with its own frontmatter`);
+  }
+  console.log(`dates: checked ${pages.length} page(s), 0 without updated, 0 disagreeing with page_date`);
+}
+
 checkNearDuplicates();
+checkDates();
 write('index.html', renderHome());
 write('search/index.html', renderSearch());
 write('kids/index.html', renderKidsHome());
