@@ -84,3 +84,4 @@
 - റോയിട്ടേഴ്സ്, 2022 ജനുവരി 17, "Cummins wins Ashes and hearts with Khawaja gesture": [വാർത്ത കാണുക](https://www.reuters.com/lifestyle/sports/cummins-wins-ashes-hearts-with-khawaja-gesture-2022-01-17/)
 - എബിസി ന്യൂസ്, 2022 ജനുവരി 17, "Why Australia's cricket team stopped their Ashes' celebrations after popping champagne": [വാർത്ത കാണുക](https://www.abc.net.au/news/2022-01-17/why-australias-cricket-team-stopped-ashes-celebration/100761016)
 - ഹദീസ് ദുറാർ
+:::

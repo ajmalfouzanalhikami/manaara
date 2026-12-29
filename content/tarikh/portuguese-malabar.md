@@ -49,7 +49,12 @@
 
 :::refs
 - സൈനുദ്ദീൻ മഖ്ദൂം, *തുഹ്ഫത്തുൽ മുജാഹിദീൻ*, ഇംഗ്ലീഷ് പരിഭാഷ S. M. H. Nainar (1942), മൂന്നും നാലും ഭാഗങ്ങൾ.
+
 - João de Barros, *Da Ásia*, രണ്ടാം യാത്രയെക്കുറിച്ചുള്ള ഭാഗം (1502-ൽ മെരി എന്ന കപ്പൽ കത്തിച്ചത്).
+
 - *Calcoen: A Dutch Narrative of the Second Voyage of Vasco da Gama to Calicut* (പതിനഞ്ചാം നൂറ്റാണ്ടിന്റെ അവസാനം).
+
 - Sanjay Subrahmanyam, *The Career and Legend of Vasco da Gama* (Cambridge University Press, 1997).
+
 - Sebastian R. Prange, *Monsoon Islam* (Cambridge University Press, 2018), പോർച്ചുഗീസ് കാലഘട്ടത്തെക്കുറിച്ചുള്ള ഭാഗങ്ങൾ.
+:::

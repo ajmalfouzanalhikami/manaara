@@ -75,9 +75,16 @@
 
 :::refs
 - Robert L. Hardgrave, "The Mappilla Rebellion, 1921: Peasant Revolt in Malabar", *Modern Asian Studies* 11/1 (1977), 57-99.
+
 - Stephen F. Dale, *Islamic Society on the South Asian Frontier: The Mappilas of Malabar, 1498-1922* (Oxford, 1980).
+
 - K. N. Panikkar, *Against Lord and State: Religion and Peasant Uprisings in Malabar, 1836-1921* (Oxford, 1989).
+
 - Conrad Wood, *The Moplah Rebellion and Its Genesis* (1987).
+
 - David Arnold, "Islam, the Mappilas and Peasant Revolt in Malabar", *Journal of Peasant Studies* 9/4 (1982), 255-265.
+
 - Manaf Kottakkunnummal, "Indigenous Customs and Colonial Law: Contesting Mappila Matriliny in Colonial Malabar", *SAGE Open* (2014).
+
 - ഔദ്യോഗിക കണക്കുകൾ: മലബാർ സ്പെഷ്യൽ പോലീസ് റിപ്പോർട്ട്, 1921-22 (Hitchcock റിപ്പോർട്ട്).
+:::

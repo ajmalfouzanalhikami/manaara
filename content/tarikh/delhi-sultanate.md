@@ -73,8 +73,14 @@
 
 :::refs
 - Peter Jackson, *The Delhi Sultanate: A Political and Military History* (Cambridge, 1999).
+
 - Richard M. Eaton, "Temple Desecration and Indo-Muslim States", *Journal of Islamic Studies* 11/3 (2000), 283-319.
+
 - Richard M. Eaton, *The Rise of Islam and the Bengal Frontier, 1204-1760* (California, 1993).
+
 - K. A. Nizami, *Some Aspects of Religion and Politics in India during the Thirteenth Century* (1961).
+
 - Carl W. Ernst, *Eternal Garden: Mysticism, History, and Politics at a South Asian Sufi Center* (1992).
+
 - സിയാഉദ്ദീൻ ബറാനി, *താരീഖെ ഫിറോസ്‌ഷാഹി*.
+:::

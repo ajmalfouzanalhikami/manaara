@@ -67,7 +67,12 @@
 
 :::refs
 - Marcia K. Hermansen, "Dehlavī, Šāh Walī-Allāh Qoṭb-al-Dīn", *Encyclopaedia Iranica* (1994).
+
 - ഷാ വലിയുല്ലാഹ്, *ഹുജ്ജത്തുല്ലാഹിൽ ബാലിഗ*, *ഇസാലത്തുൽ ഖഫാ*, *ഫത്‌ഹുർറഹ്‌മാൻ*.
+
 - Aziz Ahmad, *Studies in Islamic Culture in the Indian Environment* (Oxford, 1964).
+
 - Barbara D. Metcalf, *Islamic Revival in British India: Deoband, 1860-1900* (Princeton, 1982).
+
 - Vasileios Syros, "An Early Modern South Asian Thinker on the Rise and Decline of Empires: Shāh Walī Allāh of Delhi, the Mughals, and the Byzantines", *Journal of World History* 23/4 (2012), 793-840.
+:::

@@ -67,9 +67,16 @@
 
 :::refs
 - S. Irudaya Rajan, K. C. Zachariah, "Emigration and Remittances: New Evidences from the Kerala Migration Survey, 2018", CDS Working Paper 483 (2019).
+
 - Kerala Migration Survey 2023, കരട് റിപ്പോർട്ട് (Gulati Institute of Finance and Taxation, IIMAD, 2024).
+
 - K. P. Kannan, K. S. Hari, "Kerala's Gulf Connection: Emigration, Remittances and their Macroeconomic Impact 1972-2000", CDS Working Paper 328 (2002).
+
 - K. C. Zachariah, S. Irudaya Rajan, "Inflexion in Kerala's Gulf Connection", CDS Working Paper 450 (2012).
+
 - "Revisiting Kerala's Gulf Connection: Half a Century of Emigration, Remittances and Their Macroeconomic Impact, 1972-2020" (2020).
+
 - "Gulf Migration and Development of Malabar", *Muslim Societies* (കുടിയേറ്റക്കാരിലെ മതവിഹിതത്തെക്കുറിച്ച്).
+
 - *Gulf Migration from Kerala: An Introspective Analysis of the History* (2020), IMF Survey (1978) ഉദ്ധരിച്ചത് (1977-ലെ 63 ശതമാനം).
+:::

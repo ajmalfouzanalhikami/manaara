@@ -58,8 +58,14 @@
 
 :::refs
 - K. N. Panikkar, *Against Lord and State: Religion and Peasant Uprisings in Malabar, 1836-1921*, Oxford University Press, 1989.
+
 - Stephen F. Dale, "The Mappilla Outbreaks: Ideology and Social Conflict in Nineteenth-Century Kerala", *Journal of Asian Studies* 35:1 (1975). [ഉറവിടം](https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/mappilla-outbreaks-ideology-and-social-conflict-in-nineteenthcentury-kerala/D7A7E2312073C130C6FBA69E840D42F4)
+
 - Conrad Wood, "The Moplah Rebellions between 1800-02 and 1921-22", *Indian Economic and Social History Review* 13:1 (1976). [ഉറവിടം](https://journals.sagepub.com/doi/10.1177/001946467601300107)
+
 - William Logan, *Malabar Manual*, 1887.
+
 - Kathleen Gough, "Peasant Resistance and Revolt in South India" (ഡേൽ വിമർശിക്കുന്ന വായന).
+
 - കണക്കുകൾ: പണിക്കരുടെ പഠനത്തെ ആശയവിനിമയം ചെയ്യുന്ന ഒരു സംഗ്രഹം; ഔദ്യോഗിക കത്തിടപാടുകളിൽ നിന്ന് എടുത്തത് (Correspondence on the Moplah Outrages in Malabar).
+:::

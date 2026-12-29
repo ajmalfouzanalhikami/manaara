@@ -73,9 +73,16 @@
 
 :::refs
 - Audrey Truschke, *Aurangzeb: The Life and Legacy of India's Most Controversial King* (Stanford, 2017); ഒപ്പം "The great Aurangzeb is everybody's least favourite Mughal", *Aeon* (2017).
+
 - Jadunath Sarkar, *History of Aurangzib* (1912-1924).
+
 - Satish Chandra, *Medieval India: From Sultanat to the Mughals*, ഭാഗം 2.
+
 - John F. Richards, *The Mughal Empire* (Cambridge, 1993).
+
 - ശൈഖ് അഹ്മദ് സിർഹിന്ദി, *മക്തൂബാത്ത്*.
+
 - ഷാ വലിയുല്ലാഹ്, *ഹുജ്ജത്തുല്ലാഹിൽ ബാലിഗ*, ഒപ്പം ഫാർസി ഖുർആൻ പരിഭാഷ.
+
 - Richard M. Eaton, "Temple Desecration and Indo-Muslim States", *Journal of Islamic Studies* 11/3 (2000).
+:::
