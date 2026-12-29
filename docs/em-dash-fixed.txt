@@ -61,7 +61,9 @@ sthree/vivaham-mump	1
 sthree/zakath-swarnam	1
 keralam/ore-daivamo-vere-daivamo	3
 granthalayam/quran-vijnanangal	5
+adab/athithi-satkaram	1
 adab/ayalkkar	1
+adab/bandhangal	1
 adab/dikr	1
 adab/hridayam	1
 adab/hubbud-dunya	1
@@ -69,11 +71,14 @@ adab/ikhlas	1
 adab/kallam	2
 adab/khanaa	1
 adab/khawf-raja	1
+adab/kuttikale-valarthal	1
 adab/mathapithakkal	2
 adab/muraqaba	1
 adab/naav	1
 adab/nameema	1
+adab/rogiye-sandarshikkal	1
 adab/salam	1
+adab/sandarshana-maryada	1
 adab/shuhh	1
 adab/sidq	1
 adab/silathur-rahim	1
