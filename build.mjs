@@ -2513,8 +2513,23 @@ const REPORT_BASELINE_FILE = 'docs/report-baseline.json';
      hadith page on the site. What marks a claim about the world outside is a media
      or official word, or a report tied to a year. */
   const ATTRIB = /(സർവേ|സെൻസസ്|ഏജൻസി|അധികൃത|മാധ്യമ|പത്ര(?:ത്തിൽ|\s*റിപ്പോർട്ട)|(?:19|20)\d{2}[^\n]{0,40}(?:റിപ്പോർട്ട|വാർത്ത)|(?:റിപ്പോർട്ട|വാർത്ത)[^\n]{0,40}(?:19|20)\d{2})/;
-  /* What counts as naming one: an outlet, a date, a headline, or a link. */
-  const NAMED = /(https?:\/\/|റിപ്പോർട്ട|വാർത്ത|സർവേ|പത്ര|ഏജൻസി|സെൻസസ്)/;
+  /* What counts as naming one: a line in the refs that carries a way to find
+     the thing. A URL, a quoted title, a year, or an issue marker, on a line that
+     is not scripture or a bare statute. The first version of this test looked
+     for a short list of words anywhere in the refs, and got both directions
+     wrong on the same day: it read a Malayalam citation (magazine, issue, year,
+     dated article) as unnamed, and it read a page as named merely because the
+     word പത്ര appeared somewhere in its sources. Ask the refs line what it
+     gives a reader, not what words it contains. */
+  const SCRIPTURE = /^\s*[-*•]?\s*(?:ഖുർആൻ|ബുഖാരി|മുസ്‌ലിം|അബൂ ദാവൂദ്|തിർമിദി|നസാഈ|ഇബ്നു മാജ|ഭരണഘടന|അനുച്ഛേദം|ഹദീസ്)/;
+  const STATUTE = /(?:നിയമം|ചട്ടങ്ങൾ|ആക്ട്|റൂൾസ്)\s*,?\s*(?:18|19|20)\d{2}/;
+  const CITES = /(?:https?:\/\/|["“”«»]|(?:18|19|20)\d{2}|ലക്കം|ഇഷ്യൂ|അധ്യായം|വോളിയം|ഭാഗം\s*\d)/;
+  const namesOne = (refs) => refs.split('\n').some((line) => {
+    const l = line.trim();
+    if (!l) return false;
+    if (SCRIPTURE.test(l) || STATUTE.test(l)) return false;
+    return CITES.test(l);
+  });
   const key = (p) => `${p.section || 'pages'}/${p.srcFile}`;
   /* Only the page's source material counts, never its prose: a page whose body
      says "reports say" and whose refs are empty has not named a report just by
@@ -2527,7 +2542,7 @@ const REPORT_BASELINE_FILE = 'docs/report-baseline.json';
   };
   const live = pages.filter((p) => !REDIRECT_SET.has(`${p.section || ''}/${p.slug}`));
   const attributing = live.filter((p) => ATTRIB.test(p.body || ''));
-  const named = attributing.filter((p) => NAMED.test(refsOf(p)));
+  const named = attributing.filter((p) => namesOne(refsOf(p)));
   const isWordsense = (v) => typeof v === 'string' && v.startsWith('wordsense');
   const kindOf = (baseline, k) => (baseline[k] === undefined ? 'new' : isWordsense(baseline[k]) ? 'wordsense' : 'silent');
   if (process.argv.includes('--write-report-baseline')) {
@@ -2538,7 +2553,7 @@ const REPORT_BASELINE_FILE = 'docs/report-baseline.json';
        page needs no exemption and would sit in the list looking like work. */
     const next = {};
     for (const p of attributing) {
-      if (NAMED.test(refsOf(p))) continue;
+      if (namesOne(refsOf(p))) continue;
       next[key(p)] = isWordsense(prev[key(p)]) ? prev[key(p)] : 'silent';
     }
     fs.writeFileSync(REPORT_BASELINE_FILE, JSON.stringify(next, null, 1) + '\n');
@@ -2546,7 +2561,7 @@ const REPORT_BASELINE_FILE = 'docs/report-baseline.json';
   } else if (!process.env.SKIP_GUARD) {
     let baseline = {};
     if (fs.existsSync(REPORT_BASELINE_FILE)) baseline = JSON.parse(fs.readFileSync(REPORT_BASELINE_FILE, 'utf8'));
-    const unnamed = attributing.filter((p) => !NAMED.test(refsOf(p)));
+    const unnamed = attributing.filter((p) => !namesOne(refsOf(p)));
     const silentLeft = unnamed.filter((p) => kindOf(baseline, key(p)) === 'silent');
     const wordsense = unnamed.filter((p) => kindOf(baseline, key(p)) === 'wordsense');
     console.log(`reports: ${attributing.length} page(s) attribute a claim to a report, ${named.length} name one, ${silentLeft.length} unnamed in the baseline, ${wordsense.length} word-sense`);
