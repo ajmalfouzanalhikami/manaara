@@ -2439,7 +2439,18 @@ write('.nojekyll', '');
    They are cleaned as they are touched, not in a sweep; a page not in the
    baseline that attributes a claim to a report without naming one fails the
    build. Rebuild the baseline with `node build.mjs --write-report-baseline` in
-   the same commit as a deliberate new entry. */
+   the same commit as a deliberate new entry.
+
+   A baseline value is either `silent` (the page does attribute a claim to a
+   report and has not named it yet: real outstanding work) or `wordsense: ...`
+   followed by the word and the sense that fired the rule, for a page where the
+   word is doing another job — മാധ്യമം for the media in general or for an
+   intermediary, ഏജൻസി for a recruitment agency, സർവേ for a survey nobody has
+   done, റിപ്പോർട്ട് ചെയ്യുക the verb. Those pages are not work; they are the
+   rule's false positives, and each one says which word and which sense so the
+   list can be audited without opening the page. Narrowing the rule to drop
+   them would also stop it catching a page that attributes a real claim to "the
+   media" without naming the outlet, so they are labelled instead. */
 const REPORT_BASELINE_FILE = 'docs/report-baseline.json';
 {
   /* A claim attributed to someone outside the page. Kitabs, scholars and hadith
@@ -2468,16 +2479,29 @@ const REPORT_BASELINE_FILE = 'docs/report-baseline.json';
   const live = pages.filter((p) => !REDIRECT_SET.has(`${p.section || ''}/${p.slug}`));
   const attributing = live.filter((p) => ATTRIB.test(p.body || ''));
   const named = attributing.filter((p) => NAMED.test(refsOf(p)));
-  const current = Object.fromEntries(attributing.map((p) => [key(p), NAMED.test(refsOf(p)) ? 'names' : 'silent']));
+  const isWordsense = (v) => typeof v === 'string' && v.startsWith('wordsense');
+  const kindOf = (baseline, k) => (baseline[k] === undefined ? 'new' : isWordsense(baseline[k]) ? 'wordsense' : 'silent');
   if (process.argv.includes('--write-report-baseline')) {
     fs.mkdirSync('docs', { recursive: true });
-    fs.writeFileSync(REPORT_BASELINE_FILE, JSON.stringify(current, null, 1) + '\n');
-    console.log(`reports: baseline written, ${attributing.length} page(s) attribute a claim to a report, ${named.length} name one`);
+    let prev = {};
+    if (fs.existsSync(REPORT_BASELINE_FILE)) prev = JSON.parse(fs.readFileSync(REPORT_BASELINE_FILE, 'utf8'));
+    /* Only the unnamed pages are exempt, so only they go in the file. A named
+       page needs no exemption and would sit in the list looking like work. */
+    const next = {};
+    for (const p of attributing) {
+      if (NAMED.test(refsOf(p))) continue;
+      next[key(p)] = isWordsense(prev[key(p)]) ? prev[key(p)] : 'silent';
+    }
+    fs.writeFileSync(REPORT_BASELINE_FILE, JSON.stringify(next, null, 1) + '\n');
+    console.log(`reports: baseline written, ${attributing.length} page(s) attribute a claim to a report, ${named.length} name one, ${Object.keys(next).length} exempt`);
   } else if (!process.env.SKIP_GUARD) {
     let baseline = {};
     if (fs.existsSync(REPORT_BASELINE_FILE)) baseline = JSON.parse(fs.readFileSync(REPORT_BASELINE_FILE, 'utf8'));
-    console.log(`reports: ${attributing.length} page(s) attribute a claim to a report, ${named.length} of those name the report`);
-    const fresh = attributing.filter((p) => baseline[key(p)] === undefined && !NAMED.test(refsOf(p)));
+    const unnamed = attributing.filter((p) => !NAMED.test(refsOf(p)));
+    const silentLeft = unnamed.filter((p) => kindOf(baseline, key(p)) === 'silent');
+    const wordsense = unnamed.filter((p) => kindOf(baseline, key(p)) === 'wordsense');
+    console.log(`reports: ${attributing.length} page(s) attribute a claim to a report, ${named.length} name one, ${silentLeft.length} unnamed in the baseline, ${wordsense.length} word-sense`);
+    const fresh = unnamed.filter((p) => kindOf(baseline, key(p)) === 'new');
     for (const p of fresh.slice(0, 40)) console.log(`  - new claim with no report named: ${key(p)}`);
     if (fresh.length) {
       console.error(`\nFAIL: ${fresh.length} page(s) attribute a claim to a report and name none, and none of them are in the baseline.`);

@@ -115,10 +115,20 @@ Why this rule exists, in one afternoon's work. Three samooham pages were found t
 
 Both of these happened on the day the guard was built, and both make a passing build mean less than it appears to.
 
-- **`docs/report-baseline.json` is a map, not a list.** It is keyed by page path, with `"names"` or `"silent"` as the value, and the guard fails only a page whose key is *absent* from it and whose refs name nothing. Rebuild it with `node build.mjs --write-report-baseline`, or load it, remove the fixed page by key, and write it back. If it is ever rewritten as a plain list, every lookup misses, so every silent page reads as new — and if it is rewritten as a list of paths that happen to parse, the opposite happens and nothing is ever flagged. A page comes off the baseline in the commit that fixes it, and nothing joins it except a commit that says why.
+- **`docs/report-baseline.json` is a map, not a list.** It is keyed by page path, with `"silent"` or `"wordsense: <word>, <sense>"` as the value, and the guard fails only a page whose key is *absent* from it and whose refs name nothing. Rebuild it with `node build.mjs --write-report-baseline`, or load it, remove the fixed page by key, and write it back. If it is ever rewritten as a plain list, every lookup misses, so every silent page reads as new — and if it is rewritten as a list of paths that happen to parse, the opposite happens and nothing is ever flagged. A page comes off the baseline in the commit that fixes it, and nothing joins it except a commit that says why.
 - **Do not pipe the build into `grep` and call it green.** `node build.mjs | grep reports` shows you the line you wanted and hides the `FAIL:` line and the thrown error that came with it; the shell reports `grep`'s exit code, not the build's. Run `node build.mjs` bare before pushing, or check `${PIPESTATUS[0]}`.
 
 The general form: a check that passes because its pattern matched nothing is not a check. When a guard prints a ratio, prove it fails by breaking it on purpose once, and read the exit code of the thing you actually care about.
+
+### What the rule can and cannot see
+
+The build line reads `reports: N attribute a claim to a report, M name one, X unnamed in the baseline, Y word-sense`. Three numbers, three jobs: `N - M` is what is still outstanding, `X` is the real outstanding count (a page that attributes and has not named its report yet), and `Y` is the rule's own false positives, each one labelled in the baseline with the word and the sense that fired it.
+
+A `wordsense` entry is not work and does not come off the list by being edited. It comes off when the rule stops matching that page, or when the page changes so the word is no longer there. Writing the sense next to the word is the point: twenty pages under one label is a place nobody looks, and twenty pages each saying "മാധ്യമം, the media in general" is a list anyone can audit without opening a page.
+
+The rule matches a word, and a word is not a sense. On this site റിപ്പോർട്ട് is mostly a hadith narration, മാധ്യമം is as often "the media" as "an intermediary", ഏജൻസി is a recruitment agency, സർവേ is a survey nobody has done, and അധികാരികൾ is "the authorities". Narrowing the rule to drop those senses would also stop it catching a page that attributes a real claim to "the media" without naming which outlet, so the senses are labelled instead of excluded.
+
+And the shape it still cannot see: **a named book with an author is a named source.** The "names the report" test wants a URL or a news word, so a page whose refs are Dalrymple, Metcalf and the Delhi Urdu Akhbar reads as unnamed until one of them gets a link. That is the seventh shape this site has produced. There will be an eighth.
 
 ## The URL comes from the slug
 
