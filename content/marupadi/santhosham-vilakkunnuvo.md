@@ -57,4 +57,3 @@
 - ഖുർആൻ 102:1
 - ബന്ധപ്പെട്ട ലേഖനം: [ഇസ്‌ലാം സംഗീതം വിലക്കുന്നുവോ](/marupadi/sangeetham-vilakkunnuvo/)
 - ബന്ധപ്പെട്ട ലേഖനം: [ഇസ്‌ലാം കലയെ എതിർക്കുന്നുവോ](/marupadi/islam-kalaye-ethirkkunuvo/)
-:::

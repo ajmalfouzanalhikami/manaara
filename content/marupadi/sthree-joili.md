@@ -46,4 +46,3 @@
 - ഖുർആൻ 33:33
 - ബന്ധപ്പെട്ട പേജ്: [തുല്യത](/marupadi/sthree-tulyata/)
 - ബന്ധപ്പെട്ട പേജ്: [വിദ്യാഭ്യാസം](/marupadi/sthree-vidyabhyasam/)
-:::

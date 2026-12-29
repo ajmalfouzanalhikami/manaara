@@ -76,7 +76,6 @@
 ചരിത്രകാരന്റെ ജോലി കഥയെ തള്ളിക്കളയുകയല്ല, അതിന്റെ ഉറവിടം കണ്ടെത്തുകയാണ്. ഈ കഥയുടെ ഉറവിടം ഒരു രേഖയല്ല, ഒരു സമുദായത്തിന്റെ ഓർമയാണ്. അത് ആദരവോടെ വായിക്കണം, ഒപ്പം അതിന്റെ പരിധിയും അറിയണം.
 
 :::refs
-
 - *ഖിസ്സത്ത് ശകർവതി ഫർമാദ്*, ബ്രിട്ടീഷ് ലൈബ്രറി, ഇന്ത്യാ ഓഫീസ് ശേഖരം, MS Islamic 2807d, ഫോളിയോ 81a-104a; 1853-ലെ ഒരു പകർപ്പും ഉണ്ട്.
 - Yohanan Friedmann, "Qissat Shakarwati Farmad: A Tradition Concerning the Introduction of Islam to Malabar", *Israel Oriental Studies* 5 (1975), 233-258.
 - Scott Kugle, Roxani Eleni Margariti, "Narrating Community: the Qissat Shakarwati Farmad and Accounts of Origin in Kerala and around the Indian Ocean", *Journal of the Economic and Social History of the Orient* 60 (2017), 337-380.
@@ -84,4 +83,3 @@
 - സൈനുദ്ദീൻ മഖ്ദൂം, *തുഹ്ഫത്തുൽ മുജാഹിദീൻ*, ഇംഗ്ലീഷ് പരിഭാഷ S. M. H. Nainar (1942), രണ്ടാം ഭാഗം.
 - Yohanan Alemanno, *ലിഖ്വൂത്തീം* കുറിപ്പുകൾ (ഫ്ലോറൻസ്, 1490-1504); ഇതിനെക്കുറിച്ച് F. Lelli (2011), കൂടാതെ ഗ്ലാസ്ഗോ സർവകലാശാലയുടെ HiMuJe Malabar പദ്ധതിയുടെ ഉറവിട പട്ടിക.
 - M. G. S. Narayanan, *Perumals of Kerala*, മടായി പള്ളിയിലെ ലിഖിതത്തെക്കുറിച്ച്.
-:::

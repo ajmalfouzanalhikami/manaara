@@ -73,18 +73,10 @@
 
 :::refs
 - Barbara D. Metcalf, *Islamic Revival in British India: Deoband, 1860-1900* (Princeton, 1982).
-
 - Ayesha Jalal, *Partisans of Allah: Jihad in South Asia* (Harvard, 2008).
-
 - Abul Kalam Azad, *India Wins Freedom* (1959).
-
 - ഹുസൈൻ അഹ്മദ് മദനി, *മുത്തഹിദ ഖൗമിയ്യത്ത് ഔർ ഇസ്‌ലാം* (1938).
-
 - ജംഇയ്യത്തുൽ ഉലമായെ ഹിന്ദിന്റെ സ്വന്തം ചരിത്രം,
-
 - Mushirul Hasan, *Nationalism and Communal Politics in India, 1885-1930* (1979).
-
 - മുഹമ്മദ് അബ്ദുറഹിമാൻ സാഹിബിനെക്കുറിച്ച്: മനോരമ ഓൺലൈൻ (2024), മാതൃഭൂമി ആർക്കൈവ്സ് (2019), ഇസ്‌ലാം കവടം.
-
 - ഇ. മൊയ്തു മൗലവിയെക്കുറിച്ച്: മനോരമ ഓൺലൈൻ (2020, 2022).
-:::

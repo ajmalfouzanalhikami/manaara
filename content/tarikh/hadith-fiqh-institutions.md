@@ -63,14 +63,8 @@
 
 :::refs
 - Barbara D. Metcalf, *Islamic Revival in British India: Deoband, 1860-1900* (Princeton, 1982).
-
 - Francis Robinson, "Technology and Religious Change: Islam and the Impact of Print", *Modern Asian Studies* 27/1 (1993), 229-251.
-
 - Francis Robinson, "The Portable Madrasa: Print, Publics, and the Authority of the Deobandi Ulama", *Modern Asian Studies*.
-
 - ദർസെ നിസാമിയെക്കുറിച്ച്: ഫറങ്ഗി മഹൽ കുടുംബത്തെക്കുറിച്ചുള്ള പഠനങ്ങൾ; മുല്ലാ നിസാം ഉദ്ദീൻ (മരണം 1748).
-
 - സൈനുദ്ദീൻ മഖ്ദൂം, *ഫത്ഹുൽ മുഈൻ*.
-
 - *ഫതാവാ ആലംഗിരി*.
-:::

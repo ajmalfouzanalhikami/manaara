@@ -43,12 +43,7 @@
 
 :::refs
 - *The Periplus of the Erythraean Sea*, ഇംഗ്ലീഷ് പരിഭാഷ (W. H. Schoff, 1912), അധ്യായം 53-56.
-
 - മുസിരിസ് പാപ്പിരസ് (SB XVIII.13167), രണ്ടാം നൂറ്റാണ്ട്; ഇംഗ്ലീഷ് പരിഭാഷ D. Rathbone, "The Muziris papyrus: financing Roman trade with India", *BSAA* 46 (2000), 39-50.
-
 - കൊല്ലം ചെമ്പുപലകകൾ (849 സി.ഇ.), തരിസാപ്പള്ളി രേഖ.
-
 - ഇബ്നു ബത്തൂത്ത, *റിഹ്‌ല*, ഇംഗ്ലീഷ് പരിഭാഷ H. A. R. Gibb, *The Travels of Ibn Battuta*, വോള്യം IV (Hakluyt Society), കൊല്ലം, കോഴിക്കോട്, ഫന്ദരൈന എന്നിവയുടെ വിവരണങ്ങൾ.
-
 - Sebastian R. Prange, *Monsoon Islam: Trade and Faith on the Medieval Malabar Coast* (Cambridge University Press, 2018), അധ്യായം 1.
-:::

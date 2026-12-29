@@ -40,4 +40,3 @@
 - വാരണാസി ജില്ലാ കോടതി ഉത്തരവ്, 2024 ജനുവരി 31 (നിലവറയിലെ പൂജ): [വാർത്ത കാണുക](https://www.thehindu.com/news/national/varanasi-court-permits-hindu-side-to-offer-prayers-at-basement-of-gyanvapi-mosque-complex/article67796162.ece)
 - വാരണാസി ജില്ലാ കോടതി ഉത്തരവ്, 2023 ജൂലൈ 21 (ASI ശാസ്ത്രീയ സർവേ); അലഹബാദ് ഹൈക്കോടതിയും സുപ്രീം കോടതിയും അനുവദിച്ചു, 2023 ഓഗസ്റ്റ് 4 (കാലക്രമം): [കാലക്രമം കാണുക](https://www.hindustantimes.com/india-news/timeline-of-gyanvapi-case-what-happened-and-when-101706696626903.html)
 - ആരാധനാലയങ്ങൾ (പ്രത്യേക വ്യവസ്ഥകൾ) നിയമം, 1991
-:::
