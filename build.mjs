@@ -2548,7 +2548,7 @@ if (missingRefs.length) {
   throw new Error(`${missingRefs.length} page(s) carry sources that nothing renders`);
 }
 const emdashPlaces = new Set(EMDASH_LOG.map((l) => l.split('\t')[0]));
-console.log(`em-dash: ${EMDASH_LOG.length} line(s) rewritten in ${emdashPlaces.size} place(s), listed in docs/em-dash-fixed.txt`);
+console.log(`em-dash: ${EMDASH_LOG.reduce((n, l) => n + Number(l.split('\t')[1] || 0), 0)} dash(es) rewritten in ${emdashPlaces.size} place(s), listed in docs/em-dash-fixed.txt`);
 console.log(`meta: ${TITLE_SUFFIXED.length} title(s) made unique by a suffix, ${DESC_NUMBERED.length} description(s) given a counter`);
 for (const t of TITLE_SUFFIXED) console.log(`  - title suffixed: ${t}`);
 for (const t of DESC_NUMBERED) console.log(`  - description numbered: ${t}`);
