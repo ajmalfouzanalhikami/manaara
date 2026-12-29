@@ -2412,12 +2412,27 @@ function bandProse(raw) {
   return bandWords(text);
 }
 
+/* Most of this site is written as answers, not as long articles. Defaulting
+   every undeclared page to the article floor measured 677 short answer pages
+   against 1,500 words and called it debt. A section that is written in answers
+   says so here; a page longer than 600 words of prose, or one that declares its
+   own class, is still an article. */
+const SECTION_ANSWER = new Set(['tarikh', 'sthree', 'fiqh', 'samakalika', 'keralam', 'aqeeda',
+  'marupadi', 'mathangal', 'mahasin', 'rashtreeyam', 'samooham', 'chintadharakal', 'adab',
+  'quran', 'sanshayam', 'vibhagangal', 'adisthanangal', 'aashayangal', 'hadees', 'lokam',
+  'visekalanam', 'granthalayam']);
+
 function bandClass(page, raw) {
   const declared = String(page.class || page.klass || '').toLowerCase();
   if (BAND_FLOOR[declared]) return declared;
-  if (/^:::answer\b/m.test(raw)) return 'answer';
   if (page.section === 'arabi') return 'lesson';
   if (page.part === 'reference') return 'reference';
+  /* An :::answer block is a summary on some pages and the whole page on
+     others. Above 600 words of prose the page is an article with an answer
+     on top of it, so length decides before the fence does. */
+  if (bandProse(raw) > 600) return 'article';
+  if (/^:::answer\b/m.test(raw)) return 'answer';
+  if (SECTION_ANSWER.has(page.section)) return 'answer';
   return 'article';
 }
 
