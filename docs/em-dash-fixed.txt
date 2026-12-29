@@ -66,6 +66,7 @@ granthalayam/quran-vijnanangal	5
 adab/athithi-satkaram	1
 adab/ayalkkar	1
 adab/bandhangal	1
+adab/bhakshana-maryada	1
 adab/dikr	1
 adab/hridayam	1
 adab/hubbud-dunya	1
@@ -87,3 +88,4 @@ adab/silathur-rahim	1
 adab/snehadaram	2
 adab/tawba	2
 adab/vagdanam	2
+adab/vasthradharana-maryada	1
