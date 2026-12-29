@@ -1,5 +1,5 @@
 ---
-{"title": "കേരളത്തിൽ ഇസ്‌ലാം: വാളല്ല, കച്ചവടവും കുടിയേറ്റവും", "original_date": "2026-12-28", "source_name": "പഠന ലേഖനം, മാപ്പിളമാരും മലബാർ സമൂഹവും", "source_url": "https://bliis.org/essay/a-communitys-integration-within-regional-folk-tradition-the-mappilas-in-the-malabari-society-7th-17th-centuries/", "claim": "ഇസ്‌ലാം വാളിന്റെ ബലത്തിൽ കേരളത്തിൽ പ്രചരിച്ചു; ജനങ്ങളെ ബലമായി മതം മാറ്റിയാണ് ഇവിടെ മുസ്‌ലിം സമുദായം ഉണ്ടായത്.", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "page_date": "2026-12-28", "tags": "[ചരിത്രം, മാപ്പിള, മതപരിവർത്തനം, കേരളം]", "slug": "conversion-2026-12-28", "seoTitle": "കേരളത്തിൽ ഇസ്‌ലാം: വാളല്ല, കച്ചവടവും കുടിയേറ്റവും", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["1. ഖുർആൻ 2:256", "2. ഖുർആൻ 10:99", "3. ഖുർആൻ 88:21", "4. പഠന ലേഖനം, 2022 (മാപ്പിളമാരും മലബാർ സമൂഹവും): [ഉറവിടം](https://bliis.org/essay/a-communitys-integration-within-regional-folk-tradition-the-mappilas-in-the-malabari-society-7th-17th-centuries/)", "5. ചരിത്ര ലേഖനം, 2016 (സാമൂതിരിയും മതപരിവർത്തനവും): [ഉറവിടം](https://cafedissensus.com/2016/02/15/political-economy-of-zamorin-and-religious-conversion-to-islam/)", "6. കെ.എൻ. പണിക്കർ, അഗെയ്ൻസ്റ്റ് ലോർഡ് ആൻഡ് സ്റ്റേറ്റ് (1989), മലബാറിലെ സാമൂഹിക ചരിത്രം", "7. ഖുർആൻ: അൽ-ബഖറ 2:256, യൂനുസ് 10:99, അൽഗാശിയ 88:21-22, അന്നഹ്ൽ 16:125"]}
+{"title": "കേരളത്തിൽ ഇസ്‌ലാം: വാളല്ല, കച്ചവടവും കുടിയേറ്റവും", "original_date": "2026-12-28", "source_name": "പഠന ലേഖനം, മാപ്പിളമാരും മലബാർ സമൂഹവും", "source_url": "https://bliis.org/essay/a-communitys-integration-within-regional-folk-tradition-the-mappilas-in-the-malabari-society-7th-17th-centuries/", "claim": "ഇസ്‌ലാം വാളിന്റെ ബലത്തിൽ കേരളത്തിൽ പ്രചരിച്ചു; ജനങ്ങളെ ബലമായി മതം മാറ്റിയാണ് ഇവിടെ മുസ്‌ലിം സമുദായം ഉണ്ടായത്.", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "page_date": "2026-12-28", "tags": "[ചരിത്രം, മാപ്പിള, മതപരിവർത്തനം, കേരളം]", "slug": "conversion-2026-12-28", "seoTitle": "കേരളത്തിൽ ഇസ്‌ലാം: വാളല്ല, കച്ചവടവും കുടിയേറ്റവും", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["1. ഖുർആൻ 2:256", "2. ഖുർആൻ 10:99", "3. ഖുർആൻ 88:21", "4. പഠന ലേഖനം, 2022 (മാപ്പിളമാരും മലബാർ സമൂഹവും): [ഉറവിടം](https://bliis.org/essay/a-communitys-integration-within-regional-folk-tradition-the-mappilas-in-the-malabari-society-7th-17th-centuries/)", "5. ചരിത്ര ലേഖനം, 2016 (സാമൂതിരിയും മതപരിവർത്തനവും): [ഉറവിടം](https://cafedissensus.com/2016/02/15/political-economy-of-zamorin-and-religious-conversion-to-islam/)", "6. കെ.എൻ. പണിക്കർ, അഗെയ്ൻസ്റ്റ് ലോർഡ് ആൻഡ് സ്റ്റേറ്റ് (1989), മലബാറിലെ സാമൂഹിക ചരിത്രം", "7. ഖുർആൻ: അൽ-ബഖറ 2:256, യൂനുസ് 10:99, അൽഗാശിയ 88:21, 88:22"]}
 ---
 **ചുരുക്കം:** കേരളത്തിൽ മുസ്‌ലിം സമുദായം ഉണ്ടായത് ഒരു യുദ്ധത്തിലൂടെയല്ല.
 
@@ -57,6 +57,9 @@ rows:
 :::ayah 88:21
 :::
 
+:::ayah 88:22
+:::
+
 അതുകൊണ്ട്, ചരിത്രത്തിൽ എവിടെയെങ്കിലും ബലമായി മതം മാറ്റം നടന്നിട്ടുണ്ടെങ്കിൽ, അത് ഇസ്‌ലാമിന്റെ നിയമമല്ല; അതിന് എതിരാണ്.
 
 ഇന്ന് ഒരാളെ ബലമായോ വഞ്ചിച്ചോ മതം മാറ്റുന്നത് ഒരു കുറ്റമാണ്, ഒരു പാപവുമാണ്. അതിനെ ന്യായീകരിക്കാൻ ഒരു മുസ്‌ലിമിനും കഴിയില്ല.
@@ -89,6 +92,6 @@ rows:
 - 4. പഠന ലേഖനം, 2022 (മാപ്പിളമാരും മലബാർ സമൂഹവും): [ഉറവിടം](https://bliis.org/essay/a-communitys-integration-within-regional-folk-tradition-the-mappilas-in-the-malabari-society-7th-17th-centuries/)
 - 5. ചരിത്ര ലേഖനം, 2016 (സാമൂതിരിയും മതപരിവർത്തനവും): [ഉറവിടം](https://cafedissensus.com/2016/02/15/political-economy-of-zamorin-and-religious-conversion-to-islam/)
 - 6. കെ.എൻ. പണിക്കർ, അഗെയ്ൻസ്റ്റ് ലോർഡ് ആൻഡ് സ്റ്റേറ്റ് (1989), മലബാറിലെ സാമൂഹിക ചരിത്രം
-- 7. ഖുർആൻ: അൽ-ബഖറ 2:256, യൂനുസ് 10:99, അൽഗാശിയ 88:21-22, അന്നഹ്ൽ 16:125
+- 7. ഖുർആൻ: അൽ-ബഖറ 2:256, യൂനുസ് 10:99, അൽഗാശിയ 88:21, 88:22
 :::
 

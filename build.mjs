@@ -3182,7 +3182,11 @@ function refsGuard() {
       let ok = false;
       for (let i = 0; i + n <= w.length; i++) {
         const run = w.slice(i, i + n).join(' ');
-        if (run.replace(/ /g, '').length >= 15 && text.includes(run)) { ok = true; break; }
+        // A short verse (four words or fewer) is the whole verse, so the
+        // fifteen-character floor would make it unmatchable: 88:22 is three
+        // words. The floor drops to eight for those.
+        const floor = w.length <= 4 ? 8 : 15;
+        if (run.replace(/ /g, '').length >= floor && text.includes(run)) { ok = true; break; }
       }
       if (ok) shown.add(key);
     }
