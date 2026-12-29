@@ -30,6 +30,39 @@ for f in sorted(glob.glob('content/**/*.md',recursive=True)+glob.glob('content-k
         t=t[:s]+f':::ayah {arg}\n:::\n'+t[e:]
         log.append(f"{f}\t{ref}\t{','.join(why)}\tdiff={ratio}")
     if hits: open(f,'w',encoding='utf-8').write(t)
+# Second shape: the old "> V:s:a" blockquote fence followed by the verse's own
+# Malayalam pasted as a plain paragraph. The fence already renders the verse from
+# data, so the paragraph prints the same text a second time. Drop the paragraph.
+def normml(s):
+    s = re.sub(r'[\u200c\u200d]', '', s)
+    return re.sub(r'[^\w\u0d00-\u0d7f]', '', s)
+
+for f in sorted(glob.glob('content/**/*.md', recursive=True)):
+    t = open(f, encoding='utf-8').read()
+    lines = t.split('\n')
+    out, i, changed = [], 0, False
+    while i < len(lines):
+        l = lines[i]
+        m = re.match(r'^>\s*V:(\d+):(\d+)\s*$', l)
+        if m:
+            v = D.get(f"{m.group(1)}:{m.group(2)}")
+            j = i + 1
+            while j < len(lines) and not lines[j].strip():
+                j += 1
+            if v and j < len(lines):
+                nxt = lines[j].strip()
+                a, b = normml(nxt), normml(v.get('ml', ''))
+                if nxt and not nxt.startswith(('>', '#', ':::', '-', '*', '|', '!')) and len(a) > 40 and b and (a in b or b in a):
+                    log.append(f"{f}\t{m.group(1)}:{m.group(2)}\tblockquote-duplicate\tdiff=0")
+                    out.append(l)
+                    i = j + 1
+                    changed = True
+                    continue
+        out.append(l)
+        i += 1
+    if changed:
+        open(f, 'w', encoding='utf-8').write('\n'.join(out))
+
 os.makedirs('docs',exist_ok=True)
 open('docs/ayah-bodies-stripped.txt','w',encoding='utf-8').write('\n'.join(sorted(set(log)))+'\n')
 print('\n'.join(sorted(set(log))) or 'no mismatches')
