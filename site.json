@@ -1,642 +1,650 @@
 {
-  "name": "മനാറ",
-  "nameLatin": "Manaara",
-  "tagline": "ഇസ്‌ലാമിനെ അറിയാൻ ലളിതമായ മലയാളം",
-  "description": "ഇസ്‌ലാമിന്റെ അടിസ്ഥാനങ്ങൾ, ആശയക്കുഴപ്പങ്ങൾക്കുള്ള മറുപടികൾ, സംശയങ്ങൾക്കുള്ള ഉത്തരങ്ങൾ, അടിസ്ഥാന ആശയങ്ങൾ, ലളിതമായ മലയാളത്തിൽ, വ്യക്തമായ ഉറവിടങ്ങളോടെ.",
-  "baseUrl": "https://manaara.pages.dev",
-  "sections": [
+ "name": "മനാറ",
+ "nameLatin": "Manaara",
+ "tagline": "ഇസ്‌ലാമിനെ അറിയാൻ ലളിതമായ മലയാളം",
+ "description": "ഇസ്‌ലാമിന്റെ അടിസ്ഥാനങ്ങൾ, ആശയക്കുഴപ്പങ്ങൾക്കുള്ള മറുപടികൾ, സംശയങ്ങൾക്കുള്ള ഉത്തരങ്ങൾ, അടിസ്ഥാന ആശയങ്ങൾ, ലളിതമായ മലയാളത്തിൽ, വ്യക്തമായ ഉറവിടങ്ങളോടെ.",
+ "baseUrl": "https://manaara.pages.dev",
+ "sections": [
+  {
+   "dir": "adisthanangal",
+   "title": "ഇസ്‌ലാമിന്റെ അടിസ്ഥാനങ്ങൾ",
+   "short": "അടിസ്ഥാനങ്ങൾ",
+   "desc": "അല്ലാഹു, പ്രവാചകന്മാർ, ഖുർആൻ, അഞ്ച് സ്തംഭങ്ങൾ, നമസ്കാരം, നോമ്പ്, സകാത്ത്, ഹജ്ജ്, ഇസ്‌ലാമിന്റെ അടിസ്ഥാന കാര്യങ്ങൾ ലളിതമായ മലയാളത്തിൽ."
+  },
+  {
+   "dir": "marupadi",
+   "title": "ആശയക്കുഴപ്പങ്ങൾക്ക് മറുപടി",
+   "short": "മറുപടികൾ",
+   "desc": "ഇസ്‌ലാമിനെതിരെ പറയപ്പെടുന്ന കാര്യങ്ങൾക്ക് തെളിവുകളോടെയുള്ള മറുപടികൾ: വാളിന്റെ ബലം, ജിഹാദ്, സ്ത്രീകൾ, അടിമത്തം, ശിക്ഷകൾ.",
+   "intro": "ഇസ്ലാമിനെതിരെ പറയപ്പെടുന്ന കാര്യങ്ങൾക്ക് തെളിവുകളോടെയുള്ള മറുപടികൾ. ആദ്യം ഏറ്റവും പതിവായ ആരോപണങ്ങൾ: വാളിന്റെ ബലം, സ്ത്രീ, ശിക്ഷകൾ; പിന്നെ ഖുർആനും ഹദീസും, വിശ്വാസവും ശാസ്ത്രവും, കേരളത്തിലെ തർക്കങ്ങളും.",
+   "groups": [
     {
-      "dir": "adisthanangal",
-      "title": "ഇസ്‌ലാമിന്റെ അടിസ്ഥാനങ്ങൾ",
-      "short": "അടിസ്ഥാനങ്ങൾ",
-      "desc": "അല്ലാഹു, പ്രവാചകന്മാർ, ഖുർആൻ, അഞ്ച് സ്തംഭങ്ങൾ, നമസ്കാരം, നോമ്പ്, സകാത്ത്, ഹജ്ജ്, ഇസ്‌ലാമിന്റെ അടിസ്ഥാന കാര്യങ്ങൾ ലളിതമായ മലയാളത്തിൽ."
+     "key": "niyamam",
+     "title": "നിയമവും ശിക്ഷകളും",
+     "slugs": [
+      "sword",
+      "jizya",
+      "kai-murikkal",
+      "kall-eriyal",
+      "mathanindha",
+      "hudud-inn",
+      "dhimma",
+      "hudud",
+      "slavery",
+      "manushyavakasham",
+      "veppatti",
+      "apostasy",
+      "pork",
+      "halal-food-samshayangal",
+      "images",
+      "matham-maattam-nirodhicho",
+      "sangeetham-vilakkunnuvo",
+      "jihad",
+      "yuddha-thadavukar"
+     ]
     },
     {
-      "dir": "marupadi",
-      "title": "ആശയക്കുഴപ്പങ്ങൾക്ക് മറുപടി",
-      "short": "മറുപടികൾ",
-      "desc": "ഇസ്‌ലാമിനെതിരെ പറയപ്പെടുന്ന കാര്യങ്ങൾക്ക് തെളിവുകളോടെയുള്ള മറുപടികൾ: വാളിന്റെ ബലം, ജിഹാദ്, സ്ത്രീകൾ, അടിമത്തം, ശിക്ഷകൾ.",
-      "intro": "ഇസ്ലാമിനെതിരെ പറയപ്പെടുന്ന കാര്യങ്ങൾക്ക് തെളിവുകളോടെയുള്ള മറുപടികൾ. ആദ്യം ഏറ്റവും പതിവായ ആരോപണങ്ങൾ: വാളിന്റെ ബലം, സ്ത്രീ, ശിക്ഷകൾ; പിന്നെ ഖുർആനും ഹദീസും, വിശ്വാസവും ശാസ്ത്രവും, കേരളത്തിലെ തർക്കങ്ങളും.",
-      "groups": [
-        {
-          "key": "niyamam",
-          "title": "നിയമവും ശിക്ഷകളും",
-          "slugs": [
-            "sword",
-            "jizya",
-            "kai-murikkal",
-            "kall-eriyal",
-            "mathanindha",
-            "hudud-inn",
-            "dhimma",
-            "hudud",
-            "slavery",
-            "manushyavakasham",
-            "veppatti",
-            "apostasy",
-            "pork",
-            "halal-food-samshayangal",
-            "images",
-            "matham-maattam-nirodhicho",
-            "sangeetham-vilakkunnuvo",
-            "jihad",
-            "yuddha-thadavukar"
-          ]
-        },
-        {
-          "key": "sthree",
-          "title": "സ്ത്രീയും കുടുംബവും",
-          "slugs": [
-            "women",
-            "sthree-adikkal",
-            "annisa-4-34",
-            "sthree-sakshyam",
-            "sthree-sakshi",
-            "balalsangam",
-            "randu-sthree-oru-purushano",
-            "randu-stree",
-            "streekk-pakuthi-swath",
-            "inheritance-women",
-            "streeyude-shabdam",
-            "sthree-adhikaram",
-            "aisha-marriage",
-            "prophet-marriages",
-            "vivaham-bandhanamo",
-            "marital-bandham-sammatham",
-            "bharyayude-sampadyam",
-            "umma-makal-sahodari-sthanam",
-            "sthree-idda",
-            "sthree-yathra",
-            "sthree-vivaham",
-            "sthree-nombu",
-            "sthree-krishi",
-            "sthree-suvarna",
-            "sthree-anukaranam",
-            "sthreevirodha-hadeesukal",
-            "namaskaram-muriyunna-hadith",
-            "hijab-adichamarthanayo-adarikkalayo",
-            "hijab-vidhi-supreme-court-nireekshanangal",
-            "niyantranangal-purushanum",
-            "sthreeyum-purushanum-idakalaran",
-            "balavivaham",
-            "sthreedhanam",
-            "sthree-tulyata"
-          ]
-        },
-        {
-          "key": "quran",
-          "title": "ഖുർആനും ഹദീസും",
-          "slugs": [
-            "quran-oru-vari-nanma",
-            "quran-suryasthamayam",
-            "quranile-paranna-bhoomi",
-            "quran-kroreekaranam",
-            "quran-vivadangal",
-            "iqra-niraksharanaya-nabi",
-            "hadees-pramanam",
-            "hadees-eecha",
-            "hadees-karinjeerakam",
-            "hadees-ottaka-moothram",
-            "hadees-palli",
-            "aazhcha-divasangal-srishti",
-            "aadu-thinna-quran",
-            "jazeerathul-arab-bahishkaram",
-            "molappal-moothram-najas",
-            "bukhari-manushyan",
-            "kruthi-poorthiyakathathu",
-            "ithreyum-hadees-engine-labhichu",
-            "hadees-kettichamachathano",
-            "mukham-maraykkal",
-            "bharanakoota-samvardham",
-            "hadees-vimarshanam",
-            "muallaq-hadeesukal",
-            "shirachedanam"
-          ]
-        },
-        {
-          "key": "viswasam",
-          "title": "വിശ്വാസവും ശാസ്ത്രവും",
-          "slugs": [
-            "science",
-            "chandranil-ninnum-bhoomiyil",
-            "contemporary-atheism-response-academic",
-            "papam-cheyyunnu-kuzhappam-illalo",
-            "papam-mattullavarkku",
-            "media-claims",
-            "nabi",
-            "vishwasam-maari-nilkkumbol"
-          ]
-        },
-        {
-          "key": "keralam",
-          "title": "കേരളത്തിലെ വിഷയങ്ങൾ",
-          "slugs": [
-            "kafir",
-            "janasankhya-niyantranam",
-            "janassankhya-vazhapazham",
-            "waqf",
-            "pm-ayyoob-kai-vettumo",
-            "americayil-aanum-pennum-mathram",
-            "gender-sauhrida-shuchimurikal",
-            "lgbtq-liberalukalkku-gender-samvadam",
-            "matham-purogamanam-lgbtq-open-debate-kakkanad"
-          ]
-        }
-      ]
+     "key": "sthree",
+     "title": "സ്ത്രീയും കുടുംബവും",
+     "slugs": [
+      "women",
+      "sthree-adikkal",
+      "annisa-4-34",
+      "sthree-sakshyam",
+      "sthree-sakshi",
+      "balalsangam",
+      "randu-sthree-oru-purushano",
+      "randu-stree",
+      "streekk-pakuthi-swath",
+      "inheritance-women",
+      "streeyude-shabdam",
+      "sthree-adhikaram",
+      "aisha-marriage",
+      "prophet-marriages",
+      "vivaham-bandhanamo",
+      "marital-bandham-sammatham",
+      "bharyayude-sampadyam",
+      "umma-makal-sahodari-sthanam",
+      "sthree-idda",
+      "sthree-yathra",
+      "sthree-vivaham",
+      "sthree-nombu",
+      "sthree-krishi",
+      "sthree-suvarna",
+      "sthree-anukaranam",
+      "sthreevirodha-hadeesukal",
+      "namaskaram-muriyunna-hadith",
+      "hijab-adichamarthanayo-adarikkalayo",
+      "hijab-vidhi-supreme-court-nireekshanangal",
+      "niyantranangal-purushanum",
+      "sthreeyum-purushanum-idakalaran",
+      "balavivaham",
+      "sthreedhanam",
+      "sthree-tulyata"
+     ]
     },
     {
-      "dir": "sanshayam",
-      "title": "സംശയങ്ങൾക്ക് ഉത്തരം",
-      "short": "സംശയങ്ങൾ",
-      "desc": "ദൈവം ഉണ്ടോ, എന്തിന് സൃഷ്ടിച്ചു, ദുരിതം എന്തുകൊണ്ട്, ഖുർആൻ ദൈവവചനമാണോ, ഹദീസ് വിശ്വസിക്കാമോ, സാധാരണ ആളുകൾ ചോദിക്കുന്ന സംശയങ്ങൾ.",
-      "intro": "സംശയം തെറ്റല്ല; ഉത്തരം കിട്ടാതിരിക്കുന്നതാണ് പ്രശ്നം. ഇവിടെ സാധാരണ ആളുകൾ ചോദിക്കുന്ന ചോദ്യങ്ങൾക്ക് നേരിട്ടുള്ള ഉത്തരം നൽകുന്നു."
+     "key": "quran",
+     "title": "ഖുർആനും ഹദീസും",
+     "slugs": [
+      "quran-oru-vari-nanma",
+      "quran-suryasthamayam",
+      "quranile-paranna-bhoomi",
+      "quran-kroreekaranam",
+      "quran-vivadangal",
+      "iqra-niraksharanaya-nabi",
+      "hadees-pramanam",
+      "hadees-eecha",
+      "hadees-karinjeerakam",
+      "hadees-ottaka-moothram",
+      "hadees-palli",
+      "aazhcha-divasangal-srishti",
+      "aadu-thinna-quran",
+      "jazeerathul-arab-bahishkaram",
+      "molappal-moothram-najas",
+      "bukhari-manushyan",
+      "kruthi-poorthiyakathathu",
+      "ithreyum-hadees-engine-labhichu",
+      "hadees-kettichamachathano",
+      "mukham-maraykkal",
+      "bharanakoota-samvardham",
+      "hadees-vimarshanam",
+      "muallaq-hadeesukal",
+      "shirachedanam"
+     ]
     },
     {
-      "dir": "aashayangal",
-      "title": "അടിസ്ഥാന ആശയങ്ങൾ",
-      "short": "ആശയങ്ങൾ",
-      "desc": "റിസാല, ആഖിറ, ഖദർ, ഇബാദ, ശരീഅത്ത്: ഇസ്‌ലാമിന്റെ അടിസ്ഥാന ആശയങ്ങൾ വ്യക്തമായും ചുരുക്കത്തിലും, ഉറവിടങ്ങളോടെ.",
-      "intro": "ഇസ്‌ലാമിന്റെ കെട്ടിടം നിൽക്കുന്ന അടിത്തറയാണ് ഈ ആശയങ്ങൾ. ഓരോന്നും ചുരുക്കത്തിൽ, കൃത്യമായി."
+     "key": "viswasam",
+     "title": "വിശ്വാസവും ശാസ്ത്രവും",
+     "slugs": [
+      "science",
+      "chandranil-ninnum-bhoomiyil",
+      "contemporary-atheism-response-academic",
+      "papam-cheyyunnu-kuzhappam-illalo",
+      "papam-mattullavarkku",
+      "media-claims",
+      "nabi",
+      "vishwasam-maari-nilkkumbol"
+     ]
     },
     {
-      "dir": "aqeeda",
-      "title": "അഖീദ",
-      "short": "അഖീദ",
-      "desc": "തൗഹീദ്, ശിർക്ക്, ബിദ്അ, നബിദിനാഘോഷം, ഇസ്തിഗാസ: വിശ്വാസത്തിന്റെ അടിസ്ഥാനവും അതിനെ ബാധിക്കുന്ന കാര്യങ്ങളും, ഖുർആനും സുന്നത്തും ആദ്യ തലമുറയുടെ മനസ്സിലാക്കലും അടിസ്ഥാനമാക്കി.",
-      "intro": "വിശ്വാസം എന്നത് വാക്കല്ല, ജീവിതത്തിന്റെ അടിത്തറയാണ്. ദൈവത്തിന്റെ ഏകത്വം, അതിനെ ബാധിക്കുന്ന കാര്യങ്ങൾ, ആരാധനയിൽ പുതുതായി കൊണ്ടുവരുന്നത്, ദൈവമല്ലാത്തവരോട് സഹായം ചോദിക്കുന്നത്: ഇവയെല്ലാം ഇവിടെ ഓരോന്നായി വിശദീകരിക്കുന്നു."
-    },
-    {
-      "dir": "quran",
-      "title": "ഖുർആൻ",
-      "short": "ഖുർആൻ",
-      "desc": "ഖുർആൻ എന്താണ്, എങ്ങനെ അവതരിച്ചു, എങ്ങനെ സൂക്ഷിക്കപ്പെട്ടു, അതിന്റെ ഘടന, വായന, തഫ്സീർ, ഖുർആൻ ഇൽമുകൾ: തുടക്കക്കാരന് വേണ്ട ക്രമത്തിൽ.",
-      "intro": "ഒരു മുസ്‌ലിമിന്റെ ജീവിതത്തിന്റെ അടിസ്ഥാനം ഈ ഗ്രന്ഥമാണ്. എന്നാൽ അതിനെക്കുറിച്ച് പുറത്തുനിന്ന് നോക്കുന്ന ഒരാൾക്ക് പലതും വ്യക്തമല്ല: ഇത് എവിടെ നിന്ന് വന്നു, എങ്ങനെ ഇന്നും ഇതേ പോലെ നിൽക്കുന്നു, എങ്ങനെ വായിക്കണം. ഈ വിഭാഗം ആ ചോദ്യങ്ങൾക്ക് ക്രമത്തിൽ ഉത്തരം നൽകുന്നു."
-    },
-    {
-      "dir": "hadees",
-      "title": "ഹദീസ്",
-      "short": "ഹദീസ്",
-      "desc": "ഹദീസ് എന്നാൽ എന്താണ്, അതിന്റെ ഭാഗങ്ങൾ, സ്വീകാര്യത എങ്ങനെ നിർണ്ണയിക്കുന്നു, പ്രധാന ഗ്രന്ഥങ്ങൾ, സ്വഹീഹ്-ഹസൻ-ളഈഫ് വ്യത്യാസം, ഒരു ഹദീസ് സ്വയം എങ്ങനെ പരിശോധിക്കാം."
-    },
-    {
-      "dir": "tarikh",
-      "title": "ചരിത്രം",
-      "short": "ചരിത്രം",
-      "desc": "ഇസ്‌ലാമിന്റെ ചരിത്രം: സീറത്ത്, ഇസ്‌ലാമിക ചരിത്രത്തിലെ കാലഘട്ടങ്ങൾ, ഇന്ത്യയിലെയും കേരളത്തിലെയും ചരിത്രം, പണ്ഡിതന്മാർ. ഓരോ വസ്തുതയ്ക്കും ഉറവിടം.",
-      "eras": [
-        {
-          "key": "seerah",
-          "title": "സീറത്ത്: പ്രവാചകന്റെ ജീവിതം",
-          "desc": "ജനനം മുതൽ വിടവാങ്ങൽ വരെ, ക്രമത്തിൽ."
-        },
-        {
-          "key": "sahabah",
-          "title": "സ്വഹാബികൾ",
-          "desc": "പ്രവാചകനൊപ്പം ജീവിച്ച പുരുഷന്മാർ."
-        },
-        {
-          "key": "tabiun",
-          "title": "താബിഉകൾ",
-          "desc": "അടുത്ത തലമുറ: അറിവിന്റെ കൈമാറ്റം."
-        },
-        {
-          "key": "ulama",
-          "title": "പണ്ഡിതന്മാർ",
-          "desc": "ഇൽമം സൂക്ഷിച്ച തലമുറകൾ."
-        },
-        {
-          "key": "kerala",
-          "title": "കേരളത്തിലെ ഇസ്‌ലാമിക ചരിത്രം",
-          "desc": "അറബി വ്യാപാരവും ആദ്യ പള്ളികളും, മാപ്പിള സമൂഹം, പോർച്ചുഗീസ് കാലവും തുഹ്ഫത്ത് സാഹിത്യവും, പരിഷ്കരണ പ്രസ്ഥാനങ്ങളും."
-        },
-        {
-          "key": "india",
-          "title": "ഇന്ത്യയിലെ ഇസ്‌ലാമിക ചരിത്രം",
-          "desc": "സിന്ധ് മുതൽ സുൽത്താനത്തുകളും മുഗളരും കടന്ന് 1857ഉം വിഭജനവും വരെ."
-        },
-        {
-          "key": "islamic",
-          "title": "ഇസ്‌ലാമിക ചരിത്രം: കാലഘട്ടങ്ങൾ",
-          "desc": "ഖിലാഫത്ത്, ഭരണം, അറിവിന്റെ കാലം, പതനവും ഉയിർപ്പും: പ്രവാചകകാലത്തിന് ശേഷമുള്ള ലോകം."
-        }
-      ]
-    },
-    {
-      "dir": "fiqh",
-      "title": "ഫിഖ്ഹ്",
-      "short": "ഫിഖ്ഹ്",
-      "desc": "ഇസ്‌ലാമിക വിധികൾ എങ്ങനെ ഉരുത്തിരിയുന്നു, നാല് മദ്ഹബുകൾ, ശുദ്ധി, നമസ്കാരം, നോമ്പ്, സകാത്ത്, ഹജ്ജ്, ദൈനംദിന വിധികൾ.",
-      "intro": "ഫിഖ്ഹ് എന്നാൽ എന്ത് ചെയ്യണം, എങ്ങനെ ചെയ്യണം എന്ന് പറയുന്ന ഇൽമാണ്. ഇവിടെ അടിസ്ഥാനം മുതൽ പ്രായോഗിക കാര്യങ്ങൾ വരെ, ക്രമത്തിൽ."
-    },
-    {
-      "dir": "arabi",
-      "title": "അറബി ഭാഷ",
-      "short": "അറബി",
-      "desc": "ഖുർആൻ മനസ്സിലാക്കാൻ അറബി ഭാഷ എന്തുകൊണ്ട് വേണം, അക്ഷരങ്ങൾ, വായന, അടിസ്ഥാന വ്യാകരണം, രൂപശാസ്ത്രം, ഒരു പഠന വഴി.",
-      "intro": "ഖുർആൻ അറബിയിൽ ആണ്. പരിഭാഷ വായിക്കാം, എന്നാൽ വാക്കിന്റെ ആഴം അറബിയിൽ മാത്രമാണ്. ഈ വിഭാഗം തുടക്കക്കാരനെ അക്ഷരത്തിൽ നിന്ന് വാക്യത്തിലേക്ക് കൊണ്ടുപോകുന്നു.",
-      "course": {
-        "levels": [
-          {
-            "key": "primer",
-            "title": "തുകക്കം"
-          },
-          {
-            "key": "book-1",
-            "title": "ഭാഗം ഒന്ന്"
-          },
-          {
-            "key": "book-2",
-            "title": "ഭാഗം രണ്ട്"
-          },
-          {
-            "key": "book-3",
-            "title": "ഭാഗം മൂന്ന്"
-          },
-          {
-            "key": "book-4",
-            "title": "ഭാഗം നാല്"
-          }
-        ]
-      }
-    },
-    {
-      "dir": "chintadharakal",
-      "title": "ചിന്താധാരകൾ",
-      "short": "ചിന്താധാരകൾ",
-      "desc": "ആധുനിക ലോകത്തിലെ പ്രധാന ചിന്താധാരകൾ: അവ എന്താണ് പഠിപ്പിക്കുന്നത്, എവിടെ നിന്ന് വന്നു, എന്ത് ശരിയായി പറയുന്നു, ഇസ്‌ലാം എന്താണ് പറയുന്നത്.",
-      "intro": "ഒരു മുസ്‌ലിം ഇന്ന് ജീവിക്കുന്നത് ഒരു കൂട്ടം ആശയങ്ങൾക്കിടയിലാണ്: സ്വാതന്ത്ര്യം, യുക്തി, വ്യക്തിത്വം, സമത്വം. ഇവയിൽ ചിലത് ഇസ്‌ലാമുമായി ഒത്തുപോകുന്നു, ചിലത് ഇടയുന്നു. ഈ വിഭാഗം ഓരോ ചിന്താധാരയും അതിന്റെ ഏറ്റവും നല്ല രൂപത്തിൽ പറഞ്ഞ ശേഷം ഇസ്‌ലാമിന്റെ ഉത്തരം നൽകുന്നു."
-    },
-    {
-      "dir": "vibhagangal",
-      "title": "വിഭാഗങ്ങൾ",
-      "short": "വിഭാഗങ്ങൾ",
-      "desc": "ഇസ്‌ലാമിൽ ഉടലെടുത്ത വിഭാഗങ്ങൾ: ഖവാരിജ്, മുഅ്തസില, അശ്അരി, മാതുരീദി, ജഹ്മി, ഖദരി, ജബരി, ഷീഅ, ഖാദിയാനി. അവരുടെ സിദ്ധാന്തം, ചരിത്രം, വിമർശനം."
-    },
-    {
-      "dir": "sthree",
-      "shell": "sthree",
-      "title": "സിദ്ര",
-      "short": "സിദ്ര",
-      "desc": "സിദ്ര, വനിതകൾക്കുള്ള വെബ്സൈറ്റ്: ശുദ്ധി, നമസ്കാരം, നോമ്പ്, ഹജ്ജ്, വിവാഹം, ഹിജാബ്, കുടുംബം, വനിതാ പണ്ഡിതകൾ.",
-      "topics": [
-        {
-          "key": "shudhi",
-          "title": "ശുദ്ധി",
-          "desc": "ഹൈള്, ഇസ്തിഹാള, ഗുസ്ൽ: എപ്പോൾ, എങ്ങനെ."
-        },
-        {
-          "key": "namaskaram",
-          "title": "നമസ്കാരം",
-          "desc": "നമസ്കാരത്തിലെ വ്യത്യാസങ്ങൾ, സമയം, സ്ഥലം."
-        },
-        {
-          "key": "nomb",
-          "title": "നോമ്പ്",
-          "desc": "നോമ്പും മാസവും, ഒഴിവുകൾ, ഖളാ."
-        },
-        {
-          "key": "hajj",
-          "title": "ഹജ്ജ്",
-          "desc": "ഹജ്ജും ഉംറയും, മഹ്റം, സ്ത്രീകൾക്കുള്ള വിധികൾ."
-        },
-        {
-          "key": "vivaham",
-          "title": "വിവാഹവും ദാമ്പത്യവും",
-          "desc": "വിവാഹം, അവകാശങ്ങൾ, ബാധ്യതകൾ, വേർപിരിയൽ."
-        },
-        {
-          "key": "garbham",
-          "title": "ഗർഭവും പ്രസവവും",
-          "desc": "ഗർഭകാലം, പ്രസവം, മുലയൂട്ടൽ: വിധികളും പരിചരണവും."
-        },
-        {
-          "key": "kuttikal",
-          "title": "കുട്ടികളെ വളർത്തൽ",
-          "desc": "വിദ്യാഭ്യാസം, അനുസരണം, സ്നേഹം."
-        },
-        {
-          "key": "hijab",
-          "title": "ഹിജാബ്",
-          "desc": "മറ, വസ്ത്രം, പുറത്തിറങ്ങൽ."
-        },
-        {
-          "key": "veettujeevitham",
-          "title": "വീട്ടുജീവിതം",
-          "desc": "വീട്, ബന്ധുക്കൾ, അയൽക്കാർ, സമയം."
-        },
-        {
-          "key": "avakashangal",
-          "title": "സ്വത്തും അവകാശങ്ങളും",
-          "desc": "അനന്തരാവകാശം, സമ്പാദ്യം, ജോലി, കരാർ."
-        },
-        {
-          "key": "pandithakal",
-          "title": "വനിതാ പണ്ഡിതകൾ",
-          "desc": "ഇൽമം സൂക്ഷിച്ച വനിതകൾ."
-        }
-      ],
-      "subsections": [
-        {
-          "key": "aradhana",
-          "title": "ആരാധന",
-          "desc": "ശുദ്ധി, നമസ്കാരം, നോമ്പ്, ഹജ്ജ്: സ്ത്രീയുടെ ആരാധനയിലെ വിധികൾ."
-        },
-        {
-          "key": "hijab",
-          "title": "ഹിജാബും മറയും",
-          "desc": "മറ, വസ്ത്രം, പുറത്തിറങ്ങൽ, കണ്ണും നോട്ടവും: ഓരോന്നിന്റെയും അർത്ഥവും അതിർവരമ്പും."
-        },
-        {
-          "key": "vivaham",
-          "title": "വിവാഹവും കുടുംബവും",
-          "desc": "വിവാഹം, ദാമ്പത്യം, ഗർഭവും പ്രസവവും, കുട്ടികളെ വളർത്തൽ, വീട്ടുജീവിതം."
-        },
-        {
-          "key": "avakasham",
-          "title": "അനന്തരാവകാശവും സ്വത്തും",
-          "desc": "അനന്തരാവകാശം, സ്വത്ത്, സമ്പാദ്യം, കരാർ: സ്ത്രീയുടെ അവകാശങ്ങൾ ഇസ്‌ലാമിൽ എങ്ങനെ."
-        },
-        {
-          "key": "vidya",
-          "title": "വിദ്യാഭ്യാസവും ജോലിയും",
-          "desc": "പഠനം, തൊഴിൽ, സമ്പാദ്യം, കുടുംബവുമായി ചേർത്തുവയ്ക്കൽ: വിദ്യാഭ്യാസവും ജോലിയും."
-        },
-        {
-          "key": "samaakalika",
-          "title": "സമകാലിക ചോദ്യങ്ങൾ",
-          "desc": "സൗന്ദര്യവർദ്ധക വ്യവസായം, സോഷ്യൽ മീഡിയ, വൈദ്യം, പുതിയ വിഷയങ്ങൾ."
-        },
-        {
-          "key": "sahabiyat",
-          "title": "മുസ്‌ലിം വനിതാരത്നങ്ങളുടെ ചരിത്രം",
-          "desc": "വിശ്വാസവും ധൈര്യവും ഇൽമവും: ആദ്യ തലമുറയിലെ വനിതകളുടെ ജീവിതം."
-        },
-        {
-          "key": "dawa",
-          "title": "ദഅ്‌വയും പഠനവും",
-          "desc": "പഠിപ്പിക്കൽ, ക്ഷണം, ഇൽമം പകരൽ: സ്ത്രീയുടെ ദഅവത്തിന്റെ വഴികൾ."
-        },
-        {
-          "key": "vasthram",
-          "title": "വസ്ത്രവും അലങ്കാരവും",
-          "desc": "വസ്ത്രം, ആഭരണം, അലങ്കാരം: അതിർവരമ്പുകളും അനുവദനീയവും വ്യക്തമായി."
-        }
-      ],
-      "heroButton": "സിദ്ര"
-    },
-    {
-      "dir": "mahasin",
-      "title": "മഹാസിൻ ഉൽ ഇസ്‌ലാം",
-      "short": "മഹാസിൻ",
-      "desc": "ഇസ്‌ലാമിന്റെ ഭംഗികൾ: ദൈവത്തിന്റെ ഏകത്വത്തിന്റെ ലാളിത്യം, കരുണ, നീതി, സമത്വം, മിതത്വം, പ്രവാചകന്റെ സ്വഭാവം, പ്രതീക്ഷ.",
-      "intro": "ഇസ്‌ലാമിനെക്കുറിച്ച് പലരും കേൾക്കുന്നത് വിലക്കുകളും ശിക്ഷകളും മാത്രമാണ്. എന്നാൽ അതിന്റെ ഉള്ളിൽ എന്താണുള്ളത് എന്ന് ആരും പറഞ്ഞുതരുന്നില്ല. ഈ വിഭാഗം അതിനുള്ള ഉത്തരമാണ്: വിശ്വാസത്തിന്റെ ഭംഗി, ലളിതമായ മലയാളത്തിൽ."
-    },
-    {
-      "dir": "mathangal",
-      "title": "മറ്റ് മതങ്ങൾ",
-      "short": "മറ്റ് മതങ്ങൾ",
-      "desc": "യഹൂദമതവും ക്രിസ്തുമതവും, അവയോട് ഇസ്‌ലാം പറയുന്നത്: വിശ്വാസത്തിന്റെ വ്യത്യാസം സത്യസന്ധമായി പറയുകയും ആരെയും അവഹേളിക്കാതിരിക്കുകയും ചെയ്യുന്ന പേജുകൾ."
-    },
-    {
-      "dir": "keralam",
-      "title": "കേരളത്തിലെ വിഷയങ്ങൾ",
-      "short": "കേരളം",
-      "desc": "കേരളത്തിലെ പത്രങ്ങളിലും സമൂഹമാധ്യമങ്ങളിലും ഇസ്‌ലാമിനെതിരെ ഉയരുന്ന ആരോപണങ്ങൾക്ക് തീയതിയോടെയുള്ള മറുപടികൾ, പുതിയത് ആദ്യം."
-    },
-    {
-      "dir": "visekalanam",
-      "title": "വിശകലനം",
-      "short": "വിശകലനം",
-      "desc": "സമൂഹം, രാഷ്ട്രീയം, ലോകം: സമകാലിക വിഷയങ്ങളുടെ ഇസ്‌ലാമിക വായന, ലളിതമായ വിശകലനത്തിൽ.",
-      "intro": "സമൂഹം, രാഷ്ട്രീയം, ലോകം: സമകാലിക വിശകലനങ്ങൾ."
-    },
-    {
-      "dir": "granthalayam",
-      "title": "ഗ്രന്ഥാലയം",
-      "short": "ഗ്രന്ഥാലയം",
-      "desc": "പഠന സാമഗ്രികൾ, പുസ്തകങ്ങൾ, പഠനപദ്ധതികൾ: ഓരോ വിഷയത്തിനും വായിക്കാൻ ഏത് പുസ്തകം എന്ന്.",
-      "intro": "പഠന സാമഗ്രികൾ, പുസ്തകങ്ങൾ, പഠനപദ്ധതികൾ."
-    },
-    {
-      "dir": "samooham",
-      "title": "സമൂഹം",
-      "short": "സമൂഹം",
-      "desc": "സാമൂഹിക വിഷയങ്ങൾ: കുടുംബം, സമൂഹം, ആചാരങ്ങൾ, അവയോട് ഇസ്‌ലാമിന്റെ നിലപാട് എന്താണ്.",
-      "intro": "സാമൂഹിക വിഷയങ്ങൾ.",
-      "groups": [
-        {
-          "key": "aarogyam",
-          "title": "ആരോഗ്യം",
-          "slugs": [
-            "kovid-vitttechu-poyathu",
-            "hiv-bhayappeduthunna-kanakkukal",
-            "nisaramano-pukavali",
-            "rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham",
-            "veluppikkan-visham"
-          ]
-        },
-        {
-          "key": "apakadam",
-          "title": "അപകടവും സുരക്ഷയും",
-          "slugs": [
-            "aanayum-padakkavum-aaranu-vila-nalkunnathu",
-            "apakadangal-aavarthikkathirikkan",
-            "jeevanedukkunna-vanyamrugangal",
-            "padanayathra-pariharangal"
-          ]
-        },
-        {
-          "key": "aaghosham",
-          "title": "ആഘോഷങ്ങൾ",
-          "slugs": [
-            "eedil-mulakkunna-mrugasneham",
-            "puthuvarshathil-kandathu",
-            "vishuvum-matetharatvavum"
-          ]
-        },
-        {
-          "key": "kudumbam",
-          "title": "കുടുംബവും വിവാഹവും",
-          "slugs": [
-            "vivaham-oru-kadam-akumbol",
-            "bandham-cherkkal"
-          ]
-        },
-        {
-          "key": "jeevitham",
-          "title": "ജീവിതവും മരണവും",
-          "slugs": [
-            "avasanikkatha-athmahatyakal"
-          ]
-        },
-        {
-          "key": "pothu",
-          "title": "പൊതുവായത്",
-          "slugs": [
-            "ayalkkaran-te-avakasham",
-            "pothusthalam-shuchithwam"
-          ]
-        }
-      ]
-    },
-    {
-      "dir": "rashtreeyam",
-      "title": "രാഷ്ട്രീയം",
-      "short": "രാഷ്ട്രീയം",
-      "desc": "രാഷ്ട്രീയ വിഷയങ്ങൾ: നിയമങ്ങൾ, ഭരണം, തിരഞ്ഞെടുപ്പ്, ഇസ്‌ലാമിക നിലപാട്, ലളിതമായ വിശദീകരണത്തിൽ.",
-      "intro": "രാഷ്ട്രീയ വിഷയങ്ങൾ.",
-      "groups": [
-        {
-          "key": "bharana-ghatana",
-          "title": "ഭരണഘടന",
-          "slugs": [
-            "baranaghatanayum-mathavishwasavum",
-            "maulikavakasham-hanikkappedumbol",
-            "suprem-court-upadeshangal",
-            "bharanaghadana-bharamo"
-          ]
-        },
-        {
-          "key": "bharatha",
-          "title": "ഭാരതം",
-          "slugs": [
-            "vanchana-rajyathethanne",
-            "utharamillatha-chodyangal",
-            "rajyam-thakarkkunna-bulldozerukal",
-            "kalapamodungathe-manipur",
-            "fcra-vivadathinte-kanappurangal",
-            "isis-recruitment-charcha-lakshyam-vekkunnathu",
-            "pattakalude-randam-varav",
-            "ias-karkkum-veruppulpadana-groupukalo",
-            "palam-thettunna-ajanjakal",
-            "puthiya-pusthakavum-pukayunna-vivadangalum",
-            "kollayadikkappetta-india",
-            "vivadangalkku-theevravada-chappayadikkumbol",
-            "buddhi-shoonyare-thedunna-bharatham",
-            "pahalgaam-vilichu-parayunnathu",
-            "charchakku-vekkatha-bombukal",
-            "malegavinte-vidhi",
-            "indyaye-bhayakkunna-bharatham",
-            "kokroachukal-keezhatakkunna-rashtreeyam",
-            "delhiyile-manushyasnehikal"
-          ]
-        },
-        {
-          "key": "bharana-neethi",
-          "title": "ഭരണവും നീതിയും",
-          "slugs": [
-            "bharana-neethi",
-            "shura-koodiyalochanam",
-            "karar-palikkam"
-          ]
-        },
-        {
-          "key": "nyoonapaksham",
-          "title": "ന്യൂനപക്ഷം",
-          "slugs": [
-            "waqf-niyamathinu-sesham"
-          ]
-        }
-      ]
-    },
-    {
-      "dir": "lokam",
-      "title": "ലോകം",
-      "short": "ലോകം",
-      "desc": "ലോകത്ത് ഇസ്‌ലാമിനെ ബാധിക്കുന്ന വിഷയങ്ങൾ: രാജ്യങ്ങളിലെ മാറ്റങ്ങൾ, യുദ്ധങ്ങൾ, മുസ്‌ലിംകളുടെ അവസ്ഥ, അവയെ എങ്ങനെ വായിക്കണം.",
-      "intro": "ലോകവിഷയങ്ങൾ."
-    },
-    {
-      "dir": "adab",
-      "title": "അദബും ഹൃദയവും",
-      "short": "അദബ്",
-      "desc": "ഇസ്ലാമിലെ അദബ്: ഹൃദയത്തിന്റെ ശുദ്ധി, നാവിന്റെ അദബ്, മാതാപിതാക്കളോടും അയൽക്കാരോടും ഉള്ള പെരുമാറ്റം.",
-      "intro": "ഇസ്ലാം ചെയ്യേണ്ട കാര്യങ്ങൾ മാത്രമല്ല; എങ്ങനെ ചെയ്യണം എന്നതുമാണ്. ഈ വിഭാഗം ആ എങ്ങനെയെക്കുറിച്ചാണ്. പേജുകൾ ഇവിടെ ചേരുന്നതിനൊപ്പം വളരും."
-    },
-    {
-      "dir": "samakalika",
-      "title": "സമകാലിക ചോദ്യങ്ങൾ",
-      "short": "സമകാലികം",
-      "desc": "ഇന്ന് കേൾക്കുന്ന ചോദ്യങ്ങൾ: സാമൂഹിക മാധ്യമം, ജോലി, പണം, കുടുംബം, ആധുനിക ജീവിതത്തിലെ സംശയങ്ങൾ.",
-      "intro": "ഇന്നത്തെ ജീവിതത്തിൽ നിന്ന് ഉയരുന്ന ചോദ്യങ്ങൾ. ഉത്തരം ഖുർആനിൽ നിന്നും സ്വഹീഹായ ഹദീസിൽ നിന്നും. പേജുകൾ ഇവിടെ ചേരുന്നതിനൊപ്പം വളരും."
+     "key": "keralam",
+     "title": "കേരളത്തിലെ വിഷയങ്ങൾ",
+     "slugs": [
+      "kafir",
+      "janasankhya-niyantranam",
+      "janassankhya-vazhapazham",
+      "waqf",
+      "pm-ayyoob-kai-vettumo",
+      "americayil-aanum-pennum-mathram",
+      "gender-sauhrida-shuchimurikal",
+      "lgbtq-liberalukalkku-gender-samvadam",
+      "matham-purogamanam-lgbtq-open-debate-kakkanad"
+     ]
     }
-  ],
-  "tree": [
+   ]
+  },
+  {
+   "dir": "sanshayam",
+   "title": "സംശയങ്ങൾക്ക് ഉത്തരം",
+   "short": "സംശയങ്ങൾ",
+   "desc": "ദൈവം ഉണ്ടോ, എന്തിന് സൃഷ്ടിച്ചു, ദുരിതം എന്തുകൊണ്ട്, ഖുർആൻ ദൈവവചനമാണോ, ഹദീസ് വിശ്വസിക്കാമോ, സാധാരണ ആളുകൾ ചോദിക്കുന്ന സംശയങ്ങൾ.",
+   "intro": "സംശയം തെറ്റല്ല; ഉത്തരം കിട്ടാതിരിക്കുന്നതാണ് പ്രശ്നം. ഇവിടെ സാധാരണ ആളുകൾ ചോദിക്കുന്ന ചോദ്യങ്ങൾക്ക് നേരിട്ടുള്ള ഉത്തരം നൽകുന്നു."
+  },
+  {
+   "dir": "aashayangal",
+   "title": "അടിസ്ഥാന ആശയങ്ങൾ",
+   "short": "ആശയങ്ങൾ",
+   "desc": "റിസാല, ആഖിറ, ഖദർ, ഇബാദ, ശരീഅത്ത്: ഇസ്‌ലാമിന്റെ അടിസ്ഥാന ആശയങ്ങൾ വ്യക്തമായും ചുരുക്കത്തിലും, ഉറവിടങ്ങളോടെ.",
+   "intro": "ഇസ്‌ലാമിന്റെ കെട്ടിടം നിൽക്കുന്ന അടിത്തറയാണ് ഈ ആശയങ്ങൾ. ഓരോന്നും ചുരുക്കത്തിൽ, കൃത്യമായി."
+  },
+  {
+   "dir": "aqeeda",
+   "title": "അഖീദ",
+   "short": "അഖീദ",
+   "desc": "തൗഹീദ്, ശിർക്ക്, ബിദ്അ, നബിദിനാഘോഷം, ഇസ്തിഗാസ: വിശ്വാസത്തിന്റെ അടിസ്ഥാനവും അതിനെ ബാധിക്കുന്ന കാര്യങ്ങളും, ഖുർആനും സുന്നത്തും ആദ്യ തലമുറയുടെ മനസ്സിലാക്കലും അടിസ്ഥാനമാക്കി.",
+   "intro": "വിശ്വാസം എന്നത് വാക്കല്ല, ജീവിതത്തിന്റെ അടിത്തറയാണ്. ദൈവത്തിന്റെ ഏകത്വം, അതിനെ ബാധിക്കുന്ന കാര്യങ്ങൾ, ആരാധനയിൽ പുതുതായി കൊണ്ടുവരുന്നത്, ദൈവമല്ലാത്തവരോട് സഹായം ചോദിക്കുന്നത്: ഇവയെല്ലാം ഇവിടെ ഓരോന്നായി വിശദീകരിക്കുന്നു."
+  },
+  {
+   "dir": "quran",
+   "title": "ഖുർആൻ",
+   "short": "ഖുർആൻ",
+   "desc": "ഖുർആൻ എന്താണ്, എങ്ങനെ അവതരിച്ചു, എങ്ങനെ സൂക്ഷിക്കപ്പെട്ടു, അതിന്റെ ഘടന, വായന, തഫ്സീർ, ഖുർആൻ ഇൽമുകൾ: തുടക്കക്കാരന് വേണ്ട ക്രമത്തിൽ.",
+   "intro": "ഒരു മുസ്‌ലിമിന്റെ ജീവിതത്തിന്റെ അടിസ്ഥാനം ഈ ഗ്രന്ഥമാണ്. എന്നാൽ അതിനെക്കുറിച്ച് പുറത്തുനിന്ന് നോക്കുന്ന ഒരാൾക്ക് പലതും വ്യക്തമല്ല: ഇത് എവിടെ നിന്ന് വന്നു, എങ്ങനെ ഇന്നും ഇതേ പോലെ നിൽക്കുന്നു, എങ്ങനെ വായിക്കണം. ഈ വിഭാഗം ആ ചോദ്യങ്ങൾക്ക് ക്രമത്തിൽ ഉത്തരം നൽകുന്നു."
+  },
+  {
+   "dir": "hadees",
+   "title": "ഹദീസ്",
+   "short": "ഹദീസ്",
+   "desc": "ഹദീസ് എന്നാൽ എന്താണ്, അതിന്റെ ഭാഗങ്ങൾ, സ്വീകാര്യത എങ്ങനെ നിർണ്ണയിക്കുന്നു, പ്രധാന ഗ്രന്ഥങ്ങൾ, സ്വഹീഹ്-ഹസൻ-ളഈഫ് വ്യത്യാസം, ഒരു ഹദീസ് സ്വയം എങ്ങനെ പരിശോധിക്കാം."
+  },
+  {
+   "dir": "tarikh",
+   "title": "ചരിത്രം",
+   "short": "ചരിത്രം",
+   "desc": "ഇസ്‌ലാമിന്റെ ചരിത്രം: സീറത്ത്, ഇസ്‌ലാമിക ചരിത്രത്തിലെ കാലഘട്ടങ്ങൾ, ഇന്ത്യയിലെയും കേരളത്തിലെയും ചരിത്രം, പണ്ഡിതന്മാർ. ഓരോ വസ്തുതയ്ക്കും ഉറവിടം.",
+   "eras": [
     {
-      "dir": "quran"
+     "key": "seerah",
+     "title": "സീറത്ത്: പ്രവാചകന്റെ ജീവിതം",
+     "desc": "ജനനം മുതൽ വിടവാങ്ങൽ വരെ, ക്രമത്തിൽ."
     },
     {
-      "dir": "hadees"
+     "key": "sahabah",
+     "title": "സ്വഹാബികൾ",
+     "desc": "പ്രവാചകനൊപ്പം ജീവിച്ച പുരുഷന്മാർ."
     },
     {
-      "dir": "aqeeda",
-      "subs": [
-        "adisthanangal",
-        "aashayangal",
-        "vibhagangal",
-        "mathangal"
-      ]
+     "key": "tabiun",
+     "title": "താബിഉകൾ",
+     "desc": "അടുത്ത തലമുറ: അറിവിന്റെ കൈമാറ്റം."
     },
     {
-      "dir": "fiqh",
-      "subs": []
+     "key": "ulama",
+     "title": "പണ്ഡിതന്മാർ",
+     "desc": "ഇൽമം സൂക്ഷിച്ച തലമുറകൾ."
     },
     {
-      "dir": "mahasin"
+     "key": "kerala",
+     "title": "കേരളത്തിലെ ഇസ്‌ലാമിക ചരിത്രം",
+     "desc": "അറബി വ്യാപാരവും ആദ്യ പള്ളികളും, മാപ്പിള സമൂഹം, പോർച്ചുഗീസ് കാലവും തുഹ്ഫത്ത് സാഹിത്യവും, പരിഷ്കരണ പ്രസ്ഥാനങ്ങളും."
     },
     {
-      "dir": "marupadi",
-      "subs": [
-        "sanshayam"
-      ]
+     "key": "india",
+     "title": "ഇന്ത്യയിലെ ഇസ്‌ലാമിക ചരിത്രം",
+     "desc": "സിന്ധ് മുതൽ സുൽത്താനത്തുകളും മുഗളരും കടന്ന് 1857ഉം വിഭജനവും വരെ."
     },
     {
-      "dir": "chintadharakal"
-    },
-    {
-      "dir": "tarikh"
-    },
-    {
-      "dir": "keralam"
-    },
-    {
-      "dir": "sthree"
-    },
-    {
-      "dir": "kids"
-    },
-    {
-      "dir": "arabi"
-    },
-    {
-      "dir": "adab",
-      "showWhenEmpty": true
-    },
-    {
-      "dir": "samakalika",
-      "showWhenEmpty": true
-    },
-    {
-      "dir": "visekalanam",
-      "hidden": true,
-      "subs": [
-        "samooham",
-        "rashtreeyam",
-        "lokam"
-      ]
-    },
-    {
-      "dir": "granthalayam"
-    },
-    {
-      "dir": "samooham"
-    },
-    {
-      "dir": "rashtreeyam"
-    },
-    {
-      "dir": "lokam"
+     "key": "islamic",
+     "title": "ഇസ്‌ലാമിക ചരിത്രം: കാലഘട്ടങ്ങൾ",
+     "desc": "ഖിലാഫത്ത്, ഭരണം, അറിവിന്റെ കാലം, പതനവും ഉയിർപ്പും: പ്രവാചകകാലത്തിന് ശേഷമുള്ള ലോകം."
     }
-  ],
-  "attribution": ""
+   ]
+  },
+  {
+   "dir": "fiqh",
+   "title": "ഫിഖ്ഹ്",
+   "short": "ഫിഖ്ഹ്",
+   "desc": "ഇസ്‌ലാമിക വിധികൾ എങ്ങനെ ഉരുത്തിരിയുന്നു, നാല് മദ്ഹബുകൾ, ശുദ്ധി, നമസ്കാരം, നോമ്പ്, സകാത്ത്, ഹജ്ജ്, ദൈനംദിന വിധികൾ.",
+   "intro": "ഫിഖ്ഹ് എന്നാൽ എന്ത് ചെയ്യണം, എങ്ങനെ ചെയ്യണം എന്ന് പറയുന്ന ഇൽമാണ്. ഇവിടെ അടിസ്ഥാനം മുതൽ പ്രായോഗിക കാര്യങ്ങൾ വരെ, ക്രമത്തിൽ."
+  },
+  {
+   "dir": "arabi",
+   "title": "അറബി ഭാഷ",
+   "short": "അറബി",
+   "desc": "ഖുർആൻ മനസ്സിലാക്കാൻ അറബി ഭാഷ എന്തുകൊണ്ട് വേണം, അക്ഷരങ്ങൾ, വായന, അടിസ്ഥാന വ്യാകരണം, രൂപശാസ്ത്രം, ഒരു പഠന വഴി.",
+   "intro": "ഖുർആൻ അറബിയിൽ ആണ്. പരിഭാഷ വായിക്കാം, എന്നാൽ വാക്കിന്റെ ആഴം അറബിയിൽ മാത്രമാണ്. ഈ വിഭാഗം തുടക്കക്കാരനെ അക്ഷരത്തിൽ നിന്ന് വാക്യത്തിലേക്ക് കൊണ്ടുപോകുന്നു.",
+   "course": {
+    "levels": [
+     {
+      "key": "primer",
+      "title": "തുകക്കം"
+     },
+     {
+      "key": "book-1",
+      "title": "ഭാഗം ഒന്ന്"
+     },
+     {
+      "key": "book-2",
+      "title": "ഭാഗം രണ്ട്"
+     },
+     {
+      "key": "book-3",
+      "title": "ഭാഗം മൂന്ന്"
+     },
+     {
+      "key": "book-4",
+      "title": "ഭാഗം നാല്"
+     }
+    ]
+   }
+  },
+  {
+   "dir": "chintadharakal",
+   "title": "ചിന്താധാരകൾ",
+   "short": "ചിന്താധാരകൾ",
+   "desc": "ആധുനിക ലോകത്തിലെ പ്രധാന ചിന്താധാരകൾ: അവ എന്താണ് പഠിപ്പിക്കുന്നത്, എവിടെ നിന്ന് വന്നു, എന്ത് ശരിയായി പറയുന്നു, ഇസ്‌ലാം എന്താണ് പറയുന്നത്.",
+   "intro": "ഒരു മുസ്‌ലിം ഇന്ന് ജീവിക്കുന്നത് ഒരു കൂട്ടം ആശയങ്ങൾക്കിടയിലാണ്: സ്വാതന്ത്ര്യം, യുക്തി, വ്യക്തിത്വം, സമത്വം. ഇവയിൽ ചിലത് ഇസ്‌ലാമുമായി ഒത്തുപോകുന്നു, ചിലത് ഇടയുന്നു. ഈ വിഭാഗം ഓരോ ചിന്താധാരയും അതിന്റെ ഏറ്റവും നല്ല രൂപത്തിൽ പറഞ്ഞ ശേഷം ഇസ്‌ലാമിന്റെ ഉത്തരം നൽകുന്നു."
+  },
+  {
+   "dir": "vibhagangal",
+   "title": "വിഭാഗങ്ങൾ",
+   "short": "വിഭാഗങ്ങൾ",
+   "desc": "ഇസ്‌ലാമിൽ ഉടലെടുത്ത വിഭാഗങ്ങൾ: ഖവാരിജ്, മുഅ്തസില, അശ്അരി, മാതുരീദി, ജഹ്മി, ഖദരി, ജബരി, ഷീഅ, ഖാദിയാനി. അവരുടെ സിദ്ധാന്തം, ചരിത്രം, വിമർശനം."
+  },
+  {
+   "dir": "sthree",
+   "shell": "sthree",
+   "title": "സിദ്ര",
+   "short": "സിദ്ര",
+   "desc": "സിദ്ര, വനിതകൾക്കുള്ള വെബ്സൈറ്റ്: ശുദ്ധി, നമസ്കാരം, നോമ്പ്, ഹജ്ജ്, വിവാഹം, ഹിജാബ്, കുടുംബം, വനിതാ പണ്ഡിതകൾ.",
+   "topics": [
+    {
+     "key": "shudhi",
+     "title": "ശുദ്ധി",
+     "desc": "ഹൈള്, ഇസ്തിഹാള, ഗുസ്ൽ: എപ്പോൾ, എങ്ങനെ."
+    },
+    {
+     "key": "namaskaram",
+     "title": "നമസ്കാരം",
+     "desc": "നമസ്കാരത്തിലെ വ്യത്യാസങ്ങൾ, സമയം, സ്ഥലം."
+    },
+    {
+     "key": "nomb",
+     "title": "നോമ്പ്",
+     "desc": "നോമ്പും മാസവും, ഒഴിവുകൾ, ഖളാ."
+    },
+    {
+     "key": "hajj",
+     "title": "ഹജ്ജ്",
+     "desc": "ഹജ്ജും ഉംറയും, മഹ്റം, സ്ത്രീകൾക്കുള്ള വിധികൾ."
+    },
+    {
+     "key": "vivaham",
+     "title": "വിവാഹവും ദാമ്പത്യവും",
+     "desc": "വിവാഹം, അവകാശങ്ങൾ, ബാധ്യതകൾ, വേർപിരിയൽ."
+    },
+    {
+     "key": "garbham",
+     "title": "ഗർഭവും പ്രസവവും",
+     "desc": "ഗർഭകാലം, പ്രസവം, മുലയൂട്ടൽ: വിധികളും പരിചരണവും."
+    },
+    {
+     "key": "kuttikal",
+     "title": "കുട്ടികളെ വളർത്തൽ",
+     "desc": "വിദ്യാഭ്യാസം, അനുസരണം, സ്നേഹം."
+    },
+    {
+     "key": "hijab",
+     "title": "ഹിജാബ്",
+     "desc": "മറ, വസ്ത്രം, പുറത്തിറങ്ങൽ."
+    },
+    {
+     "key": "veettujeevitham",
+     "title": "വീട്ടുജീവിതം",
+     "desc": "വീട്, ബന്ധുക്കൾ, അയൽക്കാർ, സമയം."
+    },
+    {
+     "key": "avakashangal",
+     "title": "സ്വത്തും അവകാശങ്ങളും",
+     "desc": "അനന്തരാവകാശം, സമ്പാദ്യം, ജോലി, കരാർ."
+    },
+    {
+     "key": "pandithakal",
+     "title": "വനിതാ പണ്ഡിതകൾ",
+     "desc": "ഇൽമം സൂക്ഷിച്ച വനിതകൾ."
+    }
+   ],
+   "subsections": [
+    {
+     "key": "aradhana",
+     "title": "ആരാധന",
+     "desc": "ശുദ്ധി, നമസ്കാരം, നോമ്പ്, ഹജ്ജ്: സ്ത്രീയുടെ ആരാധനയിലെ വിധികൾ."
+    },
+    {
+     "key": "hijab",
+     "title": "ഹിജാബും മറയും",
+     "desc": "മറ, വസ്ത്രം, പുറത്തിറങ്ങൽ, കണ്ണും നോട്ടവും: ഓരോന്നിന്റെയും അർത്ഥവും അതിർവരമ്പും."
+    },
+    {
+     "key": "vivaham",
+     "title": "വിവാഹവും കുടുംബവും",
+     "desc": "വിവാഹം, ദാമ്പത്യം, ഗർഭവും പ്രസവവും, കുട്ടികളെ വളർത്തൽ, വീട്ടുജീവിതം."
+    },
+    {
+     "key": "avakasham",
+     "title": "അനന്തരാവകാശവും സ്വത്തും",
+     "desc": "അനന്തരാവകാശം, സ്വത്ത്, സമ്പാദ്യം, കരാർ: സ്ത്രീയുടെ അവകാശങ്ങൾ ഇസ്‌ലാമിൽ എങ്ങനെ."
+    },
+    {
+     "key": "vidya",
+     "title": "വിദ്യാഭ്യാസവും ജോലിയും",
+     "desc": "പഠനം, തൊഴിൽ, സമ്പാദ്യം, കുടുംബവുമായി ചേർത്തുവയ്ക്കൽ: വിദ്യാഭ്യാസവും ജോലിയും."
+    },
+    {
+     "key": "samaakalika",
+     "title": "സമകാലിക ചോദ്യങ്ങൾ",
+     "desc": "സൗന്ദര്യവർദ്ധക വ്യവസായം, സോഷ്യൽ മീഡിയ, വൈദ്യം, പുതിയ വിഷയങ്ങൾ."
+    },
+    {
+     "key": "sahabiyat",
+     "title": "മുസ്‌ലിം വനിതാരത്നങ്ങളുടെ ചരിത്രം",
+     "desc": "വിശ്വാസവും ധൈര്യവും ഇൽമവും: ആദ്യ തലമുറയിലെ വനിതകളുടെ ജീവിതം."
+    },
+    {
+     "key": "dawa",
+     "title": "ദഅ്‌വയും പഠനവും",
+     "desc": "പഠിപ്പിക്കൽ, ക്ഷണം, ഇൽമം പകരൽ: സ്ത്രീയുടെ ദഅവത്തിന്റെ വഴികൾ."
+    },
+    {
+     "key": "vasthram",
+     "title": "വസ്ത്രവും അലങ്കാരവും",
+     "desc": "വസ്ത്രം, ആഭരണം, അലങ്കാരം: അതിർവരമ്പുകളും അനുവദനീയവും വ്യക്തമായി."
+    }
+   ],
+   "heroButton": "സിദ്ര"
+  },
+  {
+   "dir": "mahasin",
+   "title": "മഹാസിൻ ഉൽ ഇസ്‌ലാം",
+   "short": "മഹാസിൻ",
+   "desc": "ഇസ്‌ലാമിന്റെ ഭംഗികൾ: ദൈവത്തിന്റെ ഏകത്വത്തിന്റെ ലാളിത്യം, കരുണ, നീതി, സമത്വം, മിതത്വം, പ്രവാചകന്റെ സ്വഭാവം, പ്രതീക്ഷ.",
+   "intro": "ഇസ്‌ലാമിനെക്കുറിച്ച് പലരും കേൾക്കുന്നത് വിലക്കുകളും ശിക്ഷകളും മാത്രമാണ്. എന്നാൽ അതിന്റെ ഉള്ളിൽ എന്താണുള്ളത് എന്ന് ആരും പറഞ്ഞുതരുന്നില്ല. ഈ വിഭാഗം അതിനുള്ള ഉത്തരമാണ്: വിശ്വാസത്തിന്റെ ഭംഗി, ലളിതമായ മലയാളത്തിൽ."
+  },
+  {
+   "dir": "mathangal",
+   "title": "മറ്റ് മതങ്ങൾ",
+   "short": "മറ്റ് മതങ്ങൾ",
+   "desc": "യഹൂദമതവും ക്രിസ്തുമതവും, അവയോട് ഇസ്‌ലാം പറയുന്നത്: വിശ്വാസത്തിന്റെ വ്യത്യാസം സത്യസന്ധമായി പറയുകയും ആരെയും അവഹേളിക്കാതിരിക്കുകയും ചെയ്യുന്ന പേജുകൾ."
+  },
+  {
+   "dir": "keralam",
+   "title": "കേരളത്തിലെ വിഷയങ്ങൾ",
+   "short": "കേരളം",
+   "desc": "കേരളത്തിലെ പത്രങ്ങളിലും സമൂഹമാധ്യമങ്ങളിലും ഇസ്‌ലാമിനെതിരെ ഉയരുന്ന ആരോപണങ്ങൾക്ക് തീയതിയോടെയുള്ള മറുപടികൾ, പുതിയത് ആദ്യം."
+  },
+  {
+   "dir": "visekalanam",
+   "title": "വിശകലനം",
+   "short": "വിശകലനം",
+   "desc": "സമൂഹം, രാഷ്ട്രീയം, ലോകം: സമകാലിക വിഷയങ്ങളുടെ ഇസ്‌ലാമിക വായന, ലളിതമായ വിശകലനത്തിൽ.",
+   "intro": "സമൂഹം, രാഷ്ട്രീയം, ലോകം: സമകാലിക വിശകലനങ്ങൾ."
+  },
+  {
+   "dir": "granthalayam",
+   "title": "ഗ്രന്ഥാലയം",
+   "short": "ഗ്രന്ഥാലയം",
+   "desc": "പഠന സാമഗ്രികൾ, പുസ്തകങ്ങൾ, പഠനപദ്ധതികൾ: ഓരോ വിഷയത്തിനും വായിക്കാൻ ഏത് പുസ്തകം എന്ന്.",
+   "intro": "പഠന സാമഗ്രികൾ, പുസ്തകങ്ങൾ, പഠനപദ്ധതികൾ."
+  },
+  {
+   "dir": "samooham",
+   "title": "സമൂഹം",
+   "short": "സമൂഹം",
+   "desc": "സാമൂഹിക വിഷയങ്ങൾ: കുടുംബം, സമൂഹം, ആചാരങ്ങൾ, അവയോട് ഇസ്‌ലാമിന്റെ നിലപാട് എന്താണ്.",
+   "intro": "സാമൂഹിക വിഷയങ്ങൾ.",
+   "groups": [
+    {
+     "key": "aarogyam",
+     "title": "ആരോഗ്യം",
+     "slugs": [
+      "kovid-vitttechu-poyathu",
+      "hiv-bhayappeduthunna-kanakkukal",
+      "nisaramano-pukavali",
+      "rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham",
+      "veluppikkan-visham"
+     ]
+    },
+    {
+     "key": "apakadam",
+     "title": "അപകടവും സുരക്ഷയും",
+     "slugs": [
+      "aanayum-padakkavum-aaranu-vila-nalkunnathu",
+      "apakadangal-aavarthikkathirikkan",
+      "jeevanedukkunna-vanyamrugangal",
+      "padanayathra-pariharangal"
+     ]
+    },
+    {
+     "key": "aaghosham",
+     "title": "ആഘോഷങ്ങൾ",
+     "slugs": [
+      "eedil-mulakkunna-mrugasneham",
+      "puthuvarshathil-kandathu",
+      "vishuvum-matetharatvavum"
+     ]
+    },
+    {
+     "key": "kudumbam",
+     "title": "കുടുംബവും വിവാഹവും",
+     "slugs": [
+      "vivaham-oru-kadam-akumbol",
+      "bandham-cherkkal"
+     ]
+    },
+    {
+     "key": "jeevitham",
+     "title": "ജീവിതവും മരണവും",
+     "slugs": [
+      "avasanikkatha-athmahatyakal"
+     ]
+    },
+    {
+     "key": "pothu",
+     "title": "പൊതുവായത്",
+     "slugs": [
+      "ayalkkaran-te-avakasham",
+      "pothusthalam-shuchithwam"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "rashtreeyam",
+   "title": "രാഷ്ട്രീയം",
+   "short": "രാഷ്ട്രീയം",
+   "desc": "രാഷ്ട്രീയ വിഷയങ്ങൾ: നിയമങ്ങൾ, ഭരണം, തിരഞ്ഞെടുപ്പ്, ഇസ്‌ലാമിക നിലപാട്, ലളിതമായ വിശദീകരണത്തിൽ.",
+   "intro": "രാഷ്ട്രീയ വിഷയങ്ങൾ.",
+   "groups": [
+    {
+     "key": "bharana-ghatana",
+     "title": "ഭരണഘടന",
+     "slugs": [
+      "baranaghatanayum-mathavishwasavum",
+      "maulikavakasham-hanikkappedumbol",
+      "suprem-court-upadeshangal",
+      "bharanaghadana-bharamo"
+     ]
+    },
+    {
+     "key": "bharatha",
+     "title": "ഭാരതം",
+     "slugs": [
+      "vanchana-rajyathethanne",
+      "utharamillatha-chodyangal",
+      "rajyam-thakarkkunna-bulldozerukal",
+      "kalapamodungathe-manipur",
+      "fcra-vivadathinte-kanappurangal",
+      "isis-recruitment-charcha-lakshyam-vekkunnathu",
+      "pattakalude-randam-varav",
+      "ias-karkkum-veruppulpadana-groupukalo",
+      "palam-thettunna-ajanjakal",
+      "puthiya-pusthakavum-pukayunna-vivadangalum",
+      "kollayadikkappetta-india",
+      "vivadangalkku-theevravada-chappayadikkumbol",
+      "buddhi-shoonyare-thedunna-bharatham",
+      "pahalgaam-vilichu-parayunnathu",
+      "charchakku-vekkatha-bombukal",
+      "malegavinte-vidhi",
+      "indyaye-bhayakkunna-bharatham",
+      "kokroachukal-keezhatakkunna-rashtreeyam",
+      "delhiyile-manushyasnehikal",
+      "abdulrahiminte-mochanam-vivadangal"
+     ]
+    },
+    {
+     "key": "hindutva",
+     "title": "ഹിന്ദുത്വ രാഷ്ട്രീയം",
+     "slugs": [
+      "shuddhivadavum-muslimgalum"
+     ]
+    },
+    {
+     "key": "bharana-neethi",
+     "title": "ഭരണവും നീതിയും",
+     "slugs": [
+      "bharana-neethi",
+      "shura-koodiyalochanam",
+      "karar-palikkam"
+     ]
+    },
+    {
+     "key": "nyoonapaksham",
+     "title": "ന്യൂനപക്ഷം",
+     "slugs": [
+      "waqf-niyamathinu-sesham"
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "lokam",
+   "title": "ലോകം",
+   "short": "ലോകം",
+   "desc": "ലോകത്ത് ഇസ്‌ലാമിനെ ബാധിക്കുന്ന വിഷയങ്ങൾ: രാജ്യങ്ങളിലെ മാറ്റങ്ങൾ, യുദ്ധങ്ങൾ, മുസ്‌ലിംകളുടെ അവസ്ഥ, അവയെ എങ്ങനെ വായിക്കണം.",
+   "intro": "ലോകവിഷയങ്ങൾ."
+  },
+  {
+   "dir": "adab",
+   "title": "അദബും ഹൃദയവും",
+   "short": "അദബ്",
+   "desc": "ഇസ്ലാമിലെ അദബ്: ഹൃദയത്തിന്റെ ശുദ്ധി, നാവിന്റെ അദബ്, മാതാപിതാക്കളോടും അയൽക്കാരോടും ഉള്ള പെരുമാറ്റം.",
+   "intro": "ഇസ്ലാം ചെയ്യേണ്ട കാര്യങ്ങൾ മാത്രമല്ല; എങ്ങനെ ചെയ്യണം എന്നതുമാണ്. ഈ വിഭാഗം ആ എങ്ങനെയെക്കുറിച്ചാണ്. പേജുകൾ ഇവിടെ ചേരുന്നതിനൊപ്പം വളരും."
+  },
+  {
+   "dir": "samakalika",
+   "title": "സമകാലിക ചോദ്യങ്ങൾ",
+   "short": "സമകാലികം",
+   "desc": "ഇന്ന് കേൾക്കുന്ന ചോദ്യങ്ങൾ: സാമൂഹിക മാധ്യമം, ജോലി, പണം, കുടുംബം, ആധുനിക ജീവിതത്തിലെ സംശയങ്ങൾ.",
+   "intro": "ഇന്നത്തെ ജീവിതത്തിൽ നിന്ന് ഉയരുന്ന ചോദ്യങ്ങൾ. ഉത്തരം ഖുർആനിൽ നിന്നും സ്വഹീഹായ ഹദീസിൽ നിന്നും. പേജുകൾ ഇവിടെ ചേരുന്നതിനൊപ്പം വളരും."
+  }
+ ],
+ "tree": [
+  {
+   "dir": "quran"
+  },
+  {
+   "dir": "hadees"
+  },
+  {
+   "dir": "aqeeda",
+   "subs": [
+    "adisthanangal",
+    "aashayangal",
+    "vibhagangal",
+    "mathangal"
+   ]
+  },
+  {
+   "dir": "fiqh",
+   "subs": []
+  },
+  {
+   "dir": "mahasin"
+  },
+  {
+   "dir": "marupadi",
+   "subs": [
+    "sanshayam"
+   ]
+  },
+  {
+   "dir": "chintadharakal"
+  },
+  {
+   "dir": "tarikh"
+  },
+  {
+   "dir": "keralam"
+  },
+  {
+   "dir": "sthree"
+  },
+  {
+   "dir": "kids"
+  },
+  {
+   "dir": "arabi"
+  },
+  {
+   "dir": "adab",
+   "showWhenEmpty": true
+  },
+  {
+   "dir": "samakalika",
+   "showWhenEmpty": true
+  },
+  {
+   "dir": "visekalanam",
+   "hidden": true,
+   "subs": [
+    "samooham",
+    "rashtreeyam",
+    "lokam"
+   ]
+  },
+  {
+   "dir": "granthalayam"
+  },
+  {
+   "dir": "samooham"
+  },
+  {
+   "dir": "rashtreeyam"
+  },
+  {
+   "dir": "lokam"
+  }
+ ],
+ "attribution": ""
 }
