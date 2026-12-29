@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-29T20:06:51+03:00",
- "pages_checked": 1255,
- "pages_pass": 899,
- "pages_fail": 356,
+ "generated_at": "2026-12-29T20:10:30+03:00",
+ "pages_checked": 1256,
+ "pages_pass": 945,
+ "pages_fail": 311,
  "classes": {
-  "refs cite a verse the body omits": 267,
-  "Arabic in body, no refs fence": 133,
+  "refs cite a verse the body omits": 261,
   "verse in body, not in refs": 118,
-  "no refs fence (no scriptural claim)": 73,
-  "verse reference in body, no refs fence": 46,
-  "Arabic blockquote outside a fence": 46,
-  "same verse fenced twice": 2,
-  "ligature in title/desc": 2,
-  "slug mismatch": 1
+  "Arabic in body, no refs fence": 101,
+  "no refs fence (no scriptural claim)": 58,
+  "verse reference in body, no refs fence": 40,
+  "Arabic blockquote outside a fence": 15,
+  "other": 10,
+  "slug mismatch": 1,
+  "same verse fenced twice": 1
  },
  "pages": {
   "content/mathangal/ahlulkitab.md": [
@@ -235,29 +235,13 @@
     "detail": "refs cite 59:9 but the body never uses it"
    }
   ],
-  "content/sthree/aarthavam.md": [
+  "content/sthree/aarthava-aradhana.md": [
    {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/sthree/aarthavathil-namaskaram-nompu.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/sthree/aarthavathil-palliyum-quranum.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
    }
   ],
   "content/sthree/aarthavavum-dhampathyavum.md": [
-   {
-    "rule": "verse reference in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
    {
     "rule": "verse in body, not in refs",
     "detail": "body uses 2:222 but the refs omit it"
@@ -275,22 +259,6 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/sthree/ananthara-ohari.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/sthree/ananthara-svathu.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   }
-  ],
   "content/sthree/aqiqa-peru.md": [
    {
     "rule": "no refs fence (no scriptural claim)",
@@ -304,6 +272,10 @@
    }
   ],
   "content/sthree/ariv-nedunna-sthree.md": [
+   {
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
+   },
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 96:1 but the body never uses it"
@@ -338,12 +310,6 @@
   "content/sthree/balyavivaham.md": [
    {
     "rule": "verse reference in body, no refs fence",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/sthree/chodyotharam-shudhi.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -411,23 +377,11 @@
     "detail": "refs cite 19:26 but the body never uses it"
    }
   ],
-  "content/sthree/hadana.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/sthree/hajj-sthree.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
   "content/sthree/hijab-hikmath.md": [
+   {
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
+   },
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 24:30 but the body never uses it"
@@ -441,28 +395,6 @@
     "detail": "refs cite 33:59 but the body never uses it"
    }
   ],
-  "content/sthree/isthihal.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/sthree/itikaf.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/sthree/janabayum-ghuslum.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
   "content/sthree/jim-kayikam.md": [
    {
     "rule": "verse reference in body, no refs fence",
@@ -470,6 +402,10 @@
    }
   ],
   "content/sthree/joli-margganirdesham.md": [
+   {
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
+   },
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 4:32 but the body never uses it"
@@ -521,30 +457,10 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/sthree/khawla-bint-thalaba.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
   "content/sthree/khula-talaq.md": [
    {
     "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
-   }
-  ],
-  "content/sthree/kootathi-avakasham.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/kuttikal-quran-padippikkal.md": [
@@ -583,28 +499,8 @@
   ],
   "content/sthree/mahr.md": [
    {
-    "rule": "verse reference in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
     "rule": "verse in body, not in refs",
     "detail": "body uses 4:4 but the refs omit it"
-   }
-  ],
-  "content/sthree/mahram-bandhangal.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/sthree/mahram.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
    }
   ],
   "content/sthree/manasika-arogyam.md": [
@@ -625,12 +521,6 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 94:6 but the body never uses it"
-   }
-  ],
-  "content/sthree/marayude-athirukal.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
    }
   ],
   "content/sthree/marriage-checklist.md": [
@@ -691,28 +581,6 @@
     "detail": "refs cite 65:6 but the body never uses it"
    }
   ],
-  "content/sthree/mulayoottal.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/sthree/nafaqa.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/sthree/namaskaram.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
   "content/sthree/nandi-shukr.md": [
    {
     "rule": "refs cite a verse the body omits",
@@ -731,10 +599,10 @@
     "detail": "refs cite 16:18 but the body never uses it"
    }
   ],
-  "content/sthree/nikah-karar.md": [
+  "content/sthree/nifas-vidhikal.md": [
    {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
    }
   ],
   "content/sthree/nirbandhitha-vivaham.md": [
@@ -789,16 +657,6 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/sthree/qada-namaskaram-nombu.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
   "content/sthree/quran-chinta-sthree.md": [
    {
     "rule": "refs cite a verse the body omits",
@@ -818,12 +676,6 @@
    }
   ],
   "content/sthree/reading-paths.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/sthree/rogiyude-namaskaram.md": [
    {
     "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
@@ -871,6 +723,12 @@
     "detail": "no :::refs fence"
    }
   ],
+  "content/sthree/sahabiyat-dhairyam.md": [
+   {
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
+   }
+  ],
   "content/sthree/sahabiyat-profiles.md": [
    {
     "rule": "refs cite a verse the body omits",
@@ -897,16 +755,6 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/sthree/sakshyam.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
   "content/sthree/samakalika-chodyangal.md": [
    {
     "rule": "no refs fence (no scriptural claim)",
@@ -915,22 +763,8 @@
   ],
   "content/sthree/shudhi-enthu.md": [
    {
-    "rule": "verse reference in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
     "rule": "verse in body, not in refs",
     "detail": "body uses 2:222 but the refs omit it"
-   }
-  ],
-  "content/sthree/shudhi-lakshanangal.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/social-media-suraksha.md": [
@@ -983,21 +817,7 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/sthree/sthreeyude-namaskaram.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
   "content/sthree/sthreeyude-sthanam.md": [
-   {
-    "rule": "verse reference in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
    {
     "rule": "verse in body, not in refs",
     "detail": "body uses 4:1 but the refs omit it"
@@ -1061,46 +881,6 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/sthree/tahajjud-duha.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/sthree/talaq-nadapadikal.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/sthree/talaq-vibhagangal.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/sthree/tayammum.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
   "content/sthree/tracker.md": [
    {
     "rule": "refs cite a verse the body omits",
@@ -1132,12 +912,6 @@
    }
   ],
   "content/sthree/ummu-waraqa.md": [
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/sthree/vasthradharanam.md": [
    {
     "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
@@ -1179,12 +953,6 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/sthree/vivaham-kudumbam.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   }
-  ],
   "content/sthree/vivaham-mump.md": [
    {
     "rule": "refs cite a verse the body omits",
@@ -1197,10 +965,6 @@
   ],
   "content/sthree/vivaham-sthanam.md": [
    {
-    "rule": "verse reference in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
     "rule": "verse in body, not in refs",
     "detail": "body uses 30:21 but the refs omit it"
    }
@@ -1212,10 +976,6 @@
    }
   ],
   "content/sthree/wali.md": [
-   {
-    "rule": "verse reference in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
    {
     "rule": "verse in body, not in refs",
     "detail": "body uses 4:19 but the refs omit it"
@@ -1234,6 +994,10 @@
    }
   ],
   "content/sthree/zakath-swarnam.md": [
+   {
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
+   },
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 9:60 but the body never uses it"
@@ -1643,214 +1407,28 @@
     "detail": "body uses 94:6 but the refs omit it"
    }
   ],
-  "content/aqeeda/allahu-evide-isthivaa.md": [
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 20:5 but the body never uses it"
-   },
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 57:3 but the body never uses it"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "3 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/allahuvinte-namangalum-viseshanangalum.md": [
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 7:180 but the body never uses it"
-   },
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 42:11 but the body never uses it"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/aqeedayil-madhyamargam.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
   "content/aqeeda/ashariyya-maturidiyya.md": [
    {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/aqeeda/auliyakal-karamath.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/bidath-athirukal.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/dua-aradhana.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "4 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/ezhupathimoonnu-vibhagam.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
    }
   ],
   "content/aqeeda/ibn-taymiyya.md": [
    {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/aqeeda/ikhlas-aqeeda.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/iman-vakkinum-pravarthiyum.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/iman-vishwasam.md": [
-   {
-    "rule": "same verse fenced twice",
-    "detail": "same verse fenced 2 times: 4:136"
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
    }
   ],
   "content/aqeeda/islam-iman-ihsan.md": [
    {
-    "rule": "ligature in title/desc",
-    "detail": "title/desc contains the ﷺ ligature"
-   },
-   {
-    "rule": "no refs fence (no scriptural claim)",
-    "detail": "no :::refs fence"
-   }
-  ],
-  "content/aqeeda/jinnum-sihrum.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
+    "rule": "other",
+    "detail": "frontmatter string contains an em dash"
    }
   ],
   "content/aqeeda/karahath.md": [
    {
     "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
-   }
-  ],
-  "content/aqeeda/khabarukalum-pallikalum.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/shirk-valuthum-cheruthum.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "3 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/sunnath-pinthudaral.md": [
-   {
-    "rule": "ligature in title/desc",
-    "detail": "title/desc contains the ﷺ ligature"
-   },
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "1 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/tawakkul-aqeeda.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/tawassul.md": [
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 5:35 but the body never uses it"
-   },
-   {
-    "rule": "refs cite a verse the body omits",
-    "detail": "refs cite 17:57 but the body never uses it"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "2 unfenced Arabic blockquote(s)"
-   }
-  ],
-  "content/aqeeda/tawhid-vibhagangal.md": [
-   {
-    "rule": "Arabic in body, no refs fence",
-    "detail": "no :::refs fence"
-   },
-   {
-    "rule": "Arabic blockquote outside a fence",
-    "detail": "3 unfenced Arabic blockquote(s)"
    }
   ],
   "content/tarikh/azhar.md": [
