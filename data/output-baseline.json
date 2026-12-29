@@ -1,0 +1,5 @@
+{
+  "_notes": {
+    "2:156 and 16:40": "The two range cases. A figure that fences a verse range and captions it with the first verse was expected to be a false positive here; after the comparison decodes HTML entities it is not, because the figure text does contain the first verse's translation. No page needs an exception today, so this baseline is empty on purpose. Add a page here only with its reason, never to quiet a real mismatch."
+  }
+}

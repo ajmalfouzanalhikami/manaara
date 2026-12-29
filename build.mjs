@@ -3075,4 +3075,58 @@ if (fenceViolations.length) {
   for (const v of fenceViolations.slice(0, 40)) console.error('  -', v.slug, v.code);
   throw new Error(`${fenceViolations.length} new fence fault(s): fix them, or the page does not ship`);
 }
+
+/* ---------- output guard: what the reader actually receives ---------- */
+/* Three faults that live only in the rendered page: a template placeholder
+   left in body text, a fence closer that carried text and silently ate the
+   verse under it, and a figure whose translation is not the data file's. The
+   third one is what keeps one ayah to one rendering. Baseline: pages already
+   known, each with the reason, in data/output-baseline.json. */
+{
+  const baselinePath = path.join(ROOT, 'data', 'output-baseline.json');
+  let outBase = {};
+  try { outBase = JSON.parse(fs.readFileSync(baselinePath, 'utf-8')); } catch { outBase = {}; }
+  const quranPath = path.join(ROOT, 'data', 'quran-full.json');
+  let qData = null;
+  try { qData = JSON.parse(fs.readFileSync(quranPath, 'utf-8')); } catch { qData = null; }
+  const qMap = new Map();
+  if (qData && Array.isArray(qData.ayahs)) for (const a of qData.ayahs) qMap.set(`${a.s}:${a.a}`, a.ml || '');
+  const norm = (s) => s.normalize('NFC').replace(/[\s\u200c\u200d.,;:()"'’‘\-–—]+/g, '');
+  const figs = [];
+  for (const p of pages) {
+    const rel = p.section ? `${p.section}/${p.slug}` : p.slug;
+    const file = path.join(DIST, rel, 'index.html');
+    if (!fs.existsSync(file)) continue;
+    const html = fs.readFileSync(file, 'utf-8');
+    const body = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
+    const found = [];
+    if (/\{[^}\n]{1,40}\}/.test(body.replace(/<[^>]+>/g, ' '))) found.push('placeholder-brace');
+    if (/:::/.test(body)) found.push('literal-fence-marker');
+    if (qMap.size) {
+      const FIG = /<figure class="quote">([\s\S]*?)<\/figure>/g;
+      let m;
+      while ((m = FIG.exec(body))) {
+        const cap = /<figcaption>([\s\S]*?)<\/figcaption>/.exec(m[1]);
+        if (!cap) continue;
+        const ref = cap[1].replace(/<[^>]+>/g, ' ');
+        const r = /(\d{1,3})\s*:\s*(\d{1,3})/.exec(ref);
+        if (!r) continue;
+        const want = qMap.get(`${+r[1]}:${+r[2]}`);
+        if (!want) continue;
+        const text = m[1].replace(/<figcaption>[\s\S]*?<\/figcaption>/, '').replace(/<[^>]+>/g, ' ')
+          .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/&[a-z]+;/g, ' ')
+          .replace(/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/g, '');
+        if (!norm(text).includes(norm(want))) found.push(`figure-translation:${+r[1]}:${+r[2]}`);
+      }
+    }
+    const known = new Set(outBase[rel] || []);
+    for (const code of found) if (!known.has(code)) figs.push({ rel, code });
+  }
+  if (figs.length) {
+    console.error(`\nFAIL: ${figs.length} output fault(s) that data/output-baseline.json does not record.`);
+    for (const f of figs.slice(0, 40)) console.error('  -', f.rel, f.code);
+    throw new Error(`${figs.length} new output fault(s): the page would reach a reader like this`);
+  }
+  console.log(`output: ${pages.length} page(s) checked for placeholders, stray fence markers and figure translations, 0 fault(s) not in the baseline`);
+}
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
