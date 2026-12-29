@@ -74,6 +74,7 @@ function parseFile(file) {
   try { meta = JSON.parse(m[1]); } catch (e) { throw new Error('Bad frontmatter JSON in ' + file + ': ' + e.message); }
   const body = (m[2] || '').trim();
   checkFences(body, file);
+  checkCitations(body, file);
   return { meta, body };
 }
 
@@ -97,6 +98,32 @@ function checkFences(body, file) {
   }
   if (depth > 0) bad.push(`${depth} block(s) left open`);
   if (bad.length) throw new Error(`Broken ::: block in ${file}\n  ` + bad.join('\n  '));
+}
+
+/* ---------- citations the renderer would print as words ----------
+   A verse or hadith is only rendered when the blockquote is exactly one line:
+   "> V:9:25" or "> H:b3166". Everything else - a space after the colon, a
+   collection written inside the key, a bare line with no ">", or two
+   references stacked in one blockquote - comes out as literal text where a
+   verse should be, which is a fault a reader sees and a build never did.
+   Collected here and failed after every page is read, so the count prints. */
+const BAD_CITATIONS = [];
+function checkCitations(body, file) {
+  const lines = String(body || '').split('\n');
+  for (let i = 0; i < lines.length; i++) {
+    const raw = lines[i].trim();
+    const quoted = raw.startsWith('>');
+    const s = quoted ? raw.replace(/^>\s?/, '') : raw;
+    const bad = (why) => BAD_CITATIONS.push(`${file}:${i + 1} "${raw}" (${why})`);
+    if (/^V:\s+\d+\s*:\s*\d+$/.test(s)) { bad('space after the colon'); continue; }
+    if (/^H:[a-z]+\s*:\s*\d+$/i.test(s)) { bad('collection written inside the key'); continue; }
+    const isCite = /^V:\d+:\d+$/.test(s) || /^H:[a-z0-9]+$/i.test(s);
+    if (!isCite) continue;
+    if (!quoted) { bad('no ">" so it renders as a paragraph'); continue; }
+    let more = 0;
+    for (let j = i + 1; j < lines.length && lines[j].trim().startsWith('>'); j++) more++;
+    if (more > 0) bad('stacked blockquote, the whole quote renders as text');
+  }
 }
 
 
@@ -2367,6 +2394,11 @@ const portalHits = new Map();
    tree read the same in a build log; this line tells them apart. */
 const guardCounts = { pages: 0, names: 0, addresses: 0 };
 const SKIP_GUARD = !!process.env.SKIP_GUARD;
+
+/* ---------- the citation guard prints its count, then fails ---------- */
+if (!SKIP_GUARD) console.log(`citations: ${BAD_CITATIONS.length} line(s) that would render as literal text instead of a verse or a hadith`);
+if (BAD_CITATIONS.length) throw new Error(`${BAD_CITATIONS.length} citation line(s) render as literal text:\n  ` + BAD_CITATIONS.slice(0, 40).join('\n  '));
+
 (function scanPortals(dir = DIST, rel = '') {
   if (SKIP_GUARD) return;
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
