@@ -32,8 +32,6 @@ aqeeda/tawhid-vibhagangal	3
 quran/quran-padippikkal	1
 hadees/kuthubussittha	8
 hadees/muwathwa	1
-tarikh/katha-zamzam:desc	1
-tarikh/katha-zamzam	1
 fiqh/fiqh-dath	4
 fiqh/fiqh-makkal	1
 fiqh/fiqh-nikah	1

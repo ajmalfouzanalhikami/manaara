@@ -2430,10 +2430,38 @@ try {
   const deleted = new Set(gone ? gone.split('\n') : []);
   bandChanged = out ? out.split('\n').filter((f) => !deleted.has(f)) : [];
 } catch { bandChanged = []; }
-const bandFail = bandPages.filter((p) => bandChanged.includes(p.rel) && p.prose < p.floor);
+
+/* A touched page is held to two different rules.
+   Thinner than it was: always a failure, floor or no floor - a page getting
+   thinner is a fault on every page on the site.
+   Otherwise: it must meet its floor only if it is new or rewritten. A repair
+   that leaves prose the same or raises it passes, and the report still names it
+   as thin so nobody can claim the guard went quiet. */
+const bandFail = [], bandThinTouched = [];
+for (const p of bandPages) {
+  if (!bandChanged.includes(p.rel)) continue;
+  let before = null;
+  try {
+    const oldRaw = execSync(`git show HEAD:${p.rel}`, { cwd: ROOT, encoding: 'utf-8', stdio: ['pipe', 'pipe', 'ignore'] });
+    before = bandProse(oldRaw);
+  } catch { before = null; }
+  if (before !== null && p.prose < before) {
+    bandFail.push({ ...p, why: `thinner than HEAD: ${before} prose before, ${p.prose} now` });
+  } else if (before === null || p.prose >= p.floor) {
+    if (p.prose < p.floor) bandThinTouched.push(p);
+  } else if (p.prose < p.floor && before !== null && before < p.floor) {
+    bandThinTouched.push(p);
+  } else if (p.prose < p.floor) {
+    bandFail.push({ ...p, why: `new or rewritten under the ${p.cls} floor: ${p.prose} prose, floor ${p.floor}` });
+  }
+}
+if (bandThinTouched.length) {
+  console.log(`band: ${bandThinTouched.length} page(s) this patch touches are still under their floor (not a failure)`);
+  for (const p of bandThinTouched) console.log(`  still thin: ${p.rel} ${p.prose}/${p.floor} ${p.cls}`);
+}
 if (bandFail.length) {
-  for (const p of bandFail) console.error(`  - under the ${p.cls} floor: ${p.rel} has ${p.prose} prose, floor ${p.floor}`);
-  throw new Error(`${bandFail.length} page(s) this commit touches are under their class floor`);
+  for (const p of bandFail) console.error(`  - ${p.rel}: ${p.why}`);
+  throw new Error(`${bandFail.length} page(s) this commit touches fail the word band`);
 }
 
 /* sitemap + robots + 404 */

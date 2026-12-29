@@ -86,6 +86,12 @@ def check(p):
     if j.get('slug') != slug:
         errs.append(f"slug '{j.get('slug')}' does not match filename '{slug}'")
     title_bits = ' '.join(str(j.get(k, '')) for k in ('title', 'seoTitle', 'desc', 'description'))
+    # A page is not only its body: the strings in frontmatter are what a search
+    # result shows. An em dash there was invisible to every check in the tree.
+    fm_bits = ' '.join(str(v) for v in j.values() if isinstance(v, str)) + ' ' + ' '.join(
+        str(x) for v in j.values() if isinstance(v, list) for x in v if isinstance(x, str))
+    if '\u2014' in fm_bits:
+        errs.append('frontmatter string contains an em dash')
     # A word, not a stem. 'സലഫിന്റെ' is the ordinary genitive ("of the salaf")
     # and is not the label; a plain substring test flags every inflection of it.
     if re.search(r'(?<!\w)സലഫി(?:യ്യ)?(?!\w)', title_bits):
