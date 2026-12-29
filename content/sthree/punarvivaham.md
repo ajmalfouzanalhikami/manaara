@@ -1,5 +1,5 @@
 ---
-{"title": "വിവാഹമോചിതരുടെ പുനർവിവാഹം", "slug": "punarvivaham", "section": "വനിതകൾക്ക്", "subsection": "വിവാഹം", "type": "ലഘു", "search_variants": "[\"പുനർവിവാഹം\", \"വിവാഹമോചനം\"]", "page_date": "2026-12-28", "seoTitle": "വിവാഹമോചിതരുടെ പുനർവിവാഹം", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham"}
+{"title": "വിവാഹമോചിതരുടെ പുനർവിവാഹം", "slug": "punarvivaham", "section": "വനിതകൾക്ക്", "subsection": "വിവാഹം", "type": "ലഘു", "search_variants": "[\"പുനർവിവാഹം\", \"വിവാഹമോചനം\"]", "page_date": "2026-12-28", "seoTitle": "വിവാഹമോചിതരുടെ പുനർവിവാഹം", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham", "order": 64}
 ---
 **ചുരുക്കത്തിൽ**
 

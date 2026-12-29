@@ -1,5 +1,5 @@
 ---
-{"title": "വനിതാ സ്വഹാബിയാത്ത്", "slug": "sahabiyat-sthreekal", "section": "വനിതകൾക്ക്", "subsection": "അടിസ്ഥാനം", "type": "ലേഖനം", "search_variants": "[\"സ്വഹാബിയാത്ത്\", \"വനിതാ സ്വഹാബികൾ\", \"ആഇശ\"]", "page_date": "2026-12-28", "seoTitle": "വനിതാ സ്വഹാബിയാത്ത്", "updated": "2026-12-28", "date": "2026-12-28", "sub": "sahabiyat"}
+{"title": "വനിതാ സ്വഹാബിയാത്ത്", "slug": "sahabiyat-sthreekal", "section": "വനിതകൾക്ക്", "subsection": "അടിസ്ഥാനം", "type": "ലേഖനം", "search_variants": "[\"സ്വഹാബിയാത്ത്\", \"വനിതാ സ്വഹാബികൾ\", \"ആഇശ\"]", "page_date": "2026-12-28", "seoTitle": "വനിതാ സ്വഹാബിയാത്ത്", "updated": "2026-12-28", "date": "2026-12-28", "sub": "sahabiyat", "order": 61}
 ---
 **ചുരുക്കത്തിൽ**
 

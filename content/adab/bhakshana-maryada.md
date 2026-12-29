@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/bhakshana-maryada/", "title": "ഭക്ഷണ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 7:31", "slug": "bhakshana-maryada", "seoTitle": "ഭക്ഷണ മര്യാദ", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/bhakshana-maryada/", "title": "ഭക്ഷണ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 7:31", "slug": "bhakshana-maryada", "seoTitle": "ഭക്ഷണ മര്യാദ", "updated": "2026-12-28", "order": 35}
 ---
 ഭക്ഷണം ഒരു അനുഗ്രഹമാണ്; അത് എങ്ങനെ കഴിക്കുന്നു എന്നത് ഒരു അദബാണ്.
 

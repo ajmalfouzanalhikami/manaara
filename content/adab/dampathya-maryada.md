@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/dampathya-maryada/", "title": "ദാമ്പത്യ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 30:21", "slug": "dampathya-maryada", "seoTitle": "ദാമ്പത്യ മര്യാദ", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/dampathya-maryada/", "title": "ദാമ്പത്യ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 30:21", "slug": "dampathya-maryada", "seoTitle": "ദാമ്പത്യ മര്യാദ", "updated": "2026-12-28", "order": 40}
 ---
 വിവാഹം ഒരു കരാർ മാത്രമല്ല; അതിൽ സ്നേഹവും കാരുണ്യവും ഉണ്ട്. ആ ബന്ധം നിലനിർത്തുന്നത് മര്യാദയാണ്.
 

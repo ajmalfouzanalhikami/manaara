@@ -1,5 +1,5 @@
 ---
-{"title":"ലൈലത്തുൽ ഖദ്ർ","slug":"fiqh-lailatul-qadr","section":"ഫിഖ്ഹ്","subsection":"നോമ്പ്","type":"ലഘു","search_variants":"[\"ലൈലത്തുൽ ഖദ്ർ\", \"ഖദ്ർ രാവ്\"]","page_date":"2026-12-28","seoTitle":"ലൈലത്തുൽ ഖദ്ർ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽഖദർ 97:1-5"]}
+{"title": "ലൈലത്തുൽ ഖദ്ർ", "slug": "fiqh-lailatul-qadr", "section": "ഫിഖ്ഹ്", "subsection": "നോമ്പ്", "type": "ലഘു", "search_variants": "[\"ലൈലത്തുൽ ഖദ്ർ\", \"ഖദ്ർ രാവ്\"]", "page_date": "2026-12-28", "seoTitle": "ലൈലത്തുൽ ഖദ്ർ", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ: അൽഖദർ 97:1-5"], "order": 148}
 ---
 **ചുരുക്കത്തിൽ**
 

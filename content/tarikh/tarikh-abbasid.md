@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/abbasid/", "title": "അബ്ബാസി യുഗം: അഞ്ച് നൂറ്റാണ്ടിന്റെ ഭരണവും അറിവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Abbasid caliphate\", \"Baghdad\", \"Bayt al-Hikmah\"); ഖുർആൻ 49:13", "slug": "tarikh-abbasid", "seoTitle": "അബ്ബാസി യുഗം: അഞ്ച് നൂറ്റാണ്ടിന്റെ ഭരണവും അറിവും", "updated": "2026-12-28", "era": "islamic"}
+{"section": "താരീഖ്", "path": "/tarikh/abbasid/", "title": "അബ്ബാസി യുഗം: അഞ്ച് നൂറ്റാണ്ടിന്റെ ഭരണവും അറിവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Abbasid caliphate\", \"Baghdad\", \"Bayt al-Hikmah\"); ഖുർആൻ 49:13", "slug": "tarikh-abbasid", "seoTitle": "അബ്ബാസി യുഗം: അഞ്ച് നൂറ്റാണ്ടിന്റെ ഭരണവും അറിവും", "updated": "2026-12-28", "era": "islamic", "order": 8}
 ---
 ## ചുരുക്കത്തിൽ
 

@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/vasthradharana-maryada/", "title": "വസ്ത്രധാരണ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 7:26", "slug": "vasthradharana-maryada", "seoTitle": "വസ്ത്രധാരണ മര്യാദ", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/vasthradharana-maryada/", "title": "വസ്ത്രധാരണ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 7:26", "slug": "vasthradharana-maryada", "seoTitle": "വസ്ത്രധാരണ മര്യാദ", "updated": "2026-12-28", "order": 36}
 ---
 വസ്ത്രം ശരീരം മറയ്ക്കുന്നു; അതിനൊപ്പം ഒരു സന്ദേശവും നൽകുന്നു. അതിനാൽ അത് ഒരു അദബാണ്.
 

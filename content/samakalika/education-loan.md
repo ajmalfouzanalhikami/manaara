@@ -1,5 +1,5 @@
 ---
-{"section": "സമകാലിക ചോദ്യങ്ങൾ", "path": "/samakalika/education-loan/", "title": "വിദ്യാഭ്യാസ വായ്പ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 2:280", "slug": "education-loan", "seoTitle": "വിദ്യാഭ്യാസ വായ്പ", "updated": "2026-12-28"}
+{"section": "സമകാലിക ചോദ്യങ്ങൾ", "path": "/samakalika/education-loan/", "title": "വിദ്യാഭ്യാസ വായ്പ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 2:280", "slug": "education-loan", "seoTitle": "വിദ്യാഭ്യാസ വായ്പ", "updated": "2026-12-28", "order": 11}
 ---
 വിദ്യാഭ്യാസം ഒരു നല്ല നിക്ഷേപമാണ്; എന്നാൽ അതിന് പലിശയുള്ള കടം വേണമെന്നില്ല.
 

@@ -1,5 +1,5 @@
 ---
-{"section": "സമകാലിക ചോദ്യങ്ങൾ", "path": "/samakalika/crowdfunding/", "title": "ക്രൗഡ് ഫണ്ടിംഗ്", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 2:261, 4:29", "slug": "crowdfunding", "seoTitle": "ക്രൗഡ് ഫണ്ടിംഗ്", "updated": "2026-12-28"}
+{"section": "സമകാലിക ചോദ്യങ്ങൾ", "path": "/samakalika/crowdfunding/", "title": "ക്രൗഡ് ഫണ്ടിംഗ്", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 2:261, 4:29", "slug": "crowdfunding", "seoTitle": "ക്രൗഡ് ഫണ്ടിംഗ്", "updated": "2026-12-28", "order": 14}
 ---
 ഒരു ആവശ്യത്തിന് പലരും ചേർന്ന് പണം നൽകുന്നതാണ് ക്രൗഡ് ഫണ്ടിംഗ്. അതിന്റെ രൂപം അനുസരിച്ച് വിധി മാറും.
 

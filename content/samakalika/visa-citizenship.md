@@ -1,5 +1,5 @@
 ---
-{"section": "സമകാലിക ചോദ്യങ്ങൾ", "path": "/samakalika/visa-citizenship/", "title": "വിസയും പൗരത്വവും", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 49:13", "slug": "visa-citizenship", "seoTitle": "വിസയും പൗരത്വവും", "updated": "2026-12-28"}
+{"section": "സമകാലിക ചോദ്യങ്ങൾ", "path": "/samakalika/visa-citizenship/", "title": "വിസയും പൗരത്വവും", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 49:13", "slug": "visa-citizenship", "seoTitle": "വിസയും പൗരത്വവും", "updated": "2026-12-28", "order": 20}
 ---
 മറ്റൊരു രാജ്യത്ത് താമസിക്കുന്നതും പൗരത്വം എടുക്കുന്നതും രണ്ട് കാര്യങ്ങളാണ്. രണ്ടിനും വ്യത്യസ്തമായ പരിഗണനകളുണ്ട്.
 

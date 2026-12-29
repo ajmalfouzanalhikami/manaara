@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/athithi-satkaram/", "title": "അതിഥി സൽക്കാരം", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 51:24", "slug": "athithi-satkaram", "seoTitle": "അതിഥി സൽക്കാരം", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/athithi-satkaram/", "title": "അതിഥി സൽക്കാരം", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 51:24", "slug": "athithi-satkaram", "seoTitle": "അതിഥി സൽക്കാരം", "updated": "2026-12-28", "order": 34}
 ---
 ഒരു വീട്ടിൽ അതിഥി വരുന്നത് ഒരു അനുഗ്രഹമാണ്; അത് ഒരു ബാധ്യതയായി കാണുന്നതാണ് പ്രശ്നം.
 

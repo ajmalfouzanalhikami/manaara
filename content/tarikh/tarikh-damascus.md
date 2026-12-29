@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/damascus/", "title": "ദമാസ്കസ്: ഒരു പഴയ നഗരവും ഒരു തലസ്ഥാനവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Damascus\", \"Umayyad dynasty\"); ഖുർആൻ 49:13", "slug": "tarikh-damascus", "seoTitle": "ദമാസ്കസ്: ഒരു പഴയ നഗരവും ഒരു തലസ്ഥാനവും", "updated": "2026-12-28", "era": "islamic"}
+{"section": "താരീഖ്", "path": "/tarikh/damascus/", "title": "ദമാസ്കസ്: ഒരു പഴയ നഗരവും ഒരു തലസ്ഥാനവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Damascus\", \"Umayyad dynasty\"); ഖുർആൻ 49:13", "slug": "tarikh-damascus", "seoTitle": "ദമാസ്കസ്: ഒരു പഴയ നഗരവും ഒരു തലസ്ഥാനവും", "updated": "2026-12-28", "era": "islamic", "order": 9}
 ---
 ## ചുരുക്കത്തിൽ
 

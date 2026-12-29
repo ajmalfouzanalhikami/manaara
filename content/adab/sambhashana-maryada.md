@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/sambhashana-maryada/", "title": "സംഭാഷണ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 4:86", "slug": "sambhashana-maryada", "seoTitle": "സംഭാഷണ മര്യാദ", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/sambhashana-maryada/", "title": "സംഭാഷണ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 4:86", "slug": "sambhashana-maryada", "seoTitle": "സംഭാഷണ മര്യാദ", "updated": "2026-12-28", "order": 32}
 ---
 ഒരു സംഭാഷണം എങ്ങനെ തുടങ്ങുന്നു, എങ്ങനെ അവസാനിക്കുന്നു എന്നത് ഒരു വ്യക്തിയുടെ സ്വഭാവം കാണിക്കുന്നു.
 

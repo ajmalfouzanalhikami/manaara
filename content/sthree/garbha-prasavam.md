@@ -1,5 +1,5 @@
 ---
-{"title": "ഗർഭകാലവും പ്രസവവും", "slug": "garbha-prasavam", "section": "വനിതകൾക്ക്", "subsection": "ആരോഗ്യം", "type": "ലേഖനം", "search_variants": "[\"ഗർഭം\", \"പ്രസവം\", \"ആരോഗ്യം\"]", "page_date": "2026-12-28", "seoTitle": "ഗർഭകാലവും പ്രസവവും", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham"}
+{"title": "ഗർഭകാലവും പ്രസവവും", "slug": "garbha-prasavam", "section": "വനിതകൾക്ക്", "subsection": "ആരോഗ്യം", "type": "ലേഖനം", "search_variants": "[\"ഗർഭം\", \"പ്രസവം\", \"ആരോഗ്യം\"]", "page_date": "2026-12-28", "seoTitle": "ഗർഭകാലവും പ്രസവവും", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham", "order": 68}
 ---
 **ചുരുക്കത്തിൽ**
 

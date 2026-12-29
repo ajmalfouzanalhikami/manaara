@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/swahabikalude-swabhavam/", "title": "സ്വഹാബികളുടെ സ്വഭാവം", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 48:29", "slug": "swahabikalude-swabhavam", "seoTitle": "സ്വഹാബികളുടെ സ്വഭാവം", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/swahabikalude-swabhavam/", "title": "സ്വഹാബികളുടെ സ്വഭാവം", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 48:29", "slug": "swahabikalude-swabhavam", "seoTitle": "സ്വഹാബികളുടെ സ്വഭാവം", "updated": "2026-12-28", "order": 31}
 ---
 ആദ്യ തലമുറയുടെ ജീവിതം ഒരു മാതൃകയാണ്; കാരണം അവർ പ്രവാചകൻ ﷺ-ന്റെ കൂടെ ജീവിച്ചു, നേരിട്ട് പഠിച്ചു.
 

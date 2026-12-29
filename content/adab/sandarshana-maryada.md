@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/sandarshana-maryada/", "title": "സന്ദർശന മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 24:27", "slug": "sandarshana-maryada", "seoTitle": "സന്ദർശന മര്യാദ", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/sandarshana-maryada/", "title": "സന്ദർശന മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 24:27", "slug": "sandarshana-maryada", "seoTitle": "സന്ദർശന മര്യാദ", "updated": "2026-12-28", "order": 33}
 ---
 ഒരു വീട്ടിൽ കയറുന്നതിന് മുൻപ് അനുവാദം ചോദിക്കുക എന്നത് ഒരു പഴയ ആചാരമല്ല; അത് ഒരു അവകാശമാണ്.
 

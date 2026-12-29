@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/yathra-maryada/", "title": "യാത്രാ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 43:13", "slug": "yathra-maryada", "seoTitle": "യാത്രാ മര്യാദ", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/yathra-maryada/", "title": "യാത്രാ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 43:13", "slug": "yathra-maryada", "seoTitle": "യാത്രാ മര്യാദ", "updated": "2026-12-28", "order": 37}
 ---
 യാത്ര ഒരു അനുഭവമാണ്; അതിൽ ഒരു പ്രാർത്ഥനയും ഒരു മര്യാദയുമുണ്ട്.
 

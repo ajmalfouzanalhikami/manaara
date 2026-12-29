@@ -2173,6 +2173,39 @@ function checkDates() {
 
 checkNearDuplicates();
 checkDates();
+
+/* ---------- order guard ---------- */
+/* A patch that drops `order` does not fail, does not warn and does not look
+   wrong: the page builds, every guard passes, and it slides to 99 out of its
+   run and out of its place on the section page. Nobody sees it until a reader
+   finds a page in the wrong place. The baseline below records which pages
+   carried an order on 2026-12-29, after 165 pages were found to have lost
+   theirs in the 9a1470e merge. A page listed there that now has no order is a
+   fault and fails the build. A page not in the baseline is new, and its order
+   is the desk's business; a page whose order changed is a deliberate renumber
+   and passes. Rebuild the baseline with `node build.mjs --write-order-baseline`
+   in the same commit as any deliberate removal. */
+const ORDER_BASELINE_FILE = 'docs/order-baseline.json';
+{
+  const key = (p) => `${p.section || 'pages'}/${p.srcFile}`;
+  const current = {};
+  for (const p of pages) if (p.order !== undefined && p.order !== null) current[key(p)] = p.order;
+  if (process.argv.includes('--write-order-baseline')) {
+    fs.mkdirSync('docs', { recursive: true });
+    fs.writeFileSync(ORDER_BASELINE_FILE, JSON.stringify(current, null, 1) + '\n');
+    console.log(`orders: baseline written, ${Object.keys(current).length} page(s) carry an order`);
+  } else if (!process.env.SKIP_GUARD) {
+    let baseline = {};
+    if (fs.existsSync(ORDER_BASELINE_FILE)) baseline = JSON.parse(fs.readFileSync(ORDER_BASELINE_FILE, 'utf8'));
+    const lost = Object.keys(baseline).filter((k) => current[k] === undefined);
+    console.log(`orders: ${Object.keys(current).length} page(s) carry an order, ${lost.length} of the ${Object.keys(baseline).length} in the baseline lost theirs`);
+    for (const k of lost.slice(0, 40)) console.log(`  - lost order: ${k} (had ${baseline[k]})`);
+    if (lost.length) {
+      console.error(`\nFAIL: ${lost.length} page(s) that carried an order now have none, so they slide to 99 and out of their run.`);
+      throw new Error(`${lost.length} page(s) lost their order`);
+    }
+  }
+}
 checkTopics();
 write('index.html', renderHome());
 write('search/index.html', renderSearch());

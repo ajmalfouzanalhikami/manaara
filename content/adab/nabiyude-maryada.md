@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/nabiyude-maryada/", "title": "പ്രവാചകന്റെ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 33:21", "slug": "nabiyude-maryada", "seoTitle": "പ്രവാചകന്റെ മര്യാദ", "updated": "2026-12-28"}
+{"section": "അദബും ഹൃദയം", "path": "/adab/nabiyude-maryada/", "title": "പ്രവാചകന്റെ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 33:21", "slug": "nabiyude-maryada", "seoTitle": "പ്രവാചകന്റെ മര്യാദ", "updated": "2026-12-28", "order": 30}
 ---
 മുസ്‌ലിമിന്റെ സ്വഭാവത്തിന്റെ മാതൃക പ്രവാചകൻ ﷺ ആണ്. അദ്ദേഹത്തിന്റെ ജീവിതത്തിലെ ചെറിയ കാര്യങ്ങളാണ് വലിയ പാഠങ്ങൾ.
 

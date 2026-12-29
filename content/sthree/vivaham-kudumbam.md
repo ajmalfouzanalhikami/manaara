@@ -1,5 +1,5 @@
 ---
-{"title": "വിവാഹവും കുടുംബവും", "slug": "vivaham-kudumbam", "section": "വനിതകൾക്ക്", "subsection": "വിവാഹം", "type": "ലേഖനം", "search_variants": "[\"വിവാഹം\", \"നികാഹ്\", \"കുടുംബം\"]", "page_date": "2026-12-28", "seoTitle": "വിവാഹവും കുടുംബവും", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham"}
+{"title": "വിവാഹവും കുടുംബവും", "slug": "vivaham-kudumbam", "section": "വനിതകൾക്ക്", "subsection": "വിവാഹം", "type": "ലേഖനം", "search_variants": "[\"വിവാഹം\", \"നികാഹ്\", \"കുടുംബം\"]", "page_date": "2026-12-28", "seoTitle": "വിവാഹവും കുടുംബവും", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham", "order": 63}
 ---
 **ചുരുക്കത്തിൽ**
 

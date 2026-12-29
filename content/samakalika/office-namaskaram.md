@@ -1,5 +1,5 @@
 ---
-{"section": "സമകാലിക ചോദ്യങ്ങൾ", "path": "/samakalika/office-namaskaram/", "title": "കമ്പനി ജോലിയും നമസ്കാരവും", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 62:10", "slug": "office-namaskaram", "seoTitle": "കമ്പനി ജോലിയും നമസ്കാരവും", "updated": "2026-12-28"}
+{"section": "സമകാലിക ചോദ്യങ്ങൾ", "path": "/samakalika/office-namaskaram/", "title": "കമ്പനി ജോലിയും നമസ്കാരവും", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 62:10", "slug": "office-namaskaram", "seoTitle": "കമ്പനി ജോലിയും നമസ്കാരവും", "updated": "2026-12-28", "order": 18}
 ---
 ജോലിയും നമസ്കാരവും തമ്മിൽ സംഘർഷം ഉണ്ടാകുമ്പോൾ പലരും ഒന്ന് ഉപേക്ഷിക്കുന്നു. എന്നാൽ രണ്ടും ഒരുമിച്ച് ചെയ്യാൻ വഴിയുണ്ട്.
 

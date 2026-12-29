@@ -1,5 +1,5 @@
 ---
-{"title": "മുലയൂട്ടൽ", "slug": "mulayoottal", "section": "വനിതകൾക്ക്", "subsection": "ആരോഗ്യം", "type": "ലേഖനം", "search_variants": "[\"മുലയൂട്ടൽ\", \"കുഞ്ഞ്\", \"പോഷണം\"]", "page_date": "2026-12-28", "seoTitle": "മുലയൂട്ടൽ", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham"}
+{"title": "മുലയൂട്ടൽ", "slug": "mulayoottal", "section": "വനിതകൾക്ക്", "subsection": "ആരോഗ്യം", "type": "ലേഖനം", "search_variants": "[\"മുലയൂട്ടൽ\", \"കുഞ്ഞ്\", \"പോഷണം\"]", "page_date": "2026-12-28", "seoTitle": "മുലയൂട്ടൽ", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham", "order": 69}
 ---
 **ചുരുക്കത്തിൽ**
 
