@@ -867,12 +867,18 @@ function renderBlocks(md, page, state = { toc: [] }) {
         const arg = name.replace(/^hadith\s*/, '').trim();
         let h = HADITH[arg] || HADITH[arg.replace(/[^a-z0-9]/gi, '')];
         if (!h) {
-          // a desk file names the collection and number instead of the data key
+          // A desk file may name the collection and number instead of the key.
+          // A Malayalam label is not a key, so it can only resolve by number,
+          // and that resolution must be unique: taking the first candidate is
+          // how a wrong collection slips through and prints the wrong report.
           const num = (arg.match(/(\d+)\s*$/) || [])[1];
           if (num) {
             const wantMuslim = /മുസ്/.test(arg);
             const cand = Object.values(HADITH).filter((v) => String(v.number) === num);
-            h = cand.find((v) => /മുസ്/.test(v.collection) === wantMuslim) || cand[0];
+            if (cand.length > 1) {
+              throw new Error(`::hadith label resolves to ${cand.length} hadiths by number ${num} in ${page.file || page.slug}: "${arg}". Write the data key instead.`);
+            }
+            h = cand[0];
           }
         }
         const where = `${page.file || page.slug} (${arg || 'no key'})`;
