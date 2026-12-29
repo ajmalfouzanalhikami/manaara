@@ -3196,8 +3196,12 @@ function refsGuard() {
         // A short verse (four words or fewer) is the whole verse, so the
         // fifteen-character floor would make it unmatchable: 88:22 is three
         // words. The floor drops to eight for those.
+        // the floor is measured on the run as written, spaces included: a short
+        // verse's four words can fall under fifteen characters once the spaces
+        // are stripped, and the page was then reported as not showing a verse it
+        // does show (112:4, 53:4 were both counted this way)
         const floor = w.length <= 4 ? 8 : 15;
-        if (run.replace(/ /g, '').length >= floor && text.includes(run)) { ok = true; break; }
+        if (run.length >= floor && text.includes(run)) { ok = true; break; }
       }
       if (ok) shown.add(key);
     }

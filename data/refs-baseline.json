@@ -1,19 +1,6 @@
 {
- "adisthanangal/allah": [
-  "112:4"
- ],
- "adisthanangal/tawheed": [
-  "112:4"
- ],
- "marupadi/hadees-pramanam": [
-  "53:4"
- ],
  "marupadi/islam-swathanthryam": [
   "90:13"
- ],
- "marupadi/nabi": [
-  "53:4",
-  "72:21"
  ],
  "marupadi/randu-sthree-oru-purushano": [
   "2:282"
@@ -26,50 +13,6 @@
  ],
  "marupadi/veppatti": [
   "90:13"
- ],
- "sanshayam/afterlife": [
-  "75:4"
- ],
- "sanshayam/god-exists": [
-  "52:35"
- ],
- "sanshayam/nasthikath-adisthana-vadangal": [
-  "52:35"
- ],
- "sanshayam/one-god": [
-  "112:4"
- ],
- "sanshayam/thelivu-arude-mel": [
-  "52:35"
- ],
- "aashayangal/qadar": [
-  "54:49"
- ],
- "aqeeda/akhirah": [
-  "74:43"
- ],
- "aqeeda/asama-wa-sifat": [
-  "112:4"
- ],
- "aqeeda/daivam-undennu-quran-parayunnathu": [
-  "52:35"
- ],
- "aqeeda/qadar-vidhiyum-ichchayum": [
-  "54:49"
- ],
- "aqeeda/rabb-ennu-vakku": [
-  "112:4",
-  "26:77"
- ],
- "aqeeda/rabubiyya-artham": [
-  "39:62",
-  "52:35"
- ],
- "aqeeda/tawhid": [
-  "112:4"
- ],
- "quran/quran-avataranam": [
-  "96:5"
  ],
  "tarikh/azhar": [
   "20:114",
@@ -169,23 +112,8 @@
  "fiqh/tavana-vilppana": [
   "2:282"
  ],
- "arabi/arabi-patham-77": [
-  "75:25"
- ],
- "chintadharakal/nastikam": [
-  "52:35"
- ],
- "chintadharakal/njan-ivide-enthinanu": [
-  "52:35"
- ],
- "vibhagangal/qadari": [
-  "54:49"
- ],
  "sthree/samoohya-madhyamam": [
   "103:1"
- ],
- "mahasin/dhanam": [
-  "90:14"
  ],
  "mahasin/poor": [
   "90:13"
@@ -196,9 +124,6 @@
  ],
  "visekalanam/algorithm-um-nammalum": [
   "103:1"
- ],
- "adab/hasad": [
-  "113:5"
  ],
  "adab/samayam": [
   "103:1"
