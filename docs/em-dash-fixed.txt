@@ -24,12 +24,14 @@ aqeeda/sunnath-pinthudaral	3
 aqeeda/tawakkul-aqeeda	3
 aqeeda/tawassul	1
 aqeeda/tawhid-vibhagangal	3
+quran/quran-padippikkal	1
 hadees/kuthubussittha	8
 hadees/muwathwa	1
 tarikh/katha-zamzam:desc	1
 tarikh/katha-zamzam	1
 fiqh/fiqh-dath	4
 fiqh/fiqh-makkal	1
+fiqh/fiqh-nikah	1
 fiqh/fiqh-nisab	2
 fiqh/fiqh-sakath-arkku	1
 fiqh/fiqh-sakath-kachavadam	2
@@ -56,3 +58,11 @@ sthree/vidya-joli	2
 sthree/vivaham-mump	1
 sthree/zakath-swarnam	1
 keralam/ore-daivamo-vere-daivamo	3
+granthalayam/quran-vijnanangal	5
+adab/ayalkkar	1
+adab/kallam	2
+adab/mathapithakkal	2
+adab/nameema	1
+adab/sidq	1
+adab/silathur-rahim	1
+adab/vagdanam	2
