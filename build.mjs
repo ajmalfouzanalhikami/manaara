@@ -2548,7 +2548,13 @@ if (missingRefs.length) {
   throw new Error(`${missingRefs.length} page(s) carry sources that nothing renders`);
 }
 const emdashPlaces = new Set(EMDASH_LOG.map((l) => l.split('\t')[0]));
-console.log(`em-dash: ${EMDASH_LOG.reduce((n, l) => n + Number(l.split('\t')[1] || 0), 0)} dash(es) rewritten in ${emdashPlaces.size} place(s), listed in docs/em-dash-fixed.txt`);
+const emdashTotal = EMDASH_LOG.reduce((n, l) => n + Number(l.split('\t')[1] || 0), 0);
+console.log(`em-dash: ${emdashTotal} dash(es) rewritten in ${emdashPlaces.size} place(s), listed in docs/em-dash-fixed.txt`);
+/* a page carrying a pile of them has a rhythm the writer did not choose, so it
+   names itself here instead of hiding inside the total. */
+const EMDASH_HEAVY = 5;
+const heavy = EMDASH_LOG.map((l) => [l.split('\t')[0], Number(l.split('\t')[1] || 0)]).filter(([, n]) => n > EMDASH_HEAVY).sort((a, b) => b[1] - a[1]);
+for (const [where, n] of heavy) console.log(`  - heavy: ${where} ${n} dash(es)`);
 console.log(`meta: ${TITLE_SUFFIXED.length} title(s) made unique by a suffix, ${DESC_NUMBERED.length} description(s) given a counter`);
 for (const t of TITLE_SUFFIXED) console.log(`  - title suffixed: ${t}`);
 for (const t of DESC_NUMBERED) console.log(`  - description numbered: ${t}`);
