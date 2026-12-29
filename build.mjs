@@ -1214,7 +1214,13 @@ function renderArticle(p) {
   // contents nav, because the nav is furniture on a page that short. The class
   // comes from the page, not from the heading count.
   const isLesson = String(p.klass || p.class || '').toLowerCase() === 'lesson' || p.section === 'arabi';
-  const toc = (!isLesson && state.toc.length >= 6)
+  /* Every page in tarikh is history, biography or seerah, which is written in
+     the story register, and a story does not open with a table of contents. The
+     switch is on the section, not on the file, so a new tarikh page does not
+     inherit the box. Other sections keep it: on an answer or reference page the
+     reader is looking something up. */
+  const isHistory = p.section === 'tarikh';
+  const toc = (!isLesson && !isHistory && state.toc.length >= 6)
     ? `<nav class="toc" aria-label="ഈ പേജിൽ"><p class="box-label">ഈ പേജിൽ</p><ol>${state.toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></nav>`
     : '';
   let bodyHead = '', bodyRest = bodyHtml;
@@ -1231,7 +1237,11 @@ function renderArticle(p) {
     if (cut > 0) { bodyHead = bodyHtml.slice(0, cut); bodyRest = bodyHtml.slice(cut); }
   }
   const faqHtml = faqBlock(p);
-  const siblings = pagesIn(p.section).filter((x) => x.slug !== p.slug);
+  /* The sibling dump at the foot of a page lists every other page in its
+     section, which on tarikh is 226 links after the writing stops. A page can
+     turn it off with `noSiblings: true`; sira does, because it already carries
+     its own hand-written related list and the dump buried it. */
+  const siblings = p.noSiblings ? [] : pagesIn(p.section).filter((x) => x.slug !== p.slug);
   const secList = pagesIn(p.section);
   const secIdx = secList.findIndex((x) => x.slug === p.slug);
   const nextInSec = secIdx >= 0 && secIdx < secList.length - 1 ? secList[secIdx + 1] : null;
