@@ -111,6 +111,15 @@ Why this rule exists, in one afternoon's work. Three samooham pages were found t
 - A number on a page is checked by nothing unless someone checks it. If a figure is in the page, it must be the figure in the report, with the report's date and headline in the refs and its URL in a Malayalam-labelled link.
 - The order of the work is the rule: open the report, write the sentence from it, then name it.
 
+### Two ways this guard can look green while checking nothing
+
+Both of these happened on the day the guard was built, and both make a passing build mean less than it appears to.
+
+- **`docs/report-baseline.json` is a map, not a list.** It is keyed by page path, with `"names"` or `"silent"` as the value, and the guard fails only a page whose key is *absent* from it and whose refs name nothing. Rebuild it with `node build.mjs --write-report-baseline`, or load it, remove the fixed page by key, and write it back. If it is ever rewritten as a plain list, every lookup misses, so every silent page reads as new — and if it is rewritten as a list of paths that happen to parse, the opposite happens and nothing is ever flagged. A page comes off the baseline in the commit that fixes it, and nothing joins it except a commit that says why.
+- **Do not pipe the build into `grep` and call it green.** `node build.mjs | grep reports` shows you the line you wanted and hides the `FAIL:` line and the thrown error that came with it; the shell reports `grep`'s exit code, not the build's. Run `node build.mjs` bare before pushing, or check `${PIPESTATUS[0]}`.
+
+The general form: a check that passes because its pattern matched nothing is not a check. When a guard prints a ratio, prove it fails by breaking it on purpose once, and read the exit code of the thing you actually care about.
+
 ## The URL comes from the slug
 
 A page's address is its `slug` field. Never its filename, never its directory.
