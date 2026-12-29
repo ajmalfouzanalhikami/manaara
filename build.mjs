@@ -65,7 +65,10 @@ const HADITH = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'hadith.json')
    exactly as it was written and the build is the only thing keeping it out. If
    this rule ever stops matching, that page has no updated date and the dates
    guard stops the build instead of quietly serving it with a build date. */
-const INTERNAL_SLUGS = new Set(['elements-demo']);
+/* 'nabi' is unpublished on request: its hadith fences render as a bare label
+   and two sections that carry its whole case are empty blocks. Remove it from
+   this set when the desk has filled them. */
+const INTERNAL_SLUGS = new Set(['elements-demo', 'nabi']);
 
 /* ---------- content loading ---------- */
 function parseFile(file) {
@@ -2449,10 +2452,15 @@ try {
    that leaves prose the same or raises it passes, and the report still names it
    as thin so nobody can claim the guard went quiet. */
 let REDUCTIONS = {};
+const decl = (slug) => {
+  const v = REDUCTIONS[slug];
+  if (!v) return null;
+  return typeof v === 'string' ? { reason: v, short: false } : { reason: v.reason || '', short: !!v.short };
+};
 try {
   REDUCTIONS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'reductions.json'), 'utf-8'));
 } catch { REDUCTIONS = {}; }
-const bandFail = [], bandThinTouched = [], bandDeclared = [];
+const bandFail = [], bandThinTouched = [], bandDeclared = [], bandShort = [];
 for (const p of bandPages) {
   if (!bandChanged.includes(p.rel)) continue;
   let before = null;
@@ -2473,7 +2481,8 @@ for (const p of bandPages) {
     // data/reductions.json and the page stays at or above its floor. The rule
     // is there to catch content deleted in silence, not to forbid an editor
     // removing a closing prayer or a duplicate paragraph.
-    const why = REDUCTIONS[p.slug];
+    const d = decl(p.slug);
+    const why = d && d.reason;
     const drop = before > 0 ? (before - p.prose) / before : 0;
     // A page already under its floor at HEAD cannot be failed for staying
     // there; it is reported as thin either way. The floor is a hard fail for a
@@ -2493,8 +2502,16 @@ for (const p of bandPages) {
   } else if (p.prose < p.floor && before !== null && before < p.floor) {
     bandThinTouched.push(p);
   } else if (p.prose < p.floor) {
-    bandFail.push({ ...p, why: `new or rewritten under the ${p.cls} floor: ${p.prose} prose, floor ${p.floor}` });
+    // A declared short page: the subject genuinely does not carry the floor.
+    // Rare and named on purpose; anything else under the floor still fails.
+    const d = decl(p.slug);
+    if (d && d.short) bandShort.push({ ...p, why: d.reason });
+    else bandFail.push({ ...p, why: `new or rewritten under the ${p.cls} floor: ${p.prose} prose, floor ${p.floor}` });
   }
+}
+if (bandShort.length) {
+  console.log(`band: ${bandShort.length} page(s) declared short, under the floor on purpose`);
+  for (const p of bandShort) console.log(`  short: ${p.rel} ${p.prose}/${p.floor} ${p.cls}: ${p.why}`);
 }
 if (bandDeclared.length) {
   console.log(`band: ${bandDeclared.length} page(s) deliberately reduced, declared in data/reductions.json`);
