@@ -11,7 +11,7 @@ const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.json'), 'utf8'));
 
 /* Every key a section carries must be one the build reads. "empty": true used to
    sit on five sections and was read nowhere; this refuses that class of key. */
-const SECTION_KEYS = new Set(['dir', 'title', 'short', 'desc', 'intro', 'eras', 'course', 'shell', 'topics', 'subsections', 'heroButton']);
+const SECTION_KEYS = new Set(['dir', 'title', 'short', 'desc', 'intro', 'eras', 'course', 'shell', 'topics', 'subsections', 'heroButton', 'groups']);
 for (const s of (cfg.sections || [])) {
   for (const k of Object.keys(s)) {
     if (!SECTION_KEYS.has(k)) throw new Error(`site.json: section "${s.dir}" carries the key "${k}", which the build does not read. Add it to the build or remove it.`);
@@ -1180,6 +1180,19 @@ function renderSection(s) {
       ? `<ol class="story-list">${items.map((p) => `<li><a href="${p.slug}/"><span class="sl-num">${String(p.order ?? '').padStart(3, '0')}</span><span class="sl-title">${esc(p.title)}</span></a></li>`).join('')}</ol>`
       : `<ul class="cards">${items.map(cardOf).join('')}</ul>`) : '<p class="empty">ഈ കാലഘട്ടത്തിലെ കഥകൾ ഉടൻ വരുന്നു.</p>'}</section>`;
   }).join('');
+  /* A section may group its cards under headings it names in site.json. A page
+     that belongs to no group would silently vanish from the hub, so that fails
+     the build instead. */
+  const groups = s.groups || [];
+  const grouped = groups.map((g) => {
+    const items = g.slugs.map((sl) => list.find((p) => p.slug === sl)).filter(Boolean);
+    return `<section class="era"><h2 id="g-${g.key}">${esc(g.title)} <span class="era-count">${items.length}</span></h2>${g.desc ? `<p class="era-desc">${esc(g.desc)}</p>` : ''}${items.length ? `<ul class="cards">${items.map(cardOf).join('')}</ul>` : ''}</section>`;
+  }).join('');
+  if (groups.length) {
+    const assigned = new Set(groups.flatMap((g) => g.slugs));
+    const loose = list.filter((p) => !assigned.has(p.slug)).map((p) => p.slug);
+    if (loose.length) throw new Error(`site.json: ${s.dir} lists ${loose.length} page(s) in no group: ${loose.join(', ')}`);
+  }
   const others = visibleSections().filter((x) => x.dir !== s.dir);
   return head({ page: pseudo, title: `${s.title} | ${cfg.name}`, desc: s.desc, canonical, jsonld, noindex: !NUM.has(s.dir) }) + `
 <main id="main" class="wrap">
@@ -1192,7 +1205,7 @@ function renderSection(s) {
   </header>
   ${(TREE.find((t) => t.dir === s.dir)?.subs || []).length ? `<nav class="subnav" aria-label="ഉപവിഭാഗങ്ങൾ"><ul>${(TREE.find((t) => t.dir === s.dir).subs).map((d) => { const sd = sectionByDir(d); return sd ? `<li><a href="../${d}/"><span class="sn-n">${treeNumber(s.dir)}</span>${esc(sd.title)} <span class="sn-c">${pagesIn(d).length}</span></a></li>` : ''; }).join('')}</ul></nav>` : ''}
   ${s.course ? courseIndex(s, list, cardOf) : ''}
-  ${eras.length ? `<nav class="era-nav" aria-label="കാലഘട്ടങ്ങൾ"><ul>${eras.map((e) => `<li><a href="#${e.key}">${esc(e.title)}</a></li>`).join('')}</ul></nav>${eraHtml}` : (list.length ? `<ul class="cards">${cards}</ul>` : '<p class="empty">ഈ വിഭാഗത്തിലെ പേജുകൾ ഉടൻ വരുന്നു.</p>')}
+  ${groups.length ? `<nav class="era-nav" aria-label="വിഷയങ്ങൾ"><ul>${groups.map((g) => `<li><a href="#g-${g.key}">${esc(g.title)}</a></li>`).join('')}</ul></nav>${grouped}` : (eras.length ? `<nav class="era-nav" aria-label="കാലഘട്ടങ്ങൾ"><ul>${eras.map((e) => `<li><a href="#${e.key}">${esc(e.title)}</a></li>`).join('')}</ul></nav>${eraHtml}` : (list.length ? `<ul class="cards">${cards}</ul>` : '<p class="empty">ഈ വിഭാഗത്തിലെ പേജുകൾ ഉടൻ വരുന്നു.</p>'))}
   ${s.dir === 'quran' ? `<nav class="sura-link" aria-label="ഖുർആൻ സൂറത്തുകൾ"><a href="surahs/">ഖുർആൻ മുഴുവൻ: നൂറ്റിപതിനാല് സൂറത്തുകൾ, വചനം വചനമായി <span aria-hidden="true">→</span></a></nav>` : ''}
   ${s.dir === 'arabi' ? `<nav class="sura-link" aria-label="അറബി കോഴ്സ്"><a href="kors/">അറബി കോഴ്സ്: പാഠം ഒന്ന് മുതൽ, പുസ്തകത്തിന്റെ ക്രമത്തിൽ <span aria-hidden="true">→</span></a></nav>` : ''}
   ${quizHtml(s.dir, (QUIZ.sections || {})[s.dir], false)}

@@ -15,7 +15,109 @@
    "dir": "marupadi",
    "title": "ആശയക്കുഴപ്പങ്ങൾക്ക് മറുപടി",
    "short": "മറുപടികൾ",
-   "desc": "ഇസ്‌ലാമിനെതിരെ പറയപ്പെടുന്ന കാര്യങ്ങൾക്ക് തെളിവുകളോടെയുള്ള മറുപടികൾ: വാളിന്റെ ബലം, ജിഹാദ്, സ്ത്രീകൾ, അടിമത്തം, ശിക്ഷകൾ."
+   "desc": "ഇസ്‌ലാമിനെതിരെ പറയപ്പെടുന്ന കാര്യങ്ങൾക്ക് തെളിവുകളോടെയുള്ള മറുപടികൾ: വാളിന്റെ ബലം, ജിഹാദ്, സ്ത്രീകൾ, അടിമത്തം, ശിക്ഷകൾ.",
+   "intro": "ഇസ്ലാമിനെതിരെ പറയപ്പെടുന്ന കാര്യങ്ങൾക്ക് തെളിവുകളോടെയുള്ള മറുപടികൾ. ആദ്യം ഏറ്റവും പതിവായ ആരോപണങ്ങൾ: വാളിന്റെ ബലം, സ്ത്രീ, ശിക്ഷകൾ; പിന്നെ ഖുർആനും ഹദീസും, വിശ്വാസവും ശാസ്ത്രവും, കേരളത്തിലെ തർക്കങ്ങളും.",
+   "groups": [
+    {
+     "key": "niyamam",
+     "title": "നിയമവും ശിക്ഷകളും",
+     "slugs": [
+      "sword",
+      "hudud",
+      "slavery",
+      "apostasy",
+      "pork",
+      "halal-food-samshayangal",
+      "images",
+      "matham-maattam-nirodhicho"
+     ]
+    },
+    {
+     "key": "sthree",
+     "title": "സ്ത്രീയും കുടുംബവും",
+     "slugs": [
+      "women",
+      "sthree-adikkal",
+      "annisa-4-34",
+      "sthree-sakshyam",
+      "sthree-sakshi",
+      "randu-sthree-oru-purushano",
+      "randu-stree",
+      "streekk-pakuthi-swath",
+      "inheritance-women",
+      "streeyude-shabdam",
+      "sthree-adhikaram",
+      "aisha-marriage",
+      "prophet-marriages",
+      "vivaham-bandhanamo",
+      "marital-bandham-sammatham",
+      "bharyayude-sampadyam",
+      "umma-makal-sahodari-sthanam",
+      "sthree-idda",
+      "sthree-yathra",
+      "sthree-vivaham",
+      "sthree-nombu",
+      "sthree-krishi",
+      "sthree-suvarna",
+      "sthree-anukaranam",
+      "sthreevirodha-hadeesukal",
+      "namaskaram-muriyunna-hadith",
+      "hijab-adichamarthanayo-adarikkalayo",
+      "hijab-vidhi-supreme-court-nireekshanangal",
+      "niyantranangal-purushanum",
+      "sthreeyum-purushanum-idakalaran"
+     ]
+    },
+    {
+     "key": "quran",
+     "title": "ഖുർആനും ഹദീസും",
+     "slugs": [
+      "quran-oru-vari-nanma",
+      "quran-suryasthamayam",
+      "quranile-paranna-bhoomi",
+      "quran-kroreekaranam",
+      "quran-vivadangal",
+      "iqra-niraksharanaya-nabi",
+      "hadees-pramanam",
+      "hadees-eecha",
+      "hadees-karinjeerakam",
+      "hadees-ottaka-moothram",
+      "hadees-palli",
+      "aazhcha-divasangal-srishti",
+      "aadu-thinna-quran",
+      "jazeerathul-arab-bahishkaram",
+      "molappal-moothram-najas"
+     ]
+    },
+    {
+     "key": "viswasam",
+     "title": "വിശ്വാസവും ശാസ്ത്രവും",
+     "slugs": [
+      "science",
+      "chandranil-ninnum-bhoomiyil",
+      "contemporary-atheism-response-academic",
+      "papam-cheyyunnu-kuzhappam-illalo",
+      "papam-mattullavarkku",
+      "media-claims",
+      "nabi"
+     ]
+    },
+    {
+     "key": "keralam",
+     "title": "കേരളത്തിലെ വിഷയങ്ങൾ",
+     "slugs": [
+      "kafir",
+      "janasankhya-niyantranam",
+      "janassankhya-vazhapazham",
+      "waqf",
+      "pm-ayyoob-kai-vettumo",
+      "americayil-aanum-pennum-mathram",
+      "gender-sauhrida-shuchimurikal",
+      "lgbtq-liberalukalkku-gender-samvadam",
+      "matham-purogamanam-lgbtq-open-debate-kakkanad"
+     ]
+    }
+   ]
   },
   {
    "dir": "sanshayam",
