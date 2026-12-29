@@ -26,7 +26,6 @@ aqeeda/shirk-valuthum-cheruthum	2
 aqeeda/sunnath-pinthudaral	3
 aqeeda/tawakkul-aqeeda	3
 aqeeda/tawhid-vibhagangal	3
-quran/quran-padippikkal	1
 hadees/kuthubussittha	8
 hadees/muwathwa	1
 fiqh/fiqh-dath	4
@@ -49,7 +48,6 @@ sthree/vidhavakal	1
 sthree/vidya-joli	2
 sthree/vivaham-mump	1
 sthree/zakath-swarnam	1
-keralam/ore-daivamo-vere-daivamo	3
 granthalayam/quran-vijnanangal	5
 adab/adab-enthu	1
 adab/athithi-satkaram	1
@@ -68,7 +66,6 @@ adab/mathapithakkal	2
 adab/muraqaba	1
 adab/naav	1
 adab/nabiyude-maryada	2
-adab/nameema	1
 adab/rogiye-sandarshikkal	1
 adab/salam	1
 adab/sandarshana-maryada	1

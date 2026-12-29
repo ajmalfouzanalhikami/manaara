@@ -1,5 +1,5 @@
 ---
-{"title": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "original_date": "2023-05-05", "source_name": "പത്ര റിപ്പോർട്ട്", "source_url": "https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/", "claim": "കേരളത്തിൽനിന്ന് 32,000 പെൺകുട്ടികളെ മതം മാറ്റി ഐഎസിലേക്ക് അയച്ചു; ലവ് ജിഹാദ് കേരളത്തിലെ യാഥാർത്ഥ്യമാണ്.", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "page_date": "2026-12-28", "tags": "[ദി കേരള സ്റ്റോറി, സിനിമ, ലവ് ജിഹാദ്, മതപരിവർത്തനം, കേരളം]", "slug": "kerala-story-2023-05-05", "seoTitle": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ 2:256"]}
+{"title": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "original_date": "2023-05-05", "source_name": "പത്ര റിപ്പോർട്ട്", "source_url": "https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/", "claim": "കേരളത്തിൽനിന്ന് 32,000 പെൺകുട്ടികളെ മതം മാറ്റി ഐഎസിലേക്ക് അയച്ചു; ലവ് ജിഹാദ് കേരളത്തിലെ യാഥാർത്ഥ്യമാണ്.", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "page_date": "2026-12-28", "tags": "[ദി കേരള സ്റ്റോറി, സിനിമ, ലവ് ജിഹാദ്, മതപരിവർത്തനം, കേരളം]", "slug": "kerala-story-2023-05-05", "seoTitle": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["1. 1. വിധി: Alliance Against Islamophobia Ltd v The Hoyts Group Corporation Pty Ltd [2026] VCAT 1014, 7 ഡിസംബർ 2026: [ഉറവിടം](https://jade.io/article/1315364)", "2. 2. - ഖുർആൻ 2:256", "3. പത്ര റിപ്പോർട്ട്, 2023 മേയ് 2 (ചിത്രത്തിലെ വാദങ്ങളുടെ പരിശോധന): [ഉറവിടം](https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/)", "4. സുപ്രീം കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2023 മേയ് 18: [ഉറവിടം](https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994)", "5. പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11 (വിദേശ ട്രിബ്യൂണൽ): [ഉറവിടം](https://scroll.in/latest/1097688/the-kerala-story-film-incited-hatred-against-muslims-finds-australia-tribunal)", "6. ഖുർആൻ: അൽ-ബഖറ 2:256, അൽ-മാഇദ 5:5"]}
 ---
 **ചുരുക്കം:** സിനിമ ഉയർത്തിയ കേന്ദ്രസംഖ്യ, അതായത് 32,000 പെൺകുട്ടികൾ, അതിന്റെ നിർമ്മാതാക്കൾ തന്നെ പിൻവലിച്ചു.
 
@@ -41,7 +41,7 @@
 
 ഏറ്റവും പുതിയ രേഖ ഓസ്ട്രേലിയയിൽ നിന്നാണ്.
 
-2026 ഡിസംബർ 7ന് വിക്ടോറിയയിലെ ഒരു സിവിൽ ആൻഡ് അഡ്മിനിസ്ട്രേറ്റീവ് ട്രിബ്യൂണൽ, ചിത്രം പ്രദർശിപ്പിച്ചത് മത-വർഗ നിയമങ്ങളുടെ ലംഘനമാണെന്നും അത് മുസ്‌ലിംകൾക്കെതിരെ വിദ്വേഷം ഉണർത്തിയെന്നും കണ്ടെത്തി.
+2026 ഡിസംബർ 7ന് വിക്ടോറിയയിലെ സിവിൽ ആൻഡ് അഡ്മിനിസ്ട്രേറ്റീവ് ട്രിബ്യൂണൽ (അലയൻസ് അഗെയ്ൻസ്റ്റ് ഇസ്ലാമോഫോബിയ ലിമിറ്റഡ് v ദ ഹോയ്റ്റ്സ് ഗ്രൂപ്പ് കോർപ്പറേഷൻ പ്രൈവറ്റ് ലിമിറ്റഡ്, [2026] VCAT 1014), ചിത്രം പ്രദർശിപ്പിച്ചത് മത-വർഗ നിയമങ്ങളുടെ ലംഘനമാണെന്നും അത് മുസ്‌ലിംകൾക്കെതിരെ വിദ്വേഷം ഉണർത്തിയെന്നും കണ്ടെത്തി.
 
 "ഇസ്‌ലാമോഫോബിക് ലവ് ജിഹാദ് ഗൂഢാലോചനാ സിദ്ധാന്തം പ്രോത്സാഹിപ്പിക്കുകയും ഉറപ്പിക്കുകയും ചെയ്തു" എന്നായിരുന്നു ട്രിബ്യൂണലിന്റെ വിലയിരുത്തൽ.
 
@@ -100,14 +100,13 @@ rows:
 
 ഈ വാദം പറയുന്നവരുടെ ഭാഗത്ത് ഒരു യുക്തിയുണ്ട്: ഒരു കുടുംബത്തിന്റെ മകൾ കാണാതാകുമ്പോൾ അത് ഒരു സംഖ്യയല്ല, ഒരു ജീവിതമാണ്. അത്തരം ഒരു സംഭവം ഉണ്ടായാൽ അത് അന്വേഷിക്കപ്പെടണം, കുറ്റവാളി ശിക്ഷിക്കപ്പെടണം. അതാണ് ഈ ചർച്ചയിൽ ഉന്നയിക്കപ്പെടുന്ന യഥാർത്ഥ ആവശ്യം.
 
-## സ്രോതസ്സുകൾ
-
-- പത്ര റിപ്പോർട്ട്, 2023 മേയ് 2 (ചിത്രത്തിലെ വാദങ്ങളുടെ പരിശോധന): [ഉറവിടം](https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/)
-- സുപ്രീം കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2023 മേയ് 18: [ഉറവിടം](https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994)
-- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11 (വിദേശ ട്രിബ്യൂണൽ): [ഉറവിടം](https://scroll.in/latest/1097688/the-kerala-story-film-incited-hatred-against-muslims-finds-australia-tribunal)
-- ഖുർആൻ: അൽ-ബഖറ 2:256, അൽ-മാഇദ 5:5
 
 :::refs
-- ഖുർആൻ 2:256
+- 1. 1. വിധി: Alliance Against Islamophobia Ltd v The Hoyts Group Corporation Pty Ltd [2026] VCAT 1014, 7 ഡിസംബർ 2026: [ഉറവിടം](https://jade.io/article/1315364)
+- 2. 2. - ഖുർആൻ 2:256
+- 3. പത്ര റിപ്പോർട്ട്, 2023 മേയ് 2 (ചിത്രത്തിലെ വാദങ്ങളുടെ പരിശോധന): [ഉറവിടം](https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/)
+- 4. സുപ്രീം കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2023 മേയ് 18: [ഉറവിടം](https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994)
+- 5. പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11 (വിദേശ ട്രിബ്യൂണൽ): [ഉറവിടം](https://scroll.in/latest/1097688/the-kerala-story-film-incited-hatred-against-muslims-finds-australia-tribunal)
+- 6. ഖുർആൻ: അൽ-ബഖറ 2:256, അൽ-മാഇദ 5:5
 :::
 
