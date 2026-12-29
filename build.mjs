@@ -878,9 +878,17 @@ function renderBlocks(md, page, state = { toc: [] }) {
         const where = `${page.file || page.slug} (${arg || 'no key'})`;
         if (!h) throw new Error(`::hadith with an unknown key: ${where}`);
         const body_ = buf.filter((l) => l.trim());
-        const norm = (s) => s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d]/g, '').replace(/\s+/g, ' ').trim();
+        const norm = (s) => s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d]/g, '')
+          .replace(/[\u060c\u061b\u061f"'\u201c\u201d\u2018\u2019.,:;()]/g, '')
+          .replace(/\s+/g, ' ').trim();
         const given = body_[0] ? norm(body_[0]) : '';
-        if (given && given !== norm(h.ar) && !norm(h.ar).includes(given)) throw new Error(`::hadith Arabic differs from the data at ${arg} in ${where}`);
+        // Three shapes are legitimate: the data's text exactly; a shortened
+        // quotation of it; and the report as the collection prints it, isnad
+        // included, which contains the matn. The third is allowed only when the
+        // matn really is inside the quoted text, so the exception cannot be
+        // used to put a chain in front of something else.
+        const containsMatn = given.includes(norm(h.ar));
+        if (given && given !== norm(h.ar) && !norm(h.ar).includes(given) && !containsMatn) throw new Error(`::hadith Arabic differs from the data at ${arg} in ${where}`);
         out.push(`<figure class="quote hadith">${h.narrator ? `<p class="hd-narrator">${esc(h.narrator)}</p>` : ''}<p class="ar" lang="ar" dir="rtl">${esc(h.ar)}</p><p class="ml">${esc(h.ml)}</p><figcaption><span class="hd-src">${esc(h.collection)}: ${h.number}</span>${h.grade ? `<span class="hd-grade">${esc(h.grade)}</span>` : ''}</figcaption></figure>`);
       } else if (name === 'aboutlogo' || name.startsWith('aboutlogo ')) {
         const src = (name.replace(/^aboutlogo\s*/, '').trim() || (buf.find((l) => l.trim()) || '').trim());
