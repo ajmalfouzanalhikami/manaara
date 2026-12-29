@@ -37,10 +37,6 @@ tarikh/katha-zamzam	1
 fiqh/fiqh-dath	4
 fiqh/fiqh-makkal	1
 fiqh/fiqh-nikah	1
-fiqh/fiqh-nisab	2
-fiqh/fiqh-sakath-arkku	1
-fiqh/fiqh-sakath-kachavadam	2
-fiqh/fiqh-sakath-panam	2
 fiqh/fiqh-waqf	1
 sthree/aarthava-aradhana	1
 sthree/ariv-nedunna-sthree	1
