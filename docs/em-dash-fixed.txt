@@ -1,5 +1,6 @@
 adisthanangal/tawba-thirike-varam	1
 marupadi/dhimma	4
+marupadi/hudud-inn	1
 marupadi/jizya	1
 marupadi/kall-eriyal	5
 aqeeda/allahu-evide-isthivaa	2
