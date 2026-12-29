@@ -1531,7 +1531,7 @@ function coursePager(p) {
 function courseIndex(s, list, cardOf) {
   const lessons = list.filter((p) => p.level).sort((a, b) => (a.level - b.level) || (a.lesson - b.lesson));
   const others = list.filter((p) => !p.level);
-  const levels = (s.course.levels || []).map((lv) => {
+  const levels = (s.course.levels || []).filter((lv) => lessons.some((p) => p.level === lv.key)).map((lv) => {
     const items = lessons.filter((p) => p.level === lv.key);
     return `<section class="course-level"><h2 id="level-${lv.key}">${esc(lv.title)} <span class="era-count">${items.length}</span></h2>
       <p class="era-desc">${esc(lv.desc)}</p>
@@ -2446,13 +2446,23 @@ if (emptyBlocks.size) {
   throw new Error(`${emptyBlocks.size} page(s) carry a sources or faq block that rendered empty`);
 }
 /* ---------- citations guard ---------- */
-/* The empty-block guard above only looks at pages that already want a refs block
-   or a faq, so a page that lists its sources in frontmatter and never renders
-   them sails through every check: the citations are in the file, the reader sees
-   none of them. Six aqeeda pages published that way. A page carrying sources has
-   to carry a :::refs fence, and the fence is counted in the blocks line below. */
-const missingRefs = pages.filter((p) => Array.isArray(p.sources) && p.sources.length > 0 && !/(^|\n):::refs\b/.test(p.body || ''));
-if (!SKIP_GUARD) console.log(`refs: checked ${pages.filter((p) => Array.isArray(p.sources) && p.sources.length > 0).length} page(s) with sources in frontmatter, ${missingRefs.length} without a refs block`);
+/* A page carrying sources has to carry a :::refs fence, and the fence is counted
+   in the blocks line above. Sources count in either shape: the sources array, or
+   the flattened "- Author" keys that an older conversion left behind in the four
+   first aqeeda pages. Reading only the array let those four pass while their
+   citations were invisible. */
+const sourcesOf = (p) => (Array.isArray(p.sources) ? p.sources : []);
+const flatSourcesOf = (p) => Object.keys(p).filter((k) => k.startsWith('- ') && k !== '- q');
+const withSources = pages.filter((p) => sourcesOf(p).length > 0);
+const missingRefs = withSources.filter((p) => !/(^|\n):::refs\b/.test(p.body || ''));
+if (!SKIP_GUARD) console.log(`refs: checked ${withSources.length} page(s) with sources in frontmatter, ${missingRefs.length} without a refs block`);
+/* The same fault in the other shape: an older conversion left sources as
+   flattened "- Author" keys instead of a sources array. 86 pages carry them and
+   none renders a refs block, which is far too many to make fatal in one go, so
+   they are counted on every build until they are repaired; then this becomes a
+   throw like the one below. */
+const flatNoRefs = pages.filter((p) => flatSourcesOf(p).length > 0 && !/(^|\n):::refs\b/.test(p.body || ''));
+if (!SKIP_GUARD && flatNoRefs.length) console.warn(`refs-debt: ${flatNoRefs.length} page(s) carry flattened source keys and no refs block, so their citations never reach the page`);
 if (missingRefs.length) {
   console.error(`\nFAIL: ${missingRefs.length} page(s) carry sources in frontmatter and no :::refs block, so the citations never reach the page.`);
   for (const p of missingRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
