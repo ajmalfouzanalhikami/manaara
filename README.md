@@ -101,6 +101,50 @@ A reference that is not in the data fails the build.
 - A scholar's words are quoted exactly, with book and page. Paraphrase is never presented as a quotation; unverified explanations are listed under "വിശദീകരണത്തിന്" with the book name only.
 - Malayalam is translated by meaning, not word for word.
 
+## The URL comes from the slug
+
+A page's address is its `slug` field. Never its filename, never its directory.
+
+- `content/keralam/madrasa-2024-10-16.md` with `"slug":"madrasa-2024-10-16"` is `/keralam/madrasa-2024-10-16/`.
+- `content/mahasin/tawhid.md` with `"slug":"tawhid-simple"` is `/mahasin/tawhid-simple/`, not `/mahasin/tawhid/`.
+- `content/pages/parichayam.md` with `"slug":"parichayam"` is `/parichayam/`, not `/pages/parichayam/`.
+
+Two desks have reported live pages as missing because they matched filenames against the site. Match the slug, or match the title against the built pages; a page that is live under a different slug is not missing, it is named something else.
+
+## Rules the build enforces
+
+A page that breaks one of these fails the build by name, so run `node build.mjs` before sending anything and check the lines it prints.
+
+- `updated` is required, and if the page also carries `page_date` the two must agree. The date under the title comes from `updated`; nothing falls back to the file date or to today.
+- One page per topic per section. Two pages in one section whose slugs reduce to the same key, once a full date and a leading section name are stripped, fail the build. `tarikh/azhar` and `tarikh/tarikh-azhar` are one topic.
+- No bare website address in visible text. Cite a kitab, a scholar, or a link with a Malayalam label: `[ഉറവിടം](https://example.org)`.
+- A `:::refs` line must start with `- `. A prose line in a refs block renders nothing, and the block guard fails the build.
+- `faq: []` is a placeholder and renders nothing; a non-empty `faq` must render a FAQ block or the build fails.
+- Pages in `content/tarikh/` need an `era`: `seerah`, `sahabah`, `tabiun`, `ulama`, `kerala`, `india` or `islamic`.
+- Pages in `content/marupadi/` must be named in one of the section's groups in `site.json` (`niyamam`, `sthree`, `quran`, `viswasam`, `keralam`).
+- Pages in the `arabi` course name their step in `level`, and the value must equal a key in `site.json`'s `course.levels`: `primer`, `book-1`, `book-2`. A number does not match a string key and the page drops out of the course.
+
+## Reading the repo
+
+The repository is public; no key is needed.
+
+```bash
+git clone https://github.com/ajmalfouzanalhikami/manaara.git
+curl https://raw.githubusercontent.com/ajmalfouzanalhikami/manaara/main/content/marupadi/dua.md
+```
+
+Pin the raw URL to a commit rather than `main` when you want a fixed copy: `https://raw.githubusercontent.com/ajmalfouzanalhikami/manaara/<commit>/<path>`.
+
+## Sending a patch
+
+A patch is a tar with a manifest and the files, full contents, at their repo paths. The manifest names:
+
+- `base_commit`: the commit you cut from. Ask for the current head if you cannot fetch it; a base that has moved is the usual reason a patch stops applying.
+- every file with `sha256` and `bytes`, over the file exactly as it will be committed;
+- any deletions, by path, listed separately.
+
+Nothing is applied from a diff, so a file the patch does not name is never touched.
+
 ## Publishing
 
 1. Set the real URL in `site.json` → `baseUrl` (it drives canonical links, Open Graph and `sitemap.xml`).
