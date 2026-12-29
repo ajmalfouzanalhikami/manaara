@@ -2337,6 +2337,7 @@ const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte
 ['tarikh/thabieen-hasan-basri', '../hasan-al-basri/'],
 ['tarikh/thabieen-umar-ibn-abdulaziz', '../umar-ibn-abdulaziz/'],
 ['tarikh/katha-hira', '../katha-iqra/'],
+['tarikh/zayd', '../zayd-ibn-haritha/'],
  ['adab/mathruka-bharthavu', '../../sthree/veettile-perumattam/'],
 ['aqeeda/santhosham-vayattilalla', '../../adab/santhosham/'],
 ['samakalika/ummath-sannyasam', '../../aqeeda/sannyasavum-vahyum/'],
