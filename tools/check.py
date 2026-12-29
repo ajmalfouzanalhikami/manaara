@@ -72,7 +72,10 @@ def check(p):
     # two fences prints the same text twice. The arabi grammar lessons reuse a
     # verse on purpose, so this reports rather than guesses; the list is short.
     seen = {}
-    exempt = str(j.get('repeat_verse', '')).lower() == 'ok'
+    rv = str(j.get('repeat_verse', '')).strip()
+    exempt = rv.lower().startswith('ok:') and len(rv.split(':', 1)[1].strip()) >= 8
+    if rv and not exempt:
+        errs.append('repeat_verse opt-out carries no reason (write "ok: why")')
     for v in ([] if exempt else body_verses(body)):
         seen[v] = seen.get(v, 0) + 1
     for v, c in sorted(seen.items()):
