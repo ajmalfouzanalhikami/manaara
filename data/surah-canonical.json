@@ -1,0 +1,1149 @@
+[
+ {
+  "surah": 1,
+  "canonical_data": "അല്‍-ഫാതിഹ",
+  "dominant": "അൽ-ഫാതിഹ",
+  "count": 2,
+  "variants": [
+   {
+    "spelling": "ഫാതിഹ",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 2,
+  "canonical_data": "അല്‍-ബഖറ",
+  "dominant": "അൽ-ബഖറ",
+  "count": 120,
+  "variants": [
+   {
+    "spelling": "അൽബഖറ",
+    "count": 46,
+    "files": 20
+   },
+   {
+    "spelling": "ബഖറ",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 3,
+  "canonical_data": "ആലുഇംറാന്‍",
+  "dominant": "ആലു ഇംറാൻ",
+  "count": 33,
+  "variants": [
+   {
+    "spelling": "അൽ-ഇംറാൻ",
+    "count": 5,
+    "files": 4
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 4,
+  "canonical_data": "അന്നിസാഅ്",
+  "dominant": "അന്നിസാഅ്",
+  "count": 88,
+  "variants": [
+   {
+    "spelling": "അൻ-നിസാ",
+    "count": 20,
+    "files": 13
+   },
+   {
+    "spelling": "അന്നിസാ",
+    "count": 5,
+    "files": 4
+   }
+  ],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 5,
+  "canonical_data": "അല്‍-മാഇദ",
+  "dominant": "അൽ-മാഇദ",
+  "count": 44,
+  "variants": [
+   {
+    "spelling": "അൽമാഇദ",
+    "count": 23,
+    "files": 10
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 6,
+  "canonical_data": "അല്‍-അന്‍ആം",
+  "dominant": "അൽ-അൻആം",
+  "count": 19,
+  "variants": [
+   {
+    "spelling": "അൽഅൻആം",
+    "count": 12,
+    "files": 5
+   },
+   {
+    "spelling": "അൻആം",
+    "count": 3,
+    "files": 2
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 7,
+  "canonical_data": "അല്‍-അഅ്റാഫ്",
+  "dominant": "അൽ-അഅ്റാഫ്",
+  "count": 18,
+  "variants": [
+   {
+    "spelling": "അൽഅഅ്റാഫ്",
+    "count": 5,
+    "files": 2
+   },
+   {
+    "spelling": "അൽ-ആറാഫ്",
+    "count": 4,
+    "files": 2
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 8,
+  "canonical_data": "അല്‍-അന്‍ഫാല്‍",
+  "dominant": "അൽഅൻഫാൽ",
+  "count": 6,
+  "variants": [
+   {
+    "spelling": "അൽ-അൻഫാൽ",
+    "count": 4,
+    "files": 2
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 9,
+  "canonical_data": "അത്തൗബ",
+  "dominant": "അത്തൗബ",
+  "count": 12,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 10,
+  "canonical_data": "യൂനുസ്",
+  "dominant": "യൂനുസ്",
+  "count": 6,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 11,
+  "canonical_data": "ഹൂദ്",
+  "dominant": "ഹൂദ്",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 12,
+  "canonical_data": "യൂസുഫ്",
+  "dominant": "യൂസുഫ്",
+  "count": 5,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 13,
+  "canonical_data": "അര്‍റഅ്ദ്",
+  "dominant": "അർ-റഅ്ദ്",
+  "count": 4,
+  "variants": [
+   {
+    "spelling": "അർറഅ്ദ്",
+    "count": 2,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 14,
+  "canonical_data": "ഇബ്റാഹീം",
+  "dominant": "ഇബ്രാഹീം",
+  "count": 3,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 15,
+  "canonical_data": "അല്‍-ഹിജ്ര്‍",
+  "dominant": "അൽ-ഹിജ്ർ",
+  "count": 7,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 16,
+  "canonical_data": "അന്നഹ്ല്‍",
+  "dominant": "അന്നഹ്ൽ",
+  "count": 8,
+  "variants": [
+   {
+    "spelling": "അൻ-നഹ്ൽ",
+    "count": 6,
+    "files": 3
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 17,
+  "canonical_data": "അല്‍-ഇസ്റാഅ്",
+  "dominant": "അൽ-ഇസ്റാഅ്",
+  "count": 15,
+  "variants": [
+   {
+    "spelling": "അൽഇസ്റാഅ്",
+    "count": 10,
+    "files": 4
+   },
+   {
+    "spelling": "അൽ-ഇസ്റാ",
+    "count": 3,
+    "files": 3
+   },
+   {
+    "spelling": "അൽഇസ്റാഉ്",
+    "count": 3,
+    "files": 1
+   },
+   {
+    "spelling": "അൽ-ഇസ്‌റാ",
+    "count": 2,
+    "files": 1
+   },
+   {
+    "spelling": "അൽ-ഇസ്രാ",
+    "count": 2,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 18,
+  "canonical_data": "അല്‍-കഹ്ഫ്",
+  "dominant": "അൽ-കഹ്ഫ്",
+  "count": 9,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 19,
+  "canonical_data": "മര്‍യം",
+  "dominant": "മർയം",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 20,
+  "canonical_data": "ത്വാഹാ",
+  "dominant": "ത്വാഹാ",
+  "count": 12,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 21,
+  "canonical_data": "അല്‍-അമ്പിയാഅ്",
+  "dominant": "അൽ-അൻബിയാഅ്",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 22,
+  "canonical_data": "അല്‍-ഹജ്ജ്",
+  "dominant": "അൽ-ഹജ്ജ്",
+  "count": 8,
+  "variants": [
+   {
+    "spelling": "അൽഹജ്ജ്",
+    "count": 6,
+    "files": 2
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 23,
+  "canonical_data": "അല്‍-മുഅ്മിനൂന്‍",
+  "dominant": "അൽ-മുഅ്മിനൂൻ",
+  "count": 6,
+  "variants": [
+   {
+    "spelling": "അൽമുഅ്മിനൂൻ",
+    "count": 3,
+    "files": 1
+   },
+   {
+    "spelling": "മുഅ്മിനൂൻ",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 24,
+  "canonical_data": "അന്നൂര്‍",
+  "dominant": "അന്നൂർ",
+  "count": 17,
+  "variants": [
+   {
+    "spelling": "അൻ-നൂർ",
+    "count": 14,
+    "files": 10
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 25,
+  "canonical_data": "അല്‍-ഫുര്‍ഖാന്‍",
+  "dominant": "അൽ-ഫുർഖാൻ",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 26,
+  "canonical_data": "അശ്ശുഅറാഅ്",
+  "dominant": "അശ്-ശുഅറാഅ്",
+  "count": 5,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 27,
+  "canonical_data": "അന്നംല്",
+  "dominant": "അൻ-നംൽ",
+  "count": 6,
+  "variants": [
+   {
+    "spelling": "അന്നംൽ",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 28,
+  "canonical_data": "അല്‍-ഖസ്വസ്വ്",
+  "dominant": "അൽ-ഖസസ്",
+  "count": 2,
+  "variants": [
+   {
+    "spelling": "അൽകസസ്",
+    "count": 2,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 29,
+  "canonical_data": "അല്‍-അന്‍കബൂത്ത്",
+  "dominant": "അൽ-അൻകബൂത്",
+  "count": 5,
+  "variants": [
+   {
+    "spelling": "അൽഅൻകബൂത്",
+    "count": 5,
+    "files": 2
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 30,
+  "canonical_data": "അര്‍റൂം",
+  "dominant": "അർറൂം",
+  "count": 9,
+  "variants": [
+   {
+    "spelling": "അർ-റൂം",
+    "count": 6,
+    "files": 4
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 31,
+  "canonical_data": "ലുഖ്മാന്‍",
+  "dominant": "ലുഖ്മാൻ",
+  "count": 16,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 32,
+  "canonical_data": "അസ്സജദ",
+  "dominant": "അസ്-സജദ",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 33,
+  "canonical_data": "അല്‍-അഹ്സാബ്",
+  "dominant": "അൽ-അഹ്സാബ്",
+  "count": 15,
+  "variants": [
+   {
+    "spelling": "അൽഅഹ്സാബ്",
+    "count": 5,
+    "files": 2
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 34,
+  "canonical_data": "സബഅ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 35,
+  "canonical_data": "ഫാത്വിര്‍",
+  "dominant": "ഫാത്വിർ",
+  "count": 7,
+  "variants": [
+   {
+    "spelling": "ഫാതിർ",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 36,
+  "canonical_data": "യാസീന്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 37,
+  "canonical_data": "അസ്സ്വാഫ്ഫാത്ത്",
+  "dominant": "അസ്സാഫ്ഫാത്ത്",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 38,
+  "canonical_data": "സ്വാദ്",
+  "dominant": "സ്വാദ്",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 39,
+  "canonical_data": "അസ്സുമര്‍",
+  "dominant": "അസ്-സുമർ",
+  "count": 16,
+  "variants": [
+   {
+    "spelling": "അസ്സുമർ",
+    "count": 4,
+    "files": 3
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 40,
+  "canonical_data": "ഗാഫിര്‍",
+  "dominant": "ഗാഫിർ",
+  "count": 5,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 41,
+  "canonical_data": "ഹാമീം അസ്സജദ",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 42,
+  "canonical_data": "അശ്ശൂറാ",
+  "dominant": "അശ്ശൂറാ",
+  "count": 9,
+  "variants": [
+   {
+    "spelling": "അശ്-ശൂറാ",
+    "count": 4,
+    "files": 3
+   },
+   {
+    "spelling": "അശ്ശൂറ",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 43,
+  "canonical_data": "അസ്സുഖ്റുഫ്",
+  "dominant": "അസ്-സുഖ്‌റുഫ്",
+  "count": 1,
+  "variants": [
+   {
+    "spelling": "അസ്സുഖ്റുഫ്",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 44,
+  "canonical_data": "അദ്ദുഖാന്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 45,
+  "canonical_data": "അല്‍-ജാസിയ",
+  "dominant": "അൽ-ജാഥിയ",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 46,
+  "canonical_data": "അല്‍-അഹ്ഖാഫ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 47,
+  "canonical_data": "മുഹമ്മദ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 48,
+  "canonical_data": "അല്‍-ഫത്ഹ്",
+  "dominant": "അൽ-ഫത്ഹ്",
+  "count": 3,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 49,
+  "canonical_data": "അല്‍-ഹുജുറാത്ത്",
+  "dominant": "അൽ-ഹുജുറാത്ത്",
+  "count": 24,
+  "variants": [
+   {
+    "spelling": "അൽ-ഹുജുറാത്",
+    "count": 10,
+    "files": 5
+   },
+   {
+    "spelling": "അൽഹുജുറാത്ത്",
+    "count": 4,
+    "files": 2
+   },
+   {
+    "spelling": "അൽഹുജുറാത്",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 50,
+  "canonical_data": "ഖാഫ്",
+  "dominant": "ഖാഫ്",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 51,
+  "canonical_data": "അദ്ദാരിയാത്ത്",
+  "dominant": "അദ്-ദാരിയാത്ത്",
+  "count": 1,
+  "variants": [
+   {
+    "spelling": "അസ്സാരിയാത്",
+    "count": 1,
+    "files": 1
+   },
+   {
+    "spelling": "അദ്-ദാരിയാത്",
+    "count": 1,
+    "files": 1
+   },
+   {
+    "spelling": "അദ്ദാരിയാത്ത്",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 52,
+  "canonical_data": "അത്ത്വൂര്‍",
+  "dominant": "അത്വ്-ത്വൂർ",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 53,
+  "canonical_data": "അന്നജ്മ്",
+  "dominant": "അൻ-നജ്മ്",
+  "count": 5,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 54,
+  "canonical_data": "അല്‍-ഖമര്‍",
+  "dominant": "അൽ-ഖമർ",
+  "count": 4,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 55,
+  "canonical_data": "അര്‍റഹ്മാന്‍",
+  "dominant": "അർ-റഹ്മാൻ",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 56,
+  "canonical_data": "അല്‍-വാഖിഅ",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 57,
+  "canonical_data": "അല്‍-ഹദീദ്",
+  "dominant": "അൽ-ഹദീദ്",
+  "count": 13,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 58,
+  "canonical_data": "അല്‍-മുജാദല",
+  "dominant": "അൽ-മുജാദില",
+  "count": 2,
+  "variants": [
+   {
+    "spelling": "അൽ-മുജാദല",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 59,
+  "canonical_data": "അല്‍-ഹശ്ര്‍",
+  "dominant": "അൽ-ഹശ്ർ",
+  "count": 7,
+  "variants": [
+   {
+    "spelling": "അൽ-ഹശ്‌ർ",
+    "count": 2,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 60,
+  "canonical_data": "അല്‍-മുംതഹിന",
+  "dominant": "അൽ-മുംതഹിന",
+  "count": 8,
+  "variants": [
+   {
+    "spelling": "അൽമുംതഹിന",
+    "count": 3,
+    "files": 2
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 61,
+  "canonical_data": "അസ്സ്വഫ്ഫ്",
+  "dominant": "അസ്-സ്വഫ്ഫ്",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 62,
+  "canonical_data": "അല്‍-ജുമുഅ",
+  "dominant": "അൽ-ജുമുഅ",
+  "count": 6,
+  "variants": [
+   {
+    "spelling": "അൽജുമുഅ",
+    "count": 2,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 63,
+  "canonical_data": "അല്‍-മുനാഫിഖൂന്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 64,
+  "canonical_data": "അത്തഗാബുന്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 65,
+  "canonical_data": "അത്ത്വലാഖ്",
+  "dominant": "അത്ത്വലാഖ്",
+  "count": 9,
+  "variants": [
+   {
+    "spelling": "അത്വ്-ത്വലാഖ്",
+    "count": 4,
+    "files": 2
+   }
+  ],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 66,
+  "canonical_data": "അത്തഹ്‌രീം",
+  "dominant": "അത്തഹ്‌രീം",
+  "count": 3,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 67,
+  "canonical_data": "അല്‍-മുല്‍ക്ക്",
+  "dominant": "അൽ-മുൽക്",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 68,
+  "canonical_data": "അല്‍-ഖലം",
+  "dominant": "അൽ-ഖലം",
+  "count": 5,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 69,
+  "canonical_data": "അല്‍-ഹാഖ",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 70,
+  "canonical_data": "അല്‍-മആരിജ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 71,
+  "canonical_data": "നൂഹ്",
+  "dominant": "നൂഹ്",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": true
+ },
+ {
+  "surah": 72,
+  "canonical_data": "അല്‍-ജിന്ന്",
+  "dominant": "അൽ-ജിന്ന്",
+  "count": 8,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 73,
+  "canonical_data": "അല്‍-മുസ്സമ്മില്‍",
+  "dominant": "അൽമുസ്സമ്മിൽ",
+  "count": 2,
+  "variants": [
+   {
+    "spelling": "അൽ-മുസ്സമ്മിൽ",
+    "count": 2,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 74,
+  "canonical_data": "അല്‍-മുദ്ദസ്സിര്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 75,
+  "canonical_data": "അല്‍-ഖിയാമ",
+  "dominant": "അൽ-ഖിയാമ",
+  "count": 3,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 76,
+  "canonical_data": "അല്‍-ഇന്‍സാന്‍",
+  "dominant": "അൽ-ഇൻസാൻ",
+  "count": 3,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 77,
+  "canonical_data": "അല്‍-മുര്‍സലാത്ത്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 78,
+  "canonical_data": "അന്നബഅ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 79,
+  "canonical_data": "അന്നാസിആത്ത്‌",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 80,
+  "canonical_data": "അബസ",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 81,
+  "canonical_data": "അത്തക്‌വീര്‍",
+  "dominant": "അത്തക്വീർ",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 82,
+  "canonical_data": "അല്‍-ഇന്‍ഫിത്വാര്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 83,
+  "canonical_data": "അല്‍-മുത്വഫ്ഫിഫീന്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 84,
+  "canonical_data": "അല്‍-ഇന്‍ശിഖാഖ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 85,
+  "canonical_data": "അല്‍-ബുറൂജ്",
+  "dominant": "അൽ-ബുറൂജ്",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 86,
+  "canonical_data": "അത്ത്വാരിഖ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 87,
+  "canonical_data": "അല്‍-അഅ്‌ലാ",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 88,
+  "canonical_data": "അല്‍-ഗാശിയ",
+  "dominant": "അൽഗാശിയ",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 89,
+  "canonical_data": "അല്‍-ഫജ്ര്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 90,
+  "canonical_data": "അല്‍-ബലദ്",
+  "dominant": "അൽ-ബലദ്",
+  "count": 3,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 91,
+  "canonical_data": "അശ്ശംസ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 92,
+  "canonical_data": "അല്ലൈല്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 93,
+  "canonical_data": "അദ്ദുഹാ",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 94,
+  "canonical_data": "അലംനശ്‌റഹ്‌",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 95,
+  "canonical_data": "അത്തീന്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 96,
+  "canonical_data": "അല്‍-അലഖ്",
+  "dominant": "അൽ-അലഖ്",
+  "count": 3,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 97,
+  "canonical_data": "അല്‍-ഖദ്ര്‍",
+  "dominant": "അൽഖദർ",
+  "count": 2,
+  "variants": [
+   {
+    "spelling": "അൽഖദ്ർ",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 98,
+  "canonical_data": "അല്‍-ബയ്യിന",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 99,
+  "canonical_data": "അസ്സല്‍സല",
+  "dominant": "അൽ-സൽസല",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 100,
+  "canonical_data": "അല്‍-ആദിയാത്ത്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 101,
+  "canonical_data": "അല്‍-ഖാരിഅ",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 102,
+  "canonical_data": "അത്തകാസുര്‍",
+  "dominant": "അത്തകാഥുർ",
+  "count": 1,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 103,
+  "canonical_data": "അല്‍-അസ്വ്‌ര്‍",
+  "dominant": "അൽ-അസ്വ്ർ",
+  "count": 2,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 104,
+  "canonical_data": "അല്‍-ഹുമസ",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 105,
+  "canonical_data": "അല്‍-ഫീല്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 106,
+  "canonical_data": "ഖുറൈശ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 107,
+  "canonical_data": "അല്‍-മാഊന്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 108,
+  "canonical_data": "അല്‍-കൗസര്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 109,
+  "canonical_data": "അല്‍-കാഫിറൂന്‍",
+  "dominant": "അൽ-കാഫിറൂൻ",
+  "count": 4,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 110,
+  "canonical_data": "അന്നസ്വ്‌ര്‍",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 111,
+  "canonical_data": "അല്ലഹബ്‌",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ },
+ {
+  "surah": 112,
+  "canonical_data": "അല്‍-ഇഖ്‌ലാസ്വ്",
+  "dominant": "അൽ-ഇഖ്ലാസ്",
+  "count": 12,
+  "variants": [
+   {
+    "spelling": "അൽഇഖ്ലാസ്",
+    "count": 3,
+    "files": 1
+   },
+   {
+    "spelling": "ഇഖ്ലാസ്",
+    "count": 1,
+    "files": 1
+   }
+  ],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 113,
+  "canonical_data": "അല്‍-ഫലഖ്",
+  "dominant": "അൽ-ഫലഖ്",
+  "count": 3,
+  "variants": [],
+  "agrees_with_data": false
+ },
+ {
+  "surah": 114,
+  "canonical_data": "അന്നാസ്",
+  "dominant": null,
+  "count": 0,
+  "variants": []
+ }
+]
