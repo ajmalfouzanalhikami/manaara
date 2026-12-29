@@ -2432,6 +2432,51 @@ for (const [from, to] of REDIRECTS) {
 const absTarget = (from, to) => new URL(to, `https://x.invalid/${from}/`).pathname;
 write('_redirects', REDIRECTS.map(([from, to]) => `/${from}/ ${absTarget(from, to)} 301\n/${from} ${absTarget(from, to)} 301`).join('\n') + '\n');
 write('.nojekyll', '');
+/* ---------- heading guard ----------
+   A page whose headings are numbered 1..N reads as a sequence, and a reader who
+   is following it counts nothing: a missing 5 or a second 4 is invisible until
+   someone scrolls back. It has already cost two patches in one stretch, so the
+   build counts for us. Only headings that open with a small number followed by
+   a separator count as sequence numbers; a heading that opens with a year
+   ("## 1857: ...", "## 1707-1857") is a date, not a position, and is left
+   alone. A page with no numbered headings is not this guard's business.
+   The baseline holds the pages that were already out of sequence when the guard
+   went in; they come off it when they are fixed, and a page not in it that
+   breaks the run fails the build. Rebuild with `node build.mjs --write-heading-baseline`. */
+const HEADING_BASELINE_FILE = 'docs/heading-baseline.json';
+{
+  const SEQ = /^\s*(\d{1,2})\s*(?:[.)\u2013\u2014:-]|$)/;
+  const numbered = [];
+  for (const p of pages) {
+    const nums = [];
+    for (const line of String(p.body || '').split('\n')) {
+      const m = /^##\s+(.*)$/.exec(line);
+      if (!m) continue;
+      const s = SEQ.exec(m[1]);
+      if (s) nums.push(Number(s[1]));
+    }
+    if (nums.length) numbered.push([p, nums]);
+  }
+  const key = (p) => `${p.section || ''}/${p.slug}`;
+  const broken = numbered.filter(([, nums]) => nums.join(',') !== nums.map((_, i) => i + 1).join(','));
+  const current = Object.fromEntries(broken.map(([p, nums]) => [key(p), nums.join(',')]));
+  if (process.argv.includes('--write-heading-baseline')) {
+    fs.mkdirSync('docs', { recursive: true });
+    fs.writeFileSync(HEADING_BASELINE_FILE, JSON.stringify(current, null, 1) + '\n');
+    console.log(`headings: baseline written, ${numbered.length} page(s) number their headings, ${broken.length} out of sequence`);
+  } else if (!process.env.SKIP_GUARD) {
+    let baseline = {};
+    if (fs.existsSync(HEADING_BASELINE_FILE)) baseline = JSON.parse(fs.readFileSync(HEADING_BASELINE_FILE, 'utf8'));
+    const held = broken.filter(([p]) => baseline[key(p)] !== undefined);
+    const fresh = broken.filter(([p]) => baseline[key(p)] === undefined);
+    console.log(`headings: ${numbered.length} page(s) number their headings, ${broken.length - held.length} out of sequence, ${held.length} in the baseline`);
+    for (const [p, nums] of fresh.slice(0, 20)) console.log(`  - headings do not run 1..N: ${key(p)} (${nums.join(',')})`);
+    if (fresh.length) {
+      console.error(`\nFAIL: ${fresh.length} page(s) number their headings and the numbers do not run from 1 with no gap and no repeat.`);
+      throw new Error(`${fresh.length} page(s) with headings out of sequence`);
+    }
+  }
+}
 /* ---------- report guard ----------
    A page that attributes a claim to a report, a news story, a survey or a census
    says something a reader can go and check. If it names no report, the reader

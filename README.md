@@ -130,6 +130,8 @@ The rule matches a word, and a word is not a sense. On this site റിപ്പ
 
 And the shape it still cannot see: **a named book with an author is a named source.** The "names the report" test wants a URL or a news word, so a page whose refs are Dalrymple, Metcalf and the Delhi Urdu Akhbar reads as unnamed until one of them gets a link. That is the seventh shape this site has produced. There will be an eighth.
 
+- Headings that are numbered must run 1..N with no gap and no repeat. A heading opening with a year (`## 1857: …`, `## 1707-1857`) is a date, not a position, and is left alone; a page with no numbered headings is not this guard's business. The build prints how many pages number their headings, how many are out of sequence, and how many are held in `docs/heading-baseline.json`; a page not in the baseline that breaks the run fails the build. Rebuild with `node build.mjs --write-heading-baseline`.
+
 ## The URL comes from the slug
 
 A page's address is its `slug` field. Never its filename, never its directory.
