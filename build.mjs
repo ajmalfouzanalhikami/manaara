@@ -2255,6 +2255,9 @@ const PORTALS_ML = ['ഇസ്ലാം ക്വ', 'ഇസ്ലാംവെബ
   'യൂട്യൂബ്', 'ഫേസ്ബുക്ക്', 'ട്വിറ്റർ', 'സുന്നഹ്.കോം'];
 const stripZw = (s) => s.replace(/[\u200c\u200d]/g, '');
 const portalHits = new Map();
+/* What the guard looked at, not only what it found. A silent rule and a clean
+   tree read the same in a build log; this line tells them apart. */
+const guardCounts = { pages: 0, names: 0, addresses: 0 };
 const SKIP_GUARD = !!process.env.SKIP_GUARD;
 (function scanPortals(dir = DIST, rel = '') {
   if (SKIP_GUARD) return;
@@ -2268,9 +2271,17 @@ const SKIP_GUARD = !!process.env.SKIP_GUARD;
     const text = raw.replace(/<[^>]*>/g, ' ').replace(/&[a-z]+;/gi, ' ').toLowerCase();
     const scanned = ALLOWED_HOSTS.reduce((acc, h) => acc.split(h).join(' '), text);
     const found = [...PORTALS, ...PORTALS_ML].filter((p) => stripZw(scanned).includes(stripZw(p)));
+    /* A bare address in visible text is the same fault as a portal name: the
+       reader is handed a website where a kitab, a scholar or a labelled link
+       belongs. Collected here and made to fail below; before this the list was
+       collected and then dropped, so 165 pages carried api.alquran.cloud and
+       the guard beside them stayed green. */
     const TLD = /\.(?:com|org|net|sa|ae|cloud|io|dev|co|in|info|edu|me|app|site|xyz|tv)$/;
-    const domains = [...new Set(text.split(/[^a-z0-9.-]+/).filter((t) => t.includes('.') && TLD.test(t)))].slice(0, 8);
-    if (found.length) portalHits.set(r, found);
+    const domains = [...new Set(scanned.split(/[^a-z0-9.-]+/).filter((t) => t.includes('.') && TLD.test(t)))].slice(0, 8);
+    guardCounts.pages += 1;
+    guardCounts.names += found.length;
+    guardCounts.addresses += domains.length;
+    if (found.length || domains.length) portalHits.set(r, [...found, ...domains.map((d) => 'address:' + d)]);
   }
 })();
 if (SKIP_GUARD) console.log('guard skipped (SKIP_GUARD=1)');
@@ -2281,9 +2292,14 @@ try {
   fs.writeFileSync(path.join(ROOT, 'docs', 'guard-hits.txt'),
     [...portalHits].sort((a, b) => a[0].localeCompare(b[0])).map(([r, f]) => `${r}\t${f.join(', ')}`).join('\n') + (portalHits.size ? '\n' : ''));
 } catch (e) {}
+if (!SKIP_GUARD) console.log(`guard: scanned ${guardCounts.pages} pages, ${guardCounts.names} website name(s), ${guardCounts.addresses} bare address(es)`);
 if (portalHits.size) {
-  console.error(`\nFAIL: ${portalHits.size} page(s) name a website. Kitab, author or scholar only.`);
+  console.error(`\nFAIL: ${portalHits.size} page(s) name a website. Kitab, author or scholar only, or a link with a Malayalam label.`);
   for (const [r, f] of [...portalHits].slice(0, 40)) console.error('  -', r, '→', f.join(', '));
-  if (process.env.PORTALS_STRICT) throw new Error(`${portalHits.size} page(s) contain a website name`);
+  /* It has to stop the build, not just say so. This used to throw only when
+     PORTALS_STRICT was set, so a plain `node build.mjs` printed FAIL and then
+     went on to report a successful build, which is how a guard sits green beside
+     165 pages carrying a website address. SKIP_GUARD is the only way past it. */
+  throw new Error(`${portalHits.size} page(s) name a website or carry a bare address`);
 }
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
