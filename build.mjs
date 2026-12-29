@@ -57,6 +57,14 @@ const QURAN = Object.fromEntries(
 );
 const HADITH = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'hadith.json'), 'utf8'));
 
+/* ---------- pages that are not content ----------
+   A page kept in the repo as a reference for building new blocks is not
+   published. It is named here rather than given a date, so the file stays
+   exactly as it was written and the build is the only thing keeping it out. If
+   this rule ever stops matching, that page has no updated date and the dates
+   guard stops the build instead of quietly serving it with a build date. */
+const INTERNAL_SLUGS = new Set(['elements-demo']);
+
 /* ---------- content loading ---------- */
 function parseFile(file) {
   const raw = fs.readFileSync(file, 'utf8');
@@ -257,6 +265,7 @@ for (const s of SECTIONS) {
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
     const { meta, body } = parseFile(path.join(dir, f));
+    if (INTERNAL_SLUGS.has(meta.slug || f.replace(/\.md$/, ''))) continue;
     for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
       if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `${s.dir}/${meta.slug || f}:${k}`);
     }
