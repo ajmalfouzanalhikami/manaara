@@ -35,6 +35,21 @@
     "ref": "ശർഹു സ്വഹീഹ് മുസ്‌ലിം 1/14",
     "brief": "",
     "status": "unowned"
+   },
+   {
+    "ref": "താരീഖ് ബഗ്ദാദ് 2/327 (ബശ്ശാർ അവ്വാദ് മഅ്റൂഫ് പതിപ്പ്)",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "താരീഖ് ബഗ്ദാദ് 2/333 (ബശ്ശാർ അവ്വാദ് മഅ്റൂഫ് പതിപ്പ്)",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "തഹ്ദീബ് അത്തഹ്ദീബ് 9/54 (ദാറുൽ മആരിഫ് പതിപ്പ്)",
+    "brief": "",
+    "status": "unowned"
    }
   ],
   "marupadi/kruthi-poorthiyakathathu": [
@@ -61,11 +76,6 @@
   ],
   "marupadi/ithreyum-hadees-engine-labhichu": [
    {
-    "ref": "തദ്‌രീബു റാവി 1/41",
-    "brief": "",
-    "status": "unowned"
-   },
-   {
     "ref": "മഅ്രിഫതു അൻവാഇ ഉലൂമിൽ ഹദീസ് 20",
     "brief": "",
     "status": "unowned"
@@ -77,6 +87,11 @@
    },
    {
     "ref": "അൽ-നുകത് അലാ മുഖദ്ദിമത് ഇബ്നു സ്വലാഹ് 1/181",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "തദ്‌രീബു റാവി (അസ്സുയൂതി)",
     "brief": "",
     "status": "unowned"
    }
@@ -164,6 +179,77 @@
   "sthree/social-media-suraksha": [
    {
     "ref": "ഖുർആൻ അൽ-ഹുജുറാത്ത് 49:6, 49:12",
+    "brief": "",
+    "status": "unowned"
+   }
+  ],
+  "marupadi/quran-oru-vari-nanma": [
+   {
+    "ref": "ഖുർആൻ 4:36",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "ഹദീസുകൾ ദുറാറിൽ പരിശോധിച്ചു: മുസ്‌ലിം 2551",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "അനാഥൻ എന്ന ഹദീസ്: ബുഖാരി 5304 (സഹ്‌ല്‍ ബിൻ സഅദ്), അൽബാനി സ്വഹീഹ്. 5304 കിതാബുത്തലാഖിലെ ലിആാൻ അധ്യായത്തിലാണ്, അനാഥരെക്കുറിച്ചുള്ള അധ്യായത്തിലല്ല",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "വിധവയുടെയും പാവപ്പെട്ടവരുടെയും കാര്യത്തിൽ: ബുഖാരി 5353",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "ഉള്ളടക്കം പീസ് റേഡിയോയുടെ മധുരം ഖുർആൻ എപ്പിസോഡിൽ നിന്ന്.",
+    "brief": "",
+    "status": "unowned"
+   }
+  ],
+  "fiqh/fiqh-kitabum-mathavum": [
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "സ്വഹീഹ് മുസ്‌ലിം.",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "അംറുബ്നുൽ ആസിൽ നിന്ന്: അബൂ ദാവൂദ് 3574 (കിതാബുൽ അഖ്ദിയ); അബൂ ഹുറൈറയിൽ നിന്ന്: ഇബ്നു ഹിബ്ബാൻ 5060 (കിതാബുൽ ഖദാഅ്). ഒരേ പാഠം, രണ്ട് പ്രയോക്താക്കൾ.",
+    "brief": "",
+    "status": "unowned"
+   }
+  ],
+  "marupadi/vishwasam-maari-nilkkumbol": [
+   {
+    "ref": "പീസ് റേഡിയോ, ചിന്ത എപ്പിസോഡ് (താജുദ്ദീൻ സ്വലാഹി, അബ്ദുറഹ്‌മാൻ ചുങ്ങത്തറ)",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "റോയിട്ടേഴ്സ്, 2022 ജനുവരി 17, \"Cummins wins Ashes and hearts with Khawaja gesture\": [വാർത്ത കാണുക](https://www.reuters.com/lifestyle/sports/cummins-wins-ashes-hearts-with-khawaja-gesture-2022-01-17/)",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "എബിസി ന്യൂസ്, 2022 ജനുവരി 17, \"Why Australia's cricket team stopped their Ashes' celebrations after popping champagne\": [വാർത്ത കാണുക](https://www.abc.net.au/news/2022-01-17/why-australias-cricket-team-stopped-ashes-celebration/100761016)",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "ഹദീസ് ദുറാർ",
     "brief": "",
     "status": "unowned"
    }
