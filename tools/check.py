@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Check manaara content pages against the site's own data.
+
+Usage:
+  python3 check.py <file-or-folder> [<file-or-folder> ...]
+  python3 check.py content/hadees
+  python3 check.py content/marupadi/jihad.md
+
+Run it from the repo root (it reads data/quran-full.json and data/hadith.json
+from the current directory, or from /workspace/manaara-repo if run elsewhere).
+
+Checks per page:
+  - frontmatter is valid JSON, slug matches the filename
+  - every > V:s:a fence exists in data/quran-full.json
+  - every > H:key fence exists in data/hadith.json
+  - a :::refs fence exists and every line starts with "- "
+  - no verse in the refs that the body never uses, and no verse used in the
+    body that the refs omit  (the defect that makes a page look sourced)
+  - no സലഫി, no ﷺ ligature in the title, seoTitle or desc (body not policed)
+Exit code 1 if any page fails.
+"""
+import json, os, re, sys
+
+def load():
+    for root in ('.', '/workspace/manaara-repo'):
+        q = os.path.join(root, 'data/quran-full.json')
+        h = os.path.join(root, 'data/hadith.json')
+        if os.path.exists(q) and os.path.exists(h):
+            verses = {(x['s'], x['a']) for x in json.load(open(q, encoding='utf-8'))['ayahs']}
+            hadiths = set(json.load(open(h, encoding='utf-8')))
+            return verses, hadiths
+    sys.exit('cannot find data/quran-full.json — run from the repo root')
+
+VERSES, HADITHS = load()
+
+def check(p):
+    s = open(p, encoding='utf-8').read()
+    errs = []
+    m = re.match(r'^---\n(.*?)\n---\n', s, re.S)
+    j = {}
+    if not m:
+        errs.append('no frontmatter block')
+        body = s
+    else:
+        body = s[m.end():]
+        try:
+            j = json.loads(m.group(1))
+        except Exception as e:
+            errs.append(f'frontmatter is not valid JSON: {e}')
+    slug = os.path.basename(p)[:-3]
+    if j.get('slug') != slug:
+        errs.append(f"slug '{j.get('slug')}' does not match filename '{slug}'")
+    title_bits = ' '.join(str(j.get(k, '')) for k in ('title', 'seoTitle', 'desc'))
+    if 'സലഫി' in title_bits:
+        errs.append('title/desc contains സലഫി')
+    if '\ufdfa' in title_bits:
+        errs.append('title/desc contains the ﷺ ligature')
+    for a, b in re.findall(r'>\s*V:(\d+):(\d+)', body):
+        if (int(a), int(b)) not in VERSES:
+            errs.append(f'verse {a}:{b} is not in data/quran-full.json')
+    for k in re.findall(r'>\s*H:([a-z]+\d+)', body):
+        if k not in HADITHS:
+            errs.append(f'hadith key {k} is not in data/hadith.json')
+    refs = []
+    r = re.search(r':::refs\n(.*?)\n:::', body, re.S)
+    if not r:
+        errs.append('no :::refs fence')
+    else:
+        for line in r.group(1).strip().split('\n'):
+            if not line.startswith('- '):
+                errs.append(f'refs line does not start with "- ": {line[:50]}')
+            refs.append(line)
+    joined = ' '.join(refs)
+    for a, b in re.findall(r'ഖുർആൻ (\d+):(\d+)', joined):
+        if not re.search(rf'>\s*V:{a}:{b}\b', body):
+            errs.append(f'refs cite {a}:{b} but the body never uses it')
+    for a, b in re.findall(r'>\s*V:(\d+):(\d+)', body):
+        if f'{a}:{b}' not in joined:
+            errs.append(f'body uses {a}:{b} but the refs omit it')
+    return errs
+
+targets = []
+for t in sys.argv[1:]:
+    if os.path.isdir(t):
+        for root, _, files in os.walk(t):
+            targets += [os.path.join(root, f) for f in sorted(files) if f.endswith('.md')]
+    else:
+        targets.append(t)
+if not targets:
+    sys.exit('nothing to check: pass a .md file or a folder')
+
+bad = 0
+for p in targets:
+    errs = check(p)
+    if errs:
+        bad += 1
+        print('FAIL ' + p)
+        for e in errs:
+            print('   - ' + e)
+print(f'\n{len(targets) - bad}/{len(targets)} pages pass' + (f', {bad} fail' if bad else ''))
+sys.exit(1 if bad else 0)
