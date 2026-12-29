@@ -1,5 +1,5 @@
 ---
-{"title": "അകത്തെ അർത്ഥം എന്ന വാതിൽ", "slug": "kashf", "section": "aqeeda", "updated": "2026-12-29", "sources": ["ഖുർആൻ 5:3"]}
+{"order": 44, "title": "അകത്തെ അർത്ഥം എന്ന വാതിൽ", "slug": "kashf", "section": "aqeeda", "updated": "2026-12-29", "sources": ["ഖുർആൻ 5:3"]}
 ---
 ഒരു ചോദ്യം.
 
