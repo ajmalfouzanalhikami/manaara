@@ -2452,8 +2452,9 @@ for (const p of bandPages) {
     // its source list. Comparing the two numbers would call the repair thinner,
     // so the old count is not a baseline when the old shape had no refs fence.
     const oldHadFence = /^:::refs\b/m.test(oldRaw);
-    const oldHadSourcesHeading = /^#{1,6}\s.*(അവലംബ|ഉറവിടങ്ങൾ|refs)/m.test(oldRaw);
-    before = (oldHadFence || !oldHadSourcesHeading) ? bandProse(oldRaw) : null;
+    // No fence at HEAD means the sources were plain text and the old number
+    // counted them as writing, so it is not a baseline for a thinner check.
+    before = oldHadFence ? bandProse(oldRaw) : null;
   } catch { before = null; }
   if (p.cls === 'reference' && !p.structured) {
     bandFail.push({ ...p, why: 'reference class with no table or figure block' });
