@@ -42,7 +42,8 @@
       "sangeetham-vilakkunnuvo",
       "yuddha-thadavukar",
       "janadhipathyam",
-      "sthree-vidyabhyasam"
+      "sthree-vidyabhyasam",
+      "sthree-joili"
      ]
     },
     {
@@ -550,6 +551,13 @@
       "keralam-2026-samudaya-bhavi",
       "malappuram-vibhajikkano",
       "jilla-vibhajana-charchakal"
+     ]
+    },
+    {
+     "key": "kudiyettam",
+     "title": "കുടിയേറ്റം",
+     "slugs": [
+      "kudiyettakkar-kudiyirakkumbol"
      ]
     },
     {
