@@ -98,6 +98,16 @@ function checkFences(body, file) {
       else depth--;
       continue;
     }
+    /* A closer with the next paragraph glued to it: "::: അതായത് ...". No
+       opener on this site takes a space after the colons, so this shape is
+       always a lost newline, and it reads as a paragraph inside a verse block
+       rather than as a fault. Name it instead of letting it fall out as
+       "block left open" three screens later. */
+    if (/^:::\s+\S/.test(s)) {
+      bad.push(`line ${i + 1}: closer with text glued after it "${s.slice(0, 48)}" - put the text on its own line`);
+      depth++;
+      continue;
+    }
     if (s.indexOf(':::', 3) !== -1) bad.push(`line ${i + 1}: doubled opener "${s.slice(0, 48)}"`);
     depth++;
   }
