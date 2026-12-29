@@ -54,11 +54,11 @@
 ഈ ക്രമം അവസാനിക്കുന്നത് 1766-ൽ ആണ്; അതിന്റെ കഥ [മൈസൂരും മലബാറും](/tarikh/mysore-malabar/) എന്ന പേജിലാണ്.
 
 :::refs
-
 - Ibn Battuta, *Travels in Asia and Africa*, vol. IV (H.A.R. Gibb tr.), Calicut section, pp. 811-815.
 - Zainuddin Makhdum II, *Tuhfat al-Mujahidin* (S. Muhammad Husayn Nainar tr.), chapters on the Zamorin's treaties and the Kunhalis, and the translator's notes on the Kunhali family.
 - Keralolpatti tradition, as quoted in the Tuhfat translation, with the editor's note on the sword.
 - Tuhfat translation, introduction, on Zainuddin Makhdum II as the Zamorin's envoy to Egypt and Turkey.
+:::
 
 **ഒരു കുറിപ്പ്:** തുഹ്ഫത്തിന്റെ ഇംഗ്ലീഷ് പരിഭാഷയിൽ ഒരു കരാറിന്റെ തീയതി "12 January 1340" എന്ന് അച്ചടിച്ചിട്ടുണ്ട്. ആ കരാർ ഒപ്പിട്ട വൈസ്രോയി ഗാർസിയ ഡി നൊറോന്യ 1538 മുതൽ 1540 വരെയാണ് അധികാരത്തിലിരുന്നത്; അതിനാൽ അത് 1540 ആയിരിക്കണം, 1340 അച്ചടിപ്പിഴയാണ്. ഈ പേജിൽ 1540 എന്നാണ് എടുത്തിട്ടുള്ളത്.
-:::
+
