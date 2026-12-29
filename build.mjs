@@ -2481,6 +2481,26 @@ if (italicNoRefs.length) {
   for (const p of italicNoRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
   throw new Error(`${italicNoRefs.length} page(s) carry italic sources that nothing renders`);
 }
+/* ---------- related-card line: a card that goes dark ----------
+   A related slug the tree does not carry is filtered out of the card list in
+   silence, so a page can look finished with one of its cards missing. This line
+   makes the count visible on every build without failing it: a dark card is a
+   small fault, and a build that stopped for one would block a page for a reason
+   nobody would guess. It also counts cards pointing into another section, which
+   render and link correctly but are usually not what the desk meant. */
+const relatedPages = pages.filter((p) => notRedirect(p) && Array.isArray(p.related) && p.related.length);
+const danglingRelated = [];
+const crossRelated = [];
+for (const p of relatedPages) {
+  for (const s of p.related) {
+    const hit = bySlug.get(s);
+    if (!hit) danglingRelated.push(`${p.section}/${p.slug} → ${s}`);
+    else if (hit.section !== p.section) crossRelated.push(`${p.section}/${p.slug} → ${hit.section}/${hit.slug}`);
+  }
+}
+if (!SKIP_GUARD) console.log(`related: checked ${relatedPages.length} page(s) with related cards, ${danglingRelated.length} dangling slug(s), ${crossRelated.length} into another section (normal on this site, not a fault)`);
+if (!SKIP_GUARD) for (const d of danglingRelated) console.log(`  - dangling related: ${d}`);
+
 /* ---------- hand-written sources heading guard ---------- */
 /* A "## ഉറവിടങ്ങൾ" heading with a list under it is a legitimate house style and
    renders, so the heading itself is not a fault. What is a fault is the heading
