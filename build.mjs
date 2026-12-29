@@ -1128,7 +1128,7 @@ function renderArticle(p) {
   <article>
     <header class="art-head">
       <p class="kicker"><a href="${rel(depthOf(p))}${p.section}/">${esc(sec.title)}</a></p>
-  ${p.level ? `<p class="lesson-meta"><span class="lm-level">${p.part === 'reference' ? `ഘട്ടം ${p.level}` : `${['ഒന്നാം','രണ്ടാം','മൂന്നാം','നാലാം'][(p.volume || 1) - 1]} ഭാഗം`}</span> · പാഠം ${p.lesson}${p.total ? ' / ' + p.total : ''}</p>${p.assumes ? `<p class="lesson-assumes">ഈ പാഠം അനുമാനിക്കുന്നത്: ${esc(p.assumes)}</p>` : ''}` : ''}
+  ${p.level ? `<p class="lesson-meta"><span class="lm-level">${levelLabel(p)}</span> · പാഠം ${p.lesson}${p.total ? ' / ' + p.total : ''}</p>${p.assumes ? `<p class="lesson-assumes">ഈ പാഠം അനുമാനിക്കുന്നത്: ${esc(p.assumes)}</p>` : ''}` : ''}
   <h1>${esc(p.title)}</h1>
       <p class="meta">${minutes} മിനിറ്റ് വായന${p.updated ? ` · പുതുക്കിയത് ${esc(p.updated)}` : ''}</p>
     </header>
@@ -1504,16 +1504,27 @@ function _oldQuiz(key, items, kids) {
 
 
 
+/* A lesson's level is a key from site.json's course.levels, and the label above
+   the lesson number is derived from it. The primer is its own step with its own
+   name, so it is not given a volume label. */
+function levelLabel(p) {
+  if (p.level === 'primer') return 'തുകക്കം';
+  if (p.part === 'reference') return `ഘട്ടം ${p.level}`;
+  return `${['ഒന്നാം', 'രണ്ടാം', 'മൂന്നാം', 'നാലാം'][(p.volume || 1) - 1]} ഭാഗം`;
+}
+
 function coursePager(p) {
   const part = p.part || String(p.level);
-  const all = pagesIn('arabi').filter((x) => x.level && (x.part || String(x.level)) === part).sort((a, b) => a.lesson - b.lesson);
+  /* Both volumes are one part, so the pager has to order by volume first; sorting
+     by lesson alone walks out of volume 2 into volume 1's lesson 1. */
+  const all = pagesIn('arabi').filter((x) => x.level && (x.part || String(x.level)) === part).sort((a, b) => (a.volume || 1) - (b.volume || 1) || a.lesson - b.lesson);
   const i = all.findIndex((x) => x.slug === p.slug);
   const prev = i > 0 ? all[i - 1] : null;
   const next = i >= 0 && i < all.length - 1 ? all[i + 1] : null;
   if (!prev && !next) return '';
   return `<nav class="lesson-pager" aria-label="അടുത്തതും മുൻപത്തേതും">
-    ${prev ? `<a class="lp-prev" href="../${prev.slug}/">← പാഠം ${prev.lesson}: ${esc(prev.title.replace(/^പാഠം\s*\d+:\s*/, ''))}</a>` : '<span></span>'}
-    ${next ? `<a class="lp-next" href="../${next.slug}/">പാഠം ${next.lesson}: ${esc(next.title.replace(/^പാഠം\s*\d+:\s*/, ''))} →</a>` : '<span></span>'}
+    ${prev ? `<a class="lp-prev" href="../${prev.slug}/">← ${levelLabel(prev)} · പാഠം ${prev.lesson}: ${esc(prev.title.replace(/^പാഠം\s*\d+:\s*/, ''))}</a>` : '<span></span>'}
+    ${next ? `<a class="lp-next" href="../${next.slug}/">${levelLabel(next)} · പാഠം ${next.lesson}: ${esc(next.title.replace(/^പാഠം\s*\d+:\s*/, ''))} →</a>` : '<span></span>'}
   </nav>`;
 }
 
@@ -2210,6 +2221,8 @@ const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte
 ['keralam/kerala-zumba-2025-06-27', '../../keralam/zumba-2025-06-27/'],
 ['keralam/kerala-nilavilakku-2026-06-05', '../../keralam/nilavilakku-2026-06-05/'],
 ['keralam/kerala-vande-mataram-2026-08-20', '../../keralam/vande-mataram-2026-08-20/'],
+/* the grammar course retired: the primer three stay, the rest point at the course */
+['arabi/patham-1-04', '../'], ['arabi/patham-1-05', '../'], ['arabi/patham-1-06', '../'], ['arabi/patham-1-07', '../'], ['arabi/patham-1-08', '../'], ['arabi/patham-1-09', '../'], ['arabi/patham-1-10', '../'], ['arabi/patham-1-11', '../'], ['arabi/patham-1-12', '../'], ['arabi/patham-1-13', '../'], ['arabi/patham-1-14', '../'], ['arabi/patham-1-15', '../'], ['arabi/patham-1-16', '../'], ['arabi/patham-1-17', '../'], ['arabi/patham-1-18', '../'], ['arabi/patham-1-19', '../'], ['arabi/patham-2-01', '../'], ['arabi/patham-2-02', '../'], ['arabi/patham-2-03', '../'], ['arabi/patham-2-04', '../'], ['arabi/patham-2-05', '../'], ['arabi/patham-2-06', '../'], ['arabi/patham-2-07', '../'], ['arabi/patham-2-08', '../'], ['arabi/patham-2-09', '../'], ['arabi/patham-2-10', '../'], ['arabi/patham-2-11', '../'], ['arabi/patham-2-12', '../'],
 /* five pairs merged into the longer page of each; the shorter URL 301s */
 ['aqeeda/aqeeda-jyothisham', '../../aqeeda/jyothisham/'],
 ['fiqh/palisa', '../../fiqh/fiqh-palisa/'],
@@ -2245,7 +2258,7 @@ const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte
 ['mathangal/mathangal-thrithwam', '../../mathangal/thrithwam/'],
  ['tarikh/tarikh-bayt-al-hikma', '../bayt-al-hikma/'],
  ['tarikh/tarikh-bukhari', '../bukhari/'],
- ['aqeeda/sufi-islam', '../../vibhagangal/sufi-islam/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/'], ['namaskaram-samayam', '../'], ['adisthanangal/tawba-adisthanangal', '../tawba-thirike-varam/'], ['sthree/aarthavam-adisthanam', '../aarthavam/'], ['sthree/sthreeyude-hajj', '../hajj-sthree/'], ['sthree/vidyabhyasam', '../vidya-abhyasam/'], ['arabi/arabi-patham-37', '../arabi-patham-34/'], ['arabi/arabi-patham-38', '../arabi-patham-35/'], ['arabi/arabi-patham-39', '../arabi-patham-35/'], ['arabi/arabi-patham-40', '../arabi-patham-36/']]
+ ['aqeeda/sufi-islam', '../../vibhagangal/sufi-islam/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/'], ['namaskaram-samayam', '../'], ['adisthanangal/tawba-adisthanangal', '../tawba-thirike-varam/'], ['sthree/aarthavam-adisthanam', '../aarthavam/'], ['sthree/sthreeyude-hajj', '../hajj-sthree/'], ['sthree/vidyabhyasam', '../vidya-abhyasam/']]
 const REDIRECT_SET = new Set(REDIRECTS.map(([from]) => from));
 const pageByUrl = new Map(pages.map((p) => [urlOf(p), p]));
 for (const p of kidsPages) pageByUrl.set(`/kids/${p.slug}/`, p);
