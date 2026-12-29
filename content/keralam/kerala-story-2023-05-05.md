@@ -1,5 +1,5 @@
 ---
-{"title": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "original_date": "2023-05-05", "source_name": "പത്ര റിപ്പോർട്ട്", "source_url": "https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/", "claim": "കേരളത്തിൽനിന്ന് 32,000 പെൺകുട്ടികളെ മതം മാറ്റി ഐഎസിലേക്ക് അയച്ചു; ലവ് ജിഹാദ് കേരളത്തിലെ യാഥാർത്ഥ്യമാണ്.", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "page_date": "2026-12-28", "tags": "[ദി കേരള സ്റ്റോറി, സിനിമ, ലവ് ജിഹാദ്, മതപരിവർത്തനം, കേരളം]", "slug": "kerala-story-2023-05-05", "seoTitle": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "updated": "2026-12-28", "date": "2026-12-28"}
+{"title": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "original_date": "2023-05-05", "source_name": "പത്ര റിപ്പോർട്ട്", "source_url": "https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/", "claim": "കേരളത്തിൽനിന്ന് 32,000 പെൺകുട്ടികളെ മതം മാറ്റി ഐഎസിലേക്ക് അയച്ചു; ലവ് ജിഹാദ് കേരളത്തിലെ യാഥാർത്ഥ്യമാണ്.", "section": "കേരളത്തിലെ വിഷയങ്ങൾ", "page_date": "2026-12-28", "tags": "[ദി കേരള സ്റ്റോറി, സിനിമ, ലവ് ജിഹാദ്, മതപരിവർത്തനം, കേരളം]", "slug": "kerala-story-2023-05-05", "seoTitle": "ദി കേരള സ്റ്റോറി: 32,000 എന്ന സംഖ്യയുടെ രേഖ", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ 2:256"]}
 ---
 **ചുരുക്കം:** സിനിമ ഉയർത്തിയ കേന്ദ്രസംഖ്യ, അതായത് 32,000 പെൺകുട്ടികൾ, അതിന്റെ നിർമ്മാതാക്കൾ തന്നെ പിൻവലിച്ചു.
 
@@ -106,3 +106,7 @@ rows:
 - സുപ്രീം കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2023 മേയ് 18: [ഉറവിടം](https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994)
 - പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11 (വിദേശ ട്രിബ്യൂണൽ): [ഉറവിടം](https://scroll.in/latest/1097688/the-kerala-story-film-incited-hatred-against-muslims-finds-australia-tribunal)
 - ഖുർആൻ: അൽ-ബഖറ 2:256, അൽ-മാഇദ 5:5
+
+:::refs
+- ഖുർആൻ 2:256
+:::
