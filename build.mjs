@@ -1180,7 +1180,11 @@ function renderArticle(p) {
      now, for articles only, and only from six headings up: an answer page or a
      short article with a contents list is furniture. It sits after the opening
      summary, not above the title, so the reader meets the page before its index. */
-  const toc = state.toc.length >= 6
+  // A lesson is not an article: a 230-word lesson with twelve headings gets no
+  // contents nav, because the nav is furniture on a page that short. The class
+  // comes from the page, not from the heading count.
+  const isLesson = String(p.klass || p.class || '').toLowerCase() === 'lesson' || p.section === 'arabi';
+  const toc = (!isLesson && state.toc.length >= 6)
     ? `<nav class="toc" aria-label="ഈ പേജിൽ"><p class="box-label">ഈ പേജിൽ</p><ol>${state.toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></nav>`
     : '';
   let bodyHead = '', bodyRest = bodyHtml;
