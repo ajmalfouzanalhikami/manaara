@@ -1,5 +1,5 @@
 ---
-{"title": "സംസാരിക്കുന്ന രീതി", "slug": "nabiyude-samsaram", "section": "tarikh", "updated": "2026-12-29", "era": "seerah"}
+{"title": "സംസാരിക്കുന്ന രീതി", "slug": "nabiyude-samsaram", "section": "tarikh", "updated": "2026-12-29", "era": "seerah", "order": 92}
 ---
 ഒരാൾ വന്നു. വളരെ വേഗത്തിൽ സംസാരിച്ചുകൊണ്ടിരിക്കുന്നു. തുരുതുരാ.
 

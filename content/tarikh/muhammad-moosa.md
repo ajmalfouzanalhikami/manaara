@@ -1,5 +1,5 @@
 ---
-{"title": "ആകാശയാത്രയിൽ ഒരു കാഴ്ച", "slug": "muhammad-moosa", "section": "tarikh", "updated": "2026-12-29", "era": "seerah"}
+{"title": "ആകാശയാത്രയിൽ ഒരു കാഴ്ച", "slug": "muhammad-moosa", "section": "tarikh", "updated": "2026-12-29", "era": "seerah", "order": 26}
 ---
 ഒരു രാത്രി.
 
