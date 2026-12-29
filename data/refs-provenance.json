@@ -39,12 +39,22 @@
    {
     "ref": "താരീഖ് ബഗ്ദാദ് 2/327 (ബശ്ശാർ അവ്വാദ് മഅ്റൂഫ് പതിപ്പ്)",
     "brief": "",
-    "status": "unowned"
+    "status": "confirmed",
+    "verification": {
+     "desk": "bukhari desk",
+     "date": "2026-12-29",
+     "edition": "ബശ്ശാർ അവ്വാദ് മഅ്റൂഫ് പതിപ്പ്"
+    }
    },
    {
     "ref": "താരീഖ് ബഗ്ദാദ് 2/333 (ബശ്ശാർ അവ്വാദ് മഅ്റൂഫ് പതിപ്പ്)",
     "brief": "",
-    "status": "unowned"
+    "status": "confirmed",
+    "verification": {
+     "desk": "bukhari desk",
+     "date": "2026-12-29",
+     "edition": "ബശ്ശാർ അവ്വാദ് മഅ്റൂഫ് പതിപ്പ്"
+    }
    },
    {
     "ref": "തഹ്ദീബ് അത്തഹ്ദീബ് 9/54 (ദാറുൽ മആരിഫ് പതിപ്പ്)",
@@ -61,7 +71,12 @@
    {
     "ref": "ഇർശാദുസ്സാരി 1/24",
     "brief": "",
-    "status": "unowned"
+    "status": "confirmed",
+    "verification": {
+     "desk": "bukhari desk",
+     "date": "2026-12-29",
+     "edition": "മദ്‌രസത്തുൽ ഫിഖ്ഹ ഡിജിറ്റൽ പകർപ്പ്"
+    }
    },
    {
     "ref": "ഫത്ഹുൽ ബാരി 1/14",
@@ -250,6 +265,13 @@
    },
    {
     "ref": "ഹദീസ് ദുറാർ",
+    "brief": "",
+    "status": "unowned"
+   }
+  ],
+  "aqeeda/hoor-svargathil": [
+   {
+    "ref": "ഖുർആൻ 2:25",
     "brief": "",
     "status": "unowned"
    }

@@ -3299,7 +3299,7 @@ const provResult = checkProvenance(
 if (!SKIP_GUARD) {
   const by = {};
   for (const v of provResult.violations) by[v.code] = (by[v.code] || 0) + 1;
-  const parts = ['unowned', 'unseen', 'wrong', 'no-row', 'no-brief', 'brief-not-held', 'no-status']
+  const parts = ['unowned', 'unseen', 'wrong', 'no-row', 'no-source', 'brief-not-held', 'no-status']
     .filter((c) => by[c]).map((c) => `${by[c]} ${c}`);
   console.log(`provenance: ${provResult.refs} reference(s) on ${provResult.pages} page(s), ${provResult.violations.length} without an owner (${parts.join(', ') || 'none'}) - ${provResult.baselineCount} grandfathered, ${provResult.stale} baseline row(s) now stale`);
 }

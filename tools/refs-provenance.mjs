@@ -94,9 +94,16 @@ export function checkProvenance(pagesIn, provenancePath, briefsPath, baselinePat
       /* unowned is the honest row for a page written before any brief existed:
          there is no filename to name, and inventing one would be the fault the
          guard exists to catch. Every other status has to produce its brief. */
+      /* A brief says where the article's material came from. A dated verification
+         says someone opened the place and read it - desk, date, and the edition
+         the page number belongs to. They are different kinds of evidence, so a
+         row may name either, and a row that names neither fails. */
+      const ver = row.verification || null;
       if (status !== 'unowned') {
-        if (!brief) { violations.push({ id, key, ref, code: 'no-brief' }); continue; }
-        if (!declared.has(brief)) { violations.push({ id, key, ref, code: 'brief-not-held' }); continue; }
+        const hasBrief = Boolean(brief);
+        const hasVer = ver && String(ver.desk || '').trim() && String(ver.date || '').trim() && String(ver.edition || '').trim();
+        if (!hasBrief && !hasVer) { violations.push({ id, key, ref, code: 'no-source' }); continue; }
+        if (hasBrief && !declared.has(brief)) { violations.push({ id, key, ref, code: 'brief-not-held' }); continue; }
       }
       if (status === 'unseen') violations.push({ id, key, ref, code: 'unseen' });
       else if (status === 'wrong') violations.push({ id, key, ref, code: 'wrong' });
