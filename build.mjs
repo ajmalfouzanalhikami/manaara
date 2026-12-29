@@ -3200,7 +3200,10 @@ function refsGuard() {
         // verse's four words can fall under fifteen characters once the spaces
         // are stripped, and the page was then reported as not showing a verse it
         // does show (112:4, 53:4 were both counted this way)
-        const floor = w.length <= 4 ? 8 : 15;
+        // A verse of one or two words is the whole verse - 103:1 is one word,
+        // 90:13 is two - so the floor has to fall to the length of a word or the
+        // page can never show it. Three characters is enough to be that word.
+        const floor = w.length <= 2 ? 3 : w.length <= 4 ? 8 : 15;
         if (run.length >= floor && text.includes(run)) { ok = true; break; }
       }
       if (ok) shown.add(key);
@@ -3227,7 +3230,26 @@ if (process.env.REFS_BASELINE_WRITE) {
   console.log(`refs: baseline written, ${refsResult.violations.length} page(s), ${refsResult.violations.reduce((n, [, l]) => n + l.length, 0)} entr(ies) grandfathered`);
 }
 const refsTotal = refsResult.violations.reduce((n, [, l]) => n + l.length, 0);
-if (!SKIP_GUARD) console.log(`refs: ${refsTotal} cited verse(s) on ${refsResult.violations.length} page(s) that the reader cannot see, ${refsResult.fresh.length} not in the baseline`);
+/* The count alone reads as debt and is mostly not: a page that argues with a
+   verse's content and cites it without pasting it is the rule working. Only a
+   verse the page does display, which the matcher still could not see, is a fault.
+   Split them here so the number a reader of the log quotes is the fault. */
+const refsShownButMissed = [];
+const refsParaphrased = [];
+for (const [rel, list] of refsResult.violations) {
+  const page = pages.find((x) => (x.section ? `${x.section}/${x.slug}` : x.slug) === rel);
+  const body = page ? String(page.body || '') : '';
+  for (const v of list) {
+    const esc = String(v).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const shown = new RegExp(`:::ayah[^\\n]*\\b${esc}\\b`).test(body)
+      || new RegExp(`^>\\s*(V:|ഖുർആൻ[^\\n]*)\\b${esc}\\b`, 'm').test(body);
+    (shown ? refsShownButMissed : refsParaphrased).push(`${rel} ${v}`);
+  }
+}
+const refsParaphrasePages = new Set(refsParaphrased.map((s) => s.split(' ')[0])).size;
+const refsMissedPages = new Set(refsShownButMissed.map((s) => s.split(' ')[0])).size;
+if (!SKIP_GUARD) console.log(`refs: ${refsTotal} verse(s) cited but not shown - ${refsParaphrased.length} on ${refsParaphrasePages} page(s) are paraphrases, which is the rule working; ${refsShownButMissed.length} on ${refsMissedPages} page(s) are shown on the page and the matcher missed them, which is the fault; ${refsResult.fresh.length} not in the baseline`);
+if (refsShownButMissed.length && !SKIP_GUARD) for (const s of refsShownButMissed.slice(0, 15)) console.log(`  - shown but missed: ${s}`);
 if (refsResult.fresh.length) {
   console.error(`\nFAIL: ${refsResult.fresh.length} cited verse(s) not on the page and not in data/refs-baseline.json.`);
   for (const v of refsResult.fresh.slice(0, 40)) console.error('  -', v);
