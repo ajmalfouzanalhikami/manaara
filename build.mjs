@@ -3292,7 +3292,13 @@ const provResult = checkProvenance(
   path.join(ROOT, 'data/briefs-index.json'),
   path.join(ROOT, 'data/refs-provenance-baseline.json'),
 );
-if (!SKIP_GUARD) console.log(`provenance: ${provResult.refs} reference(s) on ${provResult.pages} page(s), ${provResult.violations.length} without an owner (${provResult.baselineCount} grandfathered, ${provResult.stale} baseline row(s) now stale)`);
+if (!SKIP_GUARD) {
+  const by = {};
+  for (const v of provResult.violations) by[v.code] = (by[v.code] || 0) + 1;
+  const parts = ['unowned', 'unseen', 'wrong', 'no-row', 'no-brief', 'brief-not-held', 'no-status']
+    .filter((c) => by[c]).map((c) => `${by[c]} ${c}`);
+  console.log(`provenance: ${provResult.refs} reference(s) on ${provResult.pages} page(s), ${provResult.violations.length} without an owner (${parts.join(', ') || 'none'}) - ${provResult.baselineCount} grandfathered, ${provResult.stale} baseline row(s) now stale`);
+}
 if (provResult.fresh.length) {
   console.error(`\nFAIL: ${provResult.fresh.length} reference(s) with no owner that the baseline does not record.`);
   for (const v of provResult.fresh.slice(0, 40)) console.error(`  - ${v.key} [${v.code}] ${v.ref.slice(0, 60)}`);

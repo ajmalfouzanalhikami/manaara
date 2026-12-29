@@ -1,3 +1,26 @@
 {
- "pages": {}
+ "pages": {
+  "marupadi/ithreyum-hadees-engine-labhichu": [
+   {
+    "ref": "തദ്‌രീബു റാവി 1/41",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "മഅ്രിഫതു അൻവാഇ ഉലൂമിൽ ഹദീസ് 20",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "അൽ-നുകത് അലാ കിതാബ് ഇബ്നു സ്വലാഹ് 1/297",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "അൽ-നുകത് അലാ മുഖദ്ദിമത് ഇബ്നു സ്വലാഹ് 1/181",
+    "brief": "",
+    "status": "unowned"
+   }
+  ]
+ }
 }

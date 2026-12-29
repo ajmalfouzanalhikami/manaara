@@ -15,7 +15,10 @@
          ]
        }
      }
-   status is confirmed, wrong or unseen. A page with no entry, a bullet with no
+   status is confirmed, wrong, unseen or unowned. unseen means a brief exists
+   and nobody has read the page behind it; unowned means no brief exists at all
+   - articles 1 to 3 were written before the first brief did. Both fail, and
+   they are counted apart because they are different facts about the site. A page with no entry, a bullet with no
    row, a row naming a brief the index does not declare, an unseen row and a
    wrong row are all faults. Pages already carrying unowned references are
    grandfathered in data/refs-provenance-baseline.json, so the class cannot grow
@@ -60,12 +63,18 @@ export function checkProvenance(pagesIn, provenancePath, briefsPath, baselinePat
       seen.add(id);
       const row = rows.find((r) => String(r.ref || '').trim() === ref);
       if (!row) { violations.push({ id, key, ref, code: 'no-row' }); continue; }
-      const brief = String(row.brief || '').trim();
-      if (!brief) { violations.push({ id, key, ref, code: 'no-brief' }); continue; }
-      if (!declared.has(brief)) { violations.push({ id, key, ref, code: 'brief-not-held' }); continue; }
       const status = String(row.status || '').trim();
+      const brief = String(row.brief || '').trim();
+      /* unowned is the honest row for a page written before any brief existed:
+         there is no filename to name, and inventing one would be the fault the
+         guard exists to catch. Every other status has to produce its brief. */
+      if (status !== 'unowned') {
+        if (!brief) { violations.push({ id, key, ref, code: 'no-brief' }); continue; }
+        if (!declared.has(brief)) { violations.push({ id, key, ref, code: 'brief-not-held' }); continue; }
+      }
       if (status === 'unseen') violations.push({ id, key, ref, code: 'unseen' });
       else if (status === 'wrong') violations.push({ id, key, ref, code: 'wrong' });
+      else if (status === 'unowned') violations.push({ id, key, ref, code: 'unowned' });
       else if (status !== 'confirmed') violations.push({ id, key, ref, code: 'no-status' });
     }
   }
