@@ -1183,7 +1183,28 @@ function renderArticle(p) {
   const secList = pagesIn(p.section);
   const secIdx = secList.findIndex((x) => x.slug === p.slug);
   const nextInSec = secIdx >= 0 && secIdx < secList.length - 1 ? secList[secIdx + 1] : null;
-  const nextReadHtml = nextInSec ? `<aside class="next-read"><p class="nr-label">അടുത്തത് വായിക്കൂ</p><a href="${rel(depthOf(p))}${p.section}/${nextInSec.slug}/">${esc(nextInSec.title)} →</a><div class="nr-progress" aria-hidden="true"><i style="width:${Math.round((secIdx + 1) / secList.length * 100)}%"></i></div><p class="nr-meta">${esc(sec.title)}: ${secIdx + 1} / ${secList.length} പേജ്</p></aside>` : '';
+  /* The card counts what the reader is actually working through. On an arabi
+     lesson that is the course, not the section: the section holds 92 pages
+     because it also carries the reference pages and a primer, so a reader on
+     lesson 78 was being shown 87 / 92 and reading it as nearly finished. Each
+     lesson carries its book's lesson count, so the course total and the page's
+     place in it come from the data: the books before this one, then its own
+     lesson number. A page that is not a lesson keeps the section count, and the
+     label says which it is counting. */
+  const courseLessons = p.section === 'arabi' ? pagesIn('arabi').filter((x) => x.level && x.part === 'course') : [];
+  const bookTotal = {};
+  for (const x of courseLessons) if (x.volume && x.total) bookTotal[x.volume] = x.total;
+  const books = Object.keys(bookTotal).sort((a, b) => (parseInt(String(a).replace(/\D/g, ''), 10) || 0) - (parseInt(String(b).replace(/\D/g, ''), 10) || 0));
+  const courseTotal = books.reduce((n, b) => n + bookTotal[b], 0);
+  const volKey = p.volume != null ? String(p.volume) : null;
+  const before = volKey && bookTotal[volKey] ? books.slice(0, books.indexOf(volKey)).reduce((n, b) => n + bookTotal[b], 0) : 0;
+  const coursePos = p.level && p.part === 'course' && p.lesson ? before + p.lesson : 0;
+  const nrDone = coursePos > 0 ? coursePos : secIdx + 1;
+  const nrTotal = coursePos > 0 ? courseTotal : secList.length;
+  const nrMeta = coursePos > 0
+    ? `${esc(sec.title)}: പാഠം ${coursePos} / ${courseTotal}`
+    : `${esc(sec.title)}: ${secIdx + 1} / ${secList.length} പേജ്`;
+  const nextReadHtml = nextInSec ? `<aside class="next-read"><p class="nr-label">അടുത്തത് വായിക്കൂ</p><a href="${rel(depthOf(p))}${p.section}/${nextInSec.slug}/">${esc(nextInSec.title)} →</a><div class="nr-progress" aria-hidden="true"><i style="width:${Math.round(nrDone / nrTotal * 100)}%"></i></div><p class="nr-meta">${nrMeta}</p></aside>` : '';
   const sibHtml = siblings.length
     ? `<section class="siblings"><h2>${esc(sec.title)}: മറ്റ് പേജുകൾ</h2><ul>${siblings
         .map((x) => `<li><a href="${rel(depthOf(p))}${x.section}/${x.slug}/">${esc(x.title)}</a></li>`)

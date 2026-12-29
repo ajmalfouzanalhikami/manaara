@@ -503,6 +503,7 @@ a:hover{text-decoration-thickness:2px}
 .table-wrap thead th{background:var(--surface-2,var(--surface));font-weight:700;font-size:.9rem;color:var(--ink-2)}
 .table-wrap tbody tr:last-child td{border-bottom:0}
 .table-wrap td .ar,.table-wrap th .ar{font-size:1.25em;line-height:2.1;display:inline-block;padding-block:.1em}
+.table-wrap td.ar,.table-wrap th.ar{font-size:1.25em;line-height:2.1;padding-block:.1em}
 
 /* the tree: numbering, section subnav, master index */
 .nav-n{display:inline-block;font-size:.72rem;color:var(--ink-2);opacity:.7;margin-inline-end:.32rem;font-variant-numeric:tabular-nums}
