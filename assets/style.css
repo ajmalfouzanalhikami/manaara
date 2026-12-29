@@ -922,3 +922,12 @@ html[data-theme="dark"] .about-logo img{background:#F7F3EB}
 
 
 .d-list a,.d-subs a,.d-all a{display:flex;align-items:center;min-height:48px;min-width:48px}
+
+/* Nightly 2026-12-30: slim single-row header on desktop, sections in drawer */
+@media(min-width:1024px){
+  .site-head .nav{display:none!important}
+  .head-in{grid-template-columns:auto 1fr auto!important}
+  .drawer:not([hidden]){display:block!important;max-width:72rem;margin-inline:auto;padding-inline:32px}
+}
+.sec-card h2{line-height:1.55}
+.sec-card p{line-height:1.8}
