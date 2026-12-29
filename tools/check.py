@@ -136,8 +136,9 @@ def check(p):
     for s, a in cited:
         if (s, a) not in shown:
             errs.append(f'refs cite {s}:{a} but the body never uses it')
+    cited_set = set(cited)
     for a, b in shown:
-        if f'{a}:{b}' not in joined:
+        if (a, b) not in cited_set:
             errs.append(f'body uses {a}:{b} but the refs omit it')
     return errs
 
