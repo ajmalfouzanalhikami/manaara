@@ -2445,4 +2445,17 @@ if (emptyBlocks.size) {
   for (const [r, f] of [...emptyBlocks].slice(0, 40)) console.error('  -', r, '→', f.join(', '));
   throw new Error(`${emptyBlocks.size} page(s) carry a sources or faq block that rendered empty`);
 }
+/* ---------- citations guard ---------- */
+/* The empty-block guard above only looks at pages that already want a refs block
+   or a faq, so a page that lists its sources in frontmatter and never renders
+   them sails through every check: the citations are in the file, the reader sees
+   none of them. Six aqeeda pages published that way. A page carrying sources has
+   to carry a :::refs fence, and the fence is counted in the blocks line below. */
+const missingRefs = pages.filter((p) => Array.isArray(p.sources) && p.sources.length > 0 && !/(^|\n):::refs\b/.test(p.body || ''));
+if (!SKIP_GUARD) console.log(`refs: checked ${pages.filter((p) => Array.isArray(p.sources) && p.sources.length > 0).length} page(s) with sources in frontmatter, ${missingRefs.length} without a refs block`);
+if (missingRefs.length) {
+  console.error(`\nFAIL: ${missingRefs.length} page(s) carry sources in frontmatter and no :::refs block, so the citations never reach the page.`);
+  for (const p of missingRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
+  throw new Error(`${missingRefs.length} page(s) carry sources that nothing renders`);
+}
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
