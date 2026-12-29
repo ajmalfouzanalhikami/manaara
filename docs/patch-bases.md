@@ -1,0 +1,38 @@
+# A patch names its base, and the base is checked
+
+Three times in the night of 2026-12-29 a patch or a report was right in shape and
+older than the tree. Each time the publisher caught it by hand. That is not a
+system, so this is the rule.
+
+## The rule
+
+1. A patch states the commit it was made against, in its README, as a full or
+   short hash: `base: 21ec82d`.
+2. The publisher checks that hash against the tree before applying, and checks
+   each file's own history: a path that changed after the base commit is stale
+   even when the file's sha256 matches what the patch says.
+3. A patch that touches a file whose live text has moved is not applied whole.
+   The publisher takes the hunks whose removed lines are on the page verbatim and
+   reports the rest, naming the line.
+4. A patch that rebuilds a page from a working copy instead of editing the live
+   text is rejected outright. It reads as an edit and lands as a rewrite, and the
+   loss shows up as prose that no one wrote and no one deleted.
+
+## What it looked like
+
+- A page rebuilt from a drifted copy: it deleted the `:::answer` block, added a
+  paragraph about Hajj meat in Africa that the page never had, dropped a ZWNJ and
+  added the first-person plural the same desk was removing elsewhere that night.
+  Its own README listed five edits; the file carried eleven.
+- The reversing patch for തഹ്ദീബ് അൽ-കമാൽ 19/96-97: correct in substance, but its
+  base predated the editions added that evening and it restored a page the same
+  desk had verified as wrong an hour earlier. Two body sentences were taken, the
+  rest reported.
+- A closing patch against a page whose closing had already been rewritten: the
+  removed paragraph was not on the page at all, so nothing could be applied.
+
+## Why the base matters more than the hash
+
+A sha256 proves a patch describes the file the desk was looking at. It says
+nothing about whether that file is the one on the site. The base commit is the
+only thing that answers the second question, which is the one that matters.
