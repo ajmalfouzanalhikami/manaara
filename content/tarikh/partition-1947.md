@@ -67,12 +67,9 @@
 
 :::refs
 - Yasmin Khan, *The Great Partition: The Making of India and Pakistan* (Yale, 2007).
-
 - Ayesha Jalal, *The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan* (Cambridge, 1985).
-
 - Abul Kalam Azad, *India Wins Freedom* (1959).
-
 - Vazira Fazila-Yacoobali Zamindar, "India-Pakistan Partition 1947 and forced migration", *The Encyclopedia of Global Human Migration* (2013).
-
 - ലാഹോർ പ്രമേയം (1940 മാർച്ച് 23), കാബിനറ്റ് മിഷൻ പ്ലാൻ (1946), ജൂൺ 3 പ്ലാൻ (1947), റാഡ്ക്ലിഫ് റിപ്പോർട്ട് (1947).
 :::
+

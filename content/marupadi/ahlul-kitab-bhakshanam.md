@@ -38,3 +38,4 @@
 - ഖുർആൻ 6:121
 - ബന്ധപ്പെട്ട പേജ്: [ഹലാൽ ഭക്ഷണം](/marupadi/halal-food-samshayangal/)
 :::
+

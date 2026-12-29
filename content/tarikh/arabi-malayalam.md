@@ -69,12 +69,9 @@
 
 :::refs
 - P. K. Yasser Arafath, "Polyglossic Malabar: Arabi-Malayalam and the Muhiyuddinmala in the age of transition (1600s-1750s)", *Journal of the Royal Asiatic Society* (2020).
-
 - M. Keely Sutton, "Contested Devotion: The Praise of Sufi Saints in Three Māla Pāṭṭŭs", *Asian Ethnology* 81 (2022), 149-171.
-
 - "Arabic-Malayalam Texts at the British Library: Themes, Genres, and Production", *Journal of Islamic Manuscripts* (2023).
-
 - വക്കം മൗലവിയുടെ *അൽ ഇസ്‌ലാം* മാസികയെക്കുറിച്ച്: N. A. Karim, "Vakkom Mohammad Abdul Khadir: A Bio-Sketch".
-
 - Yoonus Kozhisseri, "Language and Lesser Forms of Language: Arabi-Malayalam Negotiating the Canon with Malayalam Literary Historiographies", *ICLA* ലേഖനം.
 :::
+

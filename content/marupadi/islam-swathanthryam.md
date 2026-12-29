@@ -49,3 +49,4 @@
 - ബന്ധപ്പെട്ട പേജ്: [മതസ്വാതന്ത്ര്യം](/marupadi/mathaswathantryam/)
 - ബന്ധപ്പെട്ട പേജ്: [അടിമത്തം](/marupadi/slavery/)
 :::
+

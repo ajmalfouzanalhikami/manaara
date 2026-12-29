@@ -74,10 +74,10 @@
 വക്കം മൗലവിയുടെ പ്രാധാന്യം അദ്ദേഹം എഴുതിയ പുസ്തകങ്ങളിലല്ല, അദ്ദേഹം തുറന്ന ചർച്ചയിലാണ്. ഒരു സമുദായം സ്വന്തം ആചാരങ്ങളെ സ്വയം ചോദ്യം ചെയ്യാൻ തുടങ്ങിയത് ഈ കാലത്താണ്. ആ ചർച്ച ഇന്നും തീർന്നിട്ടില്ല.
 
 :::refs
-
 - N. A. Karim, "Vakkom Mohammad Abdul Khadir: A Bio-Sketch", Vakkom Moulavi Foundation Trust.
 - K. M. Seethi, "Communalism and the Muslim Reform Movement in Kerala: Problems of Engaging with Modernity", Vakkom Moulavi Memorial and Research Centre.
 - Jose Abraham, *Islamic Reform and Colonial Discourse on Modernity in India: Socio-Political and Religious Thought of Vakkom Moulavi* (Palgrave Macmillan, 2014).
 - Filippo Osella, Caroline Osella, "Islamism and Social Reform in Kerala, South India", *Modern Asian Studies* 42 (2008), 317-346.
 - കെ. രാമകൃഷ്ണപിള്ളയുടെ നാടുകടത്തലിനെക്കുറിച്ച്: തിരുവിതാംകൂർ സർക്കാരിന്റെ 1910 സെപ്റ്റംബർ 26-ലെ വിളംബരം, പത്രങ്ങളിലെ വാർത്തകൾ.
 :::
+

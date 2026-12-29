@@ -57,16 +57,11 @@
 
 :::refs
 - Kate Brittlebank, *Tipu Sultan's Search for Legitimacy: Islam and Kingship in a Hindu Domain*, Oxford University Press, 1997.
-
 - Kate Brittlebank, "A myth called Tipu", *The Indian Express*, 23 November 2015. [ഉറവിടം](https://indianexpress.com/article/opinion/columns/a-myth-called-tipu/)
-
 - "Tipu Sultan in Malabar: Layered perspectives on a complex personality", *The Indian Express*, 7 November 2019 (എം. ജി. ശശിഭൂഷൺ, എം. പി. മുജീബുറഹ്മാൻ, ജെ. ദേവിക എന്നിവരുടെ അഭിപ്രായങ്ങൾ). [ഉറവിടം](https://indianexpress.com/article/explained/explained-tipu-in-malabar-layered-perspectives-on-a-complex-personality-6108069/)
-
 - Frontline, 21 December 2017 (പരിവർത്തന ആരോപണങ്ങളും ഇനാം രേഖകളും).
-
 - Stephen F. Dale, *Islamic Society on the South Asian Frontier: The Mappilas of Malabar, 1498-1922*, Oxford, 1980.
-
 - Mohibbul Hasan, *History of Tipu Sultan*, Calcutta, 1951.
-
 - ശ്രീരംഗപട്ടണം ഉടമ്പടി, 18 മാർച്ച് 1792.
 :::
+

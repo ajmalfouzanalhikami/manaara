@@ -37,3 +37,4 @@
 - ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ
 - വിവരണത്തിന്: എൻസിആർടി പാഠപുസ്തക ചുരുക്കൽ, 2023 ഏപ്രിൽ 5 ([റിപ്പോർട്ട്](https://indianexpress.com/article/education/in-ncert-textbook-prune-mughal-era-delhi-sultanate-emergency-impact-and-2002-riots-8538769/)); "ഭാരതം" എന്ന നിർദേശം, 2023 ഒക്ടോബർ 25 ([റിപ്പോർട്ട്](https://indianexpress.com/article/education/use-bharat-instead-of-india-in-textbooks-ncert-panel-8998734/)).
 :::
+

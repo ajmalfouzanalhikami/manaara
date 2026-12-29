@@ -67,3 +67,4 @@
 - ബന്ധപ്പെട്ട ലേഖനം: [അതിക്രമം](/marupadi/athikramam/)
 - ബന്ധപ്പെട്ട ലേഖനം: [മതനിന്ദ](/marupadi/mathanindha/)
 :::
+

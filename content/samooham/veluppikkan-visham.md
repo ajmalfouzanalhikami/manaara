@@ -24,3 +24,4 @@
 - ദ ഹിന്ദു, 2026 നവംബർ 21, "Keralam girl develops kidney ailment after using fairness cream promoted on social media": [വാർത്ത കാണുക](https://www.thehindu.com/news/national/kerala/keralam-girl-develops-kidney-ailment-after-using-face-cream-promoted-on-social-media/article71727299.ece)
 - ബിബിസി ന്യൂസ്, 2026 നവംബർ 23, "Kerala: Police investigate fairness cream's alleged link to kidney ailment in 17-year-old Indian girl": [വാർത്ത കാണുക](https://www.bbc.com/news/articles/cq4gn7zp1n33o)
 :::
+

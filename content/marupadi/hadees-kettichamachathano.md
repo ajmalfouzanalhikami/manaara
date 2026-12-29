@@ -36,3 +36,4 @@
 - ബന്ധപ്പെട്ട പേജ്: [ഹദീസ് ആവശ്യമുണ്ടോ](/marupadi/hadees-pramanam/)
 - ബന്ധപ്പെട്ട പേജ്: [ഇത്രയും ഹദീസ് എങ്ങനെ](/marupadi/ithreyum-hadees-engine-labhichu/)
 :::
+

@@ -62,10 +62,8 @@
 
 :::refs
 - Richard M. Eaton, *A Social History of the Deccan, 1300-1761: Eight Indian Lives*, Cambridge University Press, 2005.
-
 - H. K. Sherwani, *The Bahmanis of the Deccan*, Hyderabad, 1953.
-
 - Carl W. Ernst, *Eternal Garden: Mysticism, History, and Politics at a South Asian Sufi Center*, SUNY, 1992.
-
 - സൈനുദ്ദീൻ മഖ്ദൂം രണ്ടാമൻ, *തുഹ്ഫത്തുൽ മുജാഹിദീൻ*, ഇംഗ്ലീഷ് പരിഭാഷ S. M. H. Nainar (1942), ആമുഖം (ബീജാപ്പൂർ സുൽത്താന്മാരുമായുള്ള ബന്ധം).
 :::
+

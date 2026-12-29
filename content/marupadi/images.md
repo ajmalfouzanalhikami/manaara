@@ -56,4 +56,5 @@
 - ശൈഖ് സ്വാലിഹ് അൽ-മുനജ്ജിദ്, ഫത്‌വ ഉത്തരം 365, "Ruling on taking pictures with digital cameras and video cameras" (ഫത്വ 95322), "It is permissible to make pictures for essential purposes" (ഫത്വ 34904).
 :::
 
+
 ഇതേ വിഷയത്തിന്റെ വിധികൾ വിശദമായി: [ചിത്രങ്ങളും ഫോട്ടോഗ്രാഫിയും: വിധിയും പണ്ഡിതാഭിപ്രായങ്ങളും](fiqh-chithram). ഈ പേജ് ആരോപണത്തിന് ഉത്തരം നൽകുന്നു.

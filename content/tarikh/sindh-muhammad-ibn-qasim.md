@@ -83,12 +83,9 @@
 
 :::refs
 - അൽ ബലാദുരി, *ഫുതൂഹുൽ ബുൽദാൻ*, സിന്ധ് അധ്യായം; ഇംഗ്ലീഷ് പരിഭാഷ H. M. Elliot, *The History of India as told by its own Historians*, വോള്യം I (1867).
-
 - അലി കൂഫി, *ചച്നാമ*, ഇംഗ്ലീഷ് പരിഭാഷ Mirza Kalichbeg Fredunbeg (1900).
-
 - Manan Ahmed Asif, *A Book of Conquest: The Chachnama and Muslim Origins in South Asia* (Harvard University Press, 2016).
-
 - J. Hämeen-Anttila, *A Book of Conquest* എന്ന ഗ്രന്ഥത്തിന്റെ സമീക്ഷ (2018).
-
 - Derryl N. MacLean, *Religion and Society in Arab Sind* (Brill, 1989).
 :::
+

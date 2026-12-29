@@ -59,3 +59,4 @@
 - ബന്ധപ്പെട്ട പേജ്: [സ്ത്രീയുടെ സാക്ഷ്യം](/marupadi/sthree-sakshyam/)
 - ബന്ധപ്പെട്ട പേജ്: [അനന്തരാവകാശം](/marupadi/streekk-pakuthi-swath/)
 :::
+

@@ -58,7 +58,6 @@
 കലാപത്തിനുശേഷമുള്ള നൂറ്റാണ്ട് [സ്വാതന്ത്ര്യ സമരത്തിലെ പണ്ഡിതന്മാർ](/tarikh/freedom-struggle-scholars/) എന്ന പേജിലാണ്.
 
 :::refs
-
 - William Dalrymple, *The Last Mughal: The Fall of a Dynasty, Delhi 1857* (2006).
 - Barbara D. Metcalf, *Islamic Revival in British India: Deoband, 1860-1900* (Princeton, 1982).
 - Ayesha Jalal, *Partisans of Allah: Jihad in South Asia* (Harvard, 2008).
@@ -66,3 +65,4 @@
 - ദിയോബന്ധിന്റെ സ്ഥാപനം: ദാറുൽ ഉലൂം ദിയോബന്ധിന്റെ സ്വന്തം രേഖകൾ (15 മുഹർറം 1283).
 - *ദെഹ്‌ലി ഉർദു അഖ്ബാർ*, 1857 മേയ്-സെപ്റ്റംബർ ലക്കങ്ങൾ.
 :::
+
