@@ -3169,6 +3169,7 @@ function refsGuard() {
     .replace(/[^\u0600-\u06ff ]+/g, ' ')
     .replace(/\s+/g, ' ').trim();
   const words = (s) => normAr(s).split(' ').filter(Boolean);
+  const partial = [];                      // [rel, range, verses shown, verses in range]
   const verses = [];                       // [slug, rel, cited verses]
   for (const p of pages.filter(notRedirect)) {
     const m = String(p.body || '').match(/:::refs\n([\s\S]*?)\n:::/);
@@ -3225,12 +3226,47 @@ function refsGuard() {
       for (let x = lo; x <= hi; x++) if (shown.has(`${s}:${x}`)) any = true;
       if (any) for (let x = lo; x <= hi; x++) covered.add(`${s}:${x}`);
     }
+    /* A range the page shows part of is not a fault - the citation is satisfied
+       by any verse in it - but it is a thing a reader should decide on: does the
+       claim need the whole range or only the part the page prints? Listed, never
+       failed, so the desks can work it page by page. */
+    for (const [s, lo, hi] of ranges) {
+      const total = hi - lo + 1;
+      const members = [];
+      for (let x = lo; x <= hi; x++) members.push(x);
+      /* Count a verse in the range as shown only when a run of its words that no
+         other verse in the range shares is on the page. Adjacent verses repeat
+         each other ("من بعد وصية يوصي بها" opens both 4:11 and 4:12), and a plain
+         run match credits the second verse to the first one's text, which would
+         hide exactly the case this list exists to show. */
+      const shownDistinct = (x) => {
+        const a = ar.get(`${s}:${x}`);
+        if (!a) return false;
+        const ws = words(a);
+        const n = ws.length >= 6 ? 4 : Math.max(2, ws.length - 1);
+        const mine = new Set();
+        for (let i = 0; i + n <= ws.length; i++) mine.add(ws.slice(i, i + n).join(' '));
+        const theirs = new Set();
+        for (const y of members) {
+          if (y === x) continue;
+          const b = ar.get(`${s}:${y}`);
+          if (!b) continue;
+          const wy = words(b);
+          for (let i = 0; i + n <= wy.length; i++) theirs.add(wy.slice(i, i + n).join(' '));
+        }
+        for (const r of mine) if (!theirs.has(r) && text.includes(r)) return true;
+        return false;
+      };
+      let shownIn = 0;
+      for (const x of members) if (shownDistinct(x)) shownIn++;
+      if (shownIn > 0 && shownIn < total) partial.push([rel, `${s}:${lo}-${hi}`, shownIn, total]);
+    }
     const missing = [...cited].filter((k) => !shown.has(k) && !covered.has(k) && ar.has(k));
     if (missing.length) violations.push([rel, missing]);
   }
   const known = new Set(Object.entries(baseline).flatMap(([rel, list]) => list.map((v) => `${rel} ${v}`)));
   const fresh = violations.flatMap(([rel, list]) => list.filter((v) => !known.has(`${rel} ${v}`)).map((v) => `${rel} ${v}`));
-  return { violations, fresh, baselinePath };
+  return { violations, fresh, baselinePath, partial };
 }
 const refsResult = refsGuard();
 if (process.env.REFS_BASELINE_WRITE) {
@@ -3260,6 +3296,20 @@ const refsParaphrasePages = new Set(refsParaphrased.map((s) => s.split(' ')[0]))
 const refsMissedPages = new Set(refsShownButMissed.map((s) => s.split(' ')[0])).size;
 if (!SKIP_GUARD) console.log(`refs: ${refsTotal} verse(s) cited but not shown - ${refsParaphrased.length} on ${refsParaphrasePages} page(s) are paraphrases, which is the rule working; ${refsShownButMissed.length} on ${refsMissedPages} page(s) are shown on the page and the matcher missed them, which is the fault; ${refsResult.fresh.length} not in the baseline`);
 if (refsShownButMissed.length && !SKIP_GUARD) for (const s of refsShownButMissed.slice(0, 15)) console.log(`  - shown but missed: ${s}`);
+/* Review list, not a failure: a citation of the form n:m-k where the page shows
+   some of the range and not all of it. The guard counts the citation satisfied,
+   which is right; whether the claim needs the whole range is a reading, and a
+   person has to make it. */
+if (!SKIP_GUARD && refsResult.partial.length) {
+  const seen = new Set();
+  const list = refsResult.partial.filter(([rel, rng, n, total]) => {
+    const k = `${rel} ${rng}`;
+    if (seen.has(k)) return false;
+    seen.add(k); return true;
+  });
+  console.log(`refs: ${list.length} range citation(s) where the page shows part of the range (review list, not a failure)`);
+  for (const [rel, rng, n, total] of list) console.log(`  - ${rel}: ${rng} (shows ${n} of ${total})`);
+}
 if (refsResult.fresh.length) {
   console.error(`\nFAIL: ${refsResult.fresh.length} cited verse(s) not on the page and not in data/refs-baseline.json.`);
   for (const v of refsResult.fresh.slice(0, 40)) console.error('  -', v);
