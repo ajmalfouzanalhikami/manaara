@@ -92,6 +92,13 @@ def check(p):
         str(x) for v in j.values() if isinstance(v, list) for x in v if isinstance(x, str))
     if '\u2014' in fm_bits:
         errs.append('frontmatter string contains an em dash')
+    # ZWNJ: ഇസ്ലാം and മുസ്ലിം take a zero-width non-joiner after the virama. The
+    # build's fence guard tests the same rule; this puts it where a desk runs it,
+    # because a checker that never tested it passed a page carrying four.
+    for bad, good in (('ഇസ്ലാം', 'ഇസ്\u200cലാം'), ('മുസ്ലിം', 'മുസ്\u200cലിം'),
+                      ('ഇസ്ലാമിക', 'ഇസ്\u200cലാമിക'), ('മുസ്ലിംകൾ', 'മുസ്\u200cലിംകൾ')):
+        if bad in s:
+            errs.append(f'ZWNJ missing in {bad} (write {good})')
     # A word, not a stem. 'സലഫിന്റെ' is the ordinary genitive ("of the salaf")
     # and is not the label; a plain substring test flags every inflection of it.
     if re.search(r'(?<!\w)സലഫി(?:യ്യ)?(?!\w)', title_bits):
