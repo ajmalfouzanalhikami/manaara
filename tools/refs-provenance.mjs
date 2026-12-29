@@ -38,6 +38,27 @@ export function refsLinesOf(body) {
   return out;
 }
 
+/* A reference is identified by what it cites, not by how the line is typed.
+   "അൽ-ഹുജുറാത്ത് 49:6, 49:12" and "ഖുർആൻ അൽ-ഹുജുറാത്ത് 49:6, 49:12" are the
+   same two verses, so they are the same row; a page that adds a verse it did not
+   cite before is a new identity and needs a new row. Without this the guard
+   blocked corrections, which is worse than the fault it was built for. */
+const PREFIX = new Set(['ഖുർആൻ', 'ഖുർആനിൽ', 'ഖുർആനിന്റെ', 'അൽ', 'അൽ-', 'സൂറ', 'സൂറ:', 'സൂറത്ത്']);
+export function identityOf(ref) {
+  let s = String(ref || '');
+  s = s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');   // a link counts by its label
+  s = s.replace(/^\s*\d+\s*[.)]\s*/, '');            // a list number is not a citation
+  const verses = [...s.matchAll(/(\d+)\s*:\s*(\d+)(?:\s*[-–]\s*(\d+))?/g)]
+    .map((m) => (m[3] ? `${m[1]}:${m[2]}-${m[3]}` : `${m[1]}:${m[2]}`));
+  if (verses.length) return 'v' + [...new Set(verses)].sort().join('+');
+  const words = s
+    .replace(/[\d:.,;()[\]"“”'’/\\|]+/g, ' ')
+    .split(/\s+/)
+    .map((w) => w.trim())
+    .filter((w) => w && !PREFIX.has(w));
+  return 'w' + words.join(' ').toLowerCase();
+}
+
 export function checkProvenance(pagesIn, provenancePath, briefsPath, baselinePath) {
   let prov = { pages: {} };
   try { prov = JSON.parse(fs.readFileSync(provenancePath, 'utf-8')); } catch { prov = { pages: {} }; }
@@ -63,9 +84,10 @@ export function checkProvenance(pagesIn, provenancePath, briefsPath, baselinePat
          unseen has changed what the site knows about the reference, and a
          baseline keyed on the line alone would grandfather the new state
          silently. */
-      const id = `${key}::${ref}`;
+      const ident = identityOf(ref);
+      const id = `${key}::${ident}`;
       seen.add(id);
-      const row = rows.find((r) => String(r.ref || '').trim() === ref);
+      const row = rows.find((r) => identityOf(r.ref) === ident);
       if (!row) { violations.push({ id, key, ref, code: 'no-row' }); continue; }
       const status = String(row.status || '').trim();
       const brief = String(row.brief || '').trim();
