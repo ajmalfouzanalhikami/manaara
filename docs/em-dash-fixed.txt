@@ -24,6 +24,7 @@ aqeeda/sunnath-pinthudaral	3
 aqeeda/tawakkul-aqeeda	3
 aqeeda/tawassul	1
 aqeeda/tawhid-vibhagangal	3
+hadees/kuthubussittha	8
 hadees/muwathwa	1
 tarikh/katha-zamzam:desc	1
 tarikh/katha-zamzam	1
