@@ -829,8 +829,15 @@ function renderBlocks(md, page, state = { toc: [] }) {
       } else if (name === 'note') {
         out.push(`<aside class="note">${renderBlocks(body, page, state)}</aside>`);
       } else if (name === 'refs') {
+        /* Sources arrive in two shapes: a bullet list, and a sentence with the
+           references in it. Only the bullets used to be rendered, so a prose
+           fence came out as an empty list with its text thrown away, on 42 pages.
+           Both shapes are rendered now, in the order they were written. */
         const items = buf.filter((l) => /^[-*]\s/.test(l)).map((l) => `<li>${inline(l.replace(/^[-*]\s/, ''), page)}</li>`);
-        out.push(`<section class="refs"><h2 id="refs">ഉറവിടങ്ങൾ</h2><ol>${items.join('')}</ol></section>`);
+        const prose = buf.filter((l) => l.trim() && !/^[-*]\s/.test(l));
+        const list = items.length ? `<ol>${items.join('')}</ol>` : '';
+        const paras = prose.length ? renderBlocks(prose.join('\n\n'), page, state) : '';
+        out.push(`<section class="refs"><h2 id="refs">ഉറവിടങ്ങൾ</h2>${list}${paras}</section>`);
       } else {
         out.push(`<div class="${name}">${renderBlocks(body, page, state)}</div>`);
       }
@@ -1023,6 +1030,17 @@ function breadcrumbs(page, label) {
 }
 
 /* ---------- page renderers ---------- */
+/* One FAQ block for every renderer. It used to exist only in renderArticle, so
+   the twelve sthree pages that carry a faq array rendered none of it, and
+   renderPage would have dropped the next one written the same way. */
+function faqBlock(p) {
+  const faq = p.faq || [];
+  if (!faq.length) return '';
+  return `<section class="faq"><h2>പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>${faq
+    .map((f) => `<details><summary>${esc(f.q)}</summary><div class="faq-a"><p>${inline(f.a, p)}</p></div></details>`)
+    .join('')}</section>`;
+}
+
 function renderArticle(p) {
   const sec = secOf(p.section);
   const state = { toc: [] };
@@ -1077,11 +1095,7 @@ function renderArticle(p) {
   const toc = state.toc.length >= 4
     ? `<nav class="toc" aria-label="ഈ പേജിൽ"><p class="box-label">ഈ പേജിൽ</p><ol>${state.toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></nav>`
     : '';
-  const faqHtml = faq.length
-    ? `<section class="faq"><h2>പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ</h2>${faq
-        .map((f) => `<details><summary>${esc(f.q)}</summary><div class="faq-a"><p>${inline(f.a, p)}</p></div></details>`)
-        .join('')}</section>`
-    : '';
+  const faqHtml = faqBlock(p);
   const siblings = pagesIn(p.section).filter((x) => x.slug !== p.slug);
   const secList = pagesIn(p.section);
   const secIdx = secList.findIndex((x) => x.slug === p.slug);
@@ -1326,6 +1340,7 @@ function renderPage(p) {
   <article>
     <header class="art-head"><h1>${esc(p.title)}</h1>${p.date ? `<p class="meta">തീയതി ${esc(p.date)}</p>` : ''}${p.updated ? `<p class="meta">പുതുക്കിയത് ${esc(p.updated)}</p>` : ''}</header>
     ${bodyHtml}
+    ${faqBlock(p)}
   </article>
 </main>
 ${foot(p)}`;
@@ -1671,6 +1686,7 @@ function renderSthreePage(p) {
   <article class="s-article">
     <header class="s-art-head"><p class="s-art-kicker"><span class="s-art-orn" aria-hidden="true">${MOTIF.sthree()}</span>${esc(topic ? topic.title : s.title)}</p><h1>${esc(p.title)}</h1><p class="meta">${mins} മിനിറ്റ് വായന${p.updated ? ` · പുതുക്കിയത് ${esc(p.updated)}` : ''}</p><span class="s-art-rule" aria-hidden="true">${MOTIF.rule()}</span></header>
     ${bodyHtml}
+    ${faqBlock(p)}
     ${p.slug === 'tracker' ? '<div id="s-tracker" class="s-tool"></div>' : ''}
     ${p.slug === 'marriage-checklist' ? '<div id="s-marriage"></div>' : ''}
     ${p.slug === 'reading-paths' ? '<div id="s-paths"></div>' : ''}
@@ -2301,5 +2317,43 @@ if (portalHits.size) {
      went on to report a successful build, which is how a guard sits green beside
      165 pages carrying a website address. SKIP_GUARD is the only way past it. */
   throw new Error(`${portalHits.size} page(s) name a website or carry a bare address`);
+}
+/* ---------- empty-block guard ---------- */
+/* A :::refs fence or a faq array that renders to nothing is the same silent fault
+   as a rule that cannot fail: the page looks finished and the sources are gone.
+   This walks the pages that carry either one and fails when the output has no
+   text for it. Empty placeholders (faq: []) are not faults and are not counted. */
+const emptyBlocks = new Map();
+const emptyCounts = { checked: 0, refs: 0, faq: 0 };
+(function scanEmptyBlocks() {
+  if (SKIP_GUARD) return;
+  for (const p of pages) {
+    const rel = p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`;
+    const file = path.join(DIST, rel);
+    if (!fs.existsSync(file)) continue;
+    const wantsFaq = Array.isArray(p.faq) && p.faq.length > 0;
+    const wantsRefs = /(^|\n):::refs\b/.test(p.body || '');
+    if (!wantsFaq && !wantsRefs) continue;
+    emptyCounts.checked += 1;
+    const hits = [];
+    const html = fs.readFileSync(file, 'utf8');
+    if (wantsFaq) {
+      emptyCounts.faq += 1;
+      if (!/class="faq"/.test(html)) hits.push('faq produced nothing');
+    }
+    if (wantsRefs) {
+      emptyCounts.refs += 1;
+      const m = html.match(/<section class="refs">([\s\S]*?)<\/section>/);
+      const text = m ? m[1].replace(/<[^>]*>/g, ' ').replace(/ഉറവിടങ്ങൾ/g, ' ').replace(/\s+/g, ' ').trim() : '';
+      if (!text) hits.push('refs produced nothing');
+    }
+    if (hits.length) emptyBlocks.set(rel, hits);
+  }
+})();
+if (!SKIP_GUARD) console.log(`blocks: checked ${emptyCounts.checked} pages with sources or a faq, ${emptyCounts.refs} refs block(s), ${emptyCounts.faq} faq block(s), ${emptyBlocks.size} empty`);
+if (emptyBlocks.size) {
+  console.error(`\nFAIL: ${emptyBlocks.size} page(s) carry a block that produced nothing.`);
+  for (const [r, f] of [...emptyBlocks].slice(0, 40)) console.error('  -', r, '→', f.join(', '));
+  throw new Error(`${emptyBlocks.size} page(s) carry a sources or faq block that rendered empty`);
 }
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
