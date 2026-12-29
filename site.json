@@ -30,6 +30,8 @@
       "images",
     "islam-kalaye-ethirkkunuvo",
     "rajyangal-keezhadakkam",
+    "chootaditham",
+    "ahlul-kitab-bhakshanam",
       "halal-food-samshayangal",
       "jizya",
       "dhimma",
@@ -489,6 +491,15 @@
      "slugs": [
       "ayalkkaran-te-avakasham",
       "pothusthalam-shuchithwam"
+     ]
+    },
+    {
+     "key": "vidyabhyasam",
+     "title": "വിദ്യാഭ്യാസം",
+     "slugs": [
+      "oru-seet-oru-muri-alla",
+      "a-plus-vijayam-enthu-parayunnu",
+      "oru-mukhathekurichu-oru-chattam"
      ]
     }
    ]
