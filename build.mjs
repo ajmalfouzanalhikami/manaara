@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { stepRow } from './figs.mjs';
+import { execSync } from 'node:child_process';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
@@ -2344,6 +2345,96 @@ fs.copyFileSync(path.join(ROOT, 'assets', 'favicon-32.png'), path.join(DIST, 'fa
 fs.copyFileSync(path.join(ROOT, 'assets', 'apple-touch-icon.png'), path.join(DIST, 'apple-touch-icon.png'));
 for (const f of ['icon-32.png', 'icon-180.png', 'icon-512.png']) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(DIST, f));
 fs.writeFileSync(path.join(DIST, 'site.webmanifest'), JSON.stringify({name: cfg.name, short_name: cfg.name, description: cfg.description, start_url: BASE + '/', display: 'standalone', background_color: '#f7f4ec', theme_color: '#0e5b43', lang: 'ml', icons: [{src: BASE + '/icon-180.png', sizes: '180x180', type: 'image/png'}, {src: BASE + '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any'}]}, null, 2));
+
+/* ---------- the word band ----------
+   The standard used to live in seven desks' own counters, which is why four of
+   them reported inflated numbers in one night and pages went live under a floor
+   the owner had set. It lives here now.
+   Two halves, deliberately different:
+     - a report over the whole tree, non-fatal, so the backlog stays visible;
+     - a hard failure for any page this commit touches, so a thin page cannot
+       land by accident. A page may still be published thin, but only by someone
+       who changes this rule. */
+const BAND_FLOOR = { article: 1500, answer: 300, lesson: 200 };
+const BAND_EVIDENCE = new Set(['ayah', 'hadith', 'quote', 'refs', 'figure', 'chart', 'map', 'icons', 'aboutlogo']);
+const BAND_PROSE = new Set(['answer', 'note', 'callout']);
+
+function bandWords(s) {
+  return s.split(/\s+/).filter((w) => /[0-9A-Za-z\u0D00-\u0D7F]/.test(w)).length;
+}
+
+function bandProse(raw) {
+  const m = raw.match(/^---\n[\s\S]*?\n---\n/);
+  let t = m ? raw.slice(m[0].length) : raw;
+  const prose = [];
+  let inEv = false, inPro = false;
+  for (const line of t.split('\n')) {
+    const s = line.trim();
+    if (!inEv && !inPro && s.startsWith(':::')) {
+      const typ = (s.slice(3).split(/\s+/)[0] || '').toLowerCase().replace(/[^a-z-]/g, '');
+      if (BAND_EVIDENCE.has(typ)) { inEv = true; continue; }
+      if (BAND_PROSE.has(typ)) { inPro = true; continue; }
+      continue;
+    }
+    if (inEv) { if (s.startsWith(':::')) inEv = false; continue; }
+    if (inPro) { if (s.startsWith(':::')) inPro = false; else prose.push(line); continue; }
+    prose.push(line);
+  }
+  let text = prose.join('\n');
+  const cut = text.split('\n').findIndex((l) => /^#{1,6}\s/.test(l) && (l.includes('അവലംബ') || /refs/i.test(l)));
+  if (cut >= 0) text = text.split('\n').slice(0, cut).join('\n');
+  text = text.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/https?:\/\/\S+/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/^\s*[-*|>]\s*/gm, ' ')
+    .replace(/[*_`#]+/g, ' ');
+  return bandWords(text);
+}
+
+function bandClass(page, raw) {
+  const declared = String(page.class || page.klass || '').toLowerCase();
+  if (BAND_FLOOR[declared]) return declared;
+  if (/^:::answer\b/m.test(raw)) return 'answer';
+  if (page.section === 'arabi') return 'lesson';
+  return 'article';
+}
+
+const bandPages = [];
+for (const s of SECTIONS) {
+  const dir = path.join(ROOT, 'content', s.dir);
+  if (!fs.existsSync(dir)) continue;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md'))) {
+    const raw = fs.readFileSync(path.join(dir, f), 'utf-8');
+    const meta = parseFile(path.join(dir, f)).meta;
+    const slug = meta.slug || f.replace(/\.md$/, '');
+    if (INTERNAL_SLUGS.has(slug)) continue;
+    const cls = bandClass({ ...meta, section: s.dir }, raw);
+    const prose = bandProse(raw);
+    bandPages.push({ rel: `content/${s.dir}/${f}`, section: s.dir, slug, cls, prose, floor: BAND_FLOOR[cls] });
+  }
+}
+const bandUnder = bandPages.filter((p) => p.prose < p.floor);
+if (bandUnder.length) {
+  const bySection = {};
+  for (const p of bandUnder) (bySection[p.section] ||= []).push(p);
+  console.log(`band: ${bandUnder.length} of ${bandPages.length} page(s) under their class floor (report only)`);
+  for (const sec of Object.keys(bySection).sort()) {
+    const list = bySection[sec].sort((a, b) => a.prose - b.prose);
+    console.log(`  ${sec}: ${list.length} under floor, thinnest ${list.slice(0, 3).map((p) => `${p.slug} ${p.prose}`).join(', ')}`);
+  }
+}
+let bandChanged = [];
+try {
+  const out = execSync('git diff --name-only HEAD -- content', { cwd: ROOT, encoding: 'utf-8' }).trim();
+  const gone = execSync('git diff --name-only --diff-filter=D HEAD -- content', { cwd: ROOT, encoding: 'utf-8' }).trim();
+  const deleted = new Set(gone ? gone.split('\n') : []);
+  bandChanged = out ? out.split('\n').filter((f) => !deleted.has(f)) : [];
+} catch { bandChanged = []; }
+const bandFail = bandPages.filter((p) => bandChanged.includes(p.rel) && p.prose < p.floor);
+if (bandFail.length) {
+  for (const p of bandFail) console.error(`  - under the ${p.cls} floor: ${p.rel} has ${p.prose} prose, floor ${p.floor}`);
+  throw new Error(`${bandFail.length} page(s) this commit touches are under their class floor`);
+}
 
 /* sitemap + robots + 404 */
 /* held = a section the user is keeping back, or one with no pages yet: it stays built but
