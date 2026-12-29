@@ -1,5 +1,64 @@
 {
  "pages": {
+  "marupadi/bukhari-manushyan": [
+   {
+    "ref": "താരീഖ് ബഗ്ദാദ് 2/327",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "താരീഖ് ബഗ്ദാദ് 2/333",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "തഹ്ദീബ് അത്തഹ്ദീബ് 9/54",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "ഫത്ഹുൽ ബാരി 1/491",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "മാ തമസ്സു ഇലൈഹി ഹാജത്തുൽ ഖാരി 41",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "മഅ്രിഫതു അൻവാഇ ഉലൂം ഇൽ ഹദീസ് 29",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "ശർഹു സ്വഹീഹ് മുസ്‌ലിം 1/14",
+    "brief": "",
+    "status": "unowned"
+   }
+  ],
+  "marupadi/kruthi-poorthiyakathathu": [
+   {
+    "ref": "ഫത്ഹുൽ ബാരി 1/8",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "ഇർശാദുസ്സാരി 1/24",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "ഫത്ഹുൽ ബാരി 1/14",
+    "brief": "",
+    "status": "unowned"
+   },
+   {
+    "ref": "താരീഖ് ബഗ്ദാദ് 2/333",
+    "brief": "",
+    "status": "unowned"
+   }
+  ],
   "marupadi/ithreyum-hadees-engine-labhichu": [
    {
     "ref": "തദ്‌രീബു റാവി 1/41",
@@ -20,6 +79,79 @@
     "ref": "അൽ-നുകത് അലാ മുഖദ്ദിമത് ഇബ്നു സ്വലാഹ് 1/181",
     "brief": "",
     "status": "unowned"
+   }
+  ],
+  "marupadi/bharanakoota-samvardham": [
+   {
+    "ref": "താരീഖ് ബഗ്ദാദ് 2/355",
+    "brief": "brief-bukhari-a4.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി 110",
+    "brief": "brief-bukhari-a4.md",
+    "status": "unseen"
+   }
+  ],
+  "marupadi/hadees-vimarshanam": [
+   {
+    "ref": "മാ തമസ്സു ഇലൈഹി ഹാജതുൽ ഖാരി ലി സ്വഹീഹിൽ ഇമാം അൽ-ബുഖാരി",
+    "brief": "brief-bukhari-a5.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "ഫത്ഹുൽ ബാരി",
+    "brief": "brief-bukhari-a5.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "മഅ്രിഫതു അൻവാഇ ഉലൂമിൽ ഹദീസ്",
+    "brief": "brief-bukhari-a5.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "ഫത്ഹുൽ മുഗീസ് ശർഹു അൽഫിയ്യത്തിൽ ഹദീസ്",
+    "brief": "brief-bukhari-a5.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "അൽ-ബാഇസുൽ ഹസീസ്",
+    "brief": "brief-bukhari-a5.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "സിൽസിലത്തുൽ അഹാദീസിദ് ദ്വഈഫ",
+    "brief": "brief-bukhari-a5.md",
+    "status": "unseen"
+   }
+  ],
+  "marupadi/muallaq-hadeesukal": [
+   {
+    "ref": "ജാമിഉസ്സ്വഹീഹ്",
+    "brief": "brief-bukhari-a6.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "ഫത്ഹുൽ ബാരി",
+    "brief": "brief-bukhari-a6.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "ഹദ്യു സ്സാരി",
+    "brief": "brief-bukhari-a6.md",
+    "status": "unseen"
+   },
+   {
+    "ref": "تغليق التعليق",
+    "brief": "brief-bukhari-a6.md",
+    "status": "unseen"
+   }
+  ],
+  "chintadharakal/sunnathinte-sthanavum-vimarshanavum": [
+   {
+    "ref": "അബ്റസു അത്ത്വുഊനിൽ മുആസ്വിറ ഫിൽ ജാമിഇസ്സ്വഹീഹ് ലിൽ ബുഖാരി. അബ്ദുർറഹ്മാൻ ബിൻ അബ്ദിൽ അസീസ് അൽ-അഖ്ൽ. മർകസുന്നുഖബ് അൽ-ഇൽമിയ്യ, പേജ് 4, 5.",
+    "brief": "brief-bukhari-a7.md",
+    "status": "unseen"
    }
   ]
  }

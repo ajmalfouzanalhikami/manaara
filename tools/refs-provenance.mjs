@@ -59,6 +59,10 @@ export function checkProvenance(pagesIn, provenancePath, briefsPath, baselinePat
     const rows = (prov.pages && prov.pages[key]) || [];
     for (const ref of lines) {
       refs += 1;
+      /* The code is part of the id on purpose: a row that moves from no-row to
+         unseen has changed what the site knows about the reference, and a
+         baseline keyed on the line alone would grandfather the new state
+         silently. */
       const id = `${key}::${ref}`;
       seen.add(id);
       const row = rows.find((r) => String(r.ref || '').trim() === ref);
@@ -78,6 +82,7 @@ export function checkProvenance(pagesIn, provenancePath, briefsPath, baselinePat
       else if (status !== 'confirmed') violations.push({ id, key, ref, code: 'no-status' });
     }
   }
+  for (const v of violations) { v.id = `${v.id}::${v.code}`; seen.add(v.id); }
   if (process.env.REFS_PROV_BASELINE_WRITE) {
     fs.writeFileSync(baselinePath, JSON.stringify([...new Set(violations.map((v) => v.id))].sort(), null, 1) + '\n');
   }

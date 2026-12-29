@@ -1,3 +1,57 @@
 {
- "briefs": {}
+ "briefs": {
+  "brief-bukhari-a4.md": {
+   "article": 4,
+   "held_by": "bukhari desk"
+  },
+  "brief-bukhari-a5.md": {
+   "article": 5,
+   "held_by": "bukhari desk"
+  },
+  "brief-bukhari-a6.md": {
+   "article": 6,
+   "held_by": "bukhari desk"
+  },
+  "brief-bukhari-a7.md": {
+   "article": 7,
+   "held_by": "bukhari desk"
+  },
+  "brief-bukhari-a8.md": {
+   "article": 8,
+   "held_by": "bukhari desk",
+   "note": "article 8 unpublished, no page"
+  },
+  "sourcepack-bukhari-a8.md": {
+   "article": 8,
+   "held_by": "bukhari desk"
+  },
+  "sourcepack-bukhari-a8-b.md": {
+   "article": 8,
+   "held_by": "bukhari desk"
+  },
+  "desk-a8-proofs.md": {
+   "article": 8,
+   "held_by": "bukhari desk"
+  },
+  "desk-a8-streams.md": {
+   "article": 8,
+   "held_by": "bukhari desk"
+  },
+  "msg-a6-brief.md": {
+   "article": 6,
+   "held_by": "bukhari desk"
+  },
+  "msg-a7-brief.md": {
+   "article": 7,
+   "held_by": "bukhari desk"
+  },
+  "msg-a8-brief.md": {
+   "article": 8,
+   "held_by": "bukhari desk"
+  },
+  "msg-a8-pack.md": {
+   "article": 8,
+   "held_by": "bukhari desk"
+  }
+ }
 }
