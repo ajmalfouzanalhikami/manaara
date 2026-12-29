@@ -2467,6 +2467,13 @@ if (flatNoRefs.length) {
   for (const p of flatNoRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
   throw new Error(`${flatNoRefs.length} page(s) carry flattened sources that nothing renders`);
 }
+/* The third shape of the same fault: the sources written as an italic line in the
+   body ("*ഉറവിടം: ...*"), which the renderer drops, so the page cites and shows
+   nothing. Counted here while 73 pages still carry it; this becomes a throw the
+   moment the count reaches zero, the way the flattened keys did. */
+const ITALIC_SOURCE = /(^|\n)[ \t]*\*+[^*\n]*ഉറവിട/;
+const italicNoRefs = pages.filter((p) => ITALIC_SOURCE.test(p.body || '') && !/(^|\n):::refs\b/.test(p.body || ''));
+if (!SKIP_GUARD) console.log(`refs: ${italicNoRefs.length} page(s) carry an italic source line and no refs block`);
 if (missingRefs.length) {
   console.error(`\nFAIL: ${missingRefs.length} page(s) carry sources in frontmatter and no :::refs block, so the citations never reach the page.`);
   for (const p of missingRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
