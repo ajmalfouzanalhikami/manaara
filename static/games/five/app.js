@@ -157,7 +157,7 @@ function parents() {
         <div class="row"><button class="quiet" id="open">${State.open ? 'ക്രമത്തിൽ തുറക്കൂ' : 'എല്ലാ കളിയും തുറക്കൂ'}</button>
         <button class="quiet" id="reset">നക്ഷത്രം മായ്ക്കൂ</button></div></section>
       <section><h2>ഓരോ കളിയും എന്ത് പഠിപ്പിക്കുന്നു</h2>
-        ${GAMES.map(g => `<p><b>${g.title}</b> — ${g.teach}<br><small>ഇല്ലാത്തത്: ${g.notTeach}</small></p>`).join('')}
+        ${GAMES.map(g => `<p><b>${g.title}</b> — ${g.teach}<br><small>ഇല്ലാത്തത്: ${g.notTeach}</small>${g.source ? `<br><small class="src">അടിസ്ഥാനം: ${g.source}</small>` : ''}</p>`).join('')}
       </section>
       <section><h2>ശബ്ദം</h2>
         <p>അറബി വാക്കുകൾ ഉപകരണത്തിന്റെ സ്വന്തം അറബി ശബ്ദത്തിൽ കേൾക്കും. ഖുർആൻ എപ്പോഴും മഹ്മൂദ് ഖലീൽ അൽ-ഹുസരി വായിക്കുന്നതു തന്നെ; അതിന് ഇന്റർനെറ്റ് വേണം. ചൈം മാത്രം കേൾക്കേണ്ടതില്ലെങ്കിൽ ഇവിടെ നിർത്താം.</p>
