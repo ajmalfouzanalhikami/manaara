@@ -405,14 +405,96 @@
    "title": "സമൂഹം",
    "short": "സമൂഹം",
    "desc": "സാമൂഹിക വിഷയങ്ങൾ: കുടുംബം, സമൂഹം, ആചാരങ്ങൾ, അവയോട് ഇസ്‌ലാമിന്റെ നിലപാട് എന്താണ്.",
-   "intro": "സാമൂഹിക വിഷയങ്ങൾ."
+   "intro": "സാമൂഹിക വിഷയങ്ങൾ.",
+   "groups": [
+    {
+     "key": "aarogyam",
+     "title": "ആരോഗ്യം",
+     "slugs": [
+      "covid-19-anchu-varshangal",
+      "hiv-bhayappeduthunna-kanakkukal",
+      "nisaramano-pukavali",
+      "rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham",
+      "veluppikkan-visham"
+     ]
+    },
+    {
+     "key": "apakadam",
+     "title": "അപകടവും സുരക്ഷയും",
+     "slugs": [
+      "aanayum-padakkavum-jeevanedukkumbol",
+      "apakadangal-aavarthikkathirikkan",
+      "jeevanedukkunna-vanyamrugangal",
+      "padanayathra-pariharangal"
+     ]
+    },
+    {
+     "key": "aaghosham",
+     "title": "ആഘോഷങ്ങൾ",
+     "slugs": [
+      "eedil-mulakkunna-mrugasneham",
+      "puthuvarshathil-kandathu",
+      "vishuvum-matetharatvavum"
+     ]
+    },
+    {
+     "key": "kudumbam",
+     "title": "കുടുംബവും വിവാഹവും",
+     "slugs": [
+      "vivaham-oru-kadam-akumbol",
+      "bandham-cherkkal"
+     ]
+    },
+    {
+     "key": "jeevitham",
+     "title": "ജീവിതവും മരണവും",
+     "slugs": [
+      "avasanikkatha-athmahatyakal"
+     ]
+    },
+    {
+     "key": "pothu",
+     "title": "പൊതുവായത്",
+     "slugs": [
+      "ayalkkaran-te-avakasham",
+      "pothusthalam-shuchithwam"
+     ]
+    }
+   ]
   },
   {
    "dir": "rashtreeyam",
    "title": "രാഷ്ട്രീയം",
    "short": "രാഷ്ട്രീയം",
    "desc": "രാഷ്ട്രീയ വിഷയങ്ങൾ: നിയമങ്ങൾ, ഭരണം, തിരഞ്ഞെടുപ്പ്, ഇസ്‌ലാമിക നിലപാട്, ലളിതമായ വിശദീകരണത്തിൽ.",
-   "intro": "രാഷ്ട്രീയ വിഷയങ്ങൾ."
+   "intro": "രാഷ്ട്രീയ വിഷയങ്ങൾ.",
+   "groups": [
+    {
+     "key": "bharana-ghatana",
+     "title": "ഭരണഘടന",
+     "slugs": [
+      "baranaghatanayum-mathavishwasavum",
+      "maulikavakasham-hanikkappedumbol",
+      "suprem-court-upadeshangal"
+     ]
+    },
+    {
+     "key": "bharana-neethi",
+     "title": "ഭരണവും നീതിയും",
+     "slugs": [
+      "bharana-neethi",
+      "shura-koodiyalochanam",
+      "karar-palikkam"
+     ]
+    },
+    {
+     "key": "nyoonapaksham",
+     "title": "ന്യൂനപക്ഷം",
+     "slugs": [
+      "waqf-niyamathinu-sesham"
+     ]
+    }
+   ]
   },
   {
    "dir": "lokam",
