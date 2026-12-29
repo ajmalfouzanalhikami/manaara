@@ -22,28 +22,28 @@
      "key": "niyamam",
      "title": "നിയമവും ശിക്ഷകളും",
      "slugs": [
-            "sword",
-            "apostasy",
-            "slavery",
-            "hudud",
-            "pork",
-            "images",
-            "halal-food-samshayangal",
-            "jizya",
-            "dhimma",
-            "kai-murikkal",
-            "kall-eriyal",
-            "mathanindha",
-            "hudud-inn",
-            "jihad",
-            "manushyavakasham",
-            "veppatti",
-            "matham-maattam-nirodhicho",
-            "sangeetham-vilakkunnuvo",
-            "yuddha-thadavukar",
-            "janadhipathyam",
-            "sthree-vidyabhyasam"
-          ]
+      "sword",
+      "apostasy",
+      "slavery",
+      "hudud",
+      "pork",
+      "images",
+      "halal-food-samshayangal",
+      "jizya",
+      "dhimma",
+      "kai-murikkal",
+      "kall-eriyal",
+      "mathanindha",
+      "hudud-inn",
+      "jihad",
+      "manushyavakasham",
+      "veppatti",
+      "matham-maattam-nirodhicho",
+      "sangeetham-vilakkunnuvo",
+      "yuddha-thadavukar",
+      "janadhipathyam",
+      "sthree-vidyabhyasam"
+     ]
     },
     {
      "key": "sthree",
@@ -528,12 +528,20 @@
      "key": "hindutva",
      "title": "ഹിന്ദുത്വ രാഷ്ട്രീയം",
      "slugs": [
-            "shuddhivadavum-muslimgalum",
-            "govu-samrakshanam-rashtreeyam",
-            "aradhana-sthalangale-kurichu-rashtram",
-            "bengalile-pashukkazhcha",
-            "ramakshetra-prasangam-swadiquali-thangal"
-          ]
+      "shuddhivadavum-muslimgalum",
+      "govu-samrakshanam-rashtreeyam",
+      "aradhana-sthalangale-kurichu-rashtram",
+      "bengalile-pashukkazhcha",
+      "ramakshetra-prasangam-swadiquali-thangal"
+     ]
+    },
+    {
+     "key": "kerala-rashtreeyam",
+     "title": "കേരള രാഷ്ട്രീയം",
+     "slugs": [
+      "maanaveeyam-veethi-maanava-virudhamo",
+      "janakshemam-bharanam"
+     ]
     },
     {
      "key": "bharana-neethi",
