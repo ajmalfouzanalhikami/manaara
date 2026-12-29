@@ -248,6 +248,16 @@
     "ref": "അബ്റസു അത്ത്വുഊനിൽ മുആസ്വിറ ഫിൽ ജാമിഇസ്സ്വഹീഹ് ലിൽ ബുഖാരി. അബ്ദുർറഹ്മാൻ ബിൻ അബ്ദിൽ അസീസ് അൽ-അഖ്ൽ. മർകസുന്നുഖബ് അൽ-ഇൽമിയ്യ, പേജ് 4, 5.",
     "brief": "brief-bukhari-a7.md",
     "status": "unseen"
+   },
+   {
+    "ref": "ഖുർആൻ അസ്-സ്വഫ്ഫ് 61:8",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "coverage desk",
+     "date": "2026-12-29",
+     "edition": "data/quran-full.json - സൈറ്റിന്റെ ഖുർആൻ ടെക്സ്റ്റും മലയാള പരിഭാഷയും; പേജ് 61:8 പ്രദർശിപ്പിക്കുന്നു, refs അത് ഉദ്ധരിച്ചിരുന്നില്ല"
+    }
    }
   ],
   "samakalika/hindu-muslim-maithri": [
@@ -359,6 +369,18 @@
     "ref": "ബുഖാരി 2731 (അതേ റിപ്പോർട്ട് മറ്റൊരു പരമ്പരയിൽ: 2732)",
     "brief": "",
     "status": "unowned"
+   }
+  ],
+  "rashtreeyam/baranaghatanayum-mathavishwasavum": [
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:58",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "coverage desk",
+     "date": "2026-12-29",
+     "edition": "data/quran-full.json - സൈറ്റിന്റെ ഖുർആൻ ടെക്സ്റ്റും മലയാള പരിഭാഷയും; പേജ് 4:58 പ്രദർശിപ്പിക്കുന്നു, refs അത് ഉദ്ധരിച്ചിരുന്നില്ല"
+    }
    }
   ]
  }
