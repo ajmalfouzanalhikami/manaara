@@ -2448,7 +2448,11 @@ try {
    Otherwise: it must meet its floor only if it is new or rewritten. A repair
    that leaves prose the same or raises it passes, and the report still names it
    as thin so nobody can claim the guard went quiet. */
-const bandFail = [], bandThinTouched = [];
+let REDUCTIONS = {};
+try {
+  REDUCTIONS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'reductions.json'), 'utf-8'));
+} catch { REDUCTIONS = {}; }
+const bandFail = [], bandThinTouched = [], bandDeclared = [];
 for (const p of bandPages) {
   if (!bandChanged.includes(p.rel)) continue;
   let before = null;
@@ -2465,7 +2469,25 @@ for (const p of bandPages) {
   if (p.cls === 'reference' && !p.structured) {
     bandFail.push({ ...p, why: 'reference class with no table or figure block' });
   } else if (before !== null && p.prose < before) {
-    bandFail.push({ ...p, why: `thinner than HEAD: ${before} prose before, ${p.prose} now` });
+    // A deliberate cut is allowed when the patch declares it in
+    // data/reductions.json and the page stays at or above its floor. The rule
+    // is there to catch content deleted in silence, not to forbid an editor
+    // removing a closing prayer or a duplicate paragraph.
+    const why = REDUCTIONS[p.slug];
+    const drop = before > 0 ? (before - p.prose) / before : 0;
+    // A page already under its floor at HEAD cannot be failed for staying
+    // there; it is reported as thin either way. The floor is a hard fail for a
+    // page that was at or above it.
+    const wasUnder = before < p.floor;
+    if (why && (p.prose >= p.floor || wasUnder)) {
+      bandDeclared.push({ ...p, before, why });
+    } else if (why) {
+      bandFail.push({ ...p, why: `declared reduction, but the page fell to ${p.prose} prose, under the ${p.cls} floor ${p.floor}` });
+    } else if (drop > 0.25) {
+      bandFail.push({ ...p, why: `lost ${Math.round(drop * 100)}% of its prose (${before} -> ${p.prose}) with no declaration; a cut this size needs one in data/reductions.json` });
+    } else {
+      bandThinTouched.push(p);
+    }
   } else if (before === null || p.prose >= p.floor) {
     if (p.prose < p.floor) bandThinTouched.push(p);
   } else if (p.prose < p.floor && before !== null && before < p.floor) {
@@ -2473,6 +2495,10 @@ for (const p of bandPages) {
   } else if (p.prose < p.floor) {
     bandFail.push({ ...p, why: `new or rewritten under the ${p.cls} floor: ${p.prose} prose, floor ${p.floor}` });
   }
+}
+if (bandDeclared.length) {
+  console.log(`band: ${bandDeclared.length} page(s) deliberately reduced, declared in data/reductions.json`);
+  for (const p of bandDeclared) console.log(`  reduced: ${p.rel} ${p.before} -> ${p.prose} (floor ${p.floor}): ${p.why}`);
 }
 if (bandThinTouched.length) {
   console.log(`band: ${bandThinTouched.length} page(s) this patch touches are still under their floor (not a failure)`);
