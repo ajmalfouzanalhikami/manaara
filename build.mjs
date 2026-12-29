@@ -2418,6 +2418,11 @@ for (const s of SECTIONS) {
     bandPages.push({ rel: `content/${s.dir}/${f}`, section: s.dir, slug, cls, prose, floor: BAND_FLOOR[cls], structured });
   }
 }
+if (process.env.BAND_DUMP) {
+  fs.writeFileSync(process.env.BAND_DUMP,
+    'section,slug,class,prose,floor,under\n' +
+    bandPages.map((p) => [p.section, p.slug, p.cls, p.prose, p.floor, p.prose < p.floor ? 1 : 0].join(',')).join('\n') + '\n');
+}
 const bandUnder = bandPages.filter((p) => p.prose < p.floor);
 if (bandUnder.length) {
   const bySection = {};
