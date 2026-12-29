@@ -2428,6 +2428,63 @@ for (const [from, to] of REDIRECTS) {
 const absTarget = (from, to) => new URL(to, `https://x.invalid/${from}/`).pathname;
 write('_redirects', REDIRECTS.map(([from, to]) => `/${from}/ ${absTarget(from, to)} 301\n/${from} ${absTarget(from, to)} 301`).join('\n') + '\n');
 write('.nojekyll', '');
+/* ---------- report guard ----------
+   A page that attributes a claim to a report, a news story, a survey or a census
+   says something a reader can go and check. If it names no report, the reader
+   finds nothing to check, and the claim sits there looking sourced because it
+   says "reports say". Three pages were found that way on 2026-12-29; behind two
+   of them the numbers were wrong too, and the missing name was the smaller half
+   of the fault. So: a page that attributes a claim to a report has to name it.
+   The baseline holds the pages that already did this before the guard existed.
+   They are cleaned as they are touched, not in a sweep; a page not in the
+   baseline that attributes a claim to a report without naming one fails the
+   build. Rebuild the baseline with `node build.mjs --write-report-baseline` in
+   the same commit as a deliberate new entry. */
+const REPORT_BASELINE_FILE = 'docs/report-baseline.json';
+{
+  /* A claim attributed to someone outside the page. Kitabs, scholars and hadith
+     are not this guard's business; reports, news, surveys and official figures
+     are, because those are what a reader expects to be able to open. */
+  /* Two lessons in one line. Stems, not words: റിപ്പോർട്ട് / റിപ്പോർട്ടുകൾ /
+     റിപ്പോർട്ടിൽ are one thing, and a rule that knows only the nominative singular
+     reads the others as absence - the mistake made four times on 2026-12-29 with
+     citation shapes. And a word is not a sense: in this site റിപ്പോർട്ട് is mostly
+     a hadith narration, not a news report, so a bare റിപ്പോർട്ട് would flag every
+     hadith page on the site. What marks a claim about the world outside is a media
+     or official word, or a report tied to a year. */
+  const ATTRIB = /(സർവേ|സെൻസസ്|ഏജൻസി|അധികൃത|മാധ്യമ|പത്ര(?:ത്തിൽ|\s*റിപ്പോർട്ട)|(?:19|20)\d{2}[^\n]{0,40}(?:റിപ്പോർട്ട|വാർത്ത)|(?:റിപ്പോർട്ട|വാർത്ത)[^\n]{0,40}(?:19|20)\d{2})/;
+  /* What counts as naming one: an outlet, a date, a headline, or a link. */
+  const NAMED = /(https?:\/\/|റിപ്പോർട്ട|വാർത്ത|സർവേ|പത്ര|ഏജൻസി|സെൻസസ്)/;
+  const key = (p) => `${p.section || 'pages'}/${p.srcFile}`;
+  /* Only the page's source material counts, never its prose: a page whose body
+     says "reports say" and whose refs are empty has not named a report just by
+     using the word in a sentence. */
+  const refsOf = (p) => {
+    const b = p.body || '';
+    const fences = (b.match(/:::refs[\s\S]*?:::/g) || []).join('\n');
+    const m = b.match(/\n#{1,6}\s*[^\n]*(?:ഉറവിട|അവലംബ|സ്രോതസ്സ|ഗ്രന്ഥസൂചി|റഫറൻസ്)[^\n]*\n([\s\S]*)$/);
+    return [(p.sources || []).join('\n'), fences, m ? m[1] : ''].join('\n');
+  };
+  const live = pages.filter((p) => !REDIRECT_SET.has(`${p.section || ''}/${p.slug}`));
+  const attributing = live.filter((p) => ATTRIB.test(p.body || ''));
+  const named = attributing.filter((p) => NAMED.test(refsOf(p)));
+  const current = Object.fromEntries(attributing.map((p) => [key(p), NAMED.test(refsOf(p)) ? 'names' : 'silent']));
+  if (process.argv.includes('--write-report-baseline')) {
+    fs.mkdirSync('docs', { recursive: true });
+    fs.writeFileSync(REPORT_BASELINE_FILE, JSON.stringify(current, null, 1) + '\n');
+    console.log(`reports: baseline written, ${attributing.length} page(s) attribute a claim to a report, ${named.length} name one`);
+  } else if (!process.env.SKIP_GUARD) {
+    let baseline = {};
+    if (fs.existsSync(REPORT_BASELINE_FILE)) baseline = JSON.parse(fs.readFileSync(REPORT_BASELINE_FILE, 'utf8'));
+    console.log(`reports: ${attributing.length} page(s) attribute a claim to a report, ${named.length} of those name the report`);
+    const fresh = attributing.filter((p) => baseline[key(p)] === undefined && !NAMED.test(refsOf(p)));
+    for (const p of fresh.slice(0, 40)) console.log(`  - new claim with no report named: ${key(p)}`);
+    if (fresh.length) {
+      console.error(`\nFAIL: ${fresh.length} page(s) attribute a claim to a report and name none, and none of them are in the baseline.`);
+      throw new Error(`${fresh.length} page(s) attribute a claim to a report without naming it`);
+    }
+  }
+}
 /* a page this build did not write is a page that no longer exists: a renamed
    slug, a deleted duplicate, a section that moved. Leaving it in dist serves
    an orphan and lies to QA, so it goes. */
