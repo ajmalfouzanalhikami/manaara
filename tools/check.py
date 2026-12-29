@@ -11,7 +11,10 @@ from the current directory, or from /workspace/manaara-repo if run elsewhere).
 
 Checks per page:
   - frontmatter is valid JSON, slug matches the filename
-  - every > V:s:a fence exists in data/quran-full.json
+  - every verse a page shows exists in data/quran-full.json, whether it is
+    written as a > V:s:a blockquote or as a :::ayah directive (both shapes are
+    in use: 188 pages use :::ayah, and a check that knew only the blockquote
+    read those pages as showing nothing)
   - every > H:key fence exists in data/hadith.json
   - a :::refs fence exists and every line starts with "- "
   - no verse in the refs that the body never uses, and no verse used in the
@@ -32,6 +35,24 @@ def load():
     sys.exit('cannot find data/quran-full.json — run from the repo root')
 
 VERSES, HADITHS = load()
+
+AYAH_DIRECTIVE = re.compile(r'^:::[ \t]*ayah\b[^\n]*', re.M)
+
+def body_verses(body):
+    """Every verse the page shows, in either shape the site uses.
+
+    > V:2:255 is the blockquote fence. :::ayah <sura name> 2:255 is the
+    directive, and build.mjs reads its reference with the same pattern: the
+    first digits:digits on the line. A check that knows only one shape reports
+    the other as a page showing nothing.
+    """
+    out = [(int(a), int(b)) for a, b in re.findall(r'>\s*V:(\d+):(\d+)', body)]
+    for line in AYAH_DIRECTIVE.findall(body):
+        m = re.search(r'(\d+)\s*[:\uff1a]\s*(\d+)', line)
+        if m:
+            out.append((int(m.group(1)), int(m.group(2))))
+    return out
+
 
 def check(p):
     s = open(p, encoding='utf-8').read()
@@ -57,8 +78,8 @@ def check(p):
         errs.append('title/desc contains സലഫി')
     if '\ufdfa' in title_bits:
         errs.append('title/desc contains the ﷺ ligature')
-    for a, b in re.findall(r'>\s*V:(\d+):(\d+)', body):
-        if (int(a), int(b)) not in VERSES:
+    for a, b in body_verses(body):
+        if (a, b) not in VERSES:
             errs.append(f'verse {a}:{b} is not in data/quran-full.json')
     for k in re.findall(r'>\s*H:([a-z]+\d+)', body):
         if k not in HADITHS:
@@ -73,10 +94,11 @@ def check(p):
                 errs.append(f'refs line does not start with "- ": {line[:50]}')
             refs.append(line)
     joined = ' '.join(refs)
+    shown = body_verses(body)
     for a, b in re.findall(r'ഖുർആൻ (\d+):(\d+)', joined):
-        if not re.search(rf'>\s*V:{a}:{b}\b', body):
+        if (int(a), int(b)) not in shown:
             errs.append(f'refs cite {a}:{b} but the body never uses it')
-    for a, b in re.findall(r'>\s*V:(\d+):(\d+)', body):
+    for a, b in shown:
         if f'{a}:{b}' not in joined:
             errs.append(f'body uses {a}:{b} but the refs omit it')
     return errs
