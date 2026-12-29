@@ -268,6 +268,30 @@ function assignMeta(list, sectionTitleOf, subLabelOf) {
 const EMDASH_LOG = [];
 const TITLE_SUFFIXED = [];   /* pages whose title the build made unique */
 const DESC_NUMBERED = [];    /* pages whose description took a (n) counter */
+/* The arabi lessons repeat their own title as the body's first line, so every
+   lesson printed its title twice: once from the template, once from the body
+   with a visible hash in front of it. Stripped in the renderer rather than in
+   seventy pages. Only a heading that says the same thing as the frontmatter
+   title is stripped; a heading that says something else is a real first
+   section and stays. Counted on every build, because this is a fault that
+   passes every guard. */
+const STRIPPED_TITLES = [];
+const plainHead = (s) => String(s || '').replace(/[\u200c\u200d]/g, '').replace(/\s+/g, ' ').trim();
+function stripDupTitle(body, title, name) {
+  const m = body.match(/^\s*#{1,6}[ \t]+(.+?)[ \t]*\r?\n/);
+  if (!m) return body;
+  const head = plainHead(m[1]);
+  const full = plainHead(title);
+  /* A lesson title often carries its Arabic gloss in brackets while the body
+     heading does not: "പാഠം 75: പരസ്പരം ചെയ്യൽ" under "പാഠം 75: പരസ്പരം ചെയ്യൽ
+     (تَفَاعَلَ)". That is the same title line, so it goes too. Anything else
+     that differs stays, because it may be a real first section. */
+  const sameLine = head === full || (full.startsWith(head) && /^[\s]*[\(\[]/.test(full.slice(head.length)));
+  if (!sameLine) return body;
+  STRIPPED_TITLES.push(name);
+  return body.slice(m[0].length).replace(/^\s*\n/, '');
+}
+
 function dedashLine(line) {
   const listItem = /^\s*(?:[-*+]|\d+[.)])\s+/.test(line);
   let out = line.replace(/[ \t]*\u2014[ \t]*/g, () => (listItem ? ': ' : ', '));
@@ -300,7 +324,7 @@ for (const s of SECTIONS) {
     for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
       if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `${s.dir}/${meta.slug || f}:${k}`);
     }
-    pages.push({ ...meta, body: dedash(body, `${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, kind: 'article' });
+    pages.push({ ...meta, body: stripDupTitle(dedash(body, `${s.dir}/${meta.slug || f}`), meta.title, `${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, kind: 'article' });
   }
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
@@ -309,7 +333,7 @@ for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
   for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
     if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `pages/${meta.slug || f}:${k}`);
   }
-  pages.push({ ...meta, body: dedash(body, `pages/${meta.slug || f}`), section: null, srcFile: f, kind: 'page' });
+  pages.push({ ...meta, body: stripDupTitle(dedash(body, `pages/${meta.slug || f}`), meta.title, `pages/${meta.slug || f}`), section: null, srcFile: f, kind: 'page' });
 }
 
 /* ---------- content guards: a page that would sort into nothing fails the build ---------- */
@@ -1393,7 +1417,7 @@ const KIDS_SRC = path.join(ROOT, 'content-kids');
 const kidsPages = fs.existsSync(KIDS_SRC)
   ? fs.readdirSync(KIDS_SRC).filter((f) => f.endsWith('.md')).map((f) => {
       const { meta, body } = parseFile(path.join(KIDS_SRC, f));
-      return { ...meta, body: dedash(body, `kids/${meta.slug || f}`), section: 'kids', kind: 'article' };
+      return { ...meta, body: stripDupTitle(dedash(body, `kids/${meta.slug || f}`), meta.title, `kids/${meta.slug || f}`), section: 'kids', kind: 'article' };
     }).sort((a, b) => (a.order ?? 99) - (b.order ?? 99))
   : [];
 const kidsBySlug = new Map();
@@ -2429,6 +2453,7 @@ const guardCounts = { pages: 0, names: 0, addresses: 0 };
 const SKIP_GUARD = !!process.env.SKIP_GUARD;
 
 /* ---------- the citation guard prints its count, then fails ---------- */
+if (!SKIP_GUARD) console.log(`titles: ${STRIPPED_TITLES.length} page(s) repeated their own title as the first line, stripped`);
 if (!SKIP_GUARD) console.log(`citations: ${BAD_CITATIONS.length} line(s) that would render as literal text instead of a verse or a hadith`);
 if (BAD_CITATIONS.length) throw new Error(`${BAD_CITATIONS.length} citation line(s) render as literal text:\n  ` + BAD_CITATIONS.slice(0, 40).join('\n  '));
 
