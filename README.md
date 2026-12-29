@@ -101,6 +101,16 @@ A reference that is not in the data fails the build.
 - A scholar's words are quoted exactly, with book and page. Paraphrase is never presented as a quotation; unverified explanations are listed under "വിശദീകരണത്തിന്" with the book name only.
 - Malayalam is translated by meaning, not word for word.
 
+## A named report is a report opened
+
+A page may not attribute a claim to a named report, and may not carry a figure of any kind, until someone has opened the report itself and matched the claim against it, sentence against sentence. Not the headline, not a search-result snippet, not another page's summary of it. The report.
+
+Why this rule exists, in one afternoon's work. Three samooham pages were found to say more than their sources did. Two of them named no report at all, so the obvious repair was to name one; the names turned out to be the smaller half of the problem. Behind one name the report gave a share that had risen while the page said a count had risen. Behind another, the two events the page paired on a single day were three weeks apart, and one of the two was not a death at all. Both pages had been live for days with a right-sounding sentence and a wrong fact inside it.
+
+- A missing name is a hole a reader can see. A wrong number behind a right name is a hole nobody sees until someone checks.
+- A number on a page is checked by nothing unless someone checks it. If a figure is in the page, it must be the figure in the report, with the report's date and headline in the refs and its URL in a Malayalam-labelled link.
+- The order of the work is the rule: open the report, write the sentence from it, then name it.
+
 ## The URL comes from the slug
 
 A page's address is its `slug` field. Never its filename, never its directory.
