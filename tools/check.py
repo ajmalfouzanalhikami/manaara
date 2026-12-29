@@ -19,7 +19,7 @@ Checks per page:
   - a :::refs fence exists and every line starts with "- "
   - no verse in the refs that the body never uses, and no verse used in the
     body that the refs omit  (the defect that makes a page look sourced)
-  - no സലഫി, no ﷺ ligature in the title, seoTitle or desc (body not policed)
+  - no സലഫി, no ﷺ ligature in the title, seoTitle, desc or description (body not policed)
 Exit code 1 if any page fails.
 """
 import json, os, re, sys
@@ -71,7 +71,7 @@ def check(p):
     slug = os.path.basename(p)[:-3]
     if j.get('slug') != slug:
         errs.append(f"slug '{j.get('slug')}' does not match filename '{slug}'")
-    title_bits = ' '.join(str(j.get(k, '')) for k in ('title', 'seoTitle', 'desc'))
+    title_bits = ' '.join(str(j.get(k, '')) for k in ('title', 'seoTitle', 'desc', 'description'))
     # A word, not a stem. 'സലഫിന്റെ' is the ordinary genitive ("of the salaf")
     # and is not the label; a plain substring test flags every inflection of it.
     if re.search(r'(?<!\w)സലഫി(?:യ്യ)?(?!\w)', title_bits):
