@@ -11,15 +11,12 @@ aashayangal/sirath	1
 aashayangal/ubudiyya	1
 aashayangal/ummath	1
 aqeeda/aqeedayil-madhyamargam	3
-aqeeda/ashariyya-maturidiyya	3
 aqeeda/auliyakal-karamath	2
 aqeeda/bidath-athirukal	2
 aqeeda/dua-aradhana	1
 aqeeda/ezhupathimoonnu-vibhagam	1
-aqeeda/ibn-taymiyya	10
 aqeeda/ikhlas-aqeeda	2
 aqeeda/iman-vakkinum-pravarthiyum	2
-aqeeda/islam-iman-ihsan	1
 aqeeda/jinnum-sihrum	3
 aqeeda/khabarukalum-pallikalum	1
 aqeeda/shirk-valuthum-cheruthum	2
@@ -48,7 +45,6 @@ sthree/vidhavakal	1
 sthree/vidya-joli	2
 sthree/vivaham-mump	1
 sthree/zakath-swarnam	1
-granthalayam/quran-vijnanangal	5
 adab/adab-enthu	1
 adab/athithi-satkaram	1
 adab/ayalkkar	1

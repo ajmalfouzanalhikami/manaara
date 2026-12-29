@@ -146,6 +146,11 @@ def check(p):
         for line in r.group(1).strip().split('\n'):
             if not line.startswith('- '):
                 errs.append(f'refs line does not start with "- ": {line[:50]}')
+            # A line that stops at a comma or a colon is a citation that was
+            # never finished: it names something and says nothing about it, and
+            # it passes every other rule because it starts with "- ".
+            if line.rstrip().endswith((',', ':', ';')):
+                errs.append(f'refs line looks unfinished (ends with "{line.rstrip()[-1]}"): {line[:60]}')
             refs.append(line)
     joined = ' '.join(refs)
     shown = body_verses(body)
