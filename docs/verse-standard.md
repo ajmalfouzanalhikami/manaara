@@ -25,3 +25,19 @@ data, and any inline body a desk supplies is compared and then dropped.
 Where a body differs, `tools/strip-ayah-bodies.py` drops it so the page renders
 the data, and logs the case to `docs/ayah-bodies-stripped.txt`. A verse block
 that opens twice or closes twice fails the build (`checkFences` in `build.mjs`).
+
+## When a verse may be shown
+
+A verse may be shown for one of two reasons: it carries the claim, or it is the
+primary account of an event the page narrates. The sentence introducing it must
+make clear which. A verse that does neither is removed.
+
+The second reason is the one that gets lost. A page can argue a point without
+the verse that tells the story the page is telling, and still owe that verse to
+the reader: it is the Quran's own account of the moment, not evidence for the
+argument. Such a verse is introduced as exactly that, so a reader is never left
+to guess whether a quotation is the proof or the record.
+
+This is also the test the refs block is held to. A verse named in the refs and
+shown nowhere on the page is a fault whether the body once quoted it or never
+did, and the fence check reports it as refs-without-verse.

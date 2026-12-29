@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { stepRow } from './figs.mjs';
 import { execSync } from 'node:child_process';
+import { guardFences } from './tools/fence-guard.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
@@ -337,7 +338,7 @@ for (const s of SECTIONS) {
     for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
       if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `${s.dir}/${meta.slug || f}:${k}`);
     }
-    pages.push({ ...meta, body: stripDupTitle(dedash(body, `${s.dir}/${meta.slug || f}`), meta.title, `${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, kind: 'article' });
+    pages.push({ ...meta, body: stripDupTitle(dedash(body, `${s.dir}/${meta.slug || f}`), meta.title, `${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, file: path.join(dir, f), kind: 'article' });
   }
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
@@ -346,7 +347,7 @@ for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
   for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
     if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `pages/${meta.slug || f}:${k}`);
   }
-  pages.push({ ...meta, body: stripDupTitle(dedash(body, `pages/${meta.slug || f}`), meta.title, `pages/${meta.slug || f}`), section: null, srcFile: f, kind: 'page' });
+  pages.push({ ...meta, body: stripDupTitle(dedash(body, `pages/${meta.slug || f}`), meta.title, `pages/${meta.slug || f}`), section: null, srcFile: f, file: path.join(pagesDir, f), kind: 'page' });
 }
 
 /* ---------- content guards: a page that would sort into nothing fails the build ---------- */
@@ -1480,7 +1481,7 @@ const KIDS_SRC = path.join(ROOT, 'content-kids');
 const kidsPages = fs.existsSync(KIDS_SRC)
   ? fs.readdirSync(KIDS_SRC).filter((f) => f.endsWith('.md')).map((f) => {
       const { meta, body } = parseFile(path.join(KIDS_SRC, f));
-      return { ...meta, body: stripDupTitle(dedash(body, `kids/${meta.slug || f}`), meta.title, `kids/${meta.slug || f}`), section: 'kids', kind: 'article' };
+      return { ...meta, body: stripDupTitle(dedash(body, `kids/${meta.slug || f}`), meta.title, `kids/${meta.slug || f}`), section: 'kids', srcFile: f, file: path.join(KIDS_SRC, f), kind: 'article' };
     }).sort((a, b) => (a.order ?? 99) - (b.order ?? 99))
   : [];
 const kidsBySlug = new Map();
@@ -2488,7 +2489,7 @@ if (bandFail.length) {
 const HELD = new Set(TREE.filter((t) => !NUM.has(t.dir)).flatMap((t) => [t.dir, ...(t.subs || [])]));
 const INTERNAL = new Set(['adab/elements-demo', 'parichayam']);
 /* redirect stubs: old source-marked URLs that must never appear in the sitemap */
-const REDIRECTS = [['rashtreeyam/ramakshetra-prasangam-swadiquali-thangal', '../aradhana-sthalangale-kurichu-rashtram/'], ['rashtreeyam/abdulrahiminte-mochanam-vivadangal', '../rajyam-paurane-vittukodukkumbol/'], ['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'],
+const REDIRECTS = [['mahasin/tawhid-simple', '../tawhid/'], ['rashtreeyam/ramakshetra-prasangam-swadiquali-thangal', '../aradhana-sthalangale-kurichu-rashtram/'], ['rashtreeyam/abdulrahiminte-mochanam-vivadangal', '../rajyam-paurane-vittukodukkumbol/'], ['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'],
  ['marupadi/jihad-2026-12-28', '../jihad/'], ['marupadi/triple-talaq-2017-08-22', '../triple-talaq/'], ['marupadi/women-masjid-2026-12-28', '../women-masjid/'], ['marupadi/women-status-2026-12-28', '../women-status/'],
  ['marupadi/foreign-funding', '../../keralam/foreign-funding-2021-09-13/'],
  ['marupadi/parinamam', '../../aqeeda/parinamavadam/'],
@@ -3031,4 +3032,21 @@ for (const [where, n] of heavy) console.log(`  - heavy: ${where} ${n} dash(es)`)
 console.log(`meta: ${TITLE_SUFFIXED.length} title(s) made unique by a suffix, ${DESC_NUMBERED.length} description(s) given a counter`);
 for (const t of TITLE_SUFFIXED) console.log(`  - title suffixed: ${t}`);
 for (const t of DESC_NUMBERED) console.log(`  - description numbered: ${t}`);
+/* ---------- fence guard ---------- */
+/* The mechanical faults the nightly sweep used to clean up: a verse shown but not
+   listed in the fence, a sources array that disagrees with the fence, an em dash,
+   the ligature without its ZWNJ, an empty fence, a duplicated fence, sources with
+   no fence, and a fence with no sources. Pages that carry one today are listed
+   with their codes in data/fence-baseline.json, so this refuses only a page whose
+   fault is new: the class cannot grow, and it shrinks as pages are fixed and their
+   entries come out of the baseline. Judgement faults are not here on purpose:
+   whether a verse reaches the reader is measured on dist/, not on markdown. */
+const fenceEntries = pages.filter(notRedirect).map((p) => ({ slug: p.slug, file: p.file, body: p.body, sources: p.sources }));
+const fenceViolations = guardFences(fenceEntries, path.join(ROOT, 'data/fence-baseline.json'));
+if (!SKIP_GUARD) console.log(`fences: checked ${fenceEntries.length} page(s), ${fenceViolations.length} fault(s) not in the baseline`);
+if (fenceViolations.length) {
+  console.error(`\nFAIL: ${fenceViolations.length} fence fault(s) that data/fence-baseline.json does not record.`);
+  for (const v of fenceViolations.slice(0, 40)) console.error('  -', v.slug, v.code);
+  throw new Error(`${fenceViolations.length} new fence fault(s): fix them, or the page does not ship`);
+}
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
