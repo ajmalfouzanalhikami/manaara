@@ -292,6 +292,18 @@ function stripDupTitle(body, title, name) {
   return body.slice(m[0].length).replace(/^\s*\n/, '');
 }
 
+
+/* Arabic written in a page, set apart. A verse or a hadith that comes from the
+   data already renders as a figure; Arabic written into the prose used to come
+   out as a plain paragraph, no direction, no Arabic face, and read as running
+   text. A block counts as Arabic only when it carries Arabic and no Malayalam
+   and no Latin at all: one Malayalam word, even a gloss in brackets, keeps it a
+   Malayalam paragraph, because a mixed block set right-to-left is unreadable. */
+const AR_ONLY = /[\u0600-\u06ff]/;
+const ML_ANY = /[\u0d00-\u0d7f]/;
+const LATIN_ANY = /[A-Za-z]/;
+const arabicOnly = (t) => AR_ONLY.test(t) && !ML_ANY.test(t) && !LATIN_ANY.test(t);
+
 function dedashLine(line) {
   const listItem = /^\s*(?:[-*+]|\d+[.)])\s+/.test(line);
   let out = line.replace(/[ \t]*\u2014[ \t]*/g, () => (listItem ? ': ' : ', '));
@@ -913,17 +925,18 @@ function renderBlocks(md, page, state = { toc: [] }) {
       i += 2;
       const rows = [];
       while (i < lines.length && /^\|/.test(lines[i])) { rows.push(split(lines[i])); i++; }
-      const th = head.map((c) => `<th>${inline(c, page)}</th>`).join('');
-      const tb = rows.map((r) => `<tr>${head.map((_, k) => `<td>${inline(r[k] || '', page)}</td>`).join('')}</tr>`).join('');
+      const cell = (tag, c) => (arabicOnly(c) ? `<${tag} class="ar" lang="ar" dir="rtl">${inline(c, page)}</${tag}>` : `<${tag}>${inline(c, page)}</${tag}>`);
+      const th = head.map((c) => cell('th', c)).join('');
+      const tb = rows.map((r) => `<tr>${head.map((_, k) => cell('td', r[k] || '')).join('')}</tr>`).join('');
       out.push(`<div class="table-wrap"><table><thead><tr>${th}</tr></thead><tbody>${tb}</tbody></table></div>`);
       continue;
     }
-    if (/^###\s/.test(line)) { out.push(`<h3>${inline(line.slice(4), page)}</h3>`); i++; continue; }
+    if (/^###\s/.test(line)) { const t = line.slice(4); out.push(arabicOnly(t) ? `<h3 class="ar" lang="ar" dir="rtl">${inline(t, page)}</h3>` : `<h3>${inline(t, page)}</h3>`); i++; continue; }
     if (/^##\s/.test(line)) {
       const text = line.slice(3);
       const n = state.toc.length + 1;
       state.toc.push({ id: `sec-${n}`, text });
-      out.push(`<h2 id="sec-${n}">${inline(text, page)}</h2>`);
+      out.push(arabicOnly(text) ? `<h2 id="sec-${n}" class="ar" lang="ar" dir="rtl">${inline(text, page)}</h2>` : `<h2 id="sec-${n}">${inline(text, page)}</h2>`);
       i++;
       continue;
     }
@@ -954,25 +967,31 @@ function renderBlocks(md, page, state = { toc: [] }) {
           }${src.length ? `<figcaption>${src.map((t) => inline(t, page)).join(' · ')}</figcaption>` : ''}</figure>`
         );
       } else {
-        out.push(`<blockquote><p>${inline(buf.join(' '), page)}</p></blockquote>`);
+        const qt = buf.join(' ');
+        out.push(arabicOnly(qt)
+          ? `<blockquote class="ar" lang="ar" dir="rtl"><p>${inline(qt, page)}</p></blockquote>`
+          : `<blockquote><p>${inline(qt, page)}</p></blockquote>`);
       }
       continue;
     }
     if (/^[-*]\s/.test(line)) {
       const items = [];
       while (i < lines.length && /^[-*]\s/.test(lines[i])) { items.push(lines[i].replace(/^[-*]\s/, '')); i++; }
-      out.push(`<ul>${items.map((t) => `<li>${inline(t, page)}</li>`).join('')}</ul>`);
+      out.push(`<ul>${items.map((t) => (arabicOnly(t) ? `<li class="ar" lang="ar" dir="rtl">${inline(t, page)}</li>` : `<li>${inline(t, page)}</li>`)).join('')}</ul>`);
       continue;
     }
     if (/^\d+\.\s/.test(line)) {
       const items = [];
       while (i < lines.length && /^\d+\.\s/.test(lines[i])) { items.push(lines[i].replace(/^\d+\.\s/, '')); i++; }
-      out.push(`<ol>${items.map((t) => `<li>${inline(t, page)}</li>`).join('')}</ol>`);
+      out.push(`<ol>${items.map((t) => (arabicOnly(t) ? `<li class="ar" lang="ar" dir="rtl">${inline(t, page)}</li>` : `<li>${inline(t, page)}</li>`)).join('')}</ol>`);
       continue;
     }
     const buf = [];
     while (i < lines.length && !startsBlock(lines[i])) { buf.push(lines[i]); i++; }
-    out.push(`<p>${inline(buf.join(' '), page)}</p>`);
+    {
+      const text = buf.join(' ');
+      out.push(arabicOnly(text) ? `<p class="ar" lang="ar" dir="rtl">${inline(text, page)}</p>` : `<p>${inline(text, page)}</p>`);
+    }
   }
   return out.join('\n');
 }
