@@ -155,6 +155,10 @@ hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
 /* quotes */
 figure.quote{margin:1.7em 0;padding:18px 20px 14px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
 figure.quote .ar{font-family:var(--font-ar);font-size:1.55rem;line-height:2.05;text-align:right;margin:0 0 .7em;color:var(--ink)}
+/* Arabic written in the page, set apart by the build: the same face, size and
+   alignment the verse figures use, so a reader meets one Arabic on the site. */
+p.ar,li.ar,td.ar,th.ar,h2.ar,h3.ar,blockquote.ar>p{font-family:var(--font-ar);font-size:1.55rem;line-height:2.05;text-align:right;margin:0 0 .7em;color:var(--ink)}
+blockquote.ar{margin:0 0 .9em;padding:0;border:0;background:none}
 figure.quote .ml{margin:0;color:var(--ink-2)}
 figure.quote figcaption{font-family:var(--font-head);font-size:.9rem;color:var(--ink-2);margin-top:.8em;letter-spacing:.01em}
 blockquote{margin:1.6em 0;padding-inline-start:16px;border-inline-start:2px solid var(--line-strong);color:var(--ink-2)}
@@ -848,6 +852,7 @@ input,select,textarea{font-size:16px} /* stops iOS zoom-on-focus */
   .quiz{padding:1.1rem .95rem 1.2rem}
   figure.quote{padding:14px 15px 12px}
   figure.quote .ar{font-size:1.38rem}
+  p.ar,li.ar,td.ar,th.ar,h2.ar,h3.ar,blockquote.ar>p{font-size:1.38rem}
   .ayah-ar{font-size:1.3rem}
   .dua-card .ar{font-size:1.35rem}
   .timeline{padding-left:1.1rem}
