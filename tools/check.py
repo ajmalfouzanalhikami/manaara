@@ -37,6 +37,18 @@ def load():
 VERSES, HADITHS = load()
 
 
+def _surah_names():
+    for root in ('.', '/workspace/manaara-repo'):
+        q = os.path.join(root, 'data/quran-full.json')
+        if os.path.exists(q):
+            suras = json.load(open(q, encoding='utf-8')).get('suras', [])
+            return [x['name_ml'] for x in suras if x.get('name_ml')]
+    return []
+
+
+SURAH_NAMES = _surah_names()
+
+
 def surah_names():
     """Every Malayalam spelling of a surah name the tree uses."""
     names = set()
@@ -68,11 +80,40 @@ def body_verses(body):
     first digits:digits on the line. A check that knows only one shape reports
     the other as a page showing nothing.
     """
-    out = [(int(a), int(b)) for a, b in re.findall(r'>\s*V:(\d+):(\d+)', body)]
+    out = [(int(a), int(b)) for a, b in re.findall(r'>+\s*V:(\d+):(\d+)', body)]
     for line in AYAH_DIRECTIVE.findall(body):
         m = re.search(r'(\d+)\s*[:\uff1a]\s*(\d+)', line)
         if m:
             out.append((int(m.group(1)), int(m.group(2))))
+    # The older convention: the Arabic set as a paragraph or a blockquote, its
+    # Malayalam translation under it, and the surah and verse on a short caption
+    # line ("അന്നിസാഅ് 4:58", or "> അന്നിസാഅ് 4:58" inside a quote block). Read it
+    # from the caption: a caption counts only when Arabic sits above it, only
+    # outside the refs fence, and once per caption, so a lesson table of Arabic
+    # examples above one caption cannot fence the same verse several times.
+    lines = body.split('\n')
+    infence = False
+    for i, line in enumerate(lines):
+        raw = line.strip()
+        if raw.startswith(':::refs'):
+            infence = True
+            continue
+        if raw == ':::':
+            infence = False
+            continue
+        if infence or not raw:
+            continue
+        t = raw.lstrip('>').strip()
+        if not t or t.startswith(('-', ':::', '|', '#')):
+            continue
+        if not ('സൂറ' in t or 'അധ്യായം' in t or (len(t) < 45 and re.search(r'\d+:\d+', t) and any(n in t for n in SURAH_NAMES))):
+            continue
+        if not re.search(r'\d+:\d+', t):
+            continue
+        if not any(re.search(r'[\u0600-\u06ff]', lines[k]) for k in range(max(0, i - 6), i)):
+            continue
+        for a, b in re.findall(r'(\d+):(\d+)', t):
+            out.append((int(a), int(b)))
     return out
 
 
