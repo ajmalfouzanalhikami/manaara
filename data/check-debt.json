@@ -1,12 +1,15 @@
 {
- "generated_at": "2026-12-29T19:55:47+03:00",
+ "generated_at": "2026-12-29T19:56:08+03:00",
  "pages_checked": 1253,
  "pages_pass": 864,
  "pages_fail": 389,
  "classes": {
-  "no refs fence": 281,
   "refs cite a verse the body omits": 271,
+  "Arabic in body, no refs fence": 162,
   "verse in body, not in refs": 118,
+  "no refs fence (no scriptural claim)": 73,
+  "Arabic blockquote outside a fence": 47,
+  "verse reference in body, no refs fence": 46,
   "same verse fenced twice": 2,
   "ligature in title/desc": 2,
   "slug mismatch": 1,
@@ -15,7 +18,7 @@
  "pages": {
   "content/mathangal/ahlulkitab.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -29,7 +32,7 @@
   ],
   "content/mathangal/avishwasam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -67,7 +70,7 @@
   ],
   "content/mathangal/buddhism.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -77,7 +80,7 @@
   ],
   "content/mathangal/cristhumatam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -99,7 +102,7 @@
   ],
   "content/mathangal/hindumatham.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -129,8 +132,12 @@
   ],
   "content/mathangal/mathangal-ella-mathangalum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "9 unfenced Arabic blockquote(s)"
    }
   ],
   "content/mathangal/thrithwam.md": [
@@ -189,11 +196,15 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 13:14 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "6 unfenced Arabic blockquote(s)"
    }
   ],
   "content/mathangal/yahoodam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -215,7 +226,7 @@
   ],
   "content/adab/elements-demo.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -227,25 +238,25 @@
   ],
   "content/sthree/aarthavam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/aarthavathil-namaskaram-nompu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/aarthavathil-palliyum-quranum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/aarthavavum-dhampathyavum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -255,37 +266,41 @@
   ],
   "content/sthree/adhan-iqamah.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/aisha-pandithyam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/ananthara-ohari.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/ananthara-svathu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/aqiqa-peru.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/aradhana-overview.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -317,25 +332,25 @@
   ],
   "content/sthree/asma.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/balyavivaham.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/chodyotharam-shudhi.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/dawa-sthree-samoohathil.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -355,19 +370,19 @@
   ],
   "content/sthree/eid-takbir.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/fathima.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/garbha-prasavam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -399,13 +414,17 @@
   ],
   "content/sthree/hadana.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/hajj-sthree.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -425,25 +444,29 @@
   ],
   "content/sthree/isthihal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/itikaf.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/janabayum-ghuslum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/jim-kayikam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -455,13 +478,13 @@
   ],
   "content/sthree/jumuah-jamaath.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/karar-nibandhanakal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -489,32 +512,40 @@
   ],
   "content/sthree/khadija.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/khatna.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/khawla-bint-thalaba.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/khula-talaq.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/kootathi-avakasham.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/kuttikal-quran-padippikkal.md": [
@@ -553,7 +584,7 @@
   ],
   "content/sthree/mahr.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -563,19 +594,23 @@
   ],
   "content/sthree/mahram-bandhangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/mahram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/manasika-arogyam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -595,7 +630,7 @@
   ],
   "content/sthree/marayude-athirukal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -637,13 +672,13 @@
   ],
   "content/sthree/medina-masjid-sthreekal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/mishritha-jolisthalam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -659,19 +694,23 @@
   ],
   "content/sthree/mulayoottal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/nafaqa.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/namaskaram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -695,62 +734,70 @@
   ],
   "content/sthree/nikah-karar.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/nirbandhitha-vivaham.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/nusaybah.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/online-padanam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/online-sannidhyam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/padhana-thadassangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/padhanam-pala-vazhikal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/penkuttikalude-vidya.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/punarvivaham.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/qada-namaskaram-nombu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/quran-chinta-sthree.md": [
@@ -773,13 +820,13 @@
   ],
   "content/sthree/reading-paths.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/rogiyude-namaskaram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -815,13 +862,13 @@
   ],
   "content/sthree/safar.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sahabiyat-dawa.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -841,31 +888,35 @@
   ],
   "content/sthree/sahabiyat-vivaham.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sakshikal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sakshyam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/samakalika-chodyangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/shudhi-enthu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -875,8 +926,12 @@
   ],
   "content/sthree/shudhi-lakshanangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/social-media-suraksha.md": [
@@ -907,37 +962,41 @@
   ],
   "content/sthree/souneriya-chikilsakal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sthree-joliyidathu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sthree-samrambhakathwam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sthree-suraksha.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sthreeyude-namaskaram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/sthreeyude-sthanam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -975,56 +1034,72 @@
   ],
   "content/sthree/sthreeyum-kudumbavum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sthreeyum-samayavum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sthreeyum-social-media.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/sumayyah.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/svantham-sampadyam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/tahajjud-duha.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/talaq-nadapadikal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/talaq-vibhagangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/tayammum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/sthree/tracker.md": [
@@ -1053,25 +1128,25 @@
   ],
   "content/sthree/ummu-salamah.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/ummu-waraqa.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/vasthradharanam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/vasthram-kuttikal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -1083,31 +1158,31 @@
   ],
   "content/sthree/vidhavakal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/vidya-abhyasam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/vidya-joli.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/vidyasala-videsham.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/vivaham-kudumbam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -1123,7 +1198,7 @@
   ],
   "content/sthree/vivaham-sthanam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -1133,13 +1208,13 @@
   ],
   "content/sthree/vivaham-thayyareduppu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/wali.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -1149,13 +1224,13 @@
   ],
   "content/sthree/walima.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/sthree/witr.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -1185,17 +1260,21 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 75:23 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/vibhagangal/sufi-islam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/pages/parichayam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -1207,6 +1286,10 @@
    {
     "rule": "verse in body, not in refs",
     "detail": "body uses 2:195 but the refs omit it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/samooham/padanayathra-pariharangal.md": [
@@ -1217,6 +1300,10 @@
    {
     "rule": "verse in body, not in refs",
     "detail": "body uses 2:195 but the refs omit it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/samooham/puthuvarshathil-kandathu.md": [
@@ -1249,6 +1336,10 @@
    {
     "rule": "verse in body, not in refs",
     "detail": "body uses 17:23 but the refs omit it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/samooham/vishuvum-matetharatvavum.md": [
@@ -1381,61 +1472,61 @@
   ],
   "content/hadees/hadees-charitram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/hadees/hadees-granthangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/hadees/hadees-isnad.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/hadees/hadees-mawdu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/hadees/hadees-padanam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/hadees/hadees-tharangangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/granthalayam/aqeeda.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/granthalayam/arabi-tazkiya.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/granthalayam/fiqh.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/granthalayam/hadees.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -1445,19 +1536,19 @@
     "detail": "slug 'quran-vijnanangal' does not match filename 'quran'"
    },
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/granthalayam/tarikh.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/adisthanangal/granthangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -1495,7 +1586,7 @@
   ],
   "content/adisthanangal/iman.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -1509,7 +1600,7 @@
   ],
   "content/adisthanangal/islam-enthu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -1523,7 +1614,7 @@
   ],
   "content/adisthanangal/malakukal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -1551,7 +1642,7 @@
   ],
   "content/adisthanangal/puthiya-muslim.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -1587,6 +1678,10 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 57:3 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "3 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/allahuvinte-namangalum-viseshanangalum.md": [
@@ -1597,60 +1692,92 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 42:11 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/aqeedayil-madhyamargam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/ashariyya-maturidiyya.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/aqeeda/auliyakal-karamath.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/bidath-athirukal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/dua-aradhana.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "4 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/ezhupathimoonnu-vibhagam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/ibn-taymiyya.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/aqeeda/ikhlas-aqeeda.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/iman-vakkinum-pravarthiyum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/iman-vishwasam.md": [
@@ -1665,32 +1792,44 @@
     "detail": "title/desc contains the ﷺ ligature"
    },
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/aqeeda/jinnum-sihrum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/karahath.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/aqeeda/khabarukalum-pallikalum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/shirk-valuthum-cheruthum.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "3 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/sunnath-pinthudaral.md": [
@@ -1699,14 +1838,22 @@
     "detail": "title/desc contains the ﷺ ligature"
    },
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/tawakkul-aqeeda.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/tawassul.md": [
@@ -1717,185 +1864,193 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 17:57 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/aqeeda/tawhid-vibhagangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "3 unfenced Arabic blockquote(s)"
    }
   ],
   "content/samakalika/birthday.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/cinema.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/digital-photo.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/influencer.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/insurance.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/ivf.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/lottery.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/music-streaming.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/mutual-fund.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/new-year.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/office-namaskaram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/onam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/online-business.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/online-trading.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/organ-donation.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/painting.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/pension.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/plastic-surgery.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/share-market.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/smoking.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/social-media.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/surrogacy.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/tattoo.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/tax.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/vaccine.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/valentines.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/vehicle-loan.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/visa-citizenship.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/samakalika/youtube.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -1911,7 +2066,7 @@
   ],
   "content/tarikh/baghdad.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -1927,7 +2082,7 @@
   ],
   "content/tarikh/birmingham-quran.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -1943,7 +2098,7 @@
   ],
   "content/tarikh/hijrah-calendar.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -2017,13 +2172,13 @@
   ],
   "content/tarikh/tarikh-abbasid.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-al-andalus.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -2039,31 +2194,31 @@
   ],
   "content/tarikh/tarikh-arabic-grammar.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-cordoba.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-damascus.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-fatimid.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-hadith-criticism.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -2079,43 +2234,43 @@
   ],
   "content/tarikh/tarikh-islamic-medicine.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-mamluk.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-ottoman.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-sanaa-palimpsest.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-umayyad.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/tarikh-uthmani-codex.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/tarikh/usul-fiqh-history.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -2127,31 +2282,31 @@
   ],
   "content/marupadi/annisa-4-34.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/marupadi/hadees-eecha.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/marupadi/hadees-karinjeerakam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/marupadi/hadees-ottaka-moothram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/marupadi/hadees-palli.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -2173,7 +2328,7 @@
   ],
   "content/marupadi/jazeerathul-arab-bahishkaram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -2181,6 +2336,10 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 33:59 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/marupadi/randu-sthree-oru-purushano.md": [
@@ -2207,7 +2366,7 @@
   ],
   "content/marupadi/sthree-adhikaram.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2221,7 +2380,7 @@
   ],
   "content/marupadi/sthree-adikkal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2231,13 +2390,13 @@
   ],
   "content/marupadi/sthree-anukaranam.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/marupadi/sthree-krishi.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2251,13 +2410,13 @@
   ],
   "content/marupadi/sthree-nombu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/marupadi/sthree-sakshi.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2267,13 +2426,13 @@
   ],
   "content/marupadi/sthree-suvarna.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/marupadi/sthree-vivaham.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2287,7 +2446,7 @@
   ],
   "content/marupadi/sthree-yathra.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2297,7 +2456,7 @@
   ],
   "content/marupadi/streekk-pakuthi-swath.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
@@ -2305,6 +2464,10 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 58:1 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/marupadi/umma-makal-sahodari-sthanam.md": [
@@ -2315,6 +2478,10 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 2:187 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "3 unfenced Arabic blockquote(s)"
    }
   ],
   "content/fiqh/bank-deposit.md": [
@@ -2337,6 +2504,10 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 2:279 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/fiqh/fiqh-amanath.md": [
@@ -2637,6 +2808,10 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 31:6 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/fiqh/fiqh-tahajjud.md": [
@@ -2755,6 +2930,10 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 5:90 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/fiqh/maqasid-shariah-academic.md": [
@@ -2771,6 +2950,10 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 2:184 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "1 unfenced Arabic blockquote(s)"
    }
   ],
   "content/fiqh/tavana-vilppana.md": [
@@ -2801,7 +2984,7 @@
   ],
   "content/mahasin/animal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2811,7 +2994,7 @@
   ],
   "content/mahasin/neighbour.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2821,7 +3004,7 @@
   ],
   "content/mahasin/sabr.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2839,7 +3022,7 @@
   ],
   "content/mahasin/shukr.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2871,11 +3054,15 @@
    {
     "rule": "refs cite a verse the body omits",
     "detail": "refs cite 51:56 but the body never uses it"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "3 unfenced Arabic blockquote(s)"
    }
   ],
   "content/mahasin/wage.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2901,7 +3088,7 @@
   ],
   "content/mahasin/weak-mercy.md": [
    {
-    "rule": "no refs fence",
+    "rule": "verse reference in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2923,61 +3110,65 @@
   ],
   "content/arabi/arabi-bahuvachanangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-moonnu-koottam-vakukal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-nighandu.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-01.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-02.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
+   },
+   {
+    "rule": "Arabic blockquote outside a fence",
+    "detail": "2 unfenced Arabic blockquote(s)"
    }
   ],
   "content/arabi/arabi-patham-03.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-04.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-05.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-06.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-07.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2987,7 +3178,7 @@
   ],
   "content/arabi/arabi-patham-08.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    },
    {
@@ -2997,355 +3188,355 @@
   ],
   "content/arabi/arabi-patham-09.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-10.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-11.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-12.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-13.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-14.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-15.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-16.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-17.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-18.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-19.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-20.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-21.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-22.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-23.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-24.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-25.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-26.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-27.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-28.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-29.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-30.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-31.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-32.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-33.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-34.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-35.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-36.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-37.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-38.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-39.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-40.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-41.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-42.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-43.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-44.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-45.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-46.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-47.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-48.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-49.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-50.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-51.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-52.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-53.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-54.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-55.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-56.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-57.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-58.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-59.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-60.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-61.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-62.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-63.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-64.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-65.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-66.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-67.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -3369,25 +3560,25 @@
   ],
   "content/arabi/arabi-patham-69.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-70.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-71.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-patham-72.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
@@ -3455,37 +3646,37 @@
   ],
   "content/arabi/arabi-sankhyakal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-sarvvanamangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/arabi-uppasargangal.md": [
    {
-    "rule": "no refs fence",
+    "rule": "no refs fence (no scriptural claim)",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/patham-1-01.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/patham-1-02.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
   "content/arabi/patham-1-03.md": [
    {
-    "rule": "no refs fence",
+    "rule": "Arabic in body, no refs fence",
     "detail": "no :::refs fence"
    }
   ],
