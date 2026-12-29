@@ -2415,6 +2415,7 @@ const REDIRECTS = [['rashtreeyam/ramakshetra-prasangam-swadiquali-thangal', '../
  ['tarikh/tarikh-bayt-al-hikma', '../bayt-al-hikma/'],
  ['tarikh/tarikh-bukhari', '../bukhari/'],
  ['aqeeda/sufi-islam', '../../vibhagangal/sufi-islam/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/'], ['namaskaram-samayam', '../'], ['adisthanangal/tawba-adisthanangal', '../tawba-thirike-varam/'], ['sthree/aarthavam-adisthanam', '../aarthavam/'], ['sthree/sthreeyude-hajj', '../hajj-sthree/'], ['sthree/vidyabhyasam', '../vidya-abhyasam/'], ['samooham/covid-19-anchu-varshangal', '../kovid-vitttechu-poyathu/'], ['samooham/aanayum-padakkavum-jeevanedukkumbol', '../aanayum-padakkavum-aaranu-vila-nalkunnathu/'],
+ ['samooham/apakadangal-aavarthikkathirikkan', '../padanayathra-pariharangal/'],
  ['rashtreeyam/janakshemam-bharanam', '../bharana-neethi/']]
 const REDIRECT_SET = new Set(REDIRECTS.map(([from]) => from));
 const pageByUrl = new Map(pages.map((p) => [urlOf(p), p]));
