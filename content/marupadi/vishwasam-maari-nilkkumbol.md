@@ -1,5 +1,5 @@
 ---
-{"title": "വിശ്വാസം കാരണം മാറി നിൽക്കുമ്പോൾ ആളുകൾ എന്ത് വിചാരിക്കും?", "slug": "vishwasam-maari-nilkkumbol", "desc": "ഒരു ആഘോഷത്തിൽ മദ്യം ഉണ്ടെങ്കിൽ ഒരു വിശ്വാസി എന്ത് ചെയ്യണം, മറ്റുള്ളവർ എന്ത് വിചാരിക്കും എന്ന ഭയം എങ്ങനെ മറികടക്കണം.", "seoTitle": "വിശ്വാസം കാരണം മാറി നിൽക്കുമ്പോൾ ആളുകൾ എന്ത് വിചാരിക്കും?", "updated": "2026-12-29", "sources": ["ഹദീസ് ദുറാർ", "റോയിട്ടേഴ്സ്, 2022 ജനുവരി 17, \"Cummins wins Ashes and hearts with Khawaja gesture\"", "എബിസി ന്യൂസ്, 2022 ജനുവരി 17, \"Why Australia's cricket team stopped their Ashes' celebrations after popping champagne\""]}
+{"title": "വിശ്വാസം കാരണം മാറി നിൽക്കുമ്പോൾ ആളുകൾ എന്ത് വിചാരിക്കും?", "slug": "vishwasam-maari-nilkkumbol", "desc": "ഒരു ആഘോഷത്തിൽ മദ്യം ഉണ്ടെങ്കിൽ ഒരു വിശ്വാസി എന്ത് ചെയ്യണം, മറ്റുള്ളവർ എന്ത് വിചാരിക്കും എന്ന ഭയം എങ്ങനെ മറികടക്കണം.", "seoTitle": "വിശ്വാസം കാരണം മാറി നിൽക്കുമ്പോൾ ആളുകൾ എന്ത് വിചാരിക്കും?", "updated": "2026-12-29", "sources": ["റോയിട്ടേഴ്സ്, 2022 ജനുവരി 17, \"Cummins wins Ashes and hearts with Khawaja gesture\"", "എബിസി ന്യൂസ്, 2022 ജനുവരി 17, \"Why Australia's cricket team stopped their Ashes' celebrations after popping champagne\""]}
 ---
 :::answer
 മാറി നിൽക്കുക, ബഹളമില്ലാതെ. മദ്യമുള്ള ആഘോഷത്തിൽ നിന്ന് ഒഴിവാകുന്നത് മറ്റുള്ളവർ എന്ത് വിചാരിക്കും എന്ന ഭയം കൊണ്ട് വിട്ടുകളയരുത്. ഉസ്മാൻ ഖവാജ ഒരു വാക്ക് പോലും പറയാതെ മാറി നിന്നു; ആരെയും ഉപദേശിച്ചില്ല, കുറ്റപ്പെടുത്തിയില്ല. അല്ലാഹുവിന് വേണ്ടി വിടുന്നത് നഷ്ടമാകുന്നില്ല.
@@ -82,6 +82,5 @@
 :::refs
 - റോയിട്ടേഴ്സ്, 2022 ജനുവരി 17, "Cummins wins Ashes and hearts with Khawaja gesture": [വാർത്ത കാണുക](https://www.reuters.com/lifestyle/sports/cummins-wins-ashes-hearts-with-khawaja-gesture-2022-01-17/)
 - എബിസി ന്യൂസ്, 2022 ജനുവരി 17, "Why Australia's cricket team stopped their Ashes' celebrations after popping champagne": [വാർത്ത കാണുക](https://www.abc.net.au/news/2022-01-17/why-australias-cricket-team-stopped-ashes-celebration/100761016)
-- ഹദീസ് ദുറാർ
 :::
 
