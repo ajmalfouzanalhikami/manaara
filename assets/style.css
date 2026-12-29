@@ -514,7 +514,7 @@ a:hover{text-decoration-thickness:2px}
 .sn-c{font-size:.75rem;color:var(--ink-2)}
 .tr-sec{margin:0 0 2rem;padding-bottom:1.2rem;border-bottom:1px solid var(--line)}
 .tr-sec h2{font-size:1.3rem;margin:0 0 .2rem}
-.tr-sec h2 a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.tr-sec h2 a{display:inline-flex;align-items:center;min-height:48px;min-width:48px}
 .tr-n{display:inline-block;min-width:1.6em;font-size:.8rem;color:var(--gold);font-variant-numeric:tabular-nums}
 .tr-count{font-size:.8rem;color:var(--ink-2);font-weight:400}
 .tr-desc{color:var(--ink-2);font-size:.95rem;margin:.2rem 0 .7rem}
@@ -542,7 +542,7 @@ a:hover{text-decoration-thickness:2px}
 .d-list > li > a{display:flex;gap:10px;align-items:baseline;padding:9px 4px;font-family:var(--font-head);font-size:1rem;border-radius:8px}
 .d-n{color:var(--gold);font-size:.82rem;min-width:1.2em}
 .d-subs{list-style:none;margin:0 0 6px;padding:0 0 0 1.9em;display:grid;gap:1px}
-.d-subs a{display:flex;align-items:center;min-height:44px;min-width:44px;padding:6px 4px;font-size:.94rem;color:var(--ink-2)}
+.d-subs a{display:flex;align-items:center;min-height:48px;min-width:48px;padding:6px 4px;font-size:.94rem;color:var(--ink-2)}
 .d-all{margin:10px 0 2px}
 @media (max-width:759px){
   .nav{display:none}
@@ -725,16 +725,16 @@ mark.band{background:linear-gradient(180deg,transparent 50%,color-mix(in srgb,va
 .crumbs a::after,.s-nav a::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-width:100%;min-height:44px;width:44px;height:44px}
 /* header controls: 44 tall, the row grows to fit */
 .a.brand,.btn,.font-dec,.font-inc,.theme-btn,.menu-btn{min-height:44px;display:inline-flex;align-items:center}
-.foot a,.s-note a,.other-secs a,.s-list a{min-height:44px;display:inline-flex;align-items:center}
+.foot a,.s-note a,.other-secs a,.s-list a{min-height:48px;min-width:48px;display:inline-flex;align-items:center}
 .crumbs a{padding-block:.35rem}
 .foot a,.s-note a{padding-block:.25rem;display:inline-block}
 .brand{min-height:44px;display:inline-flex;align-items:center}
-.foot a,.foot li a,.other-secs a,.sec-grid a,.tree a,.s-list a{min-height:44px;display:inline-flex;align-items:center}
+.foot a,.foot li a,.other-secs a,.sec-grid a,.tree a,.s-list a{min-height:48px;min-width:48px;display:inline-flex;align-items:center}
 
 /* footer + section links: real containers, 44 tall */
-.site-foot a{min-height:44px;display:inline-flex;align-items:center}
+.site-foot a{min-height:48px;min-width:48px;display:inline-flex;align-items:center}
 .site-foot ul{gap:.15rem}
-.other-secs li a,.other-secs a{min-height:44px;display:inline-flex;align-items:center}
+.other-secs li a,.other-secs a{min-height:48px;min-width:48px;display:inline-flex;align-items:center}
 /* icon buttons: 44 wide, glyph unmoved */
 .font-dec,.font-inc,.theme-btn{min-width:44px;justify-content:center}
 .crumbs a{padding-block:.5rem}
@@ -792,8 +792,8 @@ code{overflow-wrap:anywhere}
 .font-dec,.font-inc{display:inline-flex;align-items:center;justify-content:center}
 .theme-btn{width:44px;height:44px}
 .nav a{display:inline-flex;align-items:center;min-height:40px}
-.d-list > li > a{min-height:44px;align-items:center}
-.d-subs a{display:flex;align-items:center;min-height:44px;min-width:44px}
+.d-list > li > a{min-height:48px;min-width:48px;align-items:center}
+.d-subs a{display:flex;align-items:center;min-height:48px;min-width:48px}
 .site-foot ul a{display:inline-flex;align-items:center;min-height:36px}
 .sec-card li a{padding-block:11px}
 .story-list a,.sura-list a,.lesson-list a,.tr-subs a{min-height:44px;align-items:center}
@@ -909,3 +909,5 @@ input,select,textarea{font-size:16px} /* stops iOS zoom-on-focus */
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .about-logo img{background:#F7F3EB}}
 html[data-theme="dark"] .about-logo img{background:#F7F3EB}
 
+
+.d-list a,.d-subs a,.d-all a{display:flex;align-items:center;min-height:48px;min-width:48px}
