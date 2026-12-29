@@ -3444,4 +3444,11 @@ if (provResult.fresh.length) {
   }
   console.log(`output: ${pages.length} page(s) checked for placeholders, stray fence markers and figure translations, 0 fault(s) not in the baseline`);
 }
+/* Hand-written apps that are not content pages. `static/` is not deployed by the
+   Pages build, so anything a reader must reach from the site is copied into dist/ here.
+   Copied last, after every check, because these files are not content pages. */
+for (const dir of ['games']) {
+  const src = path.join(ROOT, 'static', dir);
+  if (fs.existsSync(src)) fs.cpSync(src, path.join(DIST, dir), { recursive: true });
+}
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
