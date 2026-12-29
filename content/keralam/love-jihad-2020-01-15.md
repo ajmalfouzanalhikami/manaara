@@ -92,16 +92,6 @@ rows:
 
 പക്ഷേ ഒരു മതത്തിന്റെ പേരിൽ ഒരു സമുദായത്തെ മുഴുവൻ കുറ്റവാളിയാക്കുന്നത് നീതിയല്ല.
 
-## സ്രോതസ്സുകൾ
-
-- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 16 (സിനഡ് പ്രമേയം): https://indianexpress.com/article/india/christian-women-lured-into-is-trap-kerala-church-6218692/
-- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 17 (സിനഡ് പ്രസ്താവനയും സർക്കാരിന്റെ നിലപാടും): https://theprint.in/india/syro-malabar-church-says-love-jihad-a-threat-in-kerala-govt-says-it-doesnt-exist/351174/
-- പോലീസ് മേധാവിയുടെ പ്രസ്താവന റിപ്പോർട്ട്, 2020 ജനുവരി 18: https://www.deccanchronicle.com/nation/current-affairs/180120/no-cases-of-love-jihad-in-kerala-dgp-lokanath-behera.html
-- ലോക്സഭാ മറുപടി റിപ്പോർട്ട്, 2020 ഫെബ്രുവരി 4: https://www.hindustantimes.com/india-news/no-case-of-love-jihad-in-kerala-centre-tells-parliament/story-dQHAMLCBvkBcgoQJbtxF1L.html
-- ഹൈക്കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2017 ഒക്ടോബർ 19: https://www.livelaw.in/every-case-inter-religious-marriage-cant-termed-either-love-jihad-ghar-wapsi-kerala-hc
-- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 16 (ദേശീയ കമ്മീഷൻ റിപ്പോർട്ട് ആവശ്യപ്പെട്ടത്): https://www.thehindu.com/news/national/kerala/ncm-seeks-police-report-on-love-jihad/article30579187.ece
-- ഖുർആൻ: അൽ-ബഖറ 2:256, അൽ-മാഇദ 5:5
-
 ## പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ
 
 **ലവ് ജിഹാദ് ഇസ്ലാമിന്റെ ഭാഗമാണോ?**
@@ -115,3 +105,19 @@ rows:
 
 **ഒരു കേസ് ഉണ്ടെങ്കിൽ എന്ത് ചെയ്യണം?**
 പോലീസിൽ പരാതി നൽകുക, തെളിവോടെ. ഒരു സമുദായത്തെ മൊത്തം സംശയിക്കുന്നത് ആ പരാതിയെ സഹായിക്കുന്നില്ല.
+
+## ആരോപണം, അതിന്റെ ഏറ്റവും നല്ല രൂപത്തിൽ
+
+2020 ജനുവരി 15ന് എറണാകുളത്ത് ചേർന്ന സീറോ മലബാർ സഭയുടെ സിനഡ് ഒരു പ്രമേയം പാസാക്കി. സഭയുടെ വാർത്താക്കുറിപ്പിൽ ഇങ്ങനെ പറഞ്ഞു: "കേരളത്തിൽ ക്രിസ്ത്യൻ യുവതികളെ ലക്ഷ്യമിട്ട് ലവ് ജിഹാദ് നടക്കുന്നത് യാഥാർത്ഥ്യമാണ്. ഐഎസിൽ ചേർന്ന 21 പേരിൽ പകുതിയും ക്രിസ്തുമതത്തിൽനിന്ന് മാറിയവരായിരുന്നു. അത് നമുക്ക് കണ്ണുതുറപ്പിക്കേണ്ട കാര്യമാണ്." ക്രിസ്ത്യൻ പെൺകുട്ടികൾ കെണിയിൽപ്പെട്ട് പീഡനത്തിനും ഭീഷണിക്കും വിധേയരായി മതം മാറേണ്ടി വന്ന സംഭവങ്ങൾ വെളിച്ചത്തുവന്നിട്ടുണ്ടെന്നും, അവയിൽ പോലീസ് നടപടിയെടുത്തിട്ടില്ലെന്നും സിനഡ് ആരോപിച്ചു. ഇത് മതപരമായ കാര്യമല്ല, നിയമവ്യവസ്ഥയുടെ പ്രശ്നമാണെന്ന് കാണണമെന്ന് സഭ സർക്കാരിനോട് ആവശ്യപ്പെട്ടു. ചില സ്ഥലങ്ങളിൽ ക്രിസ്ത്യൻ പെൺകുട്ടികൾ ലവ് ജിഹാദിന്റെ പേരിൽ കൊല്ലപ്പെടുന്ന സാഹചര്യമുണ്ടെന്നും സിനഡ് പറഞ്ഞു.
+
+ഇത് സാധാരണ ആരോപണമല്ല. മക്കളെക്കുറിച്ചുള്ള ആകുലതയിൽനിന്നാണ് ഒരു സഭയുടെ പരമോന്നത സമിതി ഇത് പറയുന്നത്. അതിനാൽ ഗൗരവത്തോടെ തന്നെ മറുപടി പറയണം.
+
+## സ്രോതസ്സുകൾ
+
+- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 16 (സിനഡ് പ്രമേയം): https://indianexpress.com/article/india/christian-women-lured-into-is-trap-kerala-church-6218692/
+- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 17 (സിനഡ് പ്രസ്താവനയും സർക്കാരിന്റെ നിലപാടും): https://theprint.in/india/syro-malabar-church-says-love-jihad-a-threat-in-kerala-govt-says-it-doesnt-exist/351174/
+- പോലീസ് മേധാവിയുടെ പ്രസ്താവന റിപ്പോർട്ട്, 2020 ജനുവരി 18: https://www.deccanchronicle.com/nation/current-affairs/180120/no-cases-of-love-jihad-in-kerala-dgp-lokanath-behera.html
+- ലോക്സഭാ മറുപടി റിപ്പോർട്ട്, 2020 ഫെബ്രുവരി 4: https://www.hindustantimes.com/india-news/no-case-of-love-jihad-in-kerala-centre-tells-parliament/story-dQHAMLCBvkBcgoQJbtxF1L.html
+- ഹൈക്കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2017 ഒക്ടോബർ 19: https://www.livelaw.in/every-case-inter-religious-marriage-cant-termed-either-love-jihad-ghar-wapsi-kerala-hc
+- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 16 (ദേശീയ കമ്മീഷൻ റിപ്പോർട്ട് ആവശ്യപ്പെട്ടത്): https://www.thehindu.com/news/national/kerala/ncm-seeks-police-report-on-love-jihad/article30579187.ece
+- ഖുർആൻ: അൽ-ബഖറ 2:256, അൽ-മാഇദ 5:5

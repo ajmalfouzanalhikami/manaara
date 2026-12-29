@@ -1,5 +1,5 @@
 ---
-{"title": "സൂഫി ഇസ്ലാം എന്ന വിഭജനം എവിടെ നിന്ന് വന്നു", "slug": "sufi-islam", "section": "aqeeda", "updated": "2026-12-29"}
+{"title": "സൂഫി ഇസ്ലാം എന്ന വിഭജനം എവിടെ നിന്ന് വന്നു", "slug": "sufi-islam", "section": "vibhagangal", "updated": "2026-12-29"}
 ---
 ഒരു ചോദ്യം കേട്ട് നോക്കൂ.
 

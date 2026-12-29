@@ -299,6 +299,51 @@ assignMeta(
   },
 );
 
+/* ---------- near-duplicate bodies ----------
+   Two pages carrying one article under two URLs is the same class of silent
+   fault as a guard that matches nothing: nothing fails, and the site quietly
+   publishes the same words twice. Compare every page's five-word shingles
+   through an inverted index, and fail the build when one page's body is
+   mostly the same text as another's. Merge the pair and redirect one URL. */
+function checkNearDuplicates() {
+  if (process.env.SKIP_DUPE_GUARD) return;
+  const norm = (t) => String(t || '').replace(/[\u200c\u200d]/g, '')
+    .replace(/^:::.*$/gm, ' ').replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
+  const shingles = (t) => {
+    const w = norm(t).split(' ');
+    const out = new Set();
+    for (let i = 0; i + 5 <= w.length; i++) out.add(w.slice(i, i + 5).join(' '));
+    return out;
+  };
+  const all = [...pages.map((p) => ({ p, kind: 'page' })), ...kidsPages.map((p) => ({ p, kind: 'kids' }))];
+  const sets = all.map(({ p }) => shingles(p.body));
+  const index = new Map();
+  sets.forEach((set, i) => { for (const sh of set) { if (!index.has(sh)) index.set(sh, []); index.get(sh).push(i); } });
+  const shared = new Map();
+  for (const [, list] of index) {
+    if (list.length < 2 || list.length > 25) continue;   /* boilerplate shingles say nothing */
+    for (let a = 0; a < list.length; a++) for (let b = a + 1; b < list.length; b++) {
+      const key = list[a] + ':' + list[b];
+      shared.set(key, (shared.get(key) || 0) + 1);
+    }
+  }
+  const pairs = [];
+  for (const [key, n] of shared) {
+    const [a, b] = key.split(':').map(Number);
+    const small = Math.min(sets[a].size, sets[b].size);
+    if (small < 60) continue;                            /* too short to judge */
+    const ratio = n / small;
+    if (ratio >= 0.85) pairs.push([all[a].p, all[b].p, ratio]);
+  }
+  if (pairs.length) {
+    console.error(`\nFAIL: ${pairs.length} pair(s) of pages carry the same article.`);
+    for (const [a, b, r] of pairs.slice(0, 20)) {
+      console.error(`  - ${a.section || ''}/${a.slug} ~ ${b.section || ''}/${b.slug} (${Math.round(r * 100)}% shared)`);
+    }
+    throw new Error(`${pairs.length} duplicate page pair(s): merge the pair and redirect one URL`);
+  }
+}
+
 const bySlug = new Map();
 for (const p of pages) {
   if (!p.slug) { p.slug = path.basename(p.file || '', '.md'); console.warn('slug derived for', p.title, '->', p.slug); }
@@ -1992,6 +2037,7 @@ const write = (relPath, html) => {
   fs.writeFileSync(full, out);
 };
 
+checkNearDuplicates();
 write('index.html', renderHome());
 write('search/index.html', renderSearch());
 write('kids/index.html', renderKidsHome());
@@ -2052,7 +2098,49 @@ const HELD = new Set(TREE.filter((t) => !NUM.has(t.dir)).flatMap((t) => [t.dir, 
 const INTERNAL = new Set(['adab/elements-demo', 'parichayam']);
 /* redirect stubs: old source-marked URLs that must never appear in the sitemap */
 const REDIRECTS = [['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'],
- ['marupadi/jihad-2026-12-28', '../jihad/'], ['marupadi/triple-talaq-2017-08-22', '../triple-talaq/'], ['marupadi/women-masjid-2026-12-28', '../women-masjid/'], ['marupadi/women-status-2026-12-28', '../women-status/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/'], ['namaskaram-samayam', '../'], ['adisthanangal/tawba-adisthanangal', '../tawba-thirike-varam/'], ['sthree/aarthavam-adisthanam', '../aarthavam/'], ['sthree/sthreeyude-hajj', '../hajj-sthree/'], ['sthree/vidyabhyasam', '../vidya-abhyasam/'], ['arabi/arabi-patham-37', '../arabi-patham-34/'], ['arabi/arabi-patham-38', '../arabi-patham-35/'], ['arabi/arabi-patham-39', '../arabi-patham-35/'], ['arabi/arabi-patham-40', '../arabi-patham-36/']]
+ ['marupadi/jihad-2026-12-28', '../jihad/'], ['marupadi/triple-talaq-2017-08-22', '../triple-talaq/'], ['marupadi/women-masjid-2026-12-28', '../women-masjid/'], ['marupadi/women-status-2026-12-28', '../women-status/'],
+ ['marupadi/foreign-funding', '../../keralam/foreign-funding-2021-09-13/'],
+ /* merged duplicates and one moved page: every old URL 301s to the page that survived */
+ ['adab/mathruka-bharthavu', '../../sthree/veettile-perumattam/'],
+['aqeeda/santhosham-vayattilalla', '../../adab/santhosham/'],
+['samakalika/ummath-sannyasam', '../../aqeeda/sannyasavum-vahyum/'],
+['fiqh/fiqh-rogi-namaskaram', '../../sthree/rogiyude-namaskaram/'],
+['marupadi/appeasement', '../../keralam/appeasement-2006-11-17/'],
+['keralam/kerala-beef-2017-05-31', '../../keralam/beef-2017-05-31/'],
+['marupadi/beef', '../../keralam/beef-2017-05-31/'],
+['marupadi/conversion', '../../keralam/conversion-2026-12-28/'],
+['marupadi/graves-istighasa', '../../keralam/graves-istighasa-2026-12-28/'],
+['keralam/kerala-halal-2022-03-30', '../../keralam/halal-2022-03-30/'],
+['marupadi/halal', '../../keralam/halal-2022-03-30/'],
+['keralam/kerala-hijab-2022-10-13', '../../keralam/hijab-2022-10-13/'],
+['marupadi/hijab-marupadi', '../../keralam/hijab-2022-10-13/'],
+['keralam/kerala-inheritance-2024-02-07', '../../keralam/inheritance-2024-02-07/'],
+['marupadi/inheritance', '../../keralam/inheritance-2024-02-07/'],
+['marupadi/jihad', '../../keralam/jihad-2026-12-28-keralam/'],
+['keralam/kerala-love-jihad-2020-01-15', '../../keralam/love-jihad-2020-01-15/'],
+['marupadi/love-jihad', '../../keralam/love-jihad-2020-01-15/'],
+['keralam/kerala-polygamy-2024-02-10', '../../keralam/polygamy-2024-02-10/'],
+['marupadi/polygamy', '../../keralam/polygamy-2024-02-10/'],
+['keralam/kerala-population-2015-08-27', '../../keralam/population-2015-08-27/'],
+['marupadi/population', '../../keralam/population-2015-08-27/'],
+['marupadi/kerala-story', '../../keralam/kerala-story-2023-05-05/'],
+['keralam/kerala-terrorism-2022-09-26', '../../keralam/terrorism-2022-09-26/'],
+['marupadi/terrorism', '../../keralam/terrorism-2022-09-26/'],
+['marupadi/madrasa', '../../keralam/madrasa-2024-10-16/'],
+['marupadi/milad', '../../keralam/milad-2026-12-28/'],
+['marupadi/music', '../../keralam/music-2026-12-28/'],
+['marupadi/nilavilakku', '../../keralam/nilavilakku-2026-06-05/'],
+['marupadi/same-god', '../../keralam/ore-daivamo-vere-daivamo/'],
+['marupadi/pakistan-go', '../../keralam/pakistan-go-2026-12-27/'],
+['marupadi/triple-talaq', '../../keralam/triple-talaq-2017-08-22-keralam/'],
+['marupadi/vande-mataram', '../../keralam/vande-mataram-2026-08-20/'],
+['marupadi/women-masjid', '../../keralam/women-masjid-2026-12-28-keralam/'],
+['marupadi/women-status', '../../keralam/women-status-2026-12-28-keralam/'],
+['marupadi/zumba', '../../keralam/zumba-2025-06-27/'],
+['mathangal/mathangal-thrithwam', '../../mathangal/thrithwam/'],
+ ['tarikh/tarikh-bayt-al-hikma', '../bayt-al-hikma/'],
+ ['tarikh/tarikh-bukhari', '../bukhari/'],
+ ['aqeeda/sufi-islam', '../../vibhagangal/sufi-islam/'], ['aqeeda/swargathil-aar', '../akhirah/'], ['tarikh/kerala-social-history-20c', '../social-history-20c/'], ['aqeeda/aqeeda-parinamavadam', '../parinamavadam/'], ['fiqh/fiqh-drushti-corrected', '../fiqh-drushti/'], ['keralam/kerala-milad-2026-12-28', '../milad-2026-12-28/'], ['keralam/kerala-music-2026-12-28', '../music-2026-12-28/'], ['mathangal/ella-mathangalum', '../mathangal-ella-mathangalum/'], ['tarikh/tarikh-baghdad', '../baghdad/'], ['tarikh/tarikh-birmingham-quran', '../birmingham-quran/'], ['tarikh/tarikh-hijrah', '../hijrah-calendar/'], ['tarikh/tarikh-usul-fiqh', '../usul-fiqh-history/'], ['namaskaram-samayam', '../'], ['adisthanangal/tawba-adisthanangal', '../tawba-thirike-varam/'], ['sthree/aarthavam-adisthanam', '../aarthavam/'], ['sthree/sthreeyude-hajj', '../hajj-sthree/'], ['sthree/vidyabhyasam', '../vidya-abhyasam/'], ['arabi/arabi-patham-37', '../arabi-patham-34/'], ['arabi/arabi-patham-38', '../arabi-patham-35/'], ['arabi/arabi-patham-39', '../arabi-patham-35/'], ['arabi/arabi-patham-40', '../arabi-patham-36/']]
 const REDIRECT_SET = new Set(REDIRECTS.map(([from]) => from));
 const pageByUrl = new Map(pages.map((p) => [urlOf(p), p]));
 for (const p of kidsPages) pageByUrl.set(`/kids/${p.slug}/`, p);

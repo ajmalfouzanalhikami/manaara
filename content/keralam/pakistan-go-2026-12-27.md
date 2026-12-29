@@ -70,12 +70,6 @@ rows:
 
 എന്നാൽ അത് കേൾക്കുന്ന ഒരു മലയാളിക്ക് അത് അനുഭവപ്പെടുന്നത് അവന്റെ പൗരത്വം ചോദ്യം ചെയ്യലാണ്. ആ വ്യത്യാസം മനസ്സിലാക്കിയാൽ, ഈ വാക്യം ഒരു വാദമല്ല എന്ന് സ്വയം വ്യക്തമാകും.
 
-## സ്രോതസ്സുകൾ
-
-- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 27 (കെഎസ്ആർടിസി ഡ്രൈവറെ പരിഹസിച്ച പോസ്റ്റ്): https://janayugomonline.com/sangh-parivar-slavery-muslim-organizations-against-the-chief-minister-and-the-league/
-- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 22 (കൊച്ചിയിലെ ഉബർ ഡ്രൈവർക്കെതിരായ അധിക്ഷേപം, അറസ്റ്റ്): https://madhyamamonline.com/kerala/hate-remarks-at-muslim-uber-driver-accused-arrested-in-keralam-1584439
-- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (കേരളത്തിലെ മതാടിസ്ഥാന ജനസംഖ്യ): https://censusindia.mha.gov.in/nada/index.php/catalog/11379
-
 ## പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ
 
 **താടി വളർത്തുന്നത് രാജ്യദ്രോഹമാണോ?**
@@ -89,3 +83,9 @@ rows:
 
 **രാഷ്ട്രീയ നിലപാടിനെ വിമർശിക്കാമോ?**
 വിമർശിക്കാം. വിമർശനം വാക്കുകളെക്കുറിച്ചായിരിക്കണം, വേഷത്തെക്കുറിച്ചല്ല.
+
+## സ്രോതസ്സുകൾ
+
+- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 27 (കെഎസ്ആർടിസി ഡ്രൈവറെ പരിഹസിച്ച പോസ്റ്റ്): https://janayugomonline.com/sangh-parivar-slavery-muslim-organizations-against-the-chief-minister-and-the-league/
+- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 22 (കൊച്ചിയിലെ ഉബർ ഡ്രൈവർക്കെതിരായ അധിക്ഷേപം, അറസ്റ്റ്): https://madhyamamonline.com/kerala/hate-remarks-at-muslim-uber-driver-accused-arrested-in-keralam-1584439
+- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (കേരളത്തിലെ മതാടിസ്ഥാന ജനസംഖ്യ): https://censusindia.mha.gov.in/nada/index.php/catalog/11379

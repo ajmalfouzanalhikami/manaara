@@ -58,12 +58,6 @@ values: [12.8, 2.2, 1.4]
 
 അതിൽനിന്ന് ഒരു സമുദായത്തെ മൊത്തം കുറ്റപ്പെടുത്താനുള്ള ഒരു കാരണവുമില്ല.
 
-## സ്രോതസ്സുകൾ
-
-- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 26 (2011 സെൻസസ്, കേരളം): https://www.thehindu.com/news/cities/Thiruvananthapuram/5472-of-population-in-kerala-are-hindus/article7581145.ece
-- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 27 (2001-2011 വളർച്ചാ നിരക്ക്): https://timesofindia.indiatimes.com/city/thiruvananthapuram/muslims-grow-10-more-than-hindus-and-christians-in-kerala/articleshow/48690185.cms
-- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (മതാടിസ്ഥാനത്തിലുള്ള ജനസംഖ്യ): https://censusindia.mha.gov.in/nada/index.php/catalog/11379
-
 ## പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ
 
 **മുസ്‌ലിം ജനസംഖ്യ കൂടുന്നുണ്ടോ?**
@@ -77,3 +71,9 @@ values: [12.8, 2.2, 1.4]
 
 **യഥാർഥ പ്രശ്നം എന്താണ്?**
 ജനസംഖ്യയല്ല, വിഭവങ്ങളുടെ വിതരണമാണ്: സ്കൂൾ, ആശുപത്രി, ജോലി, ഭൂമി.
+
+## സ്രോതസ്സുകൾ
+
+- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 26 (2011 സെൻസസ്, കേരളം): https://www.thehindu.com/news/cities/Thiruvananthapuram/5472-of-population-in-kerala-are-hindus/article7581145.ece
+- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 27 (2001-2011 വളർച്ചാ നിരക്ക്): https://timesofindia.indiatimes.com/city/thiruvananthapuram/muslims-grow-10-more-than-hindus-and-christians-in-kerala/articleshow/48690185.cms
+- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (മതാടിസ്ഥാനത്തിലുള്ള ജനസംഖ്യ): https://censusindia.mha.gov.in/nada/index.php/catalog/11379
