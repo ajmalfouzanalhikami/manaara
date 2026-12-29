@@ -68,7 +68,7 @@ const HADITH = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'hadith.json')
 /* 'nabi' is unpublished on request: its hadith fences render as a bare label
    and two sections that carry its whole case are empty blocks. Remove it from
    this set when the desk has filled them. */
-const INTERNAL_SLUGS = new Set(['elements-demo', 'nabi']);
+const INTERNAL_SLUGS = new Set(['elements-demo']);
 
 /* ---------- content loading ---------- */
 function parseFile(file) {
@@ -884,7 +884,7 @@ function renderBlocks(md, page, state = { toc: [] }) {
         const where = `${page.file || page.slug} (${arg || 'no key'})`;
         if (!h) throw new Error(`::hadith with an unknown key: ${where}`);
         const body_ = buf.filter((l) => l.trim());
-        const norm = (s) => s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d]/g, '')
+        const norm = (s) => s.replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u200c\u200d\u200e\u200f\u061c]/g, '')
           .replace(/[\u060c\u061b\u061f"'\u201c\u201d\u2018\u2019.,:;()]/g, '')
           .replace(/\s+/g, ' ').trim();
         const given = body_[0] ? norm(body_[0]) : '';

@@ -1,0 +1,3617 @@
+{
+ "generated_at": "2026-12-29T19:54:14+03:00",
+ "pages_checked": 1253,
+ "pages_pass": 849,
+ "pages_fail": 404,
+ "classes": {
+  "no refs fence": 281,
+  "refs cite a verse the body omits": 271,
+  "verse in body, not in refs": 140,
+  "same verse fenced twice": 2,
+  "ligature in title/desc": 2,
+  "slug mismatch": 1,
+  "ZWNJ missing": 1
+ },
+ "pages": {
+  "content/mathangal/ahlulkitab.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:5 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 60:8 but the refs omit it"
+   }
+  ],
+  "content/mathangal/avishwasam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:256 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 18:29 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 88:21 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 88:22 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 50:45 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 3:20 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:99 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 6:108 but the refs omit it"
+   }
+  ],
+  "content/mathangal/buddhism.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 16:36 but the refs omit it"
+   }
+  ],
+  "content/mathangal/cristhumatam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 3:59 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:171 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:82 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 61:6 but the refs omit it"
+   }
+  ],
+  "content/mathangal/hindumatham.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 112:1 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 112:2 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:256 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 109:6 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 6:108 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 60:8 but the refs omit it"
+   }
+  ],
+  "content/mathangal/mathangal-ella-mathangalum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/mathangal/thrithwam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 32:39 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 46:9 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:2 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:3 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 12:29 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 12:30 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:10 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 28:19 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 1:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 10:30 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:28 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 13:14 but the body never uses it"
+   }
+  ],
+  "content/mathangal/yahoodam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 3:3 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:40 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:83 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 3:199 but the refs omit it"
+   }
+  ],
+  "content/adab/elements-demo.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/adab/swahabikalude-swabhavam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 59:9 but the body never uses it"
+   }
+  ],
+  "content/sthree/aarthavam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/aarthavathil-namaskaram-nompu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/aarthavathil-palliyum-quranum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/aarthavavum-dhampathyavum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:222 but the refs omit it"
+   }
+  ],
+  "content/sthree/adhan-iqamah.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/aisha-pandithyam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/ananthara-ohari.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/ananthara-svathu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/aqiqa-peru.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/aradhana-overview.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/ariv-nedunna-sthree.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 96:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 96:2 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 96:3 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 96:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 96:5 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:114 but the body never uses it"
+   }
+  ],
+  "content/sthree/asma.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/balyavivaham.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/chodyotharam-shudhi.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/dawa-sthree-samoohathil.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/dhampathya-samsaram.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:19 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:35 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 30:21 but the body never uses it"
+   }
+  ],
+  "content/sthree/eid-takbir.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/fathima.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/garbha-prasavam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/garbha-week-guide.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:286 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 3:38 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 19:23 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 19:24 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 19:25 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 19:26 but the body never uses it"
+   }
+  ],
+  "content/sthree/hadana.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/hajj-sthree.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/hijab-hikmath.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 24:30 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 24:31 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 33:59 but the body never uses it"
+   }
+  ],
+  "content/sthree/isthihal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/itikaf.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/janabayum-ghuslum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/jim-kayikam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/joli-margganirdesham.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:32 but the body never uses it"
+   }
+  ],
+  "content/sthree/jumuah-jamaath.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/karar-nibandhanakal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/kashtathayil-dua.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:186 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 40:60 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 21:87 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 21:88 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 27:62 but the body never uses it"
+   }
+  ],
+  "content/sthree/khadija.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/khatna.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/khawla-bint-thalaba.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/khula-talaq.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/kootathi-avakasham.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/kuttikal-quran-padippikkal.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:132 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:13 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:14 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:15 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:16 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:17 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:18 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:19 but the body never uses it"
+   }
+  ],
+  "content/sthree/mahr.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:4 but the refs omit it"
+   }
+  ],
+  "content/sthree/mahram-bandhangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/mahram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/manasika-arogyam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/manasika-swasthyam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 13:28 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 94:5 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 94:6 but the body never uses it"
+   }
+  ],
+  "content/sthree/marayude-athirukal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/marriage-checklist.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:228 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:19 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:21 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:35 but the body never uses it"
+   }
+  ],
+  "content/sthree/mathapithakkal-paricharanam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:23 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:24 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:14 but the body never uses it"
+   }
+  ],
+  "content/sthree/medina-masjid-sthreekal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/mishritha-jolisthalam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/mulayoottal-joli.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:233 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 65:6 but the body never uses it"
+   }
+  ],
+  "content/sthree/mulayoottal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/nafaqa.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/namaskaram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/nandi-shukr.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 14:7 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:152 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 93:11 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 16:18 but the body never uses it"
+   }
+  ],
+  "content/sthree/nikah-karar.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/nirbandhitha-vivaham.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/nusaybah.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/online-padanam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/online-sannidhyam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/padhana-thadassangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/padhanam-pala-vazhikal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/penkuttikalude-vidya.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/punarvivaham.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/qada-namaskaram-nombu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/quran-chinta-sthree.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 47:24 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 38:29 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:185 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 54:17 but the body never uses it"
+   }
+  ],
+  "content/sthree/reading-paths.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/rogiyude-namaskaram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sabr-sthree.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:155 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:156 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:157 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 39:10 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 103:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 103:2 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 103:3 but the body never uses it"
+   }
+  ],
+  "content/sthree/safar.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sahabiyat-dawa.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sahabiyat-profiles.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 3:42 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 28:9 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 66:11 but the body never uses it"
+   }
+  ],
+  "content/sthree/sahabiyat-vivaham.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sakshikal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sakshyam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/samakalika-chodyangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/shudhi-enthu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:222 but the refs omit it"
+   }
+  ],
+  "content/sthree/shudhi-lakshanangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/social-media-suraksha.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 24:27 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 24:28 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 33:32 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 49:6 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:36 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 50:18 but the body never uses it"
+   }
+  ],
+  "content/sthree/souneriya-chikilsakal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sthree-joliyidathu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sthree-samrambhakathwam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sthree-suraksha.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sthreeyude-namaskaram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sthreeyude-sthanam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:1 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 33:35 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 16:58 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 30:21 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:19 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 31:14 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:32 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:7 but the refs omit it"
+   }
+  ],
+  "content/sthree/sthreeyum-kudumbavum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sthreeyum-samayavum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sthreeyum-social-media.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/sumayyah.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/svantham-sampadyam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/tahajjud-duha.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/talaq-nadapadikal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/talaq-vibhagangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/tayammum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/tracker.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:185 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:222 but the body never uses it"
+   }
+  ],
+  "content/sthree/umma-hifz.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 73:20 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:114 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 35:32 but the body never uses it"
+   }
+  ],
+  "content/sthree/ummu-salamah.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/ummu-waraqa.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/vasthradharanam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/vasthram-kuttikal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/veettile-perumattam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:3 but the body never uses it"
+   }
+  ],
+  "content/sthree/vidhavakal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/vidya-abhyasam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/vidya-joli.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/vidyasala-videsham.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/vivaham-kudumbam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/vivaham-mump.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:19 but the body never uses it"
+   }
+  ],
+  "content/sthree/vivaham-sthanam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 30:21 but the refs omit it"
+   }
+  ],
+  "content/sthree/vivaham-thayyareduppu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/wali.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:19 but the refs omit it"
+   }
+  ],
+  "content/sthree/walima.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/witr.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/sthree/zakath-swarnam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 9:60 but the body never uses it"
+   }
+  ],
+  "content/sanshayam/allahuvine-pedikkal.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 35:28 but the body never uses it"
+   }
+  ],
+  "content/sanshayam/mathangal-ellam-orupoleyo.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:256 but the body never uses it"
+   }
+  ],
+  "content/sanshayam/seeing-god.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 75:22 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 75:23 but the body never uses it"
+   }
+  ],
+  "content/vibhagangal/sufi-islam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/pages/parichayam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samooham/avasanikkatha-athmahatyakal.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:29 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:195 but the refs omit it"
+   }
+  ],
+  "content/samooham/padanayathra-pariharangal.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:58 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:195 but the refs omit it"
+   }
+  ],
+  "content/samooham/puthuvarshathil-kandathu.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 7:31 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 17:27 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 25:67 but the refs omit it"
+   }
+  ],
+  "content/samooham/rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 90:4 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:156 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 94:5 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 17:23 but the refs omit it"
+   }
+  ],
+  "content/samooham/vishuvum-matetharatvavum.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 109:6 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:256 but the refs omit it"
+   }
+  ],
+  "content/keralam/beef-2017-05-31.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:118 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:119 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:120 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:121 but the body never uses it"
+   }
+  ],
+  "content/keralam/conversion-2026-12-28.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 88:22 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 16:125 but the body never uses it"
+   }
+  ],
+  "content/keralam/halal-2022-03-30.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:118 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:119 but the body never uses it"
+   }
+  ],
+  "content/keralam/inheritance-2024-02-07.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:12 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:34 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:176 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 49:13 but the body never uses it"
+   }
+  ],
+  "content/keralam/kerala-story-2023-05-05.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:5 but the body never uses it"
+   }
+  ],
+  "content/keralam/music-2026-12-28.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:64 but the body never uses it"
+   }
+  ],
+  "content/keralam/ore-daivamo-vere-daivamo.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 3:64 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 112:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 112:2 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 112:3 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 112:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 16:125 but the body never uses it"
+   }
+  ],
+  "content/keralam/vande-mataram-2026-08-20.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:108 but the body never uses it"
+   }
+  ],
+  "content/keralam/women-status-2026-12-28-keralam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:7 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:11 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:12 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:282 but the body never uses it"
+   }
+  ],
+  "content/hadees/hadees-charitram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/hadees/hadees-granthangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/hadees/hadees-isnad.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/hadees/hadees-mawdu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/hadees/hadees-padanam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/hadees/hadees-tharangangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/granthalayam/aqeeda.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/granthalayam/arabi-tazkiya.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/granthalayam/fiqh.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/granthalayam/hadees.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/granthalayam/quran.md": [
+   {
+    "rule": "slug mismatch",
+    "detail": "slug 'quran-vijnanangal' does not match filename 'quran'"
+   },
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/granthalayam/tarikh.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/adisthanangal/granthangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 3:3 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 3:4 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:46 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:48 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 87:18 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 87:19 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 29:48 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 42:52 but the refs omit it"
+   }
+  ],
+  "content/adisthanangal/iman.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:136 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 6:82 but the refs omit it"
+   }
+  ],
+  "content/adisthanangal/islam-enthu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 16:36 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 3:19 but the refs omit it"
+   }
+  ],
+  "content/adisthanangal/malakukal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 35:1 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:285 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 15:27 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 72:1 but the refs omit it"
+   }
+  ],
+  "content/adisthanangal/prophets.md": [
+   {
+    "rule": "same verse fenced twice",
+    "detail": "same verse fenced 2 times: 21:107"
+   }
+  ],
+  "content/adisthanangal/puthiya-muslim.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:185 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:28 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 60:8 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 25:70 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 94:5 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 94:6 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/2500-roopayude-vazhapazham.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 72:6 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/aaldaivangalum-darkakalum-mantrimalarum.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 35:14 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/aale-kollunna-aaldaivangal.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 18:110 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/aathmeeyatha.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 42:21 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/allahu-evide-isthivaa.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:5 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 57:3 but the body never uses it"
+   }
+  ],
+  "content/aqeeda/allahuvinte-namangalum-viseshanangalum.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 7:180 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 42:11 but the body never uses it"
+   }
+  ],
+  "content/aqeeda/aqeedayil-madhyamargam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/aqeedayude-uravukal.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 20:123 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/ashariyya-maturidiyya.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/auliyakal-karamath.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/bidah.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:3 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/bidath-athirukal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/dua-aradhana.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/ezhupathimoonnu-vibhagam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/ibn-taymiyya.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/ikhlas-aqeeda.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/iman-vakkinum-pravarthiyum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/iman-vishwasam.md": [
+   {
+    "rule": "same verse fenced twice",
+    "detail": "same verse fenced 2 times: 4:136"
+   }
+  ],
+  "content/aqeeda/islam-iman-ihsan.md": [
+   {
+    "rule": "ligature in title/desc",
+    "detail": "title/desc contains the ﷺ ligature"
+   },
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/jeevanedukkunna-andhaviswasam.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 27:65 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/jinnum-sihrum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/jyothisham.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 6:59 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 31:34 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 27:65 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/karahath.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/khabarukalum-pallikalum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/mathavum-manthravadavum.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:102 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 113:1 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/mawlid.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 33:56 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/pariharam-mathalayanamo.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 109:6 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 6:108 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/parinamavadam.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 15:26 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/qabar.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 27:80 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/quran-srishtamo.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 85:21 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 41:42 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/shirk-valuthum-cheruthum.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/sunnath-pinthudaral.md": [
+   {
+    "rule": "ligature in title/desc",
+    "detail": "title/desc contains the ﷺ ligature"
+   },
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/swahabikal.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 9:100 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 48:29 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 59:9 but the refs omit it"
+   }
+  ],
+  "content/aqeeda/tawakkul-aqeeda.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/aqeeda/tawassul.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:35 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:57 but the body never uses it"
+   }
+  ],
+  "content/aqeeda/tawhid-vibhagangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/birthday.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/cinema.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/digital-photo.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/influencer.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/insurance.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/ivf.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/lottery.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/music-streaming.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/mutual-fund.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/new-year.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/office-namaskaram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/onam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/online-business.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/online-trading.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/organ-donation.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/painting.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/pension.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/plastic-surgery.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/share-market.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/smoking.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/social-media.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/surrogacy.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/tattoo.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/tax.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/vaccine.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/valentines.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/vehicle-loan.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/visa-citizenship.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/samakalika/youtube.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/azhar.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:114 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:269 but the body never uses it"
+   }
+  ],
+  "content/tarikh/baghdad.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/bayt-al-hikma.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 39:9 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 35:28 but the body never uses it"
+   }
+  ],
+  "content/tarikh/birmingham-quran.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/bukhari.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:114 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 58:11 but the body never uses it"
+   }
+  ],
+  "content/tarikh/hijrah-calendar.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/ibn-uthaymeen.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 25:38 but the body never uses it"
+   }
+  ],
+  "content/tarikh/mappila-outbreaks.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 35:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 13:1 but the body never uses it"
+   }
+  ],
+  "content/tarikh/muhammad-moosa.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:8 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:9 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:10 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:11 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:12 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:13 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:14 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:15 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:16 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:17 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 53:18 but the body never uses it"
+   }
+  ],
+  "content/tarikh/social-history-20c.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:1 but the body never uses it"
+   }
+  ],
+  "content/tarikh/tarikh-abbasid.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-al-andalus.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-al-khwarizmi.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 54:49 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 55:5 but the body never uses it"
+   }
+  ],
+  "content/tarikh/tarikh-arabic-grammar.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-cordoba.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-damascus.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-fatimid.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-hadith-criticism.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-ibn-khaldun.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 49:6 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:36 but the body never uses it"
+   }
+  ],
+  "content/tarikh/tarikh-islamic-medicine.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-mamluk.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-ottoman.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-sanaa-palimpsest.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-umayyad.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/tarikh-uthmani-codex.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/usul-fiqh-history.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/tarikh/veedu-orungunnathu-evideyanu.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 36:32 but the body never uses it"
+   }
+  ],
+  "content/marupadi/annisa-4-34.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/hadees-eecha.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/hadees-karinjeerakam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/hadees-ottaka-moothram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/hadees-palli.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/hijab-adichamarthanayo-adarikkalayo.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 33:59 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:256 but the refs omit it"
+   }
+  ],
+  "content/marupadi/hijab-vidhi-supreme-court-nireekshanangal.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 49:13 but the refs omit it"
+   }
+  ],
+  "content/marupadi/jazeerathul-arab-bahishkaram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/niyantranangal-purushanum.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 33:59 but the body never uses it"
+   }
+  ],
+  "content/marupadi/randu-sthree-oru-purushano.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 24:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:282 but the body never uses it"
+   }
+  ],
+  "content/marupadi/randu-stree.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:282 but the body never uses it"
+   }
+  ],
+  "content/marupadi/santhosham-vilakkunnuvo.md": [
+   {
+    "rule": "ZWNJ missing",
+    "detail": "ZWNJ missing in ഇസ്ലാം (write ഇസ്‌ലാം)"
+   }
+  ],
+  "content/marupadi/sthree-adhikaram.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 60:12 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 27:23 but the refs omit it"
+   }
+  ],
+  "content/marupadi/sthree-adikkal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:34 but the refs omit it"
+   }
+  ],
+  "content/marupadi/sthree-anukaranam.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/sthree-krishi.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:223 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:19 but the refs omit it"
+   }
+  ],
+  "content/marupadi/sthree-nombu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/sthree-sakshi.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:282 but the refs omit it"
+   }
+  ],
+  "content/marupadi/sthree-suvarna.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/sthree-vivaham.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:229 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:231 but the refs omit it"
+   }
+  ],
+  "content/marupadi/sthree-yathra.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:34 but the refs omit it"
+   }
+  ],
+  "content/marupadi/streekk-pakuthi-swath.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/marupadi/streeyude-shabdam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 58:1 but the body never uses it"
+   }
+  ],
+  "content/marupadi/umma-makal-sahodari-sthanam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:34 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:187 but the body never uses it"
+   }
+  ],
+  "content/fiqh/bank-deposit.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:275 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:276 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:277 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:278 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:279 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-amanath.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:58 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-baia.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:275 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:276 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:277 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:278 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:279 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-bank.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:58 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 62:9 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-banking.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:275 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:276 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:277 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:278 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:279 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-daily.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 6:108 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 16:90 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:8 but the refs omit it"
+   }
+  ],
+  "content/fiqh/fiqh-dampathya.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:19 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 30:21 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-dath.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 33:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 33:5 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-ghusl.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:6 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:43 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-halal.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:168 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:173 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:3 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:5 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:118 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:119 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:120 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 6:121 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-ihram.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:95 but the refs omit it"
+   }
+  ],
+  "content/fiqh/fiqh-ijara.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 65:6 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 28:26 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 28:27 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-kadalam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:96 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-kadam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:280 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:281 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:282 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-khushu.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 23:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 23:2 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-lailatul-qadr.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 97:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 97:2 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 97:3 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 97:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 97:5 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-madhhabs.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:59 but the refs omit it"
+   }
+  ],
+  "content/fiqh/fiqh-madyam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:90 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:91 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-mahr.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:4 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-makkal.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:31 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-maqasid.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:32 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:38 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:90 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 24:32 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-mathapithakkal.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:23 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:24 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:14 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-rogi-yathra.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:184 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:185 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-sai.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:158 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-sangeetham.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:6 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 31:6 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-tahajjud.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:79 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 73:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 73:2 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 73:3 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 73:4 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-talaq.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:229 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:230 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:231 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 65:1 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 65:2 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-tawaf.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 22:26 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:125 but the refs omit it"
+   }
+  ],
+  "content/fiqh/fiqh-ulhiyya.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 108:2 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 22:36 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 22:37 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-umrah.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:196 but the refs omit it"
+   }
+  ],
+  "content/fiqh/fiqh-usul.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:59 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-vasthram.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 7:26 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 24:30 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 24:31 but the body never uses it"
+   }
+  ],
+  "content/fiqh/fiqh-vivaham-ar.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:22 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:23 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 4:24 but the body never uses it"
+   }
+  ],
+  "content/fiqh/lottery-fiqh.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:219 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:90 but the body never uses it"
+   }
+  ],
+  "content/fiqh/maqasid-shariah-academic.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:185 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:6 but the refs omit it"
+   }
+  ],
+  "content/fiqh/nombu-rogi.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:184 but the body never uses it"
+   }
+  ],
+  "content/fiqh/tavana-vilppana.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 2:282 but the body never uses it"
+   }
+  ],
+  "content/fiqh/usul-evidence-hierarchy-academic.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:59 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 16:44 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 59:7 but the refs omit it"
+   }
+  ],
+  "content/chintadharakal/sunnathinte-sthanavum-vimarshanavum.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 61:8 but the refs omit it"
+   }
+  ],
+  "content/mahasin/animal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 6:38 but the refs omit it"
+   }
+  ],
+  "content/mahasin/neighbour.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:36 but the refs omit it"
+   }
+  ],
+  "content/mahasin/sabr.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 94:5 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 94:6 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:286 but the refs omit it"
+   }
+  ],
+  "content/mahasin/shukr.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 14:7 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:152 but the refs omit it"
+   }
+  ],
+  "content/mahasin/vidya-svabhavam.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 68:4 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 3:159 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 17:23 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 62:10 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 51:56 but the body never uses it"
+   }
+  ],
+  "content/mahasin/wage.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 5:1 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 83:1 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 83:2 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 83:3 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 11:85 but the refs omit it"
+   }
+  ],
+  "content/mahasin/weak-mercy.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:36 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 90:14 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 90:15 but the refs omit it"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 90:16 but the refs omit it"
+   }
+  ],
+  "content/arabi/arabi-bahuvachanangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-moonnu-koottam-vakukal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-nighandu.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-01.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-02.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-03.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-04.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-05.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-06.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-07.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:2 but the refs omit it"
+   }
+  ],
+  "content/arabi/arabi-patham-08.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   },
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 2:156 but the refs omit it"
+   }
+  ],
+  "content/arabi/arabi-patham-09.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-10.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-11.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-12.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-13.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-14.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-15.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-16.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-17.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-18.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-19.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-20.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-21.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-22.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-23.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-24.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-25.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-26.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-27.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-28.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-29.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-30.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-31.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-32.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-33.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-34.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-35.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-36.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-37.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-38.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-39.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-40.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-41.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-42.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-43.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-44.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-45.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-46.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-47.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-48.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-49.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-50.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-51.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-52.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-53.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-54.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-55.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-56.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-57.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-58.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-59.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-60.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-61.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-62.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-63.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-64.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-65.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-66.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-67.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-68.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 5:6 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 16:61 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 26:80 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 62:9 but the body never uses it"
+   }
+  ],
+  "content/arabi/arabi-patham-69.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-70.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-71.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-72.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-patham-77.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 20:132 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 25:27 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 25:28 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 50:30 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 65:2 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 65:3 but the body never uses it"
+   }
+  ],
+  "content/arabi/arabi-patham-80.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 3:185 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 13:28 but the body never uses it"
+   }
+  ],
+  "content/arabi/arabi-patham-82.md": [
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 12:3 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 33:41 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 71:17 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 71:18 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 89:19 but the body never uses it"
+   },
+   {
+    "rule": "refs cite a verse the body omits",
+    "detail": "refs cite 89:20 but the body never uses it"
+   }
+  ],
+  "content/arabi/arabi-sankhyakal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-sarvvanamangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/arabi-uppasargangal.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/patham-1-01.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/patham-1-02.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/arabi/patham-1-03.md": [
+   {
+    "rule": "no refs fence",
+    "detail": "no :::refs fence"
+   }
+  ],
+  "content/rashtreeyam/baranaghatanayum-mathavishwasavum.md": [
+   {
+    "rule": "verse in body, not in refs",
+    "detail": "body uses 4:58 but the refs omit it"
+   }
+  ]
+ }
+}
