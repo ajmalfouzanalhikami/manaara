@@ -2479,6 +2479,40 @@ if (italicNoRefs.length) {
   for (const p of italicNoRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
   throw new Error(`${italicNoRefs.length} page(s) carry italic sources that nothing renders`);
 }
+/* ---------- hand-written sources heading guard ---------- */
+/* A "## ഉറവിടങ്ങൾ" heading with a list under it is a legitimate house style and
+   renders, so the heading itself is not a fault. What is a fault is the heading
+   with nothing under it: the list was unsupported markdown, or a later edit
+   emptied it, and the page looks like it cites while showing nothing. Checked on
+   the rendered page, the same way the empty-block guard checks a fence. */
+const SOURCES_HEADING = /(^|\n)#{2,3}[ \t]*ഉറവിടങ്ങൾ[ \t]*(\n|$)/;
+const headingPages = pages.filter((p) => SOURCES_HEADING.test(p.body || ''));
+const emptyHeading = [];
+if (!SKIP_GUARD) {
+  for (const p of headingPages) {
+    const rel = p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`;
+    const file = path.join(DIST, rel);
+    if (!fs.existsSync(file)) continue;
+    const html = fs.readFileSync(file, 'utf8');
+    const hm = html.match(/<h[23][^>]*>[^<]*ഉറവിടങ്ങൾ[^<]*<\/h[23]>/);
+    let text = '';
+    if (hm) {
+      /* Only a list or a paragraph directly under the heading counts as sources.
+         The next-read box and the footer that follow the article are not sources,
+         and reading past the heading into them is how an emptied list passed. */
+      const after = html.slice(hm.index + hm[0].length);
+      const block = after.match(/^\s*<(ol|ul|p)\b[\s\S]*?<\/\1>/);
+      if (block) text = block[0].replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+    }
+    if (!text) emptyHeading.push(`${p.section || ''}/${p.slug}`);
+  }
+  console.log(`refs: ${headingPages.length} page(s) with a hand-written sources heading, ${emptyHeading.length} with nothing under it`);
+}
+if (emptyHeading.length) {
+  console.error(`\nFAIL: ${emptyHeading.length} page(s) carry a sources heading with nothing rendered under it.`);
+  for (const r of emptyHeading.slice(0, 40)) console.error('  -', r);
+  throw new Error(`${emptyHeading.length} page(s) carry an empty sources heading`);
+}
 if (missingRefs.length) {
   console.error(`\nFAIL: ${missingRefs.length} page(s) carry sources in frontmatter and no :::refs block, so the citations never reach the page.`);
   for (const p of missingRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
