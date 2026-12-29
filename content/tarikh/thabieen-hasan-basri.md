@@ -37,6 +37,6 @@
 
 ## ഉറവിടങ്ങൾ
 
-ജീവചരിത്രവും പ്രഭാഷണങ്ങളും: ബ്രിട്ടാനിക്ക, "al-Ḥasan al-Baṣrī" - https://www.britannica.com/biography/al-Hasan-al-Basri
+ജീവചരിത്രവും പ്രഭാഷണങ്ങളും: ബ്രിട്ടാനിക്ക, "al-Ḥasan al-Baṣrī" - [ഉറവിടം](https://www.britannica.com/biography/al-Hasan-al-Basri)
 
-ഖുർആൻ: 3:185 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 3:185 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

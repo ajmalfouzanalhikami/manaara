@@ -37,6 +37,6 @@
 
 ## ഉറവിടങ്ങൾ
 
-ചരിത്രം: ബ്രിട്ടാനിക്ക, "Córdoba" - https://www.britannica.com/place/Cordoba-Spain ; "Mosque-Cathedral of Córdoba" - https://www.britannica.com/topic/Mosque-Cathedral-of-Cordoba
+ചരിത്രം: ബ്രിട്ടാനിക്ക, "Córdoba" - [ഉറവിടം](https://www.britannica.com/place/Cordoba-Spain) ; "Mosque-Cathedral of Córdoba" - [ഉറവിടം](https://www.britannica.com/topic/Mosque-Cathedral-of-Cordoba)
 
-ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 49:13 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

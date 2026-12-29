@@ -34,6 +34,6 @@
 
 ## ഉറവിടങ്ങൾ
 
-പ്രതിയെക്കുറിച്ചുള്ള വിവരങ്ങൾ: Asma Hilali, "The Sanaa Palimpsest: The Transmission of the Qur'an in the First Centuries AH", Oxford University Press / The Institute of Ismaili Studies, 2017 - https://www.iis.ac.uk/publications-listing/the-sanaa-palimpsest/
+പ്രതിയെക്കുറിച്ചുള്ള വിവരങ്ങൾ: Asma Hilali, "The Sanaa Palimpsest: The Transmission of the Qur'an in the First Centuries AH", Oxford University Press / The Institute of Ismaili Studies, 2017 - [ഉറവിടം](https://www.iis.ac.uk/publications-listing/the-sanaa-palimpsest/)
 
-ഖുർആൻ: 15:9 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 15:9 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

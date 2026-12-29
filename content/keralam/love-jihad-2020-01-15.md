@@ -48,10 +48,10 @@ type: table
 title: ആരോപണവും അതിന്റെ രേഖയും
 columns: [തീയതി, ആരാണ് പറഞ്ഞത്, എന്താണ് പറഞ്ഞത്]
 rows:
-  - [2017 ഒക്ടോബർ 19, ഹൈക്കോടതി ഡിവിഷൻ ബെഞ്ച്, ഇടമത വിവാഹം ലവ് ജിഹാദ് അല്ല]
-  - [2020 ജനുവരി 15, സഭയുടെ സിനഡ്, സംഘടിത ലവ് ജിഹാദ് ഉണ്ടെന്ന ആരോപണം]
-  - [2020 ജനുവരി 18, സംസ്ഥാന പോലീസ് മേധാവി, രണ്ട് വർഷത്തിൽ ഒരു കേസും ഇല്ല]
-  - [2020 ഫെബ്രുവരി 4, കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം, ഈ പദം നിയമത്തിൽ നിർവചിച്ചിട്ടില്ല]
+ - [2017 ഒക്ടോബർ 19, ഹൈക്കോടതി ഡിവിഷൻ ബെഞ്ച്, ഇടമത വിവാഹം ലവ് ജിഹാദ് അല്ല]
+ - [2020 ജനുവരി 15, സഭയുടെ സിനഡ്, സംഘടിത ലവ് ജിഹാദ് ഉണ്ടെന്ന ആരോപണം]
+ - [2020 ജനുവരി 18, സംസ്ഥാന പോലീസ് മേധാവി, രണ്ട് വർഷത്തിൽ ഒരു കേസും ഇല്ല]
+ - [2020 ഫെബ്രുവരി 4, കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം, ഈ പദം നിയമത്തിൽ നിർവചിച്ചിട്ടില്ല]
 :::
 
 ## 5. ഇസ്‌ലാം എന്താണ് പറയുന്നത്
@@ -114,10 +114,10 @@ rows:
 
 ## സ്രോതസ്സുകൾ
 
-- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 16 (സിനഡ് പ്രമേയം): https://indianexpress.com/article/india/christian-women-lured-into-is-trap-kerala-church-6218692/
-- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 17 (സിനഡ് പ്രസ്താവനയും സർക്കാരിന്റെ നിലപാടും): https://theprint.in/india/syro-malabar-church-says-love-jihad-a-threat-in-kerala-govt-says-it-doesnt-exist/351174/
-- പോലീസ് മേധാവിയുടെ പ്രസ്താവന റിപ്പോർട്ട്, 2020 ജനുവരി 18: https://www.deccanchronicle.com/nation/current-affairs/180120/no-cases-of-love-jihad-in-kerala-dgp-lokanath-behera.html
-- ലോക്സഭാ മറുപടി റിപ്പോർട്ട്, 2020 ഫെബ്രുവരി 4: https://www.hindustantimes.com/india-news/no-case-of-love-jihad-in-kerala-centre-tells-parliament/story-dQHAMLCBvkBcgoQJbtxF1L.html
-- ഹൈക്കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2017 ഒക്ടോബർ 19: https://www.livelaw.in/every-case-inter-religious-marriage-cant-termed-either-love-jihad-ghar-wapsi-kerala-hc
-- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 16 (ദേശീയ കമ്മീഷൻ റിപ്പോർട്ട് ആവശ്യപ്പെട്ടത്): https://www.thehindu.com/news/national/kerala/ncm-seeks-police-report-on-love-jihad/article30579187.ece
+- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 16 (സിനഡ് പ്രമേയം): [ഉറവിടം](https://indianexpress.com/article/india/christian-women-lured-into-is-trap-kerala-church-6218692/)
+- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 17 (സിനഡ് പ്രസ്താവനയും സർക്കാരിന്റെ നിലപാടും): [ഉറവിടം](https://theprint.in/india/syro-malabar-church-says-love-jihad-a-threat-in-kerala-govt-says-it-doesnt-exist/351174/)
+- പോലീസ് മേധാവിയുടെ പ്രസ്താവന റിപ്പോർട്ട്, 2020 ജനുവരി 18: [ഉറവിടം](https://www.deccanchronicle.com/nation/current-affairs/180120/no-cases-of-love-jihad-in-kerala-dgp-lokanath-behera.html)
+- ലോക്സഭാ മറുപടി റിപ്പോർട്ട്, 2020 ഫെബ്രുവരി 4: [ഉറവിടം](https://www.hindustantimes.com/india-news/no-case-of-love-jihad-in-kerala-centre-tells-parliament/story-dQHAMLCBvkBcgoQJbtxF1L.html)
+- ഹൈക്കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2017 ഒക്ടോബർ 19: [ഉറവിടം](https://www.livelaw.in/every-case-inter-religious-marriage-cant-termed-either-love-jihad-ghar-wapsi-kerala-hc)
+- പത്ര റിപ്പോർട്ട്, 2020 ജനുവരി 16 (ദേശീയ കമ്മീഷൻ റിപ്പോർട്ട് ആവശ്യപ്പെട്ടത്): [ഉറവിടം](https://www.thehindu.com/news/national/kerala/ncm-seeks-police-report-on-love-jihad/article30579187.ece)
 - ഖുർആൻ: അൽ-ബഖറ 2:256, അൽ-മാഇദ 5:5

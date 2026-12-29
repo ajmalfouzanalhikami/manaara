@@ -31,6 +31,6 @@
 
 ## സ്രോതസ്സുകൾ
 
-- ഇന്ത്യൻ എക്സ്പ്രസ്, 2026 ഓഗസ്റ്റ് 20 (വന്ദേ മാതരം, 1937ലെ കോൺഗ്രസ് തീരുമാനം): https://indianexpress.com/article/explained/vande-mataram-controversy-first-two-stanzas-10841271/
-- ദ ഹിന്ദു, 2026 (1937ലെ പ്രമേയം): https://www.thehindu.com/news/national/vande-mataram-row-congress-1937-resolution-explained/article71372599.ece
+- ഇന്ത്യൻ എക്സ്പ്രസ്, 2026 ഓഗസ്റ്റ് 20 (വന്ദേ മാതരം, 1937ലെ കോൺഗ്രസ് തീരുമാനം): [ഉറവിടം](https://indianexpress.com/article/explained/vande-mataram-controversy-first-two-stanzas-10841271/)
+- ദ ഹിന്ദു, 2026 (1937ലെ പ്രമേയം): [ഉറവിടം](https://www.thehindu.com/news/national/vande-mataram-row-congress-1937-resolution-explained/article71372599.ece)
 - ഖുർആൻ: അൽഅൻആം 6:108

@@ -58,8 +58,8 @@
 ## ഉറവിടങ്ങൾ
 
 1. Kate Brittlebank, *Tipu Sultan's Search for Legitimacy: Islam and Kingship in a Hindu Domain*, Oxford University Press, 1997.
-2. Kate Brittlebank, "A myth called Tipu", *The Indian Express*, 23 November 2015. https://indianexpress.com/article/opinion/columns/a-myth-called-tipu/
-3. "Tipu Sultan in Malabar: Layered perspectives on a complex personality", *The Indian Express*, 7 November 2019 (എം. ജി. ശശിഭൂഷൺ, എം. പി. മുജീബുറഹ്മാൻ, ജെ. ദേവിക എന്നിവരുടെ അഭിപ്രായങ്ങൾ). https://indianexpress.com/article/explained/explained-tipu-in-malabar-layered-perspectives-on-a-complex-personality-6108069/
+2. Kate Brittlebank, "A myth called Tipu", *The Indian Express*, 23 November 2015. [ഉറവിടം](https://indianexpress.com/article/opinion/columns/a-myth-called-tipu/)
+3. "Tipu Sultan in Malabar: Layered perspectives on a complex personality", *The Indian Express*, 7 November 2019 (എം. ജി. ശശിഭൂഷൺ, എം. പി. മുജീബുറഹ്മാൻ, ജെ. ദേവിക എന്നിവരുടെ അഭിപ്രായങ്ങൾ). [ഉറവിടം](https://indianexpress.com/article/explained/explained-tipu-in-malabar-layered-perspectives-on-a-complex-personality-6108069/)
 4. Frontline, 21 December 2017 (പരിവർത്തന ആരോപണങ്ങളും ഇനാം രേഖകളും).
 5. Stephen F. Dale, *Islamic Society on the South Asian Frontier: The Mappilas of Malabar, 1498-1922*, Oxford, 1980.
 6. Mohibbul Hasan, *History of Tipu Sultan*, Calcutta, 1951.

@@ -37,6 +37,6 @@
 
 ## ഉറവിടങ്ങൾ
 
-ജീവചരിത്രങ്ങളും കൃതികളും: ബ്രിട്ടാനിക്ക, "al-Rāzī" - https://www.britannica.com/biography/al-Razi ; "Avicenna" - https://www.britannica.com/biography/Avicenna
+ജീവചരിത്രങ്ങളും കൃതികളും: ബ്രിട്ടാനിക്ക, "al-Rāzī" - [ഉറവിടം](https://www.britannica.com/biography/al-Razi) ; "Avicenna" - [ഉറവിടം](https://www.britannica.com/biography/Avicenna)
 
-ഖുർആൻ: 26:80, 17:82 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 26:80, 17:82 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

@@ -35,6 +35,6 @@
 
 ## ഉറവിടങ്ങൾ
 
-ജീവചരിത്രവും കൃതികളും: ബ്രിട്ടാനിക്ക, "al-Khwārizmī" - https://www.britannica.com/biography/al-Khwarizmi
+ജീവചരിത്രവും കൃതികളും: ബ്രിട്ടാനിക്ക, "al-Khwārizmī" - [ഉറവിടം](https://www.britannica.com/biography/al-Khwarizmi)
 
-ഖുർആൻ: 54:49, 55:5 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 54:49, 55:5 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

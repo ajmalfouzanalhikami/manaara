@@ -51,8 +51,8 @@
 
 ## ഉറവിടങ്ങൾ
 
-1. Census of India, 1901, 1911, 1921, 1931 (മലബാർ ജില്ലയിലെ സാക്ഷരത); ഉദ്ധരണം: Mohd. Sanjeer Alam, "Community organizations and educational development among Muslims: Lessons from the Kerala Experience", *Journal of Civil Society* 17:1 (2021), 63-80. https://doi.org/10.1080/17448689.2021.1886762
-2. Census of India 2001, Religion Data, Analytical Note (മുസ്‌ലിം സാക്ഷരത: കേരളം 89.4%, ഇന്ത്യ 59.1%). https://www.mospi.gov.in
+1. Census of India, 1901, 1911, 1921, 1931 (മലബാർ ജില്ലയിലെ സാക്ഷരത); ഉദ്ധരണം: Mohd. Sanjeer Alam, "Community organizations and educational development among Muslims: Lessons from the Kerala Experience", *Journal of Civil Society* 17:1 (2021), 63-80. [ഉറവിടം](https://doi.org/10.1080/17448689.2021.1886762)
+2. Census of India 2001, Religion Data, Analytical Note (മുസ്‌ലിം സാക്ഷരത: കേരളം 89.4%, ഇന്ത്യ 59.1%). [ഉറവിടം](https://www.mospi.gov.in)
 3. Kerala Land Reforms Act, 1963; Kerala Land Reforms (Amendment) Act, 1969.
 4. Ronald J. Herring, *Land to the Tiller: The Political Economy of Agrarian Reform in South Asia*, Yale University Press, 1983.
 5. "Analysing the Outwardly Developed-Inwardly Backward Paradox Surrounding the Educational Status of Muslims in Kerala, India" (2019). DOI 10.1080/13602004.2019.1688513

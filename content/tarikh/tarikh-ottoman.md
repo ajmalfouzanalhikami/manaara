@@ -37,6 +37,6 @@
 
 ## ഉറവിടങ്ങൾ
 
-ചരിത്രം: ബ്രിട്ടാനിക്ക, "Ottoman Empire" - https://www.britannica.com/place/Ottoman-Empire ; "Al-Azhar University" - https://www.britannica.com/topic/al-Azhar-University
+ചരിത്രം: ബ്രിട്ടാനിക്ക, "Ottoman Empire" - [ഉറവിടം](https://www.britannica.com/place/Ottoman-Empire) ; "Al-Azhar University" - [ഉറവിടം](https://www.britannica.com/topic/al-Azhar-University)
 
-ഖുർആൻ: 4:59 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 4:59 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

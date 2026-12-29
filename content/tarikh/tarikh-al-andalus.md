@@ -33,6 +33,6 @@
 
 ## ഉറവിടങ്ങൾ
 
-ചരിത്രം: ബ്രിട്ടാനിക്ക, "Al-Andalus" - https://www.britannica.com/place/Al-Andalus ; "Córdoba" - https://www.britannica.com/place/Cordoba-Spain
+ചരിത്രം: ബ്രിട്ടാനിക്ക, "Al-Andalus" - [ഉറവിടം](https://www.britannica.com/place/Al-Andalus) ; "Córdoba" - [ഉറവിടം](https://www.britannica.com/place/Cordoba-Spain)
 
-ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 49:13 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

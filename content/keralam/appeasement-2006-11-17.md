@@ -85,5 +85,5 @@ values: [3.0, 1.8, 4.0, 6.0, 4.5, 7.8]
 
 ## സ്രോതസ്സുകൾ
 
-- സച്ചാർ കമ്മിറ്റി റിപ്പോർട്ട്, 2006 (ഔദ്യോഗിക സംഗ്രഹം, 2006 നവംബർ 17): https://prsindia.org/files/policy/policy_committee_reports/1242304423--Summary%20of%20Sachar%20Committee%20Report.pdf
-- പത്ര റിപ്പോർട്ട്, 2006 ഡിസംബർ 15 (സച്ചാർ റിപ്പോർട്ടിന്റെ പശ്ചാത്തലം): https://frontline.thehindu.com/cover-story/article30211868.ece
+- സച്ചാർ കമ്മിറ്റി റിപ്പോർട്ട്, 2006 (ഔദ്യോഗിക സംഗ്രഹം, 2006 നവംബർ 17): [ഉറവിടം](https://prsindia.org/files/policy/policy_committee_reports/1242304423--Summary%20of%20Sachar%20Committee%20Report.pdf)
+- പത്ര റിപ്പോർട്ട്, 2006 ഡിസംബർ 15 (സച്ചാർ റിപ്പോർട്ടിന്റെ പശ്ചാത്തലം): [ഉറവിടം](https://frontline.thehindu.com/cover-story/article30211868.ece)

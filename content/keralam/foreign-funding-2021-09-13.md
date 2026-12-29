@@ -59,8 +59,8 @@ title: ഒരു സംഘടനയുടെ നിയമപരമായ പാ�
 
 ## സ്രോതസ്സുകൾ
 
-- പത്ര റിപ്പോർട്ട്, 2021 സെപ്റ്റംബർ 13 (കോഴിക്കോട്ടെ സംഘടനയുടെ ലൈസൻസ് സസ്പെൻഷൻ): https://theprint.in/india/kerala-based-islamic-ngo-clearly-violated-foreign-currency-act-so-govt-suspended-its-licence/732748/
-- പത്ര റിപ്പോർട്ട്, 2024 ഒക്ടോബർ 16 (കേരളത്തിലെ മദ്രസ വ്യവസ്ഥ, ധനസഹായം): https://indianexpress.com/article/explained/madrasa-kerala-funding-ncpcr-9621839/
+- പത്ര റിപ്പോർട്ട്, 2021 സെപ്റ്റംബർ 13 (കോഴിക്കോട്ടെ സംഘടനയുടെ ലൈസൻസ് സസ്പെൻഷൻ): [ഉറവിടം](https://theprint.in/india/kerala-based-islamic-ngo-clearly-violated-foreign-currency-act-so-govt-suspended-its-licence/732748/)
+- പത്ര റിപ്പോർട്ട്, 2024 ഒക്ടോബർ 16 (കേരളത്തിലെ മദ്രസ വ്യവസ്ഥ, ധനസഹായം): [ഉറവിടം](https://indianexpress.com/article/explained/madrasa-kerala-funding-ncpcr-9621839/)
 
 ## പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ
 

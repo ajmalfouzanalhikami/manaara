@@ -50,10 +50,10 @@ type: table
 title: സംഖ്യയുടെ കാലക്രമം
 columns: [തീയതി, എന്താണ് സംഭവിച്ചത്, ഫലം]
 rows:
-  - [2023 മേയ് 5, ചിത്രം റിലീസ്, ട്രെയിലറിൽ 32,000 എന്ന സംഖ്യ]
-  - [2023 മേയ്, തെളിവ് ആവശ്യപ്പെട്ടു, സംഖ്യ പിൻവലിച്ചു]
-  - [2023 മേയ് 18, സുപ്രീം കോടതി, ഡിസ്ക്ലെയിമർ നിർദ്ദേശം]
-  - [2026 ഡിസംബർ 7, വിദേശ ട്രിബ്യൂണൽ, വിദ്വേഷം ഉണർത്തിയെന്ന് കണ്ടെത്തൽ]
+ - [2023 മേയ് 5, ചിത്രം റിലീസ്, ട്രെയിലറിൽ 32,000 എന്ന സംഖ്യ]
+ - [2023 മേയ്, തെളിവ് ആവശ്യപ്പെട്ടു, സംഖ്യ പിൻവലിച്ചു]
+ - [2023 മേയ് 18, സുപ്രീം കോടതി, ഡിസ്ക്ലെയിമർ നിർദ്ദേശം]
+ - [2026 ഡിസംബർ 7, വിദേശ ട്രിബ്യൂണൽ, വിദ്വേഷം ഉണർത്തിയെന്ന് കണ്ടെത്തൽ]
 :::
 
 ## 5. ഇസ്‌ലാം എന്താണ് പറയുന്നത്
@@ -102,7 +102,7 @@ rows:
 
 ## സ്രോതസ്സുകൾ
 
-- പത്ര റിപ്പോർട്ട്, 2023 മേയ് 2 (ചിത്രത്തിലെ വാദങ്ങളുടെ പരിശോധന): https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/
-- സുപ്രീം കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2023 മേയ് 18: https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994
-- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11 (വിദേശ ട്രിബ്യൂണൽ): https://scroll.in/latest/1097688/the-kerala-story-film-incited-hatred-against-muslims-finds-australia-tribunal
+- പത്ര റിപ്പോർട്ട്, 2023 മേയ് 2 (ചിത്രത്തിലെ വാദങ്ങളുടെ പരിശോധന): [ഉറവിടം](https://indianexpress.com/article/explained/how-accurate-are-the-claims-made-by-the-kerala-story-8586042/)
+- സുപ്രീം കോടതി ഉത്തരവ് റിപ്പോർട്ട്, 2023 മേയ് 18: [ഉറവിടം](https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994)
+- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 11 (വിദേശ ട്രിബ്യൂണൽ): [ഉറവിടം](https://scroll.in/latest/1097688/the-kerala-story-film-incited-hatred-against-muslims-finds-australia-tribunal)
 - ഖുർആൻ: അൽ-ബഖറ 2:256, അൽ-മാഇദ 5:5

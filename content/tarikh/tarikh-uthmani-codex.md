@@ -35,8 +35,8 @@
 
 ## ഉറവിടങ്ങൾ
 
-ക്രോഡീകരണ കാലം, പ്രതിയുടെ വിവരങ്ങൾ: University of Birmingham, Cadbury Research Library - https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is
+ക്രോഡീകരണ കാലം, പ്രതിയുടെ വിവരങ്ങൾ: University of Birmingham, Cadbury Research Library - [ഉറവിടം](https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is)
 
-വെളിപാടിന്റെ കാലയളവ്: ബ്രിട്ടാനിക്ക, "Qurʾān" - https://www.britannica.com/topic/Quran
+വെളിപാടിന്റെ കാലയളവ്: ബ്രിട്ടാനിക്ക, "Qurʾān" - [ഉറവിടം](https://www.britannica.com/topic/Quran)
 
-ഖുർആൻ: 15:9, 85:22 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 15:9, 85:22 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

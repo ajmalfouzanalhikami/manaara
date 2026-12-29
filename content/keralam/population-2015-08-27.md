@@ -74,6 +74,6 @@ values: [12.8, 2.2, 1.4]
 
 ## സ്രോതസ്സുകൾ
 
-- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 26 (2011 സെൻസസ്, കേരളം): https://www.thehindu.com/news/cities/Thiruvananthapuram/5472-of-population-in-kerala-are-hindus/article7581145.ece
-- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 27 (2001-2011 വളർച്ചാ നിരക്ക്): https://timesofindia.indiatimes.com/city/thiruvananthapuram/muslims-grow-10-more-than-hindus-and-christians-in-kerala/articleshow/48690185.cms
-- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (മതാടിസ്ഥാനത്തിലുള്ള ജനസംഖ്യ): https://censusindia.mha.gov.in/nada/index.php/catalog/11379
+- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 26 (2011 സെൻസസ്, കേരളം): [ഉറവിടം](https://www.thehindu.com/news/cities/Thiruvananthapuram/5472-of-population-in-kerala-are-hindus/article7581145.ece)
+- പത്ര റിപ്പോർട്ട്, 2015 ഓഗസ്റ്റ് 27 (2001-2011 വളർച്ചാ നിരക്ക്): [ഉറവിടം](https://timesofindia.indiatimes.com/city/thiruvananthapuram/muslims-grow-10-more-than-hindus-and-christians-in-kerala/articleshow/48690185.cms)
+- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (മതാടിസ്ഥാനത്തിലുള്ള ജനസംഖ്യ): [ഉറവിടം](https://censusindia.mha.gov.in/nada/index.php/catalog/11379)

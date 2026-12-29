@@ -31,6 +31,6 @@
 
 ## ഉറവിടങ്ങൾ
 
-ചരിത്രം: ബ്രിട്ടാനിക്ക, "Baghdad" - https://www.britannica.com/place/Baghdad ; "Bayt al-Hikmah" - https://www.britannica.com/topic/Bayt-al-Hikmah
+ചരിത്രം: ബ്രിട്ടാനിക്ക, "Baghdad" - [ഉറവിടം](https://www.britannica.com/place/Baghdad) ; "Bayt al-Hikmah" - [ഉറവിടം](https://www.britannica.com/topic/Bayt-al-Hikmah)
 
-ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 49:13 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)

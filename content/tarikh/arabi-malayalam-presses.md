@@ -66,7 +66,7 @@
 
 ## ഉറവിടങ്ങൾ
 
-1. "Arabic-Malayalam Texts at the British Library: Themes, Genres, and Production", *International Journal of Islam in Asia* 3/1-2 (2023), 89-. https://brill.com/view/journals/ijia/3/1-2/article-p89_5.xml?language=en
-2. Azeez Taruvana, "Arabi Malayalam: In Conversation with M.N. Karassery", Sahapedia, 2017. https://www.sahapedia.org/arabi-malayalam-conversation-mn-karassery
+1. "Arabic-Malayalam Texts at the British Library: Themes, Genres, and Production", *International Journal of Islam in Asia* 3/1-2 (2023), 89-. [ഉറവിടം](https://brill.com/view/journals/ijia/3/1-2/article-p89_5.xml?language=en)
+2. Azeez Taruvana, "Arabi Malayalam: In Conversation with M.N. Karassery", Sahapedia, 2017. [ഉറവിടം](https://www.sahapedia.org/arabi-malayalam-conversation-mn-karassery)
 3. Francis Robinson, "Technology and Religious Change: Islam and the Impact of Print", *Modern Asian Studies* 27/1 (1993), 229-251.
 4. ഹോർത്തൂസ് മലബാരിക്കസ് (വാൻ റീഡെ, 1678-1693), അറബി ലിപിയിലുള്ള സസ്യനാമങ്ങൾ; ഉദ്ധരണം ആ പഠനത്തിൽ.

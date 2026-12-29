@@ -58,10 +58,10 @@ type: table
 title: വിമർശനവും വിദ്വേഷവും
 columns: [പറയുന്നത്, എന്തിനെക്കുറിച്ച്, എങ്ങനെ കാണണം]
 rows:
-  - [അയാളുടെ പ്രസംഗം തെറ്റാണ്, വാക്കുകൾ, വിമർശനം]
-  - [അയാളുടെ നിലപാട് ഇഷ്ടമല്ല, നിലപാട്, അഭിപ്രായഭേദം]
-  - [നീ പാകിസ്ഥാനിൽ പോകൂ, വേഷവും പേരും, വിദ്വേഷം]
-  - [ഇവൻ ഇവിടത്തുകാരനല്ല, പൗരത്വം, അംഗീകരിക്കാനാവില്ല]
+ - [അയാളുടെ പ്രസംഗം തെറ്റാണ്, വാക്കുകൾ, വിമർശനം]
+ - [അയാളുടെ നിലപാട് ഇഷ്ടമല്ല, നിലപാട്, അഭിപ്രായഭേദം]
+ - [നീ പാകിസ്ഥാനിൽ പോകൂ, വേഷവും പേരും, വിദ്വേഷം]
+ - [ഇവൻ ഇവിടത്തുകാരനല്ല, പൗരത്വം, അംഗീകരിക്കാനാവില്ല]
 :::
 
 ## 6. ഒരു കാര്യം കൂടി
@@ -86,6 +86,6 @@ rows:
 
 ## സ്രോതസ്സുകൾ
 
-- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 27 (കെഎസ്ആർടിസി ഡ്രൈവറെ പരിഹസിച്ച പോസ്റ്റ്): https://janayugomonline.com/sangh-parivar-slavery-muslim-organizations-against-the-chief-minister-and-the-league/
-- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 22 (കൊച്ചിയിലെ ഉബർ ഡ്രൈവർക്കെതിരായ അധിക്ഷേപം, അറസ്റ്റ്): https://madhyamamonline.com/kerala/hate-remarks-at-muslim-uber-driver-accused-arrested-in-keralam-1584439
-- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (കേരളത്തിലെ മതാടിസ്ഥാന ജനസംഖ്യ): https://censusindia.mha.gov.in/nada/index.php/catalog/11379
+- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 27 (കെഎസ്ആർടിസി ഡ്രൈവറെ പരിഹസിച്ച പോസ്റ്റ്): [ഉറവിടം](https://janayugomonline.com/sangh-parivar-slavery-muslim-organizations-against-the-chief-minister-and-the-league/)
+- പത്ര റിപ്പോർട്ട്, 2026 ഡിസംബർ 22 (കൊച്ചിയിലെ ഉബർ ഡ്രൈവർക്കെതിരായ അധിക്ഷേപം, അറസ്റ്റ്): [ഉറവിടം](https://madhyamamonline.com/kerala/hate-remarks-at-muslim-uber-driver-accused-arrested-in-keralam-1584439)
+- ഔദ്യോഗിക കണക്ക്, 2011 സെൻസസ് (കേരളത്തിലെ മതാടിസ്ഥാന ജനസംഖ്യ): [ഉറവിടം](https://censusindia.mha.gov.in/nada/index.php/catalog/11379)

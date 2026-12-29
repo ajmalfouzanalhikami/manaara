@@ -35,8 +35,8 @@
 
 ## ഉറവിടങ്ങൾ
 
-ചരിത്രവും ഭൂമിശാസ്ത്രവും: ബ്രിട്ടാനിക്ക, "Damascus" - https://www.britannica.com/place/Damascus
+ചരിത്രവും ഭൂമിശാസ്ത്രവും: ബ്രിട്ടാനിക്ക, "Damascus" - [ഉറവിടം](https://www.britannica.com/place/Damascus)
 
-ഉമവി കാലം: ബ്രിട്ടാനിക്ക, "Umayyad dynasty" - https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history
+ഉമവി കാലം: ബ്രിട്ടാനിക്ക, "Umayyad dynasty" - [ഉറവിടം](https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history)
 
-ഖുർആൻ: 49:13 - api.alquran.cloud (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
+ഖുർആൻ: 49:13 (ഉഥ്മാനി പാഠം, ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ് പരിഭാഷ)
