@@ -178,3 +178,6 @@ function parents() {
 }
 
 home();
+
+// ഓഫ്ലൈനായി കളിക്കാൻ: ഒരു പ്രാവശ്യം തുറന്നാൽ എല്ലാം ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കും.
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { /* offline caching is optional */ });

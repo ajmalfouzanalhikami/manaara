@@ -15,6 +15,8 @@ a grown-up gate before anything grown-up.
 | `audio.js` | The audio rules (see below). |
 | `games.js` | The five game functions, each `fn(root, cfg, done)`. |
 | `app.js` | Home, learn card, play, star screen, grown-ups page, the gate, saved stars. |
+| `sw.js` | Offline cache. On first load it stores the app and all 18 clips, so the games work with no connection afterwards. |
+| `audio/` | 18 recorded clips, one voice, 186 KB in total. See below. |
 
 ## The five games
 
@@ -58,9 +60,19 @@ Everything a teacher would change is in `levels.js`, in plain Malayalam and Arab
   Needs the internet; says so if it fails.
 - `PHRASES` — every other Arabic word, spoken by the device's own Arabic voice.
 - Chimes never play over recitation.
-- If a device has no Arabic voice, the game shows one short line saying a grown-up can read it
-  aloud, and the rest of the game still works. There are no recorded audio files yet; adding
-  `audio/<id>.mp3` files is the obvious next step if a fully offline voice is wanted.
+- **Recorded clips now ship with the set.** `audio/<id>.mp3` is tried first, and the device
+  voice is the fallback when a clip is missing, so nothing ever goes silent. The ids are the
+  letter ids (`alif`, `ba`, `ta`, `tha`), the kalima pieces (`tayyib1`…`tayyib3`,
+  `tamjeed1`…`tamjeed5`), the two whole kalimas (`tayyib-full`, `tamjeed-full`), and the four
+  duas (`wake`, `eat`, `door`, `sleep`).
+- **The voice in those clips is synthetic, not a person.** One voice throughout, one speed,
+  levelled so no clip is louder than another (all normalised to the same loudness), 32 kbps
+  mono so the whole set stays small. A human reciter would change: the natural pauses and the
+  length of the madd, the qalqalah and the heavy letters (ض ظ ط), and the warmth - a person
+  reads a dua to a child, a machine reads a string. Replacing the files is the only change
+  needed; the file names are the contract.
+- The Qur'an line in the dua game is never recorded and never synthesised. It is streamed from
+  the reciter, as above. That is deliberate.
 
 ## The posture, as asked
 
@@ -78,3 +90,7 @@ Everything a teacher would change is in `levels.js`, in plain Malayalam and Arab
 Played through end to end at 390×844 (phone) and checked at 1280×900: all five games reachable
 in order, all five finishable, a wrong answer in each handled gently, stars persisting across a
 reload, the gate rejecting a wrong answer and accepting a right one. No console errors.
+
+Audio and offline, checked in a browser: the letter clip and a dua clip both requested and
+played from `audio/`, the service worker installed and cached all 26 files, and with the
+network switched off the page reloaded and all five games were still there.

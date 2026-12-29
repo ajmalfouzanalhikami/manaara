@@ -63,10 +63,21 @@ const Sound = (() => {
     return true;
   }
 
-  // say({ q }) for Qur'an, say({ ar }) for any other Arabic. Never both.
+  // A recorded clip in audio/<id>.mp3 wins; the device's Arabic voice is the fallback,
+  // so a missing or unfetched clip never leaves a child with silence.
+  async function phrase(id, text) {
+    quiet = false;
+    if (id && await play('audio/' + id + '.mp3')) return true;
+    if (quiet) return false;
+    return text ? spoken(text) : false;
+  }
+
+  // say({ q }) for Qur'an, say({ p, ar }) for any other Arabic. Never both.
   function say(item) {
     stop();
-    return item.q ? recitation(item.q) : Promise.resolve(item.ar ? spoken(item.ar) : false);
+    if (item.q) return recitation(item.q);
+    if (!item.p && !item.ar) return Promise.resolve(false);
+    return phrase(item.p, item.ar || (PHRASES[item.p] || {}).ar || '');
   }
 
   function chime(good = true) {

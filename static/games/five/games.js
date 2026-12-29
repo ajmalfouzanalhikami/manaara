@@ -148,6 +148,7 @@ const Games = (() => {
       root.querySelector('#show').onclick = showIt;
       root.querySelector('#again').onclick = () => { pts = []; ink.setAttribute('d', ''); ink.setAttribute('stroke', '#c9184a'); };
       tell(L.tip);
+      Sound.say({ p: L.id, ar: L.ar });
     };
 
     round();
@@ -187,7 +188,7 @@ const Games = (() => {
         const slot = slotOf(i);
         slot.classList.add('filled');
         slot.innerHTML = `<p class="ar" lang="ar">${K.chunks[i].ar}</p>`;
-        Sound.say({ ar: K.chunks[i].ar });
+        Sound.say({ p: K.id + (i + 1), ar: K.chunks[i].ar });
         i++;
         tell(i < K.chunks.length ? 'കൊള്ളാം! അടുത്തത്?' : 'കലിമ പൂർത്തിയായി!');
         if (i === K.chunks.length) {
@@ -196,7 +197,7 @@ const Games = (() => {
           full.innerHTML = `<p class="ar" lang="ar">${K.full}</p><p>${K.ml}</p>`;
           root.append(full);
           Sound.chime();
-          later(root, () => Sound.say({ ar: K.full }), 700);
+          later(root, () => Sound.say({ p: K.id + '-full', ar: K.full }), 700);
           later(root, () => { k++; if (k < list.length) round(); else done(); }, 2600);
         }
       });
@@ -294,7 +295,7 @@ const Games = (() => {
         }
         b.classList.add('done');
         b.classList.remove('hint');
-        Sound.say(right.q ? { q: right.q } : { ar: right.ar });
+        Sound.say(right.q ? { q: right.q } : { p: right.id, ar: right.ar });
         tell('ശരി! ' + right.ml);
         later(root, () => {
           i++; miss = 0;
