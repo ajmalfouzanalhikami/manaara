@@ -2333,6 +2333,8 @@ const REDIRECTS = [['rashtreeyam/ramakshetra-prasangam-swadiquali-thangal', '../
  ['marupadi/jihad-2026-12-28', '../jihad/'], ['marupadi/triple-talaq-2017-08-22', '../triple-talaq/'], ['marupadi/women-masjid-2026-12-28', '../women-masjid/'], ['marupadi/women-status-2026-12-28', '../women-status/'],
  ['marupadi/foreign-funding', '../../keralam/foreign-funding-2021-09-13/'],
  ['marupadi/parinamam', '../../aqeeda/parinamavadam/'],
+ ['sthree/hajj', '../hajj-sthree/'],
+ ['granthalayam/quran', '../quran-vijnanangal/'],
  /* merged duplicates and one moved page: every old URL 301s to the page that survived */
 ['fiqh/wudu-nirbandangal', '../fiqh-tahara/'],
 ['sthree/wudu', '../../fiqh/fiqh-tahara/'],
