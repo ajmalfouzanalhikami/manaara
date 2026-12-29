@@ -122,9 +122,20 @@ def check(p):
             refs.append(line)
     joined = ' '.join(refs)
     shown = body_verses(body)
-    for a, b in re.findall(r'ഖുർആൻ (\d+):(\d+)', joined):
-        if (int(a), int(b)) not in shown:
-            errs.append(f'refs cite {a}:{b} but the body never uses it')
+    # A refs line is read for every verse it names, not only the first after the
+    # word ഖുർആൻ. Desks group them: "ഖുർആൻ: അൽഅൻആം 6:108, 6:118-121" and
+    # "അൽ-മാഇദ 5:35; അൽ-ഇസ്റാഅ് 17:57". A checker that reads one shape reports
+    # silence on the rest, which is how a page passes with refs nobody tested.
+    cited = []
+    for m in re.finditer(r'(\d{1,3})\s*:\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?', joined):
+        s, a = int(m.group(1)), int(m.group(2))
+        cited.append((s, a))
+        if m.group(3):
+            for extra in range(a + 1, int(m.group(3)) + 1):
+                cited.append((s, extra))
+    for s, a in cited:
+        if (s, a) not in shown:
+            errs.append(f'refs cite {s}:{a} but the body never uses it')
     for a, b in shown:
         if f'{a}:{b}' not in joined:
             errs.append(f'body uses {a}:{b} but the refs omit it')
