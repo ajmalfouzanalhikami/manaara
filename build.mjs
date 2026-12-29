@@ -1175,9 +1175,27 @@ function renderArticle(p) {
       mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     });
   }
-  const toc = state.toc.length >= 4
+  /* A long article gives a reader no way to see its shape, and the build has
+     been computing this nav and discarding it since it was written. It is on
+     now, for articles only, and only from six headings up: an answer page or a
+     short article with a contents list is furniture. It sits after the opening
+     summary, not above the title, so the reader meets the page before its index. */
+  const toc = state.toc.length >= 6
     ? `<nav class="toc" aria-label="ഈ പേജിൽ"><p class="box-label">ഈ പേജിൽ</p><ol>${state.toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></nav>`
     : '';
+  let bodyHead = '', bodyRest = bodyHtml;
+  if (toc) {
+    let cut = -1;
+    if (/^\s*<aside[^>]*>/.test(bodyHtml)) {
+      const end = bodyHtml.indexOf('</aside>');
+      if (end >= 0) cut = end + '</aside>'.length;
+    }
+    if (cut < 0 && /^\s*<p[\s>]/.test(bodyHtml)) {
+      const end = bodyHtml.indexOf('</p>');
+      if (end >= 0) cut = end + 4;
+    }
+    if (cut > 0) { bodyHead = bodyHtml.slice(0, cut); bodyRest = bodyHtml.slice(cut); }
+  }
   const faqHtml = faqBlock(p);
   const siblings = pagesIn(p.section).filter((x) => x.slug !== p.slug);
   const secList = pagesIn(p.section);
@@ -1229,7 +1247,7 @@ function renderArticle(p) {
     </header>
     ${p.section === 'aqeeda' ? '<p class="audience">ഈ പേജ് മുസ്‌ലിം വായനക്കാർക്കുള്ളതാണ്: വിശ്വാസത്തെക്കുറിച്ചുള്ള ചർച്ചകൾക്ക് ഉത്തരം നൽകുന്നു. ഇസ്‌ലാമിനെ ആദ്യമായി അറിയാൻ വന്ന ഒരാൾക്ക് <a href="' + rel(depthOf(p)) + 'adisthanangal/">അടിസ്ഥാനങ്ങൾ</a> എന്ന വിഭാഗത്തിൽ നിന്ന് തുടങ്ങാം.</p>' : ''}
     ${p.claimDate ? `<div class="claim"><p class="claim-line"><strong>ആരോപണം</strong> ${esc(p.claim || '')}</p><p class="claim-meta">തീയതി: ${esc(p.claimDate)}${p.sourceName ? ' · ഉറവിടം: ' + esc(p.sourceName) : ''}${p.sourceUrl ? ` · <a href="${esc(p.sourceUrl)}" rel="noopener nofollow">യഥാർത്ഥ കുറിപ്പ്</a>` : ''}</p></div>` : ''}
-    ${bodyHtml}
+    ${bodyHead}${toc}${bodyRest}
     ${p.level ? coursePager(p) : ''}
     ${refFootHtml}
     ${seriesHtml}
