@@ -2332,6 +2332,7 @@ const INTERNAL = new Set(['adab/elements-demo', 'parichayam']);
 const REDIRECTS = [['rashtreeyam/ramakshetra-prasangam-swadiquali-thangal', '../aradhana-sthalangale-kurichu-rashtram/'], ['rashtreeyam/abdulrahiminte-mochanam-vivadangal', '../rajyam-paurane-vittukodukkumbol/'], ['sthree/khadija-beevi', '../khadija/'], ['aqeeda/allahuvinte-namangalum-viseshanangal', '../allahuvinte-namangalum-viseshanangalum/'], ['uruvikal', '../'], ['fiqh/bahubharyathvam-charcha-cheyyappedumbol-ep110', '../bahubharyathvam-charcha-cheyyappedumbol/'], ['marupadi/ep163-janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['marupadi/janassankhya-vazhapazham-full', '../janassankhya-vazhapazham/'], ['samooham/hiv-bhayappeduthunna-kanakkukal-ep122', '../hiv-bhayappeduthunna-kanakkukal/'], ['aqeeda/pariharam-mathalayanamo-ep110', '../pariharam-mathalayanamo/'], ['marupadi/quran-vivadangal-spotlight-157', '../quran-vivadangal/'],
  ['marupadi/jihad-2026-12-28', '../jihad/'], ['marupadi/triple-talaq-2017-08-22', '../triple-talaq/'], ['marupadi/women-masjid-2026-12-28', '../women-masjid/'], ['marupadi/women-status-2026-12-28', '../women-status/'],
  ['marupadi/foreign-funding', '../../keralam/foreign-funding-2021-09-13/'],
+ ['marupadi/parinamam', '../../aqeeda/parinamavadam/'],
  /* merged duplicates and one moved page: every old URL 301s to the page that survived */
 ['tarikh/al-bukhari', '../bukhari/'],
 ['tarikh/thabieen-hasan-basri', '../hasan-al-basri/'],
