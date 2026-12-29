@@ -13,7 +13,6 @@ aqeeda/auliyakal-karamath	2
 aqeeda/bidath-athirukal	2
 aqeeda/dua-aradhana	1
 aqeeda/ezhupathimoonnu-vibhagam	1
-aqeeda/ibadath-arthavum-vyapthiyum	3
 aqeeda/ibn-taymiyya	5
 aqeeda/ikhlas-aqeeda	2
 aqeeda/iman-vakkinum-pravarthiyum	2
