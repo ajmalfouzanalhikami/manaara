@@ -156,6 +156,7 @@ function assignMeta(list, sectionTitleOf, subLabelOf) {
       let n = 2;
       d = base;
       while (used.has(d)) d = `${base} (${n++})`;
+      DESC_NUMBERED.push(`${p.section || ''}/${p.slug}`);
     }
     used.add(d);
     p.desc = d;
@@ -178,6 +179,7 @@ function assignMeta(list, sectionTitleOf, subLabelOf) {
       else if (pass === 3) suffix = trimDesc(stripMd(FP(p)), 44);
       if (!suffix) continue;
       p.seoTitle = `${p.title} \u00b7 ${suffix}`;
+      TITLE_SUFFIXED.push(`${p.section || ''}/${p.slug}`);
       changed = true;
     }
     if (!changed) break;
@@ -237,6 +239,8 @@ function assignMeta(list, sectionTitleOf, subLabelOf) {
    list item becomes a colon. Code spans are left alone, and every change is
    logged so the desk can read what the punctuation used to be. */
 const EMDASH_LOG = [];
+const TITLE_SUFFIXED = [];   /* pages whose title the build made unique */
+const DESC_NUMBERED = [];    /* pages whose description took a (n) counter */
 function dedashLine(line) {
   const listItem = /^\s*(?:[-*+]|\d+[.)])\s+/.test(line);
   let out = line.replace(/[ \t]*\u2014[ \t]*/g, () => (listItem ? ': ' : ', '));
@@ -2500,6 +2504,9 @@ for (const p of relatedPages) {
 }
 if (!SKIP_GUARD) console.log(`related: checked ${relatedPages.length} page(s) with related cards, ${danglingRelated.length} dangling slug(s), ${crossRelated.length} into another section (normal on this site, not a fault)`);
 if (!SKIP_GUARD) for (const d of danglingRelated) console.log(`  - dangling related: ${d}`);
+const shadowed = pages.filter((p) => REDIRECT_SET.has(`${p.section || ''}/${p.slug}`));
+if (!SKIP_GUARD) console.log(`redirects: ${shadowed.length} page(s) in the tree the output never serves, their URL is a redirect`);
+if (!SKIP_GUARD) for (const p of shadowed) console.log(`  - shadowed: ${p.section || ''}/${p.slug}`);
 
 /* ---------- hand-written sources heading guard ---------- */
 /* A "## ഉറവിടങ്ങൾ" heading with a list under it is a legitimate house style and
@@ -2540,4 +2547,9 @@ if (missingRefs.length) {
   for (const p of missingRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
   throw new Error(`${missingRefs.length} page(s) carry sources that nothing renders`);
 }
+const emdashPlaces = new Set(EMDASH_LOG.map((l) => l.split('\t')[0]));
+console.log(`em-dash: ${EMDASH_LOG.length} line(s) rewritten in ${emdashPlaces.size} place(s), listed in docs/em-dash-fixed.txt`);
+console.log(`meta: ${TITLE_SUFFIXED.length} title(s) made unique by a suffix, ${DESC_NUMBERED.length} description(s) given a counter`);
+for (const t of TITLE_SUFFIXED) console.log(`  - title suffixed: ${t}`);
+for (const t of DESC_NUMBERED) console.log(`  - description numbered: ${t}`);
 console.log(`Built ${pages.length} pages + ${SECTIONS.length} sections + home → dist/`);
