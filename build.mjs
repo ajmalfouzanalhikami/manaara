@@ -2334,6 +2334,8 @@ const REDIRECTS = [['rashtreeyam/ramakshetra-prasangam-swadiquali-thangal', '../
  ['marupadi/foreign-funding', '../../keralam/foreign-funding-2021-09-13/'],
  ['marupadi/parinamam', '../../aqeeda/parinamavadam/'],
  /* merged duplicates and one moved page: every old URL 301s to the page that survived */
+['fiqh/wudu-nirbandangal', '../fiqh-tahara/'],
+['sthree/wudu', '../../fiqh/fiqh-tahara/'],
 ['tarikh/al-bukhari', '../bukhari/'],
 ['tarikh/thabieen-hasan-basri', '../hasan-al-basri/'],
 ['tarikh/thabieen-umar-ibn-abdulaziz', '../umar-ibn-abdul-aziz/'],
