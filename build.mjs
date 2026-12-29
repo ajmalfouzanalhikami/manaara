@@ -2519,6 +2519,11 @@ for (const p of bandPages) {
     const wasUnder = before < p.floor;
     if (why && (p.prose >= p.floor || wasUnder)) {
       bandDeclared.push({ ...p, before, why });
+    } else if (why && d.short) {
+      /* A page rewritten down on purpose: the subject no longer carries the
+         floor, and the declaration says so. Same rule as a page that was
+         already short, applied to one that was cut. */
+      bandShort.push({ ...p, why });
     } else if (why) {
       bandFail.push({ ...p, why: `declared reduction, but the page fell to ${p.prose} prose, under the ${p.cls} floor ${p.floor}` });
     } else if (drop > 0.25) {

@@ -1,5 +1,9 @@
 {
-  "deen": "lost a decoration verse fence (V:109:6) whose sentence already made the point; the page stays in band",
-  "salman-al-farisi": "proofread, two words lighter, the sentences themselves are unchanged in substance",
-  "quran-padippikkal": "dropped a duplicate sibling-link list that the related block already renders"
+ "deen": "lost a decoration verse fence (V:109:6) whose sentence already made the point; the page stays in band",
+ "salman-al-farisi": "proofread, two words lighter, the sentences themselves are unchanged in substance",
+ "quran-padippikkal": "dropped a duplicate sibling-link list that the related block already renders",
+ "halal-biryani-ksheerasangam": {
+  "reason": "rewritten as a case note pointing to keralam/halal-vivadam, which carries the 2021 halal row and the four verses; this page keeps only the 2025 tender question",
+  "short": true
+ }
 }
