@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { stepRow } from './figs.mjs';
 import { execSync } from 'node:child_process';
 import { guardFences } from './tools/fence-guard.mjs';
+import { checkProvenance } from './tools/refs-provenance.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
@@ -3275,6 +3276,27 @@ if (fenceViolations.length) {
   console.error(`\nFAIL: ${fenceViolations.length} fence fault(s) that data/fence-baseline.json does not record.`);
   for (const v of fenceViolations.slice(0, 40)) console.error('  -', v.slug, v.code);
   throw new Error(`${fenceViolations.length} new fence fault(s): fix them, or the page does not ship`);
+}
+
+/* ---------- reference provenance ----------
+   A reference nobody owns is not a wrong reference, it is an unowned one: it
+   arrives with a draft, looks like the rest, and no desk ever saw the page it
+   cites. Every refs bullet needs a row saying which brief it came from and
+   whether that desk confirmed it. Rows live in data/refs-provenance.json, the
+   briefs a desk holds in data/briefs-index.json, and tonight's unowned
+   references are grandfathered in data/refs-provenance-baseline.json so the
+   class cannot grow. */
+const provResult = checkProvenance(
+  pages.filter(notRedirect).map((p) => ({ slug: p.slug, section: p.section, body: p.body })),
+  path.join(ROOT, 'data/refs-provenance.json'),
+  path.join(ROOT, 'data/briefs-index.json'),
+  path.join(ROOT, 'data/refs-provenance-baseline.json'),
+);
+if (!SKIP_GUARD) console.log(`provenance: ${provResult.refs} reference(s) on ${provResult.pages} page(s), ${provResult.violations.length} without an owner (${provResult.baselineCount} grandfathered, ${provResult.stale} baseline row(s) now stale)`);
+if (provResult.fresh.length) {
+  console.error(`\nFAIL: ${provResult.fresh.length} reference(s) with no owner that the baseline does not record.`);
+  for (const v of provResult.fresh.slice(0, 40)) console.error(`  - ${v.key} [${v.code}] ${v.ref.slice(0, 60)}`);
+  throw new Error(`${provResult.fresh.length} unowned reference(s): name the brief that carries it, or take the reference out`);
 }
 
 /* ---------- output guard: what the reader actually receives ---------- */
