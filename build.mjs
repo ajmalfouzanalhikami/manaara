@@ -273,7 +273,7 @@ for (const s of SECTIONS) {
     for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
       if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `${s.dir}/${meta.slug || f}:${k}`);
     }
-    pages.push({ ...meta, body: dedash(body, `${s.dir}/${meta.slug || f}`), section: s.dir, kind: 'article' });
+    pages.push({ ...meta, body: dedash(body, `${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, kind: 'article' });
   }
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
@@ -282,7 +282,7 @@ for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
   for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
     if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `pages/${meta.slug || f}:${k}`);
   }
-  pages.push({ ...meta, body: dedash(body, `pages/${meta.slug || f}`), section: null, kind: 'page' });
+  pages.push({ ...meta, body: dedash(body, `pages/${meta.slug || f}`), section: null, srcFile: f, kind: 'page' });
 }
 
 /* ---------- content guards: a page that would sort into nothing fails the build ---------- */
@@ -2506,6 +2506,18 @@ if (!SKIP_GUARD) console.log(`related: checked ${relatedPages.length} page(s) wi
 if (!SKIP_GUARD) for (const d of danglingRelated) console.log(`  - dangling related: ${d}`);
 const shadowed = pages.filter((p) => REDIRECT_SET.has(`${p.section || ''}/${p.slug}`));
 if (!SKIP_GUARD) console.log(`redirects: ${shadowed.length} page(s) in the tree the output never serves, their URL is a redirect`);
+/* a page's URL comes from its slug, never its folder or filename, so a slug that
+   names a different section puts the page somewhere its author never meant.
+   Visible, not fatal: printed with the page so it can be fixed at source. */
+{
+  const misplaced = pages.filter((p) => p.slug && p.slug.includes('/') && p.slug.split('/')[0] !== p.section);
+  const renamed = pages.filter((p) => p.slug && p.srcFile && p.slug !== p.srcFile.replace(/\.md$/, ''));
+  if (!SKIP_GUARD) {
+    console.log(`placement: ${misplaced.length} page(s) whose slug names a section other than their folder, ${renamed.length} page(s) whose slug differs from their filename`);
+    for (const p of misplaced) console.log(`  - misplaced: ${p.section || 'pages'}/${p.srcFile} serves at /${p.slug}/`);
+    for (const p of renamed) console.log(`  - renamed: ${p.section || 'pages'}/${p.srcFile} serves at /${p.slug}/`);
+  }
+}
 if (!SKIP_GUARD) for (const p of shadowed) console.log(`  - shadowed: ${p.section || ''}/${p.slug}`);
 
 /* ---------- hand-written sources heading guard ---------- */

@@ -72,9 +72,3 @@ sthree/vidya-joli	2
 sthree/vivaham-mump	1
 sthree/zakath-swarnam	1
 keralam/ore-daivamo-vere-daivamo	3
-granthalayam/aqeeda	5
-granthalayam/arabi-tazkiya	5
-granthalayam/fiqh	11
-granthalayam/hadees	11
-granthalayam/quran	5
-granthalayam/tarikh	10
