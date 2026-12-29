@@ -36,3 +36,19 @@ system, so this is the rule.
 A sha256 proves a patch describes the file the desk was looking at. It says
 nothing about whether that file is the one on the site. The base commit is the
 only thing that answers the second question, which is the one that matters.
+
+## Two roads to main
+
+Everything above assumes a patch comes to the publisher, is checked against the
+base, and lands behind a build. There is a second road that skips all of it.
+
+A `site-*-nightly.zip` pushed to the repository triggers a self-deleting GitHub
+Actions workflow (`apply-update.yml`, `contents: write`) that unzips the archive
+over the tree, runs `git add -A`, commits "Nightly site refresh corrections" and
+pushes. No build, no guard, no base check. On 2026-12-30 00:08 it landed two
+files on manaara (content/tarikh/bilal-ibn-rabah.md and assets/style.css) and the
+tree still built; uturn-ramadan used the same road three times on 2026-12-28.
+
+So a fault on the live site that no build caught may not have passed a check at
+all. That is the first thing to establish when one turns up: which road the
+commit came in on.
