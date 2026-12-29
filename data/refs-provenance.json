@@ -382,6 +382,129 @@
      "edition": "data/quran-full.json - സൈറ്റിന്റെ ഖുർആൻ ടെക്സ്റ്റും മലയാള പരിഭാഷയും; പേജ് 4:58 പ്രദർശിപ്പിക്കുന്നു, refs അത് ഉദ്ധരിച്ചിരുന്നില്ല"
     }
    }
+  ],
+  "tarikh/abu-bakr-siddiq": [
+   {
+    "ref": "ഇബ്നു ഹിഷാം, സീറത്ത് റസൂലുല്ലാഹ് (ഗിയോം പരിഭാഷ)",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "ഇബ്നു സഅ്‌ദ്, ത്വബഖാത്",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "അൽ-ത്വബരി, താരീഖ്",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "അൽ-ബുഖാരി 3653, 3660, 3661, 3662, 3666, 3675, 3678, 3922, 3654, 3659, 5666, 678, 3781",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "മുസ്‌ലിം 1027, 2381, 2384, 2386, 2387, 420",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "ഇബ്നു ഹജർ, ഫത്ഹുൽ ബാരി 7/384",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "അഹ്മദ്, മുസ്നാദ് 1/18; ഫദാഇലുസ്സഹാബ 1/118",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "അൽ-ബിദായ വന്നിഹായ 6/315-324",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "ഖുർആൻ 3:144",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "ഖുർആൻ 59:9",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   },
+   {
+    "ref": "ഉസ്മാൻ ബിൻ മുഹമ്മദ് അൽ-ഖമീസ്, ഹഖ്ബത്തു മിനത്താരീഖ് (മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006), പേജ് 47-82.",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "history desk",
+     "date": "2026-12-30",
+     "edition": "ഹഖ്ബത്തു മിനത്താരീഖ്, മൂന്നാം പതിപ്പ്, മക്തബത്തുൽ ഇമാം അൽ-ബുഖാരി, 1427/2006"
+    },
+    "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
+   }
   ]
  }
 }
