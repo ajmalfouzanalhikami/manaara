@@ -53,7 +53,12 @@ function listedVerses(fence) {
   const out = new Set();
   for (const line of fence) {
     if (!line.includes('ഖുർആൻ')) continue;
-    for (const m of line.matchAll(/(\d+):(\d+)/g)) out.add(`${m[1]}:${m[2]}`);
+    // A refs line may name a range: 8:5-6 covers 8:5 and 8:6. Reading only the
+    // first number calls the second verse unlisted and fails a correct page.
+    for (const m of line.matchAll(/(\d+):(\d+)(?:\s*[-–]\s*(\d+))?/g)) {
+      out.add(`${m[1]}:${m[2]}`);
+      if (m[3]) for (let a = +m[2] + 1; a <= +m[3]; a += 1) out.add(`${m[1]}:${a}`);
+    }
   }
   return out;
 }
