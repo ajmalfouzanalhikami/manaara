@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T19:54:14+03:00",
+ "generated_at": "2026-12-29T19:54:35+03:00",
  "pages_checked": 1253,
- "pages_pass": 849,
- "pages_fail": 404,
+ "pages_pass": 864,
+ "pages_fail": 389,
  "classes": {
   "no refs fence": 281,
   "refs cite a verse the body omits": 271,
-  "verse in body, not in refs": 140,
+  "verse in body, not in refs": 118,
   "same verse fenced twice": 2,
   "ligature in title/desc": 2,
   "slug mismatch": 1,
@@ -1579,30 +1579,6 @@
     "detail": "body uses 94:6 but the refs omit it"
    }
   ],
-  "content/aqeeda/2500-roopayude-vazhapazham.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 72:6 but the refs omit it"
-   }
-  ],
-  "content/aqeeda/aaldaivangalum-darkakalum-mantrimalarum.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 35:14 but the refs omit it"
-   }
-  ],
-  "content/aqeeda/aale-kollunna-aaldaivangal.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 18:110 but the refs omit it"
-   }
-  ],
-  "content/aqeeda/aathmeeyatha.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 42:21 but the refs omit it"
-   }
-  ],
   "content/aqeeda/allahu-evide-isthivaa.md": [
    {
     "rule": "refs cite a verse the body omits",
@@ -1629,12 +1605,6 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/aqeeda/aqeedayude-uravukal.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 20:123 but the refs omit it"
-   }
-  ],
   "content/aqeeda/ashariyya-maturidiyya.md": [
    {
     "rule": "no refs fence",
@@ -1645,12 +1615,6 @@
    {
     "rule": "no refs fence",
     "detail": "no :::refs fence"
-   }
-  ],
-  "content/aqeeda/bidah.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 5:3 but the refs omit it"
    }
   ],
   "content/aqeeda/bidath-athirukal.md": [
@@ -1705,30 +1669,10 @@
     "detail": "no :::refs fence"
    }
   ],
-  "content/aqeeda/jeevanedukkunna-andhaviswasam.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 27:65 but the refs omit it"
-   }
-  ],
   "content/aqeeda/jinnum-sihrum.md": [
    {
     "rule": "no refs fence",
     "detail": "no :::refs fence"
-   }
-  ],
-  "content/aqeeda/jyothisham.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 6:59 but the refs omit it"
-   },
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 31:34 but the refs omit it"
-   },
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 27:65 but the refs omit it"
    }
   ],
   "content/aqeeda/karahath.md": [
@@ -1741,54 +1685,6 @@
    {
     "rule": "no refs fence",
     "detail": "no :::refs fence"
-   }
-  ],
-  "content/aqeeda/mathavum-manthravadavum.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 2:102 but the refs omit it"
-   },
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 113:1 but the refs omit it"
-   }
-  ],
-  "content/aqeeda/mawlid.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 33:56 but the refs omit it"
-   }
-  ],
-  "content/aqeeda/pariharam-mathalayanamo.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 109:6 but the refs omit it"
-   },
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 6:108 but the refs omit it"
-   }
-  ],
-  "content/aqeeda/parinamavadam.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 15:26 but the refs omit it"
-   }
-  ],
-  "content/aqeeda/qabar.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 27:80 but the refs omit it"
-   }
-  ],
-  "content/aqeeda/quran-srishtamo.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 85:21 but the refs omit it"
-   },
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 41:42 but the refs omit it"
    }
   ],
   "content/aqeeda/shirk-valuthum-cheruthum.md": [
@@ -1805,20 +1701,6 @@
    {
     "rule": "no refs fence",
     "detail": "no :::refs fence"
-   }
-  ],
-  "content/aqeeda/swahabikal.md": [
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 9:100 but the refs omit it"
-   },
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 48:29 but the refs omit it"
-   },
-   {
-    "rule": "verse in body, not in refs",
-    "detail": "body uses 59:9 but the refs omit it"
    }
   ],
   "content/aqeeda/tawakkul-aqeeda.md": [
