@@ -52,3 +52,24 @@ tree still built; uturn-ramadan used the same road three times on 2026-12-28.
 So a fault on the live site that no build caught may not have passed a check at
 all. That is the first thing to establish when one turns up: which road the
 commit came in on.
+
+## Frontmatter passes through untouched, and a patch never carries a baseline
+
+Two rules from the night of 2026-12-30, both about what a patch may not do.
+
+1. A patch that changes a page's body carries its frontmatter through byte for
+   byte, `approvedHash` included. The hash is how the gate sees that a page has
+   drifted from the version that was approved. A tar that rewrites the
+   frontmatter and drops the hash leaves the page published with nothing
+   watching it. `fiqh-rawatib` came in that way on 2026-12-30 and is the one
+   known hole; it stays named in the nightly report until the approve action
+   gives it a hash again. `reports/unapproved.json` lists a page as changed
+   since approval only while there is a hash to compare.
+2. A patch never carries `data/refs-provenance-baseline.json`, and a baseline
+   entry is never added to make a build go green. The baseline records the
+   faults that existed before the guard did. It moves only in a hand-written
+   commit that names the reference and says why, never inside a patch that
+   needs the entry to pass. The notes-and-hadith patch of 2026-12-30 carried
+   exactly such an entry, for a Tirmidhi 2414 reference on
+   `marupadi/vishwasam-maari-nilkkumbol`; the patch was held and waits for a
+   provenance row instead.
