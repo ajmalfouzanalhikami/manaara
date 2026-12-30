@@ -2870,6 +2870,10 @@ for (const [from, to] of REDIRECTS) {
 const absTarget = (from, to) => new URL(to, `https://x.invalid/${from}/`).pathname;
 write('_redirects', REDIRECTS.map(([from, to]) => `/${from}/ ${absTarget(from, to)} 301\n/${from} ${absTarget(from, to)} 301`).join('\n') + '\n');
 write('.nojekyll', '');
+/* _headers sat in the repo root and never reached the site: the build copied
+   _redirects and forgot this one, so every response took the platform default
+   and an unapproved page stayed cached for a week after it was taken down. */
+if (fs.existsSync(path.join(ROOT, '_headers'))) write('_headers', fs.readFileSync(path.join(ROOT, '_headers'), 'utf8'));
 /* ---------- heading guard ----------
    A page whose headings are numbered 1..N reads as a sequence, and a reader who
    is following it counts nothing: a missing 5 or a second 4 is invisible until
