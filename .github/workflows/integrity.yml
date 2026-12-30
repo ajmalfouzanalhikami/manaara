@@ -37,13 +37,10 @@ jobs:
           if [ -n "$bad" ]; then
             echo "::error::Commits made through the GitHub web editor reached main."
             echo "$bad" | sed 's/^/  /'
-            cat <<'TXT'
-
-These were made in the browser while signed in as the owner, which means no
-desk, no review and no record beyond the commit itself. If one of them is
-yours, say so and this run is expected. If it is not, the account has a
-session you do not control.
-TXT
+            echo "These were made in the browser while signed in as the owner, so no"
+            echo "desk, no review and no record beyond the commit itself. If one is yours,"
+            echo "say so and this run is expected. If it is not, the account has a session"
+            echo "you do not control."
             exit 1
           fi
           echo "no web-editor commits in this push"
