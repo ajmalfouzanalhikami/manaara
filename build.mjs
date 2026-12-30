@@ -438,6 +438,28 @@ if (DRAFT_MODE) {
   pages.push(...drafts);
   console.log(`drafts: ${drafts.length} draft(s) folded in for the review copy`);
 }
+/* ---------- a check that has to pass before a page can be published ----------
+   A page approved through the review host carries approvedBy. If such a page
+   has no :::refs fence it has no sources at all, which is the one thing a
+   citation-bearing site cannot ship. The 172 pages approved before the gate
+   lack a fence too; they are named in the count but not failed, because the
+   gate governs what comes after it, not a rewrite of what came before. */
+{
+  const NO_REFS = [];
+  let legacy = 0;
+  for (const p of pages) {
+    if (p.kind !== 'article') continue;
+    if (String(p.body || '').includes(':::refs')) continue;
+    if (p.approvedBy) NO_REFS.push(`${p.section}/${p.slug}`);
+    else legacy++;
+  }
+  console.log(`refs: ${NO_REFS.length} approved page(s) with no sources at all, ${legacy} older page(s) without a fence`);
+  if (NO_REFS.length) {
+    console.error('\nFAIL: an approved page has no :::refs fence, so it cites nothing. The desk supplies the sources, or the page is not approved.');
+    for (const k of NO_REFS.slice(0, 40)) console.error('  -', k);
+    throw new Error(`${NO_REFS.length} approved page(s) with no sources`);
+  }
+}
 const pagesDir = path.join(ROOT, 'content', 'pages');
 for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
   const { meta, body } = parseFile(path.join(pagesDir, f));
