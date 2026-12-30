@@ -1,6 +1,8 @@
 name: Nightly rebuild
 
 # One job, every night at 21:00 UTC (00:00 Asia/Riyadh), plus a manual button.
+# The manual button is also reachable by touching this file, which is how a
+# takedown is pushed through the same path the nightly uses.
 # It rebuilds the site and redeploys it. It never authors content: content work
 # stays with the desks and lands through its own commits. A failure stops here,
 # so the previous deployment stays live instead of shipping a half-built tree.
