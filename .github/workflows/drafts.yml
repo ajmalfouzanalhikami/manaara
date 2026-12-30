@@ -35,6 +35,20 @@ jobs:
           SITE_URL: 'https://manaara-drafts.pages.dev'
       - name: The review copy must have been produced
         run: test -s dist-drafts/index.html
+      # wrangler will not deploy into a project that does not exist yet, and in
+      # CI it cannot ask. Create it once, then deploy into it.
+      - name: Make sure the project exists
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 39fff6162d570f2796564d4a4aeae63a
+        run: |
+          set -euo pipefail
+          if npx --yes wrangler@3 pages project list | grep -q 'manaara-drafts'; then
+            echo "project already exists"
+          else
+            npx --yes wrangler@3 pages project create manaara-drafts --production-branch main
+          fi
+
       # The Functions run against these at request time; they are set on the
       # Pages project, not baked into the build.
       - name: Deploy to the drafts project
