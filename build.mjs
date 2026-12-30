@@ -1732,6 +1732,8 @@ const DRAFT_UI = `
 })();
 </script>
 <style>
+  .queue-bar { position: sticky; top: 34px; z-index: 49; display: flex; gap: 12px; align-items: center; justify-content: space-between; background: #fff; border-bottom: 1px solid #d9d3c4; padding: 8px 14px; font: 14px/1.4 system-ui, sans-serif; }
+  .queue-bar a { color: #0e5b43; text-decoration: none; }
   .draft-banner { position: sticky; top: 0; z-index: 50; background: #0e5b43; color: #fff; font: 500 14px/1.4 system-ui, sans-serif; padding: 8px 14px; text-align: center; }
   .draft-block[data-editable] { cursor: text; border-radius: 4px; }
   .draft-block[data-editable]:hover { background: rgba(14,91,67,.05); }
@@ -2661,6 +2663,36 @@ write('kids/letters/index.html', renderKidsLetters());
 write('kids/leaderboard/index.html', renderKidsLeaderboard());
 for (const s of SECTIONS) write(`${s.dir}/index.html`, s.shell === 'sthree' ? renderSthreeHub(s) : renderSection(s));
 for (const s of SECTIONS) if (s.shell === 'sthree') for (const sub of (s.subsections || [])) write(`${s.dir}/${sub.key}/index.html`, renderSthreeSub(s, sub));
+/* The queue he opens first, and the "1 of 7, next" bar on each page, so he can
+   walk the held-back articles in one sitting without hunting URLs. */
+const QUEUE = HELD_RENDER.slice().sort((a, b) => String(a.section).localeCompare(String(b.section)) || (Number(a.order) || 99) - (Number(b.order) || 99));
+const QUEUE_POS = new Map(QUEUE.map((p, i) => [`${p.section}/${p.slug}`, i]));
+const writeDraftQueue = () => {
+  const rows = QUEUE.map((p, i) => `<li><a href="/${p.section}/${p.slug}/"><span class="n">${i + 1}</span><span class="t">${esc(p.title)}</span></a><span class="s">${esc(p.section)}</span></li>`).join('\n');
+  write('drafts/index.html', `<!doctype html><html lang="ml"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>അവലോകനം</title>
+<style>
+ body{margin:0;background:#f7f4ec;color:#1d1d1b;font:17px/1.6 "Noto Serif Malayalam",Manjari,Georgia,serif}
+ .banner{background:#0e5b43;color:#fff;font:500 14px/1.4 system-ui,sans-serif;padding:8px 14px;text-align:center}
+ main{max-width:40rem;margin:0 auto;padding:20px 16px 60px}
+ h1{font-size:1.25rem;margin:.2em 0 .1em}
+ p.lede{color:#555;margin:.2em 0 1.2em}
+ ol{list-style:none;padding:0;margin:0}
+ li{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid #d9d3c4;padding:12px 0}
+ li a{display:flex;gap:12px;align-items:baseline;text-decoration:none;color:#0e5b43;flex:1}
+ .n{font:600 13px/1 ui-monospace,monospace;color:#8a8375;min-width:1.4em}
+ .s{font:12px/1 system-ui,sans-serif;color:#8a8375}
+</style></head><body>
+<div class="banner">ഇവ കരടുകളാണ് · പ്രസിദ്ധീകരിച്ചിട്ടില്ല</div>
+<main><h1>അവലോകനത്തിന് കാത്തിരിക്കുന്നവ</h1>
+<p class="lede">${QUEUE.length} ലേഖനങ്ങൾ. ഓരോന്നും തുടർച്ചയായി വായിച്ച്, തിരുത്തി, അവസാനം അംഗീകരിക്കുക.</p>
+<ol>${rows}</ol></main></body></html>`);
+};
+const queueBar = (p) => {
+  const i = QUEUE_POS.get(`${p.section}/${p.slug}`);
+  if (i === undefined) return '';
+  const next = QUEUE[i + 1];
+  return `<div class="queue-bar"><span>${i + 1} / ${QUEUE.length}</span>${next ? `<a href="/${next.section}/${next.slug}/">അടുത്തത്: ${esc(next.title)} →</a>` : '<span>അവസാനത്തേത്</span>'}<a href="/drafts/">പട്ടിക</a></div>`;
+};
 const injectDraftUi = (html) => {
   const banner = DRAFT_UI.slice(0, DRAFT_UI.indexOf('<script>'));
   const rest = DRAFT_UI.slice(DRAFT_UI.indexOf('<script>'));
@@ -2668,8 +2700,12 @@ const injectDraftUi = (html) => {
 };
 for (const p of pages) {
   const html = p.section === 'sthree' ? renderSthreePage(p) : (p.kind === 'article' ? renderArticle(p) : renderPage(p));
-  write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, DRAFT_MODE && p.draft ? injectDraftUi(html) : html);
+  let out = html;
+  if (DRAFT_MODE && p.draft) out = injectDraftUi(out);
+  if (DRAFT_MODE && p.heldBack) out = out.replace(/(<body[^>]*>)/i, `$1${queueBar(p)}`);
+  write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, out);
 }
+if (DRAFT_MODE) writeDraftQueue();
 write('quran/surahs/index.html', renderSurahIndex());
 write('arabi/kors/index.html', renderArabicCourse());
 for (const s of SURAS) write(`${SURA_PATH(s.n)}index.html`, renderSurah(s));
