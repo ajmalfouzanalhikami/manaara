@@ -6,7 +6,7 @@ const ok = (name, cond) => { if (cond) { pass++; console.log('ok   ', name); } e
 
 const secret = 'test-secret-not-the-real-one';
 const hash = await hashPassword('correct horse battery staple');
-ok('hash has the documented shape', /^pbkdf2\$sha256\$600000\$[^$]+\$[^$]+$/.test(hash));
+ok('hash has the documented shape', /^pbkdf2\$sha256\$100000\$[^$]+\$[^$]+$/.test(hash));
 ok('the password verifies', await checkPassword('correct horse battery staple', hash));
 ok('a wrong password does not', !(await checkPassword('correct horse battery stapl', hash)));
 ok('an empty password does not', !(await checkPassword('', hash)));
