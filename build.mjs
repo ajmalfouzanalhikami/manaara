@@ -362,6 +362,7 @@ let HELD_LINKS = 0;
    live; it is recorded so the change can be found without re-reading the site.
    The stamp is a hash of the body taken when the article was approved. */
 const CHANGED_SINCE_APPROVAL = [];
+const HELD_RENDER = [];
 const bodyHash = (body) => crypto.createHash('sha1').update(String(body || '')).digest('hex').slice(0, 16);
 const STAMP = process.argv.includes('--stamp-approval');
 let STAMPED = 0;
@@ -370,7 +371,15 @@ for (const s of SECTIONS) {
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
     const { meta, body } = parseFile(path.join(dir, f));
-    if (meta.approved !== true) { UNAPPROVED.push({ file: `content/${s.dir}/${f}`, title: meta.title || f, key: `${s.dir}/${meta.slug || f.replace(/\.md$/, '')}` }); continue; }
+    if (meta.approved !== true) {
+      const key = `${s.dir}/${meta.slug || f.replace(/\.md$/, '')}`;
+      UNAPPROVED.push({ file: `content/${s.dir}/${f}`, title: meta.title || f, key });
+      /* On the review host a held-back article is exactly what has to be shown,
+         so it renders there and only there; the public build leaves it out. */
+      if (!DRAFT_MODE) continue;
+      HELD_RENDER.push({ ...meta, body: stripDupTitle(dedash(body, `${s.dir}/${meta.slug || f}`), meta.title, `${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, file: path.join(dir, f), kind: 'article', draft: true, heldBack: true });
+      continue;
+    }
     const hash = bodyHash(body);
     if (STAMP) {
       const p = path.join(dir, f);
@@ -437,6 +446,32 @@ if (DRAFT_MODE) {
   }
   pages.push(...drafts);
   console.log(`drafts: ${drafts.length} draft(s) folded in for the review copy`);
+}
+/* ---------- a check that has to pass before a page can be published ----------
+   A page approved through the review host carries approvedBy. If such a page
+   has no :::refs fence it has no sources at all, which is the one thing a
+   citation-bearing site cannot ship. The 172 pages approved before the gate
+   lack a fence too; they are named in the count but not failed, because the
+   gate governs what comes after it, not a rewrite of what came before. */
+{
+  const NO_REFS = [];
+  let legacy = 0;
+  for (const p of pages) {
+    if (p.kind !== 'article') continue;
+    if (String(p.body || '').includes(':::refs')) continue;
+    if (p.approvedBy) NO_REFS.push(`${p.section}/${p.slug}`);
+    else legacy++;
+  }
+  console.log(`refs: ${NO_REFS.length} approved page(s) with no sources at all, ${legacy} older page(s) without a fence`);
+  if (NO_REFS.length) {
+    console.error('\nFAIL: an approved page has no :::refs fence, so it cites nothing. The desk supplies the sources, or the page is not approved.');
+    for (const k of NO_REFS.slice(0, 40)) console.error('  -', k);
+    throw new Error(`${NO_REFS.length} approved page(s) with no sources`);
+  }
+}
+if (DRAFT_MODE && HELD_RENDER.length) {
+  pages.push(...HELD_RENDER);
+  console.log(`drafts: ${HELD_RENDER.length} held-back article(s) rendered for review`);
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
 for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
@@ -3596,7 +3631,16 @@ for (const t of DESC_NUMBERED) console.log(`  - description numbered: ${t}`);
    fault is new: the class cannot grow, and it shrinks as pages are fixed and their
    entries come out of the baseline. Judgement faults are not here on purpose:
    whether a verse reaches the reader is measured on dist/, not on markdown. */
-const fenceEntries = pages.filter(notRedirect).map((p) => ({ slug: p.slug, file: p.file, body: p.body, sources: p.sources }));
+/* On the review host the held-back pages are the point, so their fence faults
+   are shown to the reviewer rather than stopping the review build; the public
+   build never sees them at all, and /api/approve refuses to approve a page that
+   still fails this check. */
+const fenceEntries = pages.filter(notRedirect).filter((p) => !(DRAFT_MODE && p.heldBack)).map((p) => ({ slug: p.slug, file: p.file, body: p.body, sources: p.sources }));
+const HELD_FAULTS = DRAFT_MODE ? guardFences(pages.filter((p) => p.heldBack).map((p) => ({ slug: p.slug, file: p.file, body: p.body, sources: p.sources })), path.join(ROOT, 'data/fence-baseline.json')) : [];
+if (HELD_FAULTS.length) {
+  console.log(`drafts: ${HELD_FAULTS.length} fault(s) on held-back pages, to fix before approving`);
+  for (const v of HELD_FAULTS.slice(0, 20)) console.log(`  - ${v.slug} ${v.code}`);
+}
 const fenceViolations = guardFences(fenceEntries, path.join(ROOT, 'data/fence-baseline.json'));
 if (!SKIP_GUARD) console.log(`fences: checked ${fenceEntries.length} page(s), ${fenceViolations.length} fault(s) not in the baseline`);
 if (fenceViolations.length) {
@@ -3614,7 +3658,7 @@ if (fenceViolations.length) {
    references are grandfathered in data/refs-provenance-baseline.json so the
    class cannot grow. */
 const provResult = checkProvenance(
-  pages.filter(notRedirect).map((p) => ({ slug: p.slug, section: p.section, body: p.body })),
+  pages.filter(notRedirect).filter((p) => !(DRAFT_MODE && p.heldBack)).map((p) => ({ slug: p.slug, section: p.section, body: p.body })),
   path.join(ROOT, 'data/refs-provenance.json'),
   path.join(ROOT, 'data/briefs-index.json'),
   path.join(ROOT, 'data/refs-provenance-baseline.json'),
