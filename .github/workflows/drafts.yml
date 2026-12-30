@@ -78,10 +78,12 @@ jobs:
           DRAFTS_GITHUB_TOKEN: ${{ secrets.DRAFTS_GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          for k in DRAFTS_SESSION_SECRET DRAFTS_OWNER_EMAIL DRAFTS_GITHUB_TOKEN; do
-            printf '%s' "${!k}" | npx --yes wrangler@3 pages secret put "$k" --project-name ${{ steps.project.outputs.name }}
-            echo "set $k"
-          done
+          # The name on the left is what the code reads; the repo secret that
+          # holds the value is the env var on the right.
+          printf '%s' "$DRAFTS_SESSION_SECRET" | npx --yes wrangler@3 pages secret put DRAFTS_SESSION_SECRET --project-name ${{ steps.project.outputs.name }}
+          printf '%s' "$DRAFTS_OWNER_EMAIL" | npx --yes wrangler@3 pages secret put DRAFTS_OWNER_EMAIL --project-name ${{ steps.project.outputs.name }}
+          printf '%s' "$DRAFTS_GITHUB_TOKEN" | npx --yes wrangler@3 pages secret put GITHUB_TOKEN --project-name ${{ steps.project.outputs.name }}
+          echo function secrets set
 
       - name: Deploy to the drafts project
         uses: cloudflare/wrangler-action@v3
