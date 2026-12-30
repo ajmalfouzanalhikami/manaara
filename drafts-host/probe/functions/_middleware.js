@@ -5,7 +5,7 @@
 const PROBE_SECRET = "probe-session-secret-not-the-real-one";
 import { readCookie } from '../lib/session.mjs';
 
-const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/api/debug', '/favicon.ico', '/robots.txt']);
+const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/api/debug', '/api/fence-test', '/favicon.ico', '/robots.txt']);
 
 export async function onRequest(context) {
   const { request, env, next } = context;

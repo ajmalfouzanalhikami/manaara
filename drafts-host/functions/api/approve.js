@@ -5,9 +5,9 @@
 import { whoami } from '../../lib/session.mjs';
 import { getFile, putFile, deleteFile } from '../../lib/github.mjs';
 import { parseArticle } from '../../lib/article.mjs';
-import path from 'node:path';
 import { approveArticle } from '../../lib/article.mjs';
-import { guardFences } from '../../../tools/fence-guard.mjs';
+import { checkPages } from '../../lib/fence-rules.mjs';
+import fenceBaseline from '../../lib/fence-baseline.mjs';
 
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
@@ -33,7 +33,10 @@ export async function onRequestPost({ request, env }) {
      site, so the same guard the build runs runs here first, and the page is
      refused with the codes rather than approved into a broken build. */
   const { meta: draftMeta, body: draftBody } = parseArticle(draft.text);
-  const faults = guardFences([{ slug, file: draftPath, body: draftBody, sources: draftMeta.sources }], path.join(process.cwd(), 'data/fence-baseline.json'));
+  /* The same rule the build runs, with the baseline carried in the bundle: the
+     Functions runtime has no filesystem, so a check that reads a file cannot
+     run where it is deployed. */
+  const faults = checkPages([{ slug, raw: draft.text }], fenceBaseline);
   if (faults.length) {
     return json(409, {
       error: 'this page would fail the build, so it cannot be approved yet',

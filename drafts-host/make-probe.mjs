@@ -25,12 +25,19 @@ const copy = (from, to, edits = []) => {
 fs.rmSync(OUT, { recursive: true, force: true });
 
 copy('lib/session.mjs', 'lib/session.mjs');
+/* The same two modules the drafts build writes: the rules and the baseline,
+   carried as code because the runtime has no filesystem. */
+fs.copyFileSync(path.join(ROOT, '..', 'tools', 'fence-rules.mjs'), path.join(OUT, 'lib', 'fence-rules.mjs'));
+fs.writeFileSync(
+  path.join(OUT, 'lib', 'fence-baseline.mjs'),
+  `export default ${JSON.stringify(JSON.parse(fs.readFileSync(path.join(ROOT, '..', 'data', 'fence-baseline.json'), 'utf8')))};\n`,
+);
 copy('functions/_middleware.js', 'functions/_middleware.js', [
   ['if (!env.DRAFTS_SESSION_SECRET) {', 'if (!(env.DRAFTS_SESSION_SECRET || PROBE_SECRET)) {'],
   ['const session = await readCookie(request, env.DRAFTS_SESSION_SECRET);', 'const session = await readCookie(request, env.DRAFTS_SESSION_SECRET || PROBE_SECRET);'],
   ['import { readCookie }', `const PROBE_SECRET = ${JSON.stringify(PROBE_SECRET)};\nimport { readCookie }`],
   ["const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/favicon.ico', '/robots.txt']);",
-   "const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/api/debug', '/favicon.ico', '/robots.txt']);"],
+   "const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/api/debug', '/api/fence-test', '/favicon.ico', '/robots.txt']);"],
 ]);
 copy('functions/signin.js', 'functions/signin.js');
 copy('functions/api/signin.js', 'functions/api/signin.js', [
@@ -43,6 +50,23 @@ copy('functions/api/signin.js', 'functions/api/signin.js', [
 /* A read-only check of what the runtime actually offers, so a failure can be
    named instead of guessed at. */
 fs.mkdirSync(path.join(OUT, 'functions', 'api'), { recursive: true });
+fs.writeFileSync(path.join(OUT, 'functions', 'api', 'fence-test.js'), `
+import { checkPages } from '../../lib/fence-rules.mjs';
+import baseline from '../../lib/fence-baseline.mjs';
+
+/* Does the build's own fence rule run here, with its baseline in the bundle?
+   One page that must fail (its sources array and its refs fence disagree) and
+   one that must pass. */
+export async function onRequestGet() {
+  const bad = ['---', JSON.stringify({ sources: ['book one', 'book two'] }), '---', ':::refs', '- book one', ':::', ''].join('\\n');
+  const good = ['---', JSON.stringify({ sources: ['book one'] }), '---', ':::refs', '- book one', ':::', ''].join('\\n');
+  return new Response(JSON.stringify({
+    baselineSlugs: Object.keys(baseline).length,
+    bad: checkPages([{ slug: 'probe/bad', raw: bad }], baseline),
+    good: checkPages([{ slug: 'probe/good', raw: good }], baseline),
+  }, null, 1), { headers: { 'content-type': 'application/json' } });
+}
+`);
 fs.writeFileSync(path.join(OUT, 'functions', 'api', 'debug.js'), `
 export async function onRequestGet({ request }) {
   const out = {};

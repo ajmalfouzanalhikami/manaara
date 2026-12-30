@@ -3106,6 +3106,15 @@ if (DRAFT_MODE) {
   /* approve.js asks the fence guard about a page before it publishes it; the
      guard reads the baseline from disk, so the baseline has to travel with the
      deployment too. */
+  /* The approve endpoint runs the build's own fence rule. Workers have no
+     filesystem, so the rule and its baseline travel as modules. */
+  const rulesSrc = path.join(ROOT, 'tools', 'fence-rules.mjs');
+  if (fs.existsSync(rulesSrc)) fs.copyFileSync(rulesSrc, path.join(DIST, 'lib', 'fence-rules.mjs'));
+  const baselineSrc = path.join(ROOT, 'data', 'fence-baseline.json');
+  if (fs.existsSync(baselineSrc)) {
+    const parsed = JSON.parse(fs.readFileSync(baselineSrc, 'utf8'));
+    fs.writeFileSync(path.join(DIST, 'lib', 'fence-baseline.mjs'), `export default ${JSON.stringify(parsed)};\n`);
+  }
   const guardDir = path.join(DIST, 'tools');
   fs.mkdirSync(guardDir, { recursive: true });
   for (const f of ['fence-guard.mjs']) {
