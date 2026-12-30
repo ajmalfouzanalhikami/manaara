@@ -102,7 +102,10 @@ commit carries GitHub's web-flow signature (`committer GitHub
 as the owner rather than pushed by a desk.
 
 A red run means **a change reached the site without passing through anyone**.
-It is not a flaky check and it is not noise.
+It is not a flaky check and it is not noise — but it is not proof of a breach
+either. On 30 December every one of the nineteen flagged commits turned out to
+be the owner editing his own repository in the browser. **Ask him first.** The
+check exists to start that question, not to answer it.
 
 - Read the commits it names, and compare them with what you or a desk actually
   did in that window.
