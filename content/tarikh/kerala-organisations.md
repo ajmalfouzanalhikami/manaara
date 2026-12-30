@@ -91,7 +91,7 @@
 
 1. Sharafuddin K. V., History of Religious Organisations and Ideological Conflicts among the Muslims of Malabar from 1921-1989, പി. എച്ച്. ഡി. പ്രബന്ധം, കാലിക്കറ്റ് സർവകലാശാല, 2022.
 
-2. സമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമയുടെ സ്വന്തം ചരിത്രപേജ്.
+2. സമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമയുടെ സ്വന്തം ചരിത്രപേജ്, [ഉറവിടം](https://samastha.info/history).
 
 3. Mohamed T. A., Muslim Politics in Kerala (1921-1967), പി. എച്ച്. ഡി. പ്രബന്ധം, കാലിക്കറ്റ് സർവകലാശാല, 2001 (മജ്‌ലിസ്, മലബാർ ലീഗ് എന്നിവയുടെ തീയതികൾ).
 
