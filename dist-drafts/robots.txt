@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://manaara.pages.dev/sitemap.xml
