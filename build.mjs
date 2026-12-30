@@ -946,6 +946,58 @@ function renderChart(c, where) {
   throw new Error(`:::chart has an unknown kind "${kind}" in ${where}; known: bar, grouped, stacked, line, area, donut`);
 }
 
+/* ---------- blocks, with the lines they came from ----------
+   The review page lets him edit the article where it sits, and only what he
+   touches is written back. That needs the line range of every block, and the
+   only place that range is exactly known is here, where the markdown is walked.
+   splitBlocks uses the same rules renderBlocks does, keeps a ::: block whole,
+   and returns each block with its first and last line. renderBlocks then
+   renders one block at a time, so the HTML is identical to a plain render. */
+function splitBlocks(md) {
+  const lines = String(md || '').split('\n');
+  const blocks = [];
+  let i = 0;
+  const starts = (l) =>
+    /^\s*$/.test(l) || /^:::/.test(l) || /^#{2,3}\s/.test(l) || /^>\s?/.test(l) || /^[-*]\s/.test(l) || /^\d+\.\s/.test(l) || /^---+\s*$/.test(l);
+  while (i < lines.length) {
+    if (/^\s*$/.test(lines[i])) { i++; continue; }
+    const start = i;
+    if (/^:::/.test(lines[i])) {
+      i++;
+      while (i < lines.length && lines[i].trim() !== ':::') i++;
+      i++;
+      blocks.push({ start: start + 1, end: Math.min(i, lines.length), text: lines.slice(start, i).join('\n') });
+      continue;
+    }
+    i++;
+    while (i < lines.length && !starts(lines[i])) i++;
+    blocks.push({ start: start + 1, end: i, text: lines.slice(start, i).join('\n') });
+  }
+  return blocks;
+}
+
+/* Renders the same HTML as renderBlocks, but each block comes back wrapped in
+   the line range it was written on, so the review page can edit one block and
+   write back only that block's lines. */
+function renderBlocksRanged(md, page, state = { toc: [] }) {
+  const out = [];
+  /* What can be edited where it sits: a block whose source is plain words, with
+     no inline markup, no fence, no quote and no list. Everything else opens the
+     source view instead, because writing a rendered block back as markdown
+     would lose what the markup said. */
+  const plain = (t) => !/^\s*(:::|-|\*|\d+\.|>|\||#)/.test(t) && !/[*_`\[\]<>]/.test(t) && !/\n\s*\n/.test(t);
+  for (const b of splitBlocks(md)) {
+    const html = renderBlocks(b.text, page, state).trim();
+    if (!html) continue;
+    /* The source travels base64'd: putting the raw markdown in an attribute
+       would print a ::: marker into the page, which the output guard reads as a
+       fence that reached a reader. */
+    const editable = plain(b.text) ? ' data-editable="1"' : ` data-source="${Buffer.from(b.text, 'utf8').toString('base64')}"`;
+    out.push(`<div class="draft-block" data-src="${b.start}-${b.end}"${editable}>${html}</div>`);
+  }
+  return out.join('\n');
+}
+
 function renderBlocks(md, page, state = { toc: [] }) {
   const lines = md.split('\n');
   let i = 0;
@@ -1282,7 +1334,7 @@ function faqBlock(p) {
 function renderArticle(p) {
   const sec = secOf(p.section);
   const state = { toc: [] };
-  const bodyHtml = renderBlocks(p.body, p, state);
+  const bodyHtml = DRAFT_MODE && p.draft ? renderBlocksRanged(p.body, p, state) : renderBlocks(p.body, p, state);
   const canonical = `${BASE}${urlOf(p)}`;
   const title = p.seoTitle || `${p.title} | ${cfg.name}`;
   const crumb = breadcrumbs(p, p.crumb || p.title);
@@ -1604,9 +1656,128 @@ function renderHome() {
 ${foot(pseudo)}`;
 }
 
+const DRAFT_UI = `
+<div class="draft-banner" role="status">ഇത് ഒരു കരടാണ് · പ്രസിദ്ധീകരിച്ച ലേഖനം അല്ല</div>
+<script>
+(function () {
+  var blocks = document.querySelectorAll('.draft-block[data-editable]');
+  var dirty = {};
+  blocks.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.isContentEditable) return;
+      var r = document.caretRangeFromPoint ? document.caretRangeFromPoint(event.clientX, event.clientY) : null;
+      b.dataset.orig = b.textContent;
+      b.setAttribute('contenteditable', 'true');
+      b.focus({ preventScroll: true });
+      if (r) { var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }
+    });
+    b.addEventListener('blur', function () {
+      b.removeAttribute('contenteditable');
+      if (b.textContent !== b.dataset.orig) dirty[b.dataset.src] = b.textContent;
+    });
+  });
+  function post(url, body) {
+    return fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify(body) });
+  }
+  document.querySelectorAll('.draft-block[data-source]').forEach(function (b) {
+    b.addEventListener('click', function (ev) {
+      if (ev.target.closest('a')) return;
+      var box = document.createElement('div');
+      box.className = 'draft-source';
+      box.innerHTML = '<p class="draft-source-hint">ഈ ഭാഗം നേരിട്ട് എഡിറ്റ് ചെയ്യാനാകില്ല. ഉറവിടം താഴെ.</p>' +
+        '<textarea spellcheck="false"></textarea>' +
+        '<div class="draft-source-row"><button class="ok">സേവ് ചെയ്യുക</button><button class="no">അടയ്ക്കുക</button></div>';
+      var ta = box.querySelector('textarea');
+      ta.value = new TextDecoder().decode(Uint8Array.from(atob(b.getAttribute('data-source')), function (c) { return c.charCodeAt(0); }));
+      box.querySelector('.no').onclick = function () { box.remove(); };
+      box.querySelector('.ok').onclick = function () {
+        var a = b.dataset.src.split('-');
+        dirty[b.dataset.src] = ta.value;
+        b.setAttribute('data-source', btoa(String.fromCharCode.apply(null, new TextEncoder().encode(ta.value))));
+        box.remove();
+      };
+      b.parentNode.insertBefore(box, b.nextSibling);
+      ta.focus();
+    });
+  });
+  var bar = document.createElement('div');
+  bar.className = 'draft-actions';
+  bar.innerHTML = '<button id="d-save">സേവ് ചെയ്യുക</button><button id="d-approve" class="primary">അംഗീകരിച്ച് പ്രസിദ്ധീകരിക്കുക</button><button id="d-reject">അംഗീകരിക്കുന്നില്ല</button><span id="d-status"></span>'
+    + '<div id="d-reject-box" hidden><label for="d-reason">എന്താണ് തിരുത്തേണ്ടത്?</label><textarea id="d-reason" rows="3" placeholder="കാരണം ഇവിടെ എഴുതുക"></textarea><div class="row"><button id="d-reject-go" class="primary">അയയ്ക്കുക</button><button id="d-reject-cancel">റദ്ദാക്കുക</button></div></div>';
+  var art = document.querySelector('article') || document.querySelector('main');
+  art.parentNode.insertBefore(bar, art.nextSibling);
+  var st = bar.querySelector('#d-status');
+  var parts = location.pathname.split('/').filter(Boolean);
+  var section = parts[0], slug = parts[1];
+  function payload() {
+    return { section: section, slug: slug, blocks: Object.keys(dirty).map(function (k) {
+      var a = k.split('-'); return { start: +a[0], end: +a[1], text: dirty[k] };
+    }) };
+  }
+  bar.querySelector('#d-save').onclick = function () {
+    if (!Object.keys(dirty).length) { st.textContent = 'മാറ്റങ്ങളൊന്നുമില്ല'; return; }
+    st.textContent = 'സേവ് ചെയ്യുന്നു…';
+    post('/api/save-blocks', payload()).then(function (r) {
+      st.textContent = r.ok ? 'സേവ് ചെയ്തു' : 'സേവ് പരാജയപ്പെട്ടു (' + r.status + ')';
+      if (r.ok) dirty = {};
+    });
+  };
+  /* The next chapter, taken from the queue bar the page already carries, so a
+     decision moves him on instead of leaving him on the page he just decided. */
+  var nextLink = document.querySelector('.queue-bar a[href]');
+  var nextHref = nextLink ? nextLink.getAttribute('href') : null;
+  function goNext(msg) {
+    if (!nextHref) { st.textContent = msg + ' · ഇതാണ് അവസാനത്തേത്'; return; }
+    st.textContent = msg + ' · അടുത്തതിലേക്ക്…';
+    setTimeout(function () { location.href = nextHref; }, 900);
+  }
+  bar.querySelector('#d-approve').onclick = function () {
+    if (!confirm('ഈ ലേഖനം അംഗീകരിച്ച് പ്രസിദ്ധീകരിക്കണോ?')) return;
+    st.textContent = 'അംഗീകരിക്കുന്നു…';
+    post('/api/save-blocks', payload())
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return post('/api/approve', { section: section, slug: slug }); })
+      .then(function (r) { if (!r.ok) { st.textContent = 'അംഗീകരണം പരാജയപ്പെട്ടു (' + r.status + ')'; return; } goNext('അംഗീകരിച്ചു'); })
+      .catch(function (e) { st.textContent = 'പരാജയപ്പെട്ടു (' + e.message + ')'; });
+  };
+  var rbox = bar.querySelector('#d-reject-box'), rta = bar.querySelector('#d-reason');
+  bar.querySelector('#d-reject').onclick = function () { rbox.hidden = false; rta.focus(); };
+  bar.querySelector('#d-reject-cancel').onclick = function () { rbox.hidden = true; rta.value = ''; };
+  bar.querySelector('#d-reject-go').onclick = function () {
+    var why = rta.value.trim();
+    if (why.length < 3) { st.textContent = 'കാരണം എഴുതേണ്ടതുണ്ട്'; rta.focus(); return; }
+    st.textContent = 'അയയ്ക്കുന്നു…';
+    post('/api/reject', { section: section, slug: slug, reason: why })
+      .then(function (r) { if (!r.ok) { st.textContent = 'അയയ്ക്കാനായില്ല (' + r.status + ')'; return; } goNext('അംഗീകരിച്ചിട്ടില്ല'); })
+      .catch(function (e) { st.textContent = 'പരാജയപ്പെട്ടു (' + e.message + ')'; });
+  };
+})();
+</script>
+<style>
+  .queue-bar { position: sticky; top: 34px; z-index: 49; display: flex; gap: 12px; align-items: center; justify-content: space-between; background: #fff; border-bottom: 1px solid #d9d3c4; padding: 8px 14px; font: 14px/1.4 system-ui, sans-serif; }
+  .queue-bar a { color: #0e5b43; text-decoration: none; }
+  .draft-banner { position: sticky; top: 0; z-index: 50; background: #0e5b43; color: #fff; font: 500 14px/1.4 system-ui, sans-serif; padding: 8px 14px; text-align: center; }
+  .draft-block[data-editable] { cursor: text; border-radius: 4px; }
+  .draft-block[data-editable]:hover { background: rgba(14,91,67,.05); }
+  .draft-block[contenteditable="true"] { outline: 2px solid #0e5b43; outline-offset: 3px; background: #fff; }
+  .draft-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 28px 0 64px; font: 16px/1.5 system-ui, sans-serif; }
+  .draft-actions button { font: inherit; padding: 12px 18px; border-radius: 999px; border: 1px solid #0e5b43; background: #fff; color: #0e5b43; }
+  .draft-actions button.primary { background: #0e5b43; color: #fff; }
+  .draft-source { margin: 14px 0 24px; padding: 12px; border: 1px solid #d9d3c4; border-radius: 10px; background: #fff; font: 15px/1.5 system-ui, sans-serif; }
+  .draft-source-hint { margin: 0 0 8px; color: #555; }
+  .draft-source textarea { width: 100%; min-height: 9em; padding: 10px; border: 1px solid #d9d3c4; border-radius: 8px; font: 14px/1.6 ui-monospace, Menlo, monospace; color: #1d1d1b; }
+  .draft-source-row { display: flex; gap: 8px; margin-top: 8px; }
+  .draft-source-row button { font: inherit; padding: 9px 16px; border-radius: 999px; border: 1px solid #0e5b43; background: #fff; color: #0e5b43; }
+  .draft-source-row button.ok { background: #0e5b43; color: #fff; }
+  .draft-actions #d-reject { border-color: #8a2b2b; color: #8a2b2b; }
+  #d-reject-box { flex-basis: 100%; margin-top: 6px; }
+  #d-reject-box label { display: block; margin-bottom: 6px; color: #8a2b2b; }
+  #d-reject-box textarea { width: 100%; padding: 10px; border: 1px solid #d9d3c4; border-radius: 8px; font: inherit; }
+  #d-reject-box .row { display: flex; gap: 8px; margin-top: 8px; }
+</style>`;
+
 function renderPage(p) {
   const state = { toc: [] };
-  const bodyHtml = renderBlocks(p.body, p, state);
+  const bodyHtml = DRAFT_MODE && p.draft ? renderBlocksRanged(p.body, p, state) : renderBlocks(p.body, p, state);
   const canonical = `${BASE}${urlOf(p)}`;
   const crumb = breadcrumbs(p, p.title);
   const jsonld = [
@@ -2033,7 +2204,7 @@ function renderKidsPage(p) {
   const prev = i > 0 ? kidsPages[i - 1] : null;
   const next = i >= 0 && i < kidsPages.length - 1 ? kidsPages[i + 1] : null;
   const state = { toc: [] };
-  const bodyHtml = renderBlocks(p.body, p, state);
+  const bodyHtml = DRAFT_MODE && p.draft ? renderBlocksRanged(p.body, p, state) : renderBlocks(p.body, p, state);
   return kidsHead({ page: p, title: `${p.title} | റുമ്മാൻ`, desc: p.desc, canonical, jsonld }) + `
 <main id="main" class="k-wrap k-article">
   <nav class="k-crumbs" aria-label="പാത"><a href="../">ചെറിയവർക്ക്</a> <span aria-hidden="true">›</span> <span>${esc(p.title)}</span></nav>
@@ -2518,7 +2689,49 @@ write('kids/letters/index.html', renderKidsLetters());
 write('kids/leaderboard/index.html', renderKidsLeaderboard());
 for (const s of SECTIONS) write(`${s.dir}/index.html`, s.shell === 'sthree' ? renderSthreeHub(s) : renderSection(s));
 for (const s of SECTIONS) if (s.shell === 'sthree') for (const sub of (s.subsections || [])) write(`${s.dir}/${sub.key}/index.html`, renderSthreeSub(s, sub));
-for (const p of pages) write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, p.section === 'sthree' ? renderSthreePage(p) : (p.kind === 'article' ? renderArticle(p) : renderPage(p)));
+/* The queue he opens first, and the "1 of 7, next" bar on each page, so he can
+   walk the held-back articles in one sitting without hunting URLs. */
+const QUEUE = HELD_RENDER.slice().filter((p) => Number(p.order) >= 63).sort((a, b) => String(a.section).localeCompare(String(b.section)) || (Number(a.order) || 99) - (Number(b.order) || 99));
+const QUEUE_POS = new Map(QUEUE.map((p, i) => [`${p.section}/${p.slug}`, i]));
+const writeDraftQueue = () => {
+  const rows = QUEUE.map((p, i) => `<li><a href="/${p.section}/${p.slug}/"><span class="n">${i + 1}</span><span class="t">${esc(p.title)}</span></a><span class="s">${esc(p.section)}</span></li>`).join('\n');
+  write('drafts/index.html', `<!doctype html><html lang="ml"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>അവലോകനം</title>
+<style>
+ body{margin:0;background:#f7f4ec;color:#1d1d1b;font:17px/1.6 "Noto Serif Malayalam",Manjari,Georgia,serif}
+ .banner{background:#0e5b43;color:#fff;font:500 14px/1.4 system-ui,sans-serif;padding:8px 14px;text-align:center}
+ main{max-width:40rem;margin:0 auto;padding:20px 16px 60px}
+ h1{font-size:1.25rem;margin:.2em 0 .1em}
+ p.lede{color:#555;margin:.2em 0 1.2em}
+ ol{list-style:none;padding:0;margin:0}
+ li{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid #d9d3c4;padding:12px 0}
+ li a{display:flex;gap:12px;align-items:baseline;text-decoration:none;color:#0e5b43;flex:1}
+ .n{font:600 13px/1 ui-monospace,monospace;color:#8a8375;min-width:1.4em}
+ .s{font:12px/1 system-ui,sans-serif;color:#8a8375}
+</style></head><body>
+<div class="banner">ഇവ കരടുകളാണ് · പ്രസിദ്ധീകരിച്ചിട്ടില്ല</div>
+<main><h1>അവലോകനത്തിന് കാത്തിരിക്കുന്നവ</h1>
+<p class="lede">${QUEUE.length} ലേഖനങ്ങൾ. ഓരോന്നും തുടർച്ചയായി വായിച്ച്, തിരുത്തി, അവസാനം അംഗീകരിക്കുക.</p>
+<ol>${rows}</ol></main></body></html>`);
+};
+const queueBar = (p) => {
+  const i = QUEUE_POS.get(`${p.section}/${p.slug}`);
+  if (i === undefined) return '';
+  const next = QUEUE[i + 1];
+  return `<div class="queue-bar"><span>${i + 1} / ${QUEUE.length}</span>${next ? `<a href="/${next.section}/${next.slug}/">അടുത്തത്: ${esc(next.title)} →</a>` : '<span>അവസാനത്തേത്</span>'}<a href="/drafts/">പട്ടിക</a></div>`;
+};
+const injectDraftUi = (html) => {
+  const banner = DRAFT_UI.slice(0, DRAFT_UI.indexOf('<script>'));
+  const rest = DRAFT_UI.slice(DRAFT_UI.indexOf('<script>'));
+  return html.replace(/<body([^>]*)>/i, `<body$1>${banner}`).replace(/<\/body>/i, `${rest}</body>`);
+};
+for (const p of pages) {
+  const html = p.section === 'sthree' ? renderSthreePage(p) : (p.kind === 'article' ? renderArticle(p) : renderPage(p));
+  let out = html;
+  if (DRAFT_MODE && p.draft) out = injectDraftUi(out);
+  if (DRAFT_MODE && p.heldBack) out = out.replace(/(<body[^>]*>)/i, `$1${queueBar(p)}`);
+  write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, out);
+}
+if (DRAFT_MODE) writeDraftQueue();
 write('quran/surahs/index.html', renderSurahIndex());
 write('arabi/kors/index.html', renderArabicCourse());
 for (const s of SURAS) write(`${SURA_PATH(s.n)}index.html`, renderSurah(s));
@@ -3585,6 +3798,10 @@ if (provResult.fresh.length) {
 /* Hand-written apps that are not content pages. `static/` is not deployed by the
    Pages build, so anything a reader must reach from the site is copied into dist/ here.
    Copied last, after every check, because these files are not content pages. */
+if (DRAFT_MODE) {
+  const host = path.join(ROOT, 'drafts-host', 'public');
+  if (fs.existsSync(host)) fs.cpSync(host, DIST, { recursive: true });
+}
 for (const dir of ['games']) {
   const src = path.join(ROOT, 'static', dir);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(DIST, dir), { recursive: true });

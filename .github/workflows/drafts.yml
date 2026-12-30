@@ -1,0 +1,45 @@
+name: Drafts host
+
+# Builds the review copy and deploys it to the drafts Pages project. No GitHub
+# integration on the Cloudflare side: wrangler does the deploy, so nothing has
+# to be authorised in a popup and the token lives in a repo secret.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/drafts/**'
+      - 'drafts-host/**'
+      - 'build.mjs'
+      - '.github/workflows/drafts.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: drafts-host
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build the review copy
+        run: node build.mjs --drafts
+        env:
+          BASE_PATH: ''
+          SITE_URL: 'https://manaara-drafts.pages.dev'
+      - name: The review copy must have been produced
+        run: test -s dist-drafts/index.html
+      # The Functions run against these at request time; they are set on the
+      # Pages project, not baked into the build.
+      - name: Deploy to the drafts project
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
+          accountId: 39fff6162d570f2796564d4a4aeae63a
+          command: pages deploy dist-drafts --project-name manaara-drafts --branch main
