@@ -4,9 +4,7 @@
    A gate that guards the reading but not the approving only looks closed. */
 import { readCookie } from '../lib/session.mjs';
 
-/* The setup page is open only while the host has no password; once
-   DRAFTS_PASSWORD_HASH exists it 404s itself. */
-const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/setup', '/api/setup-hash', '/favicon.ico', '/robots.txt']);
+const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/favicon.ico', '/robots.txt']);
 
 export async function onRequest(context) {
   const { request, env, next } = context;
