@@ -49,8 +49,15 @@ jobs:
         env:
           BASE_PATH: ''
           SITE_URL: 'https://manaara-drafts.pages.dev'
-      - name: The review copy must have been produced
-        run: test -s dist-drafts/index.html
+      - name: The review copy must have been produced, with its gate
+        run: |
+          set -euo pipefail
+          test -s dist-drafts/index.html
+          # The failure that published ten unapproved chapters: the Functions
+          # were not in what got uploaded. If they are not in the output, stop.
+          test -s dist-drafts/functions/_middleware.js
+          test -s dist-drafts/lib/session.mjs
+          test -s dist-drafts/lib/fence-baseline.mjs
       # wrangler will not deploy into a project that does not exist yet, and in
       # CI it cannot ask. Create it once, then deploy into it.
       - name: Make sure the project exists
@@ -90,7 +97,8 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
           accountId: 39fff6162d570f2796564d4a4aeae63a
-          # The Functions are not being picked up in this deployment mode, so
-          # the draft build is not published at all until that is fixed: a
-          # closed page goes up instead of ten unapproved chapters.
-          command: pages deploy drafts-host/closed --project-name ${{ steps.project.outputs.name }} --branch main
+          # wrangler runs from inside the output, because that is the only way
+          # Cloudflare finds the Functions. Getting this wrong once put ten
+          # unapproved chapters on a public URL.
+          workingDirectory: dist-drafts
+          command: pages deploy . --project-name ${{ steps.project.outputs.name }} --branch main
