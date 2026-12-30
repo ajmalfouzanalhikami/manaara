@@ -1,11 +1,16 @@
 /* The drafts host's own gate.
    One password, one cookie, nothing else. The password is never stored: only a
-   PBKDF2-SHA256 hash of it, 600,000 iterations, salted. Argon2 and bcrypt are
-   not in the Workers runtime without shipping WASM, and PBKDF2 with that
-   iteration count is the KDF WebCrypto gives us that is still slow enough to
-   be worth attacking. The cookie is signed with HMAC-SHA256 and lives a month. */
+   PBKDF2-SHA256 hash of it, salted, at the highest iteration count the Workers
+   runtime accepts. Argon2 and bcrypt are not in that runtime without shipping
+   WASM; PBKDF2 is what WebCrypto gives us, and the throttle below is the rest
+   of the answer. The cookie is signed with HMAC-SHA256 and lives a month. */
 
-const ITER = 600000;
+/* 100,000 is the platform's ceiling, not a preference: Cloudflare's WebCrypto
+   refuses any PBKDF2 count above it ("iteration counts above 100000 are not
+   supported"), which I found by deploying a probe rather than by reading the
+   docs. So the KDF is as slow as this runtime allows, and the throttle in
+   front of it is what makes guessing hopeless. */
+const ITER = 100000;
 const COOKIE = 'drafts_session';
 const MAX_AGE = 60 * 60 * 24 * 30;
 
