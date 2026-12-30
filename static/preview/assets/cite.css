@@ -1,0 +1,64 @@
+/* Citation apparatus — book chip, popover, numbered sources.
+   Built for Manaara article bodies. The chip is a real button: tap or click
+   opens, tap outside or Escape closes. Nothing here reflows the text. */
+
+.cite{position:relative;display:inline-flex;align-items:center;vertical-align:baseline}
+
+.cite-b{
+  display:inline-flex;align-items:center;gap:.3em;
+  font:inherit;font-size:.8em;line-height:1.5;font-weight:600;
+  color:var(--accent);background:var(--surface);
+  border:1px solid var(--line-strong);border-radius:999px;
+  padding:.08em .5em .12em;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:background .15s ease,border-color .15s ease;
+}
+.cite-b:hover{background:var(--accent-soft)}
+.cite-b:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cite-b[aria-expanded="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.cite-b .bk{font-size:1.05em;line-height:1;font-style:normal}
+.cite-b .n{font-variant-numeric:tabular-nums;font-size:.92em;opacity:.85}
+
+/* caption-level chips sit inside figcaption, which is already a flex row */
+figure.quote figcaption .cite{margin-inline-start:.15rem}
+figure.quote figcaption .hd-grade{margin-inline-start:auto}
+
+.cite-pop{
+  position:fixed;z-index:90;box-sizing:border-box;
+  width:min(19rem,calc(100vw - 1.6rem));
+  background:var(--surface);color:var(--ink);
+  border:1px solid var(--line-strong);border-radius:12px;
+  box-shadow:0 18px 40px -18px rgba(25,22,12,.5),0 2px 8px -2px rgba(25,22,12,.18);
+  padding:.85rem .95rem .8rem;font-size:.92rem;line-height:1.55;
+  text-align:start;
+}
+.cite-pop[hidden]{display:none}
+.cite-pop .cp-n{
+  display:inline-block;font-family:var(--font-head);font-weight:800;
+  font-size:.78rem;letter-spacing:.08em;color:var(--gold);
+  text-transform:uppercase;margin-bottom:.2rem;
+}
+.cite-pop b{display:block;font-family:var(--font-head);font-size:1.02rem;line-height:1.4;margin-bottom:.1rem}
+.cite-pop .au{display:block;color:var(--muted);font-size:.86em}
+.cite-pop .gr{display:block;margin-top:.3rem;color:var(--gold);font-weight:700;font-size:.86em}
+.cite-pop a{
+  display:inline-block;margin-top:.6rem;color:var(--accent);font-weight:700;
+  text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;
+}
+.cite-pop a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* the numbered list at the foot of the article */
+.refs ol{counter-reset:none}
+.refs li{padding:.15rem 0}
+.refs li:target,.refs li.hl{
+  background:var(--accent-soft);border-radius:6px;
+  box-shadow:0 0 0 .35rem var(--accent-soft);
+}
+.refs .ref-back{
+  font-size:.8em;color:var(--accent);text-decoration:none;
+  border-bottom:1px solid currentColor;margin-inline-start:.35rem;white-space:nowrap;
+}
+
+/* the two links in a popover: the source itself, then the way to the list */
+.cite-pop a + a{display:block;margin-top:.4rem;font-weight:700;font-size:.86em;border-bottom:0;text-decoration:none;opacity:.85}
+.cite-pop a + a:hover{text-decoration:underline}

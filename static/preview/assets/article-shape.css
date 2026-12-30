@@ -1,0 +1,38 @@
+/* Article shape — the labelled objection box and the answer label.
+   Part 2 item 3 of the riwaya spec, as a component. */
+
+.claim{
+  margin:1.7em 0 1.1em;
+  padding:1rem 1.1rem .85rem;
+  background:var(--surface);
+  border:1px solid var(--line-strong);
+  border-inline-start:4px solid var(--gold);
+  border-radius:12px;
+}
+.claim blockquote{
+  margin:0;padding:0;border:0;
+  font-size:1.02em;line-height:1.75;color:var(--ink);
+}
+.claim .cap{display:block;margin-top:.55rem;font-size:.86em;color:var(--muted)}
+
+.lab{
+  display:inline-block;
+  font-family:var(--font-head);font-weight:800;
+  font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+  margin-bottom:.35rem;
+}
+.claim .lab{color:var(--gold)}
+
+.answer{
+  margin:0 0 1.7em;
+  padding:.15rem 0 .15rem 1rem;
+  border-inline-start:3px solid var(--accent);
+}
+.answer .lab{color:var(--accent)}
+.answer p{margin:0;font-size:1.06em;line-height:1.8}
+.answer p + p{margin-top:.6em}
+
+@media (max-width:520px){
+  .claim{padding:.9rem .95rem .75rem}
+  .answer{padding-inline-start:.85rem}
+}
