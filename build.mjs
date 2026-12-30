@@ -946,10 +946,16 @@ function splitBlocks(md) {
    write back only that block's lines. */
 function renderBlocksRanged(md, page, state = { toc: [] }) {
   const out = [];
+  /* What can be edited where it sits: a block whose source is plain words, with
+     no inline markup, no fence, no quote and no list. Everything else opens the
+     source view instead, because writing a rendered block back as markdown
+     would lose what the markup said. */
+  const plain = (t) => !/^\s*(:::|-|\*|\d+\.|>|\||#)/.test(t) && !/[*_`\[\]<>]/.test(t) && !/\n\s*\n/.test(t);
   for (const b of splitBlocks(md)) {
     const html = renderBlocks(b.text, page, state).trim();
     if (!html) continue;
-    out.push(`<div class="draft-block" data-src="${b.start}-${b.end}">${html}</div>`);
+    const editable = plain(b.text) ? ' data-editable="1"' : '';
+    out.push(`<div class="draft-block" data-src="${b.start}-${b.end}"${editable}>${html}</div>`);
   }
   return out.join('\n');
 }
@@ -1611,6 +1617,70 @@ function renderHome() {
 </main>
 ${foot(pseudo)}`;
 }
+
+const DRAFT_UI = `
+<div class="draft-banner" role="status">ഇത് ഒരു കരടാണ് · പ്രസിദ്ധീകരിച്ച ലേഖനം അല്ല</div>
+<script>
+(function () {
+  var blocks = document.querySelectorAll('.draft-block[data-editable]');
+  var dirty = {};
+  blocks.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.isContentEditable) return;
+      var r = document.caretRangeFromPoint ? document.caretRangeFromPoint(event.clientX, event.clientY) : null;
+      b.dataset.orig = b.textContent;
+      b.setAttribute('contenteditable', 'true');
+      b.focus({ preventScroll: true });
+      if (r) { var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }
+    });
+    b.addEventListener('blur', function () {
+      b.removeAttribute('contenteditable');
+      if (b.textContent !== b.dataset.orig) dirty[b.dataset.src] = b.textContent;
+    });
+  });
+  function post(url, body) {
+    return fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify(body) });
+  }
+  var bar = document.createElement('div');
+  bar.className = 'draft-actions';
+  bar.innerHTML = '<button id="d-save">സേവ് ചെയ്യുക</button><button id="d-approve" class="primary">അംഗീകരിച്ച് പ്രസിദ്ധീകരിക്കുക</button><span id="d-status"></span>';
+  var art = document.querySelector('article') || document.querySelector('main');
+  art.parentNode.insertBefore(bar, art.nextSibling);
+  var st = bar.querySelector('#d-status');
+  var parts = location.pathname.split('/').filter(Boolean);
+  var section = parts[0], slug = parts[1];
+  function payload() {
+    return { section: section, slug: slug, blocks: Object.keys(dirty).map(function (k) {
+      var a = k.split('-'); return { start: +a[0], end: +a[1], text: dirty[k] };
+    }) };
+  }
+  bar.querySelector('#d-save').onclick = function () {
+    if (!Object.keys(dirty).length) { st.textContent = 'മാറ്റങ്ങളൊന്നുമില്ല'; return; }
+    st.textContent = 'സേവ് ചെയ്യുന്നു…';
+    post('/api/save-blocks', payload()).then(function (r) {
+      st.textContent = r.ok ? 'സേവ് ചെയ്തു' : 'സേവ് പരാജയപ്പെട്ടു (' + r.status + ')';
+      if (r.ok) dirty = {};
+    });
+  };
+  bar.querySelector('#d-approve').onclick = function () {
+    if (!confirm('ഈ ലേഖനം അംഗീകരിച്ച് പ്രസിദ്ധീകരിക്കണോ?')) return;
+    st.textContent = 'അംഗീകരിക്കുന്നു…';
+    post('/api/save-blocks', payload())
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return post('/api/approve', { section: section, slug: slug }); })
+      .then(function (r) { st.textContent = r.ok ? 'അംഗീകരിച്ചു' : 'അംഗീകരണം പരാജയപ്പെട്ടു (' + r.status + ')'; })
+      .catch(function (e) { st.textContent = 'പരാജയപ്പെട്ടു (' + e.message + ')'; });
+  };
+})();
+</script>
+<style>
+  .draft-banner { position: sticky; top: 0; z-index: 50; background: #0e5b43; color: #fff; font: 500 14px/1.4 system-ui, sans-serif; padding: 8px 14px; text-align: center; }
+  .draft-block[data-editable] { cursor: text; border-radius: 4px; }
+  .draft-block[data-editable]:hover { background: rgba(14,91,67,.05); }
+  .draft-block[contenteditable="true"] { outline: 2px solid #0e5b43; outline-offset: 3px; background: #fff; }
+  .draft-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 28px 0 64px; font: 16px/1.5 system-ui, sans-serif; }
+  .draft-actions button { font: inherit; padding: 12px 18px; border-radius: 999px; border: 1px solid #0e5b43; background: #fff; color: #0e5b43; }
+  .draft-actions button.primary { background: #0e5b43; color: #fff; }
+</style>`;
 
 function renderPage(p) {
   const state = { toc: [] };
@@ -2526,7 +2596,15 @@ write('kids/letters/index.html', renderKidsLetters());
 write('kids/leaderboard/index.html', renderKidsLeaderboard());
 for (const s of SECTIONS) write(`${s.dir}/index.html`, s.shell === 'sthree' ? renderSthreeHub(s) : renderSection(s));
 for (const s of SECTIONS) if (s.shell === 'sthree') for (const sub of (s.subsections || [])) write(`${s.dir}/${sub.key}/index.html`, renderSthreeSub(s, sub));
-for (const p of pages) write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, p.section === 'sthree' ? renderSthreePage(p) : (p.kind === 'article' ? renderArticle(p) : renderPage(p)));
+const injectDraftUi = (html) => {
+  const banner = DRAFT_UI.slice(0, DRAFT_UI.indexOf('<script>'));
+  const rest = DRAFT_UI.slice(DRAFT_UI.indexOf('<script>'));
+  return html.replace(/<body([^>]*)>/i, `<body$1>${banner}`).replace(/<\/body>/i, `${rest}</body>`);
+};
+for (const p of pages) {
+  const html = p.section === 'sthree' ? renderSthreePage(p) : (p.kind === 'article' ? renderArticle(p) : renderPage(p));
+  write(p.section ? `${p.section}/${p.slug}/index.html` : `${p.slug}/index.html`, DRAFT_MODE && p.draft ? injectDraftUi(html) : html);
+}
 write('quran/surahs/index.html', renderSurahIndex());
 write('arabi/kors/index.html', renderArabicCourse());
 for (const s of SURAS) write(`${SURA_PATH(s.n)}index.html`, renderSurah(s));
