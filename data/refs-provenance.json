@@ -505,6 +505,30 @@
     },
     "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
    }
+  ],
+  "fiqh/fiqh-sahw": [
+   {
+    "ref": "സ്വഹീഹ് മുസ്ലിം: 572",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "corpus desk",
+     "date": "2026-12-30",
+     "edition": "sunnah.com/muslim:572, കിതാബുസ്സഹ്‌വ്"
+    }
+   }
+  ],
+  "fiqh/fiqh-walima": [
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി: 2049",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "corpus desk",
+     "date": "2026-12-30",
+     "edition": "sunnah.com/bukhari:2049, കിതാബുന്നികാഹ്"
+    }
+   }
   ]
  }
 }
