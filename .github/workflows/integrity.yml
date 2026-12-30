@@ -1,0 +1,49 @@
+name: Integrity
+
+# Branch protection is the real answer to a writer who commits through the web
+# interface while signed in as the owner, but turning it on needs the owner's
+# sudo verification. Until that happens, this runs on every push to main and
+# fails loudly when a commit carries the signature of the web editor: GitHub
+# stamps those with committer "GitHub <noreply@github.com>", which a push over
+# SSH or a workflow token never produces.
+#
+# It cannot block the push. It can make the push visible, name the commits, and
+# turn the run red, which is the difference between a change nobody saw and one
+# on the record.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Refuse web-editor commits
+        run: |
+          set -euo pipefail
+          range="${{ github.event.before }}..${{ github.sha }}"
+          if ! git rev-parse --quiet --verify "${{ github.event.before }}" > /dev/null; then
+            range="-20..HEAD"
+          fi
+          echo "checking $range"
+          bad="$(git log --format='%H %cn <%ce> %s' "$range" | grep -E '^[0-9a-f]+ GitHub <noreply@github\.com>' || true)"
+          if [ -n "$bad" ]; then
+            echo "::error::Commits made through the GitHub web editor reached main."
+            echo "$bad" | sed 's/^/  /'
+            cat <<'TXT'
+
+These were made in the browser while signed in as the owner, which means no
+desk, no review and no record beyond the commit itself. If one of them is
+yours, say so and this run is expected. If it is not, the account has a
+session you do not control.
+TXT
+            exit 1
+          fi
+          echo "no web-editor commits in this push"
