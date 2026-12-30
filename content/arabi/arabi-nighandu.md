@@ -1,5 +1,5 @@
 ---
-{"title":"അറബി നിഘണ്ടു ഉപയോഗിക്കൽ: മൂലവും ബാബും","original_date":"2026-12-28","source_name":"അൽ-മുഫ്രദാത്ത്","source_url":"","section":"അറബി ഭാഷ","page_date":"2026-12-28","tags":"[അറബി, നിഘണ്ടു, മൂലം, പഠനം]","slug":"arabi-nighandu","seoTitle":"അറബി നിഘണ്ടു ഉപയോഗിക്കൽ: മൂലവും ബാബും","updated":"2026-12-28","date":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അറബി നിഘണ്ടു ഉപയോഗിക്കൽ: മൂലവും ബാബും","original_date":"2026-12-28","source_name":"അൽ-മുഫ്രദാത്ത്","source_url":"","section":"അറബി ഭാഷ","page_date":"2026-12-28","tags":"[അറബി, നിഘണ്ടു, മൂലം, പഠനം]","slug":"arabi-nighandu","seoTitle":"അറബി നിഘണ്ടു ഉപയോഗിക്കൽ: മൂലവും ബാബും","updated":"2026-12-28","date":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"d5100ae8ffbe5ce0"}
 ---
 ## ചുരുക്കത്തിൽ
 

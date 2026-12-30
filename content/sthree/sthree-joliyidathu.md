@@ -1,5 +1,5 @@
 ---
-{"title":"ജോലിയിടത്ത് ഒരു സ്ത്രീ","slug":"sthree-joliyidathu","desc":"ജോലിയിടത്തെ പ്രശ്നങ്ങൾ: യോഗങ്ങൾ, യാത്ര, സഹപ്രവർത്തകർ, അതിരുകൾ.","seoTitle":"ജോലിയിടത്ത് ഒരു സ്ത്രീ","order":53,"sub":"samaakalika","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ജോലിയിടത്ത് ഒരു സ്ത്രീ","slug":"sthree-joliyidathu","desc":"ജോലിയിടത്തെ പ്രശ്നങ്ങൾ: യോഗങ്ങൾ, യാത്ര, സഹപ്രവർത്തകർ, അതിരുകൾ.","seoTitle":"ജോലിയിടത്ത് ഒരു സ്ത്രീ","order":53,"sub":"samaakalika","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"a14c79c77f1ccb71"}
 ---
 ആദ്യ ദിവസം. ഓഫീസിൽ ഒരു യോഗം.
 

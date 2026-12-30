@@ -1,5 +1,5 @@
 ---
-{"title":"സത്യസന്ധത","slug":"sathyam","desc":"സത്യം പറയൽ: കച്ചവടത്തിൽ, വീട്ടിൽ, ഓൺലൈനിൽ.","seoTitle":"സത്യസന്ധത","order":8,"updated":"2026-12-28","sources":["ഖുർആൻ 22:30"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സത്യസന്ധത","slug":"sathyam","desc":"സത്യം പറയൽ: കച്ചവടത്തിൽ, വീട്ടിൽ, ഓൺലൈനിൽ.","seoTitle":"സത്യസന്ധത","order":8,"updated":"2026-12-28","sources":["ഖുർആൻ 22:30"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"3cf77a98bdcb55c8"}
 ---
 ഒരു കടയിൽ ഒരു ഫോൺ വിൽക്കുന്നു. "ഇതിൽ ഒരു കുഴപ്പവുമില്ല" എന്ന് പറയുന്നു.
 

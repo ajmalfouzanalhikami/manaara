@@ -1,5 +1,5 @@
 ---
-{"title":"തഹജ്ജുദ്","slug":"fiqh-tahajjud","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"തഹജ്ജുദ്\", \"രാത്രി നമസ്കാരം\", \"ഖിയാമുൽ ലൈൽ\"]","page_date":"2026-12-28","seoTitle":"തഹജ്ജുദ്","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ഇസ്റാഅ് 17:79; അൽമുസ്സമ്മിൽ 73:1-4"],"order":128,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"തഹജ്ജുദ്","slug":"fiqh-tahajjud","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"തഹജ്ജുദ്\", \"രാത്രി നമസ്കാരം\", \"ഖിയാമുൽ ലൈൽ\"]","page_date":"2026-12-28","seoTitle":"തഹജ്ജുദ്","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ഇസ്റാഅ് 17:79; അൽമുസ്സമ്മിൽ 73:1-4"],"order":128,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"e5dc4395d468e063"}
 ---
 **ചുരുക്കത്തിൽ**
 

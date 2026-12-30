@@ -1,5 +1,5 @@
 ---
-{"title":"അറബി ഉപസർഗങ്ങൾ: ചെറിയ വാക്കുകൾ, വലിയ മാറ്റം","original_date":"2026-12-28","source_name":"അന്നഹ്വുൽ വാദിഹ്","source_url":"","section":"അറബി ഭാഷ","page_date":"2026-12-28","tags":"[അറബി, വ്യാകരണം, ഉപസർഗം, പഠനം]","slug":"arabi-uppasargangal","seoTitle":"അറബി ഉപസർഗങ്ങൾ: ചെറിയ വാക്കുകൾ, വലിയ മാറ്റം","updated":"2026-12-28","date":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അറബി ഉപസർഗങ്ങൾ: ചെറിയ വാക്കുകൾ, വലിയ മാറ്റം","original_date":"2026-12-28","source_name":"അന്നഹ്വുൽ വാദിഹ്","source_url":"","section":"അറബി ഭാഷ","page_date":"2026-12-28","tags":"[അറബി, വ്യാകരണം, ഉപസർഗം, പഠനം]","slug":"arabi-uppasargangal","seoTitle":"അറബി ഉപസർഗങ്ങൾ: ചെറിയ വാക്കുകൾ, വലിയ മാറ്റം","updated":"2026-12-28","date":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"c819d066a6a5d00e"}
 ---
 ## ചുരുക്കത്തിൽ
 

@@ -1,5 +1,5 @@
 ---
-{"title":"ഉള്‌ഹിയ്യ: ഖുർബാന വിധികൾ","slug":"fiqh-ulhiyya","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലേഖനം","search_variants":"[\"ഖുർബാന\", \"ഉള്‍ഹിയ്യ\", \"ബലി\", \"ഈദ്\"]","page_date":"2026-12-28","seoTitle":"ഉള്‌ഹിയ്യ: ഖുർബാന വിധികൾ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽകൗഥർ 108:2; അൽ-ഹജ്ജ് 22:36-37"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഉള്‌ഹിയ്യ: ഖുർബാന വിധികൾ","slug":"fiqh-ulhiyya","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലേഖനം","search_variants":"[\"ഖുർബാന\", \"ഉള്‍ഹിയ്യ\", \"ബലി\", \"ഈദ്\"]","page_date":"2026-12-28","seoTitle":"ഉള്‌ഹിയ്യ: ഖുർബാന വിധികൾ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽകൗഥർ 108:2; അൽ-ഹജ്ജ് 22:36-37"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"270a69b25252360b"}
 ---
 **ചുരുക്കത്തിൽ**
 

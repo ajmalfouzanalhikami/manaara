@@ -1,5 +1,5 @@
 ---
-{"title":"റമദാൻ: തയ്യാറെടുപ്പ്","slug":"fiqh-ramadan","section":"ഫിഖ്ഹ്","subsection":"നോമ്പ്","type":"ലഘു","search_variants":"[\"റമദാൻ\", \"റംസാൻ\", \"തയ്യാറെടുപ്പ്\"]","page_date":"2026-12-28","seoTitle":"റമദാൻ: തയ്യാറെടുപ്പ്","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, നോമ്പ്"],"order":150,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"റമദാൻ: തയ്യാറെടുപ്പ്","slug":"fiqh-ramadan","section":"ഫിഖ്ഹ്","subsection":"നോമ്പ്","type":"ലഘു","search_variants":"[\"റമദാൻ\", \"റംസാൻ\", \"തയ്യാറെടുപ്പ്\"]","page_date":"2026-12-28","seoTitle":"റമദാൻ: തയ്യാറെടുപ്പ്","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, നോമ്പ്"],"order":150,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"9fc3a4da6db858ee"}
 ---
 **ചുരുക്കത്തിൽ**
 

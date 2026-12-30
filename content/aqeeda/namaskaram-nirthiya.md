@@ -1,5 +1,5 @@
 ---
-{"order":60,"title":"നിസ്കാരം നിർത്തിയാൽ","slug":"namaskaram-nirthiya","section":"aqeeda","updated":"2026-12-29","sources":["സ്വഹീഹ് അൽ-ബുഖാരി 679","സ്വഹീഹ് മുസ്‌ലിം 82"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"order":60,"title":"നിസ്കാരം നിർത്തിയാൽ","slug":"namaskaram-nirthiya","section":"aqeeda","updated":"2026-12-29","sources":["സ്വഹീഹ് അൽ-ബുഖാരി 679","സ്വഹീഹ് മുസ്‌ലിം 82"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"de1b22098b5fad64"}
 ---
 നബി ﷺ യുടെ അവസാന നാളുകൾ എങ്ങനെയായിരുന്നു എന്ന് നോക്കൂ.
 

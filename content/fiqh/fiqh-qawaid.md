@@ -1,5 +1,5 @@
 ---
-{"title":"ഖവാഇദുൽ ഫിഖ്ഹിയ്യ","slug":"fiqh-qawaid","section":"ഫിഖ്ഹ്","subsection":"അടിസ്ഥാനം","type":"ലഘു","search_variants":"[\"ഖവാഇദ്\", \"ഫിഖ്ഹ് നിയമങ്ങൾ\"]","page_date":"2026-12-28","seoTitle":"ഖവാഇദുൽ ഫിഖ്ഹിയ്യ","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് നിയമങ്ങളുടെ വിജ്ഞാനകോശം"],"order":136,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഖവാഇദുൽ ഫിഖ്ഹിയ്യ","slug":"fiqh-qawaid","section":"ഫിഖ്ഹ്","subsection":"അടിസ്ഥാനം","type":"ലഘു","search_variants":"[\"ഖവാഇദ്\", \"ഫിഖ്ഹ് നിയമങ്ങൾ\"]","page_date":"2026-12-28","seoTitle":"ഖവാഇദുൽ ഫിഖ്ഹിയ്യ","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് നിയമങ്ങളുടെ വിജ്ഞാനകോശം"],"order":136,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"536b7d11381a11d0"}
 ---
 **ചുരുക്കത്തിൽ**
 

@@ -1,5 +1,5 @@
 ---
-{"title":"ഈമാൻ: ആറ് അടിസ്ഥാന വിശ്വാസങ്ങൾ","slug":"iman","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ഈമാൻ: ആറ് അടിസ്ഥാന വിശ്വാസങ്ങൾ","updated":"2026-12-28","order":10,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഈമാൻ: ആറ് അടിസ്ഥാന വിശ്വാസങ്ങൾ","slug":"iman","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ഈമാൻ: ആറ് അടിസ്ഥാന വിശ്വാസങ്ങൾ","updated":"2026-12-28","order":10,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"89f67905c5ac0de6"}
 ---
 ചുരുക്കത്തിൽ
 

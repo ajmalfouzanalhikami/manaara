@@ -1,5 +1,5 @@
 ---
-{"title":"വിവാഹവും കുടുംബവും","slug":"vivaham-kudumbam","section":"വനിതകൾക്ക്","subsection":"വിവാഹം","type":"ലേഖനം","search_variants":"[\"വിവാഹം\", \"നികാഹ്\", \"കുടുംബം\"]","page_date":"2026-12-28","seoTitle":"വിവാഹവും കുടുംബവും","updated":"2026-12-28","date":"2026-12-28","sub":"vivaham","order":63,"sources":["ഖുർആൻ അന്നിസാഅ് 4:19","ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പരപ്പൂർ"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വിവാഹവും കുടുംബവും","slug":"vivaham-kudumbam","section":"വനിതകൾക്ക്","subsection":"വിവാഹം","type":"ലേഖനം","search_variants":"[\"വിവാഹം\", \"നികാഹ്\", \"കുടുംബം\"]","page_date":"2026-12-28","seoTitle":"വിവാഹവും കുടുംബവും","updated":"2026-12-28","date":"2026-12-28","sub":"vivaham","order":63,"sources":["ഖുർആൻ അന്നിസാഅ് 4:19","ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പരപ്പൂർ"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"5137f66e55556ed6"}
 ---
 **ചുരുക്കത്തിൽ**
 

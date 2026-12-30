@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 50: നടുവിൽ അക്ഷരമുള്ള ക്രിയകൾ","level":"book-2","slug":"arabi-patham-50","desc":"രണ്ടാം ഭാഗം, ഇരുപത്തിയേഴാം പാഠം: قال/يقول, باع/يبيع, نام/ينام, അവയുടെ ആജ്ഞയും നിഷേധവും.","seoTitle":"പാഠം 50: നടുവിൽ അക്ഷരമുള്ള ക്രിയകൾ","order":50,"updated":"2026-12-29","part":"course","volume":2,"lesson":27,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 50: നടുവിൽ അക്ഷരമുള്ള ക്രിയകൾ","level":"book-2","slug":"arabi-patham-50","desc":"രണ്ടാം ഭാഗം, ഇരുപത്തിയേഴാം പാഠം: قال/يقول, باع/يبيع, نام/ينام, അവയുടെ ആജ്ഞയും നിഷേധവും.","seoTitle":"പാഠം 50: നടുവിൽ അക്ഷരമുള്ള ക്രിയകൾ","order":50,"updated":"2026-12-29","part":"course","volume":2,"lesson":27,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"44f7cb0760c17751"}
 ---
 
 # പാഠം 50: നടുവിൽ അക്ഷരമുള്ള ക്രിയകൾ

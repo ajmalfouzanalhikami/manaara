@@ -1,5 +1,5 @@
 ---
-{"section":"സമകാലിക ചോദ്യങ്ങൾ","path":"/samakalika/vehicle-loan/","title":"വാഹന വായ്പ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 2:275, 2:280","slug":"vehicle-loan","seoTitle":"വാഹന വായ്പ","updated":"2026-12-28","order":10,"sources":["ഖുർആൻ അൽ-ബഖറ 2:275","ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പരപ്പൂർ"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"section":"സമകാലിക ചോദ്യങ്ങൾ","path":"/samakalika/vehicle-loan/","title":"വാഹന വായ്പ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 2:275, 2:280","slug":"vehicle-loan","seoTitle":"വാഹന വായ്പ","updated":"2026-12-28","order":10,"sources":["ഖുർആൻ അൽ-ബഖറ 2:275","ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പരപ്പൂർ"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"a5e790ae1844dee0"}
 ---
 വാഹനം ഒരു സൗകര്യമാണ്; അതിന് കടമെടുക്കുന്നത് ഒരു ആവശ്യവുമാകാം. എന്നാൽ കടത്തിന്റെ രൂപം പ്രധാനമാണ്.
 

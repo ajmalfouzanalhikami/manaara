@@ -1,5 +1,5 @@
 ---
-{"title":"അവരുടെ ദാനം","slug":"sahabiyat-dhanam","desc":"ആദ്യ തലമുറയിലെ സ്ത്രീകൾ സമ്പത്ത് ദീനിന് ചെലവാക്കിയ വിധം.","seoTitle":"അവരുടെ ദാനം","order":69,"sub":"sahabiyat","updated":"2026-12-28","sources":["ഖുർആൻ 59:9","ഖുർആൻ 2:271"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അവരുടെ ദാനം","slug":"sahabiyat-dhanam","desc":"ആദ്യ തലമുറയിലെ സ്ത്രീകൾ സമ്പത്ത് ദീനിന് ചെലവാക്കിയ വിധം.","seoTitle":"അവരുടെ ദാനം","order":69,"sub":"sahabiyat","updated":"2026-12-28","sources":["ഖുർആൻ 59:9","ഖുർആൻ 2:271"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"bc255d2d7faf2cc3"}
 ---
 
 ഒരു വീട്ടിൽ ഭക്ഷണം കുറവാണ്.

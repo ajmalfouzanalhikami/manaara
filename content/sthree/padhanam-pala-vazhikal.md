@@ -1,5 +1,5 @@
 ---
-{"title":"പഠനത്തിന് പല വഴികൾ","slug":"padhanam-pala-vazhikal","desc":"മദ്രസ, ഓൺലൈൻ, സ്വയം പഠനം: ഒരു സ്ത്രീക്ക് പഠിക്കാനുള്ള വഴികൾ.","seoTitle":"പഠനത്തിന് പല വഴികൾ","order":41,"sub":"vidya","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"പഠനത്തിന് പല വഴികൾ","slug":"padhanam-pala-vazhikal","desc":"മദ്രസ, ഓൺലൈൻ, സ്വയം പഠനം: ഒരു സ്ത്രീക്ക് പഠിക്കാനുള്ള വഴികൾ.","seoTitle":"പഠനത്തിന് പല വഴികൾ","order":41,"sub":"vidya","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"ad0f8bf08b1d0d74"}
 ---
 ഒരു വീട്ടമ്മ രാത്രി പതിനൊന്ന് മണിക്ക് ഇരിക്കുന്നു.
 

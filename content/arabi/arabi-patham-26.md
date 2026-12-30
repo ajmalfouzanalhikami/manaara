@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 26: الْأَعْدَادُ 11-20 وَأَيُّهُمَا","level":"book-2","slug":"arabi-patham-26","desc":"രണ്ടാം ഭാഗം, മൂന്നാം പാഠം: പതിനൊന്ന് മുതൽ ഇരുപത് വരെ, അയ്യുഹുമാ.","seoTitle":"പാഠം 26: الْأَعْدَادُ 11-20 وَأَيُّهُمَا","order":26,"updated":"2026-12-28","part":"course","volume":2,"lesson":3,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"പാഠം 26: الْأَعْدَادُ 11-20 وَأَيُّهُمَا","level":"book-2","slug":"arabi-patham-26","desc":"രണ്ടാം ഭാഗം, മൂന്നാം പാഠം: പതിനൊന്ന് മുതൽ ഇരുപത് വരെ, അയ്യുഹുമാ.","seoTitle":"പാഠം 26: الْأَعْدَادُ 11-20 وَأَيُّهُمَا","order":26,"updated":"2026-12-28","part":"course","volume":2,"lesson":3,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"ef5ac111e754001a"}
 ---
 **പുസ്തകം: രണ്ടാം ഭാഗം, മൂന്നാം പാഠം.**
 **മുൻപ് വേണ്ടത്: പാഠം 1-25.**

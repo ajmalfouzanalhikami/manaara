@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 55: ഇഅ്റാബും ബിനാഉം","level":"book-3","slug":"arabi-patham-55","desc":"മൂന്നാം ഭാഗം, ഒന്നാം പാഠം: അവസാനം മാറുന്ന നാമവും മാറാത്ത നാമവും, അടയാളങ്ങൾ.","seoTitle":"പാഠം 55: ഇഅ്റാബും ബിനാഉം","order":55,"updated":"2026-12-29","part":"course","volume":3,"lesson":1,"total":17,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 55: ഇഅ്റാബും ബിനാഉം","level":"book-3","slug":"arabi-patham-55","desc":"മൂന്നാം ഭാഗം, ഒന്നാം പാഠം: അവസാനം മാറുന്ന നാമവും മാറാത്ത നാമവും, അടയാളങ്ങൾ.","seoTitle":"പാഠം 55: ഇഅ്റാബും ബിനാഉം","order":55,"updated":"2026-12-29","part":"course","volume":3,"lesson":1,"total":17,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"312fea41ab747408"}
 ---
 
 # പാഠം 55: ഇഅ്റാബും ബിനാഉം

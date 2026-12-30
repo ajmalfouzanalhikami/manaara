@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 37: الْأَمْرُ (ആജ്ഞ)","level":"book-2","slug":"arabi-patham-37","desc":"രണ്ടാം ഭാഗം, പതിനാലാം പാഠം: ആജ്ഞാരൂപം ഉണ്ടാക്കൽ, نَهْي എന്ന നിഷേധം.","seoTitle":"പാഠം 37: الْأَمْرُ (ആജ്ഞ)","order":37,"updated":"2026-12-29","part":"course","volume":2,"lesson":14,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 37: الْأَمْرُ (ആജ്ഞ)","level":"book-2","slug":"arabi-patham-37","desc":"രണ്ടാം ഭാഗം, പതിനാലാം പാഠം: ആജ്ഞാരൂപം ഉണ്ടാക്കൽ, نَهْي എന്ന നിഷേധം.","seoTitle":"പാഠം 37: الْأَمْرُ (ആജ്ഞ)","order":37,"updated":"2026-12-29","part":"course","volume":2,"lesson":14,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"589fee300f90d22b"}
 ---
 
 # പാഠം 37: الْأَمْرُ (ആജ്ഞ)

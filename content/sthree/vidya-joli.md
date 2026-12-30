@@ -1,5 +1,5 @@
 ---
-{"title":"വിദ്യാഭ്യാസവും ജോലിയും","slug":"vidya-joli","section":"വനിതകൾക്ക്","subsection":"വിദ്യാഭ്യാസം","type":"ലേഖനം","search_variants":"[\"വിദ്യാഭ്യാസം\", \"ജോലി\", \"തൊഴിൽ\"]","page_date":"2026-12-28","seoTitle":"വിദ്യാഭ്യാസവും ജോലിയും","updated":"2026-12-28","date":"2026-12-28","sub":"vidya","order":67,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വിദ്യാഭ്യാസവും ജോലിയും","slug":"vidya-joli","section":"വനിതകൾക്ക്","subsection":"വിദ്യാഭ്യാസം","type":"ലേഖനം","search_variants":"[\"വിദ്യാഭ്യാസം\", \"ജോലി\", \"തൊഴിൽ\"]","page_date":"2026-12-28","seoTitle":"വിദ്യാഭ്യാസവും ജോലിയും","updated":"2026-12-28","date":"2026-12-28","sub":"vidya","order":67,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"a182ef154fa935e0"}
 ---
 **ചുരുക്കത്തിൽ**
 

@@ -1,5 +1,5 @@
 ---
-{"section":"താരീഖ്","path":"/tarikh/uthmani-codex/","title":"ഉസ്മാനി പ്രതികൾ: ഖുർആൻ ഒരു ഗ്രന്ഥമായത് എങ്ങനെ","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"University of Birmingham (ക്രോഡീകരണ കാലം); ബ്രിട്ടാനിക്ക (\"Qurʾān\"); ഖുർആൻ 15:9, 85:22","slug":"tarikh-uthmani-codex","seoTitle":"ഉസ്മാനി പ്രതികൾ: ഖുർആൻ ഒരു ഗ്രന്ഥമായത് എങ്ങനെ","updated":"2026-12-28","era":"islamic","order":13,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"section":"താരീഖ്","path":"/tarikh/uthmani-codex/","title":"ഉസ്മാനി പ്രതികൾ: ഖുർആൻ ഒരു ഗ്രന്ഥമായത് എങ്ങനെ","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"University of Birmingham (ക്രോഡീകരണ കാലം); ബ്രിട്ടാനിക്ക (\"Qurʾān\"); ഖുർആൻ 15:9, 85:22","slug":"tarikh-uthmani-codex","seoTitle":"ഉസ്മാനി പ്രതികൾ: ഖുർആൻ ഒരു ഗ്രന്ഥമായത് എങ്ങനെ","updated":"2026-12-28","era":"islamic","order":13,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"91fb86c803cf6707"}
 ---
 ## ചുരുക്കത്തിൽ
 

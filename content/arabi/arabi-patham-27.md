@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 27: ذَهَبَ (പോയി), ക്രിയയും സർവനാമവും","level":"book-2","slug":"arabi-patham-27","desc":"രണ്ടാം ഭാഗം, നാലാം പാഠം: ഭൂതകാല ക്രിയ സർവനാമങ്ങളോട് ചേർക്കൽ.","seoTitle":"പാഠം 27: ذَهَبَ (പോയി), ക്രിയയും സർവനാമവും","order":27,"updated":"2026-12-28","part":"course","volume":2,"lesson":4,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"പാഠം 27: ذَهَبَ (പോയി), ക്രിയയും സർവനാമവും","level":"book-2","slug":"arabi-patham-27","desc":"രണ്ടാം ഭാഗം, നാലാം പാഠം: ഭൂതകാല ക്രിയ സർവനാമങ്ങളോട് ചേർക്കൽ.","seoTitle":"പാഠം 27: ذَهَبَ (പോയി), ക്രിയയും സർവനാമവും","order":27,"updated":"2026-12-28","part":"course","volume":2,"lesson":4,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"130e02057c6a6008"}
 ---
 **പുസ്തകം: രണ്ടാം ഭാഗം, നാലാം പാഠം.**
 **മുൻപ് വേണ്ടത്: പാഠം 1-26.**

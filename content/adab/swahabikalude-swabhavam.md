@@ -1,5 +1,5 @@
 ---
-{"section":"അദബും ഹൃദയം","title":"സ്വഹാബികളുടെ സ്വഭാവം","slug":"swahabikalude-swabhavam","seoTitle":"സ്വഹാബികളുടെ സ്വഭാവം","updated":"2026-12-29","order":31,"desc":"ആദ്യ തലമുറയുടെ ജീവിതം ഒരു മാതൃകയാണ്. പുറത്ത് കരുത്ത്, ഉള്ളിൽ ദയ; ത്യാഗം, നേര്, ധൈര്യം, പഠനം.","related":["nabiyude-maryada","tawadu","athithi-satkaram"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"section":"അദബും ഹൃദയം","title":"സ്വഹാബികളുടെ സ്വഭാവം","slug":"swahabikalude-swabhavam","seoTitle":"സ്വഹാബികളുടെ സ്വഭാവം","updated":"2026-12-29","order":31,"desc":"ആദ്യ തലമുറയുടെ ജീവിതം ഒരു മാതൃകയാണ്. പുറത്ത് കരുത്ത്, ഉള്ളിൽ ദയ; ത്യാഗം, നേര്, ധൈര്യം, പഠനം.","related":["nabiyude-maryada","tawadu","athithi-satkaram"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"b23b6c8490ec51c2"}
 ---
 :::answer
 ആദ്യ തലമുറയുടെ ജീവിതം ഒരു മാതൃകയാണ്; കാരണം അവർ നബി ﷺ യുടെ കൂടെ ജീവിച്ചു, നേരിട്ട് പഠിച്ചു. ഖുർആൻ അവരെ വിവരിക്കുന്നതിൽ രണ്ട് ഗുണങ്ങൾ ഒരുമിച്ച് പറയുന്നു: പുറത്ത് കരുത്ത്, ഉള്ളിൽ ദയ.

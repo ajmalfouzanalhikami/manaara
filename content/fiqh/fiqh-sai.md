@@ -1,5 +1,5 @@
 ---
-{"title":"സഅ്‌യ്: സഫാ മർവ","slug":"fiqh-sai","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"സഅ്‌യ്\", \"സഫാ\", \"മർവ\"]","page_date":"2026-12-28","seoTitle":"സഅ്‌യ്: സഫാ മർവ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ബഖറ 2:158"],"order":160,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സഅ്‌യ്: സഫാ മർവ","slug":"fiqh-sai","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"സഅ്‌യ്\", \"സഫാ\", \"മർവ\"]","page_date":"2026-12-28","seoTitle":"സഅ്‌യ്: സഫാ മർവ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ബഖറ 2:158"],"order":160,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"56fdc0e6ebc534a2"}
 ---
 **ചുരുക്കത്തിൽ**
 

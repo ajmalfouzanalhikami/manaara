@@ -1,5 +1,5 @@
 ---
-{"title":"മയ്യിത്ത് നമസ്കാരം","slug":"fiqh-mayyith","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലേഖനം","search_variants":"[\"മയ്യിത്ത്\", \"ജനാസ\", \"മരണം\", \"ഖബർ\"]","page_date":"2026-12-28","seoTitle":"മയ്യിത്ത് നമസ്കാരം","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, ജനാസ"],"order":140,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"മയ്യിത്ത് നമസ്കാരം","slug":"fiqh-mayyith","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലേഖനം","search_variants":"[\"മയ്യിത്ത്\", \"ജനാസ\", \"മരണം\", \"ഖബർ\"]","page_date":"2026-12-28","seoTitle":"മയ്യിത്ത് നമസ്കാരം","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, ജനാസ"],"order":140,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"676fc1ed374b38e7"}
 ---
 **ചുരുക്കത്തിൽ**
 

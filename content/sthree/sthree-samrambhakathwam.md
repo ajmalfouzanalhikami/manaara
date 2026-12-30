@@ -1,5 +1,5 @@
 ---
-{"title":"സ്ത്രീ സംരംഭകത്വം","slug":"sthree-samrambhakathwam","section":"വനിതകൾക്ക്","subsection":"സമകാലികം","type":"ലേഖനം","search_variants":"[\"സംരംഭക\", \"ബിസിനസ്\", \"സ്ത്രീ\"]","page_date":"2026-12-28","seoTitle":"സ്ത്രീ സംരംഭകത്വം","updated":"2026-12-28","date":"2026-12-28","sub":"vidya","order":73,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സ്ത്രീ സംരംഭകത്വം","slug":"sthree-samrambhakathwam","section":"വനിതകൾക്ക്","subsection":"സമകാലികം","type":"ലേഖനം","search_variants":"[\"സംരംഭക\", \"ബിസിനസ്\", \"സ്ത്രീ\"]","page_date":"2026-12-28","seoTitle":"സ്ത്രീ സംരംഭകത്വം","updated":"2026-12-28","date":"2026-12-28","sub":"vidya","order":73,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"bd65416cceffac33"}
 ---
 **ചുരുക്കത്തിൽ**
 

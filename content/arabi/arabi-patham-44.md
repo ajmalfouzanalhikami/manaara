@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 44: لَمْ (ചെയ്തിട്ടില്ല)","level":"book-2","slug":"arabi-patham-44","desc":"രണ്ടാം ഭാഗം, ഇരുപത്തിയൊന്നാം പാഠം: لَمْ കൊണ്ടുള്ള ഭൂത നിഷേധം, لَمَّا, വാക്കിന്റെ മൂന്ന് വിഭാഗം.","seoTitle":"പാഠം 44: لَمْ (ചെയ്തിട്ടില്ല)","order":44,"part":"course","volume":2,"lesson":21,"total":31,"updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 44: لَمْ (ചെയ്തിട്ടില്ല)","level":"book-2","slug":"arabi-patham-44","desc":"രണ്ടാം ഭാഗം, ഇരുപത്തിയൊന്നാം പാഠം: لَمْ കൊണ്ടുള്ള ഭൂത നിഷേധം, لَمَّا, വാക്കിന്റെ മൂന്ന് വിഭാഗം.","seoTitle":"പാഠം 44: لَمْ (ചെയ്തിട്ടില്ല)","order":44,"part":"course","volume":2,"lesson":21,"total":31,"updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"e33c5ad60a05c669"}
 ---
 
 # പാഠം 44: لَمْ (ചെയ്തിട്ടില്ല)

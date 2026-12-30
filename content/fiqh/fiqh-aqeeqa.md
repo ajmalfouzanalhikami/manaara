@@ -1,5 +1,5 @@
 ---
-{"title":"അഖീഖ","slug":"fiqh-aqeeqa","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"അഖീഖ\", \"കുഞ്ഞിന്റെ ബലി\"]","page_date":"2026-12-28","seoTitle":"അഖീഖ","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, അഖീഖ"],"order":174,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അഖീഖ","slug":"fiqh-aqeeqa","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"അഖീഖ\", \"കുഞ്ഞിന്റെ ബലി\"]","page_date":"2026-12-28","seoTitle":"അഖീഖ","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, അഖീഖ"],"order":174,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"d6911fc2f2b9b905"}
 ---
 **ചുരുക്കത്തിൽ**
 

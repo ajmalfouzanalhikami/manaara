@@ -1,5 +1,5 @@
 ---
-{"title":"വിധവയായ സ്ത്രീ","slug":"vidhava-sthree","desc":"ഭർത്താവ് മരിച്ച സ്ത്രീയുടെ അവകാശങ്ങൾ, ഇദ്ദ, സമൂഹത്തിന്റെ ഉത്തരവാദിത്വം.","seoTitle":"വിധവയായ സ്ത്രീ","order":19,"sub":"avakasham","updated":"2026-12-28","sources":["ഖുർആൻ 2:234","ഖുർആൻ 2:232","ഖുർആൻ 4:12"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വിധവയായ സ്ത്രീ","slug":"vidhava-sthree","desc":"ഭർത്താവ് മരിച്ച സ്ത്രീയുടെ അവകാശങ്ങൾ, ഇദ്ദ, സമൂഹത്തിന്റെ ഉത്തരവാദിത്വം.","seoTitle":"വിധവയായ സ്ത്രീ","order":19,"sub":"avakasham","updated":"2026-12-28","sources":["ഖുർആൻ 2:234","ഖുർആൻ 2:232","ഖുർആൻ 4:12"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"af2762254983651c"}
 ---
 
 ഒരു വീട്ടിൽ നാല്പത് ദിവസം.

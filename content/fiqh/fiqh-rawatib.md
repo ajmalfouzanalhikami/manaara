@@ -1,5 +1,5 @@
 ---
-{"title":"സുന്നത്ത് നമസ്കാരങ്ങൾ (റവാതിബ്)","slug":"fiqh-rawatib","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"റവാതിബ്\", \"സുന്നത്ത് നമസ്കാരം\", \"നഫിൽ\"]","page_date":"2026-12-28","seoTitle":"സുന്നത്ത് നമസ്കാരങ്ങൾ (റവാതിബ്)","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, റവാതിബ്"],"order":127,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സുന്നത്ത് നമസ്കാരങ്ങൾ (റവാതിബ്)","slug":"fiqh-rawatib","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"റവാതിബ്\", \"സുന്നത്ത് നമസ്കാരം\", \"നഫിൽ\"]","page_date":"2026-12-28","seoTitle":"സുന്നത്ത് നമസ്കാരങ്ങൾ (റവാതിബ്)","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, റവാതിബ്"],"order":127,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"a7f261eb09d3be38"}
 ---
 **ചുരുക്കത്തിൽ**
 

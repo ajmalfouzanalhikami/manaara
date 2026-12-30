@@ -1,5 +1,5 @@
 ---
-{"title":"ഘടകങ്ങൾ","description":"ഉള്ളടക്ക ഘടകങ്ങളുടെ ആന്തരിക പരീക്ഷണ പേജ്.","slug":"elements-demo","section":"adab","order":91,"seoTitle":"ഘടകങ്ങൾ","approved":true,"approvedAt":"2026-12-30","review":"pending"}
+{"title":"ഘടകങ്ങൾ","description":"ഉള്ളടക്ക ഘടകങ്ങളുടെ ആന്തരിക പരീക്ഷണ പേജ്.","slug":"elements-demo","section":"adab","order":91,"seoTitle":"ഘടകങ്ങൾ","approved":true,"approvedAt":"2026-12-30","review":"pending","approvedHash":"d20943485f03f0d5"}
 ---
 ==ഇതൊരു ഹൈലൈറ്റ് ബാൻഡാണ്==; വാക്കുകൾക്ക് പിന്നിൽ നിറം, അക്ഷരങ്ങൾക്ക് അല്ല.
 

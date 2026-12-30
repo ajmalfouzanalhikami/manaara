@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 3: ال (ഒരു വീട്, ആ വീട്)","slug":"arabi-patham-03","desc":"ദുറൂസിന്റെ മൂന്നാം പാഠം: ال എന്ന ഉപസർഗം, നിശ്ചയവും അനിശ്ചയവും, വിശേഷണം.","seoTitle":"പാഠം 3: ال (ഒരു വീട്, ആ വീട്)","order":3,"updated":"2026-12-28","part":"course","volume":1,"total":23,"level":"book-1","lesson":3,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"പാഠം 3: ال (ഒരു വീട്, ആ വീട്)","slug":"arabi-patham-03","desc":"ദുറൂസിന്റെ മൂന്നാം പാഠം: ال എന്ന ഉപസർഗം, നിശ്ചയവും അനിശ്ചയവും, വിശേഷണം.","seoTitle":"പാഠം 3: ال (ഒരു വീട്, ആ വീട്)","order":3,"updated":"2026-12-28","part":"course","volume":1,"total":23,"level":"book-1","lesson":3,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"9f2fe6384dc456dd"}
 ---
 # പാഠം 3: ال (ഒരു വീട്, ആ വീട്)
 

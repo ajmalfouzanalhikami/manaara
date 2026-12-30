@@ -1,5 +1,5 @@
 ---
-{"section":"സമകാലിക ചോദ്യങ്ങൾ","path":"/samakalika/music-streaming/","title":"സംഗീത സ്ട്രീമിംഗ്","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 31:6; പണ്ഡിതഭിന്നത വ്യക്തമാക്കണം","slug":"music-streaming","seoTitle":"സംഗീത സ്ട്രീമിംഗ്","updated":"2026-12-28","sources":["ഖുർആൻ ലുഖ്മാൻ 31:6","ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പരപ്പൂർ"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"section":"സമകാലിക ചോദ്യങ്ങൾ","path":"/samakalika/music-streaming/","title":"സംഗീത സ്ട്രീമിംഗ്","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 31:6; പണ്ഡിതഭിന്നത വ്യക്തമാക്കണം","slug":"music-streaming","seoTitle":"സംഗീത സ്ട്രീമിംഗ്","updated":"2026-12-28","sources":["ഖുർആൻ ലുഖ്മാൻ 31:6","ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പരപ്പൂർ"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"b9c06ba9e63e4a94"}
 ---
 സംഗീതത്തിന്റെ വിധി ഇസ്‌ലാമിക ചരിത്രത്തിൽ ഒരു ചർച്ചയാണ്; പണ്ഡിതന്മാർ ഭിന്നിക്കുന്നു.
 

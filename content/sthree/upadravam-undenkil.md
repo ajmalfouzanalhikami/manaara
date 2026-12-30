@@ -1,5 +1,5 @@
 ---
-{"title":"ഉപദ്രവം ഉണ്ടായാൽ","slug":"upadravam-undenkil","desc":"വീട്ടിലെ ഉപദ്രവം, അതിന് ഇസ്‌ലാം പറയുന്നത്, എന്ത് ചെയ്യണം.","seoTitle":"ഉപദ്രവം ഉണ്ടായാൽ","order":33,"sub":"avakasham","updated":"2026-12-28","sources":["ഖുർആൻ 65:1","ഖുർആൻ 4:19"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഉപദ്രവം ഉണ്ടായാൽ","slug":"upadravam-undenkil","desc":"വീട്ടിലെ ഉപദ്രവം, അതിന് ഇസ്‌ലാം പറയുന്നത്, എന്ത് ചെയ്യണം.","seoTitle":"ഉപദ്രവം ഉണ്ടായാൽ","order":33,"sub":"avakasham","updated":"2026-12-28","sources":["ഖുർആൻ 65:1","ഖുർആൻ 4:19"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"5a2a6a5e5ced4c2e"}
 ---
 
 ഒരു സ്ത്രീ ഒരു ദിവസം വീട്ടിൽ നിന്ന് ഇറങ്ങുന്നു. കണ്ണിൽ വീക്കം. കൈയിൽ പാട്.

@@ -1,5 +1,5 @@
 ---
-{"title":"മഖാസിദുശ്ശരീഅ","slug":"fiqh-maqasid","section":"ഫിഖ്ഹ്","subsection":"അടിസ്ഥാനം","type":"ലഘു","search_variants":"[\"മഖാസിദ്\", \"ശരീഅത്തിന്റെ ലക്ഷ്യം\"]","page_date":"2026-12-28","seoTitle":"മഖാസിദുശ്ശരീഅ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-മാഇദ 5:32, 5:38, 5:90; അന്നൂർ 24:32"],"order":135,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"മഖാസിദുശ്ശരീഅ","slug":"fiqh-maqasid","section":"ഫിഖ്ഹ്","subsection":"അടിസ്ഥാനം","type":"ലഘു","search_variants":"[\"മഖാസിദ്\", \"ശരീഅത്തിന്റെ ലക്ഷ്യം\"]","page_date":"2026-12-28","seoTitle":"മഖാസിദുശ്ശരീഅ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-മാഇദ 5:32, 5:38, 5:90; അന്നൂർ 24:32"],"order":135,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"3ee3d34dbc992909"}
 ---
 **ചുരുക്കത്തിൽ**
 

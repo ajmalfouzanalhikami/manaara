@@ -1,5 +1,5 @@
 ---
-{"title":"ഗുസ്ൽ: നിർബന്ധമാകുന്ന സന്ദർഭങ്ങൾ","slug":"fiqh-ghusl","section":"ഫിഖ്ഹ്","subsection":"ശുദ്ധി","type":"ലേഖനം","search_variants":"[\"ഗുസൽ\", \"ഗുസ്ൽ\", \"കുളി\", \"ജനാബത്ത്\"]","page_date":"2026-12-28","seoTitle":"ഗുസ്ൽ: നിർബന്ധമാകുന്ന സന്ദർഭങ്ങൾ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-മാഇദ 5:6"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഗുസ്ൽ: നിർബന്ധമാകുന്ന സന്ദർഭങ്ങൾ","slug":"fiqh-ghusl","section":"ഫിഖ്ഹ്","subsection":"ശുദ്ധി","type":"ലേഖനം","search_variants":"[\"ഗുസൽ\", \"ഗുസ്ൽ\", \"കുളി\", \"ജനാബത്ത്\"]","page_date":"2026-12-28","seoTitle":"ഗുസ്ൽ: നിർബന്ധമാകുന്ന സന്ദർഭങ്ങൾ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-മാഇദ 5:6"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"8562ee496d916fc1"}
 ---
 
 **ചുരുക്കത്തിൽ**

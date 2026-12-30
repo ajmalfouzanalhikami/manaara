@@ -1,5 +1,5 @@
 ---
-{"title":"തൗബ: തിരികെ വരാം","slug":"tawba-thirike-varam","desc":"പാപം ചെയ്താൽ എന്ത് ചെയ്യണം; അല്ലാഹുവിന്റെ കാരുണ്യത്തിന്റെ അതിര് എവിടെ.","seoTitle":"തൗബ: തിരികെ വരാം","order":7,"updated":"2026-12-28","section":"adisthanangal","sources":["ഖുർആൻ 39:53","ഖുർആൻ 25:70"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"തൗബ: തിരികെ വരാം","slug":"tawba-thirike-varam","desc":"പാപം ചെയ്താൽ എന്ത് ചെയ്യണം; അല്ലാഹുവിന്റെ കാരുണ്യത്തിന്റെ അതിര് എവിടെ.","seoTitle":"തൗബ: തിരികെ വരാം","order":7,"updated":"2026-12-28","section":"adisthanangal","sources":["ഖുർആൻ 39:53","ഖുർആൻ 25:70"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"1f8fb9c5ad82796c"}
 ---
 ഒരു ചെറുപ്പക്കാരൻ വന്നു ചോദിക്കുന്നു: "ഞാൻ വളരെ വലിയ പാപം ചെയ്തു. എനിക്ക് ഇനി വഴിയുണ്ടോ?"
 

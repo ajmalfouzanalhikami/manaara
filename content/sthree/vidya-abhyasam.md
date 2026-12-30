@@ -1,5 +1,5 @@
 ---
-{"title":"സ്ത്രീയുടെ വിദ്യാഭ്യാസം","slug":"vidya-abhyasam","section":"വനിതകൾക്ക്","subsection":"അടിസ്ഥാനം","type":"ലേഖനം","search_variants":"[\"വിദ്യാഭ്യാസം\", \"പഠനം\", \"സ്ത്രീ\"]","page_date":"2026-12-28","seoTitle":"സ്ത്രീയുടെ വിദ്യാഭ്യാസം","updated":"2026-12-28","date":"2026-12-28","sub":"vidya","order":60,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സ്ത്രീയുടെ വിദ്യാഭ്യാസം","slug":"vidya-abhyasam","section":"വനിതകൾക്ക്","subsection":"അടിസ്ഥാനം","type":"ലേഖനം","search_variants":"[\"വിദ്യാഭ്യാസം\", \"പഠനം\", \"സ്ത്രീ\"]","page_date":"2026-12-28","seoTitle":"സ്ത്രീയുടെ വിദ്യാഭ്യാസം","updated":"2026-12-28","date":"2026-12-28","sub":"vidya","order":60,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"4659dc22f033ae3b"}
 ---
 **ചുരുക്കത്തിൽ**
 

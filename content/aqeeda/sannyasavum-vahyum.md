@@ -1,5 +1,5 @@
 ---
-{"order":54,"title":"വെളിച്ചം തേടി ഹിമാലയത്തിലേക്ക് കയറേണ്ട","description":"സംന്യാസവും തപസ്സും ഇസ്ലാമിലില്ല; വെളിപാട് നബി (സ)യോടെ പൂർത്തിയായി, ആ വെളിച്ചം ഖുർആനിലും സുന്നത്തിലും സൂക്ഷിക്കപ്പെട്ടിരിക്കുന്നു.","slug":"sannyasavum-vahyum","subtopic":"sannyasam","kicker":"അഖീദ","updated":"2026-12-28","read_minutes":"3","related":["bidah","mathavum-manthravadavum","ibadath-arthavum-vyapthiyum"],"sources":["ഖുർആൻ: അൽ-മാഇദ 5:3; അൽ-ഹദീദ് 57:27."],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"order":54,"title":"വെളിച്ചം തേടി ഹിമാലയത്തിലേക്ക് കയറേണ്ട","description":"സംന്യാസവും തപസ്സും ഇസ്ലാമിലില്ല; വെളിപാട് നബി (സ)യോടെ പൂർത്തിയായി, ആ വെളിച്ചം ഖുർആനിലും സുന്നത്തിലും സൂക്ഷിക്കപ്പെട്ടിരിക്കുന്നു.","slug":"sannyasavum-vahyum","subtopic":"sannyasam","kicker":"അഖീദ","updated":"2026-12-28","read_minutes":"3","related":["bidah","mathavum-manthravadavum","ibadath-arthavum-vyapthiyum"],"sources":["ഖുർആൻ: അൽ-മാഇദ 5:3; അൽ-ഹദീദ് 57:27."],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"a1f4bcb775aaf5be"}
 ---
 ഒരു മനുഷ്യൻ കുടുംബം ഉപേക്ഷിച്ച് മലയിൽ കയറുന്നു.
 

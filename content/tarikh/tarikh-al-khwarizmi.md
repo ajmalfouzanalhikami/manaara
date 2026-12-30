@@ -1,5 +1,5 @@
 ---
-{"section":"താരീഖ്","path":"/tarikh/tarikh-al-khwarizmi/","title":"അൽ-ഖ്വാരിസ്മി: ബീജഗണിതത്തിന് ഒരു പേര് നൽകിയ ആൾ","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"al-Khwārizmī\"); ഖുർആൻ 54:49, 55:5","slug":"tarikh-al-khwarizmi","seoTitle":"അൽ-ഖ്വാരിസ്മി: ബീജഗണിതത്തിന് ഒരു പേര് നൽകിയ ആൾ","updated":"2026-12-29","era":"islamic","order":15,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"section":"താരീഖ്","path":"/tarikh/tarikh-al-khwarizmi/","title":"അൽ-ഖ്വാരിസ്മി: ബീജഗണിതത്തിന് ഒരു പേര് നൽകിയ ആൾ","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"al-Khwārizmī\"); ഖുർആൻ 54:49, 55:5","slug":"tarikh-al-khwarizmi","seoTitle":"അൽ-ഖ്വാരിസ്മി: ബീജഗണിതത്തിന് ഒരു പേര് നൽകിയ ആൾ","updated":"2026-12-29","era":"islamic","order":15,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"9105058b0f585d81"}
 ---
 ## ചുരുക്കത്തിൽ
 

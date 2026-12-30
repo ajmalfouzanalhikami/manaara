@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 53: രണ്ടുപേരോട് പറയുമ്പോൾ","level":"book-2","slug":"arabi-patham-53","desc":"രണ്ടാം ഭാഗം, മുപ്പതാം പാഠം: രണ്ടുപേരെക്കുറിച്ചും രണ്ടുപേരോടും പറയുന്ന ക്രിയാരൂപം.","seoTitle":"പാഠം 53: രണ്ടുപേരോട് പറയുമ്പോൾ","order":53,"updated":"2026-12-29","part":"course","volume":2,"lesson":30,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 53: രണ്ടുപേരോട് പറയുമ്പോൾ","level":"book-2","slug":"arabi-patham-53","desc":"രണ്ടാം ഭാഗം, മുപ്പതാം പാഠം: രണ്ടുപേരെക്കുറിച്ചും രണ്ടുപേരോടും പറയുന്ന ക്രിയാരൂപം.","seoTitle":"പാഠം 53: രണ്ടുപേരോട് പറയുമ്പോൾ","order":53,"updated":"2026-12-29","part":"course","volume":2,"lesson":30,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"40aaf849bbda84e8"}
 ---
 
 # പാഠം 53: രണ്ടുപേരോട് പറയുമ്പോൾ

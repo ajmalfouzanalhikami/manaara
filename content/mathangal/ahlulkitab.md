@@ -1,5 +1,5 @@
 ---
-{"title":"അഹ്‌ലുൽ കിതാബ്: ഭക്ഷണം, വിവാഹം, ബന്ധം","slug":"ahlulkitab","desc":"7 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"അഹ്‌ലുൽ കിതാബ്: ഭക്ഷണം, വിവാഹം, ബന്ധം","updated":"2026-12-28","order":11,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അഹ്‌ലുൽ കിതാബ്: ഭക്ഷണം, വിവാഹം, ബന്ധം","slug":"ahlulkitab","desc":"7 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"അഹ്‌ലുൽ കിതാബ്: ഭക്ഷണം, വിവാഹം, ബന്ധം","updated":"2026-12-28","order":11,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"e5b317da582e3791"}
 ---
 ചുരുക്കത്തിൽ
 

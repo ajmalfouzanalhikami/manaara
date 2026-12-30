@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 25: لَيْسَ (അല്ല)","level":"book-2","slug":"arabi-patham-25","desc":"രണ്ടാം ഭാഗം, രണ്ടാം പാഠം: لَيْسَ, നിഷേധം, مِائَة/أَلْف, بِكَمْ.","seoTitle":"പാഠം 25: لَيْسَ (അല്ല)","order":25,"updated":"2026-12-28","part":"course","volume":2,"lesson":2,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"പാഠം 25: لَيْسَ (അല്ല)","level":"book-2","slug":"arabi-patham-25","desc":"രണ്ടാം ഭാഗം, രണ്ടാം പാഠം: لَيْسَ, നിഷേധം, مِائَة/أَلْف, بِكَمْ.","seoTitle":"പാഠം 25: لَيْسَ (അല്ല)","order":25,"updated":"2026-12-28","part":"course","volume":2,"lesson":2,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"e91aa4991a438514"}
 ---
 **പുസ്തകം: രണ്ടാം ഭാഗം, രണ്ടാം പാഠം.**
 **മുൻപ് വേണ്ടത്: പാഠം 1-24.**

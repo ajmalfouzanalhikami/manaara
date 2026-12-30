@@ -1,5 +1,5 @@
 ---
-{"title":"ഇസ്‌ലാം എന്നാൽ എന്താണ്?","slug":"islam-enthu","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ഇസ്‌ലാം എന്നാൽ എന്താണ്?","updated":"2026-12-28","order":11,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഇസ്‌ലാം എന്നാൽ എന്താണ്?","slug":"islam-enthu","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ഇസ്‌ലാം എന്നാൽ എന്താണ്?","updated":"2026-12-28","order":11,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"a1d1a8a9c1009f55"}
 ---
 ചുരുക്കത്തിൽ
 

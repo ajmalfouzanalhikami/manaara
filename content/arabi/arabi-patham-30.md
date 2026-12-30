@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 30: كَانَ (ആയിരുന്നു)","level":"book-2","slug":"arabi-patham-30","desc":"രണ്ടാം ഭാഗം, ഏഴാം പാഠം: كَانَ എന്ന ക്രിയ, ഭൂതകാലത്തിലെ അവസ്ഥ.","seoTitle":"പാഠം 30: كَانَ (ആയിരുന്നു)","order":30,"updated":"2026-12-28","part":"course","volume":2,"lesson":7,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"പാഠം 30: كَانَ (ആയിരുന്നു)","level":"book-2","slug":"arabi-patham-30","desc":"രണ്ടാം ഭാഗം, ഏഴാം പാഠം: كَانَ എന്ന ക്രിയ, ഭൂതകാലത്തിലെ അവസ്ഥ.","seoTitle":"പാഠം 30: كَانَ (ആയിരുന്നു)","order":30,"updated":"2026-12-28","part":"course","volume":2,"lesson":7,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"d5ada3fc45ac3379"}
 ---
 **പുസ്തകം: രണ്ടാം ഭാഗം, ഏഴാം പാഠം.**
 **മുൻപ് വേണ്ടത്: പാഠം 1-29.**

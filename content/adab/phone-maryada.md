@@ -1,5 +1,5 @@
 ---
-{"section":"അദബും ഹൃദയം","path":"/adab/phone-maryada/","title":"ഫോണും സോഷ്യൽ മീഡിയയും: മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 49:6","slug":"phone-maryada","seoTitle":"ഫോണും സോഷ്യൽ മീഡിയയും: മര്യാദയുടെ അതിരുകൾ | മനാറ","updated":"2026-12-29","order":38,"desc":"ഫോൺ ഉപകരണമാണ്; അത് സമയവും ബന്ധങ്ങളും നിയന്ത്രിക്കാൻ തുടങ്ങുമ്പോഴാണ് പ്രശ്നം. വചനം, ഫോൺ മര്യാദ, സോഷ്യൽ മീഡിയ, സ്വകാര്യത.","related":["smartphone","sambhashana-maryada","sandarshana-maryada"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"section":"അദബും ഹൃദയം","path":"/adab/phone-maryada/","title":"ഫോണും സോഷ്യൽ മീഡിയയും: മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 49:6","slug":"phone-maryada","seoTitle":"ഫോണും സോഷ്യൽ മീഡിയയും: മര്യാദയുടെ അതിരുകൾ | മനാറ","updated":"2026-12-29","order":38,"desc":"ഫോൺ ഉപകരണമാണ്; അത് സമയവും ബന്ധങ്ങളും നിയന്ത്രിക്കാൻ തുടങ്ങുമ്പോഴാണ് പ്രശ്നം. വചനം, ഫോൺ മര്യാദ, സോഷ്യൽ മീഡിയ, സ്വകാര്യത.","related":["smartphone","sambhashana-maryada","sandarshana-maryada"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"3c92432b8ef3e6f7"}
 ---
 :::answer
 ഫോൺ ഒരു ഉപകരണമാണ്; എന്നാൽ അത് സമയവും ബന്ധങ്ങളും നിയന്ത്രിക്കാൻ തുടങ്ങുമ്പോൾ അത് ഒരു പ്രശ്നമാണ്. പരിശോധിക്കാതെ ഒരു സന്ദേശം കൈമാറുന്നത് ഖുർആന്റെ കൽപ്പനയുടെ ലംഘനമാണ്: വാർത്തയുടെ സത്യാവസ്ഥ അന്വേഷിക്കണം.

@@ -1,5 +1,5 @@
 ---
-{"title":"ഇജാറ: പാട്ടവും വാടകയും","slug":"fiqh-ijara","section":"ഫിഖ്ഹ്","subsection":"ധനകാര്യം","type":"ലഘു","search_variants":"[\"ഇജാറ\", \"വാടക\", \"പാട്ടം\"]","page_date":"2026-12-28","seoTitle":"ഇജാറ: പാട്ടവും വാടകയും","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അത്ത്വലാഖ് 65:6; അൽ-ഖസസ് 28:26-27"],"order":132,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഇജാറ: പാട്ടവും വാടകയും","slug":"fiqh-ijara","section":"ഫിഖ്ഹ്","subsection":"ധനകാര്യം","type":"ലഘു","search_variants":"[\"ഇജാറ\", \"വാടക\", \"പാട്ടം\"]","page_date":"2026-12-28","seoTitle":"ഇജാറ: പാട്ടവും വാടകയും","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അത്ത്വലാഖ് 65:6; അൽ-ഖസസ് 28:26-27"],"order":132,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"0b8069e0b6476a28"}
 ---
 **ചുരുക്കത്തിൽ**
 

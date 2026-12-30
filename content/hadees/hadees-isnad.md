@@ -1,5 +1,5 @@
 ---
-{"title":"ഇസ്നാദ്: ചങ്ങല പരിശോധിക്കുന്ന ഇൽമം","slug":"hadees-isnad","desc":"7 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ഇസ്നാദ്: ചങ്ങല പരിശോധിക്കുന്ന ഇൽമം","updated":"2026-12-28","order":8,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഇസ്നാദ്: ചങ്ങല പരിശോധിക്കുന്ന ഇൽമം","slug":"hadees-isnad","desc":"7 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ഇസ്നാദ്: ചങ്ങല പരിശോധിക്കുന്ന ഇൽമം","updated":"2026-12-28","order":8,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"863a1f5cd5948b21"}
 ---
 ചുരുക്കത്തിൽ
 

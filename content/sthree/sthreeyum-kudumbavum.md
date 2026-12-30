@@ -1,5 +1,5 @@
 ---
-{"title":"സ്ത്രീയും കുടുംബവും","slug":"sthreeyum-kudumbavum","desc":"ജോലിയും വീടും തമ്മിൽ സന്തുലനം കാത്തുസൂക്ഷിക്കൽ.","seoTitle":"സ്ത്രീയും കുടുംബവും","order":57,"sub":"samaakalika","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സ്ത്രീയും കുടുംബവും","slug":"sthreeyum-kudumbavum","desc":"ജോലിയും വീടും തമ്മിൽ സന്തുലനം കാത്തുസൂക്ഷിക്കൽ.","seoTitle":"സ്ത്രീയും കുടുംബവും","order":57,"sub":"samaakalika","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"7716b40a68bd3796"}
 ---
 ഒരു സ്ത്രീ ജോലി കഴിഞ്ഞ് വീട്ടിൽ എത്തുന്നു.
 

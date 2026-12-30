@@ -1,5 +1,5 @@
 ---
-{"section":"സമകാലിക ചോദ്യങ്ങൾ","path":"/samakalika/valentines/","title":"വാലന്റൈൻസ് ദിനം","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 17:32, 24:30","slug":"valentines","seoTitle":"വാലന്റൈൻസ് ദിനം","updated":"2026-12-28","sources":["ഖുർആൻ അൽ-ഇസ്റാഅ് 17:32","ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പരപ്പൂർ"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"section":"സമകാലിക ചോദ്യങ്ങൾ","path":"/samakalika/valentines/","title":"വാലന്റൈൻസ് ദിനം","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 17:32, 24:30","slug":"valentines","seoTitle":"വാലന്റൈൻസ് ദിനം","updated":"2026-12-28","sources":["ഖുർആൻ അൽ-ഇസ്റാഅ് 17:32","ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പരപ്പൂർ"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"c018ffc56e766fca"}
 ---
 ഒരു ദിവസം നിശ്ചയിച്ച് പ്രണയം പ്രകടിപ്പിക്കുന്നതല്ല പ്രശ്നം; അതിന്റെ സാമൂഹിക രൂപമാണ് ചർച്ച.
 

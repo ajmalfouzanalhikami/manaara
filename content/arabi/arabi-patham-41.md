@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 41: أُرِيدُ أَنْ تَذْهَبِي (വീട്ടിലെ സംഭാഷണം)","level":"book-2","slug":"arabi-patham-41","desc":"രണ്ടാം ഭാഗം, പതിനെട്ടാം പാഠം: സ്ത്രീയോട് പറയുന്ന രൂപങ്ങൾ, أَنْ ശേഷമുള്ള സ്ത്രീലിംഗം.","seoTitle":"പാഠം 41: أُرِيدُ أَنْ تَذْهَبِي","order":41,"part":"course","volume":2,"lesson":18,"total":31,"updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 41: أُرِيدُ أَنْ تَذْهَبِي (വീട്ടിലെ സംഭാഷണം)","level":"book-2","slug":"arabi-patham-41","desc":"രണ്ടാം ഭാഗം, പതിനെട്ടാം പാഠം: സ്ത്രീയോട് പറയുന്ന രൂപങ്ങൾ, أَنْ ശേഷമുള്ള സ്ത്രീലിംഗം.","seoTitle":"പാഠം 41: أُرِيدُ أَنْ تَذْهَبِي","order":41,"part":"course","volume":2,"lesson":18,"total":31,"updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"8478f9520a3bd5e1"}
 ---
 
 # പാഠം 41: أُرِيدُ أَنْ تَذْهَبِي

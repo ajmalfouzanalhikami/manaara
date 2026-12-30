@@ -1,5 +1,5 @@
 ---
-{"title":"ത്വലാഖ്: വിവാഹമോചനം","slug":"fiqh-talaq","section":"ഫിഖ്ഹ്","subsection":"കുടുംബം","type":"ലേഖനം","search_variants":"[\"ത്വലാഖ്\", \"വിവാഹമോചനം\", \"ദിവസം\"]","page_date":"2026-12-28","seoTitle":"ത്വലാഖ്: വിവാഹമോചനം","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ബഖറ 2:229-231; അത്ത്വലാഖ് 65:1-2"],"order":133,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ത്വലാഖ്: വിവാഹമോചനം","slug":"fiqh-talaq","section":"ഫിഖ്ഹ്","subsection":"കുടുംബം","type":"ലേഖനം","search_variants":"[\"ത്വലാഖ്\", \"വിവാഹമോചനം\", \"ദിവസം\"]","page_date":"2026-12-28","seoTitle":"ത്വലാഖ്: വിവാഹമോചനം","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ബഖറ 2:229-231; അത്ത്വലാഖ് 65:1-2"],"order":133,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"48b585c7c500f045"}
 ---
 **ചുരുക്കത്തിൽ**
 

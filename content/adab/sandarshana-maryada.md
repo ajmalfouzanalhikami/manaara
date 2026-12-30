@@ -1,5 +1,5 @@
 ---
-{"section":"അദബും ഹൃദയം","path":"/adab/sandarshana-maryada/","title":"സന്ദർശന മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 24:27","slug":"sandarshana-maryada","seoTitle":"സന്ദർശന മര്യാദ: അനുവാദവും അതിരുകളും | മനാറ","updated":"2026-12-29","order":33,"desc":"വീട്ടിൽ കയറുന്നതിന് മുൻപ് അനുവാദം ചോദിക്കുക എന്നത് അവകാശമാണ്. വചനം, മൂന്ന് പടികൾ, ഇന്നത്തെ രൂപം, അകത്ത് കയറിയാൽ.","related":["athithi-satkaram","salam","phone-maryada"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"section":"അദബും ഹൃദയം","path":"/adab/sandarshana-maryada/","title":"സന്ദർശന മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 24:27","slug":"sandarshana-maryada","seoTitle":"സന്ദർശന മര്യാദ: അനുവാദവും അതിരുകളും | മനാറ","updated":"2026-12-29","order":33,"desc":"വീട്ടിൽ കയറുന്നതിന് മുൻപ് അനുവാദം ചോദിക്കുക എന്നത് അവകാശമാണ്. വചനം, മൂന്ന് പടികൾ, ഇന്നത്തെ രൂപം, അകത്ത് കയറിയാൽ.","related":["athithi-satkaram","salam","phone-maryada"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"27706d15e6de30d1"}
 ---
 :::answer
 ഒരു വീട്ടിൽ കയറുന്നതിന് മുൻപ് അനുവാദം ചോദിക്കുക എന്നത് ഒരു പഴയ ആചാരമല്ല; അത് വീട്ടുകാരുടെ അവകാശമാണ്. സലാം, അനുവാദം, കാത്തിരിപ്പ് എന്നിവയാണ് അതിന്റെ ക്രമം; അനുവാദം കിട്ടിയില്ലെങ്കിൽ തിരികെ പോകുന്നത് അപമാനമല്ല.

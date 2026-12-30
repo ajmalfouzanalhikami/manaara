@@ -1,5 +1,5 @@
 ---
-{"title":"അവരുടെ വിവാഹങ്ങൾ","slug":"sahabiyat-vivaham","desc":"ആദ്യ തലമുറയിലെ വിവാഹങ്ങൾ: ലാളിത്യം, പരസ്പര ബഹുമാനം.","seoTitle":"അവരുടെ വിവാഹങ്ങൾ","order":70,"sub":"sahabiyat","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അവരുടെ വിവാഹങ്ങൾ","slug":"sahabiyat-vivaham","desc":"ആദ്യ തലമുറയിലെ വിവാഹങ്ങൾ: ലാളിത്യം, പരസ്പര ബഹുമാനം.","seoTitle":"അവരുടെ വിവാഹങ്ങൾ","order":70,"sub":"sahabiyat","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"4cf2f9fa53216cf8"}
 ---
 ഒരു വിവാഹം.
 

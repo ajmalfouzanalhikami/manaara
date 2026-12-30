@@ -1,5 +1,5 @@
 ---
-{"section":"അദബും ഹൃദയം","path":"/adab/yathra-maryada/","title":"യാത്രാ മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 43:13","slug":"yathra-maryada","seoTitle":"യാത്രാ മര്യാദ: ദുആയും അതിരുകളും | മനാറ","updated":"2026-12-29","order":37,"desc":"യാത്രയിൽ ഒരു പ്രാർഥനയും ഒരു മര്യാദയുമുണ്ട്: വാഹനത്തിൽ കയറുമ്പോഴുള്ള ദുആ, കൂടെയുള്ളവരുടെ സൗകര്യം, വഴിയിലെ മര്യാദ.","related":["sandarshana-maryada","samayam","khanaa"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"section":"അദബും ഹൃദയം","path":"/adab/yathra-maryada/","title":"യാത്രാ മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 43:13","slug":"yathra-maryada","seoTitle":"യാത്രാ മര്യാദ: ദുആയും അതിരുകളും | മനാറ","updated":"2026-12-29","order":37,"desc":"യാത്രയിൽ ഒരു പ്രാർഥനയും ഒരു മര്യാദയുമുണ്ട്: വാഹനത്തിൽ കയറുമ്പോഴുള്ള ദുആ, കൂടെയുള്ളവരുടെ സൗകര്യം, വഴിയിലെ മര്യാദ.","related":["sandarshana-maryada","samayam","khanaa"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"1bd73243570422a7"}
 ---
 
 :::answer

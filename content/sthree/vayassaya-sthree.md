@@ -1,5 +1,5 @@
 ---
-{"title":"വയസ്സായ സ്ത്രീ","slug":"vayassaya-sthree","desc":"വാർദ്ധക്യത്തിലെ സ്ത്രീ: പരിചരണം, ബഹുമാനം, അവളുടെ അവകാശങ്ങൾ.","seoTitle":"വയസ്സായ സ്ത്രീ","order":20,"sub":"avakasham","updated":"2026-12-28","sources":["ഖുർആൻ 17:23"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വയസ്സായ സ്ത്രീ","slug":"vayassaya-sthree","desc":"വാർദ്ധക്യത്തിലെ സ്ത്രീ: പരിചരണം, ബഹുമാനം, അവളുടെ അവകാശങ്ങൾ.","seoTitle":"വയസ്സായ സ്ത്രീ","order":20,"sub":"avakasham","updated":"2026-12-28","sources":["ഖുർആൻ 17:23"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"7c62df00b208da45"}
 ---
 
 ഒരു വീട്ടിൽ എൺപത് വയസ്സുള്ള ഒരു ഉമ്മ.

@@ -1,5 +1,5 @@
 ---
-{"title":"പെൺകുട്ടികളുടെ വിദ്യാഭ്യാസം","slug":"penkuttikalude-vidya","desc":"പെൺകുട്ടികളെ പഠിപ്പിക്കേണ്ടത് എന്തുകൊണ്ട്; എതിർപ്പുകൾക്കുള്ള മറുപടി.","seoTitle":"പെൺകുട്ടികളുടെ വിദ്യാഭ്യാസം","order":42,"sub":"vidya","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"പെൺകുട്ടികളുടെ വിദ്യാഭ്യാസം","slug":"penkuttikalude-vidya","desc":"പെൺകുട്ടികളെ പഠിപ്പിക്കേണ്ടത് എന്തുകൊണ്ട്; എതിർപ്പുകൾക്കുള്ള മറുപടി.","seoTitle":"പെൺകുട്ടികളുടെ വിദ്യാഭ്യാസം","order":42,"sub":"vidya","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"6dbb3d99dbdee4db"}
 ---
 ഒരു വീട്ടിൽ ഒരു തീരുമാനം.
 

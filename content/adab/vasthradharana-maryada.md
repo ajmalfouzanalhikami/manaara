@@ -1,5 +1,5 @@
 ---
-{"section":"അദബും ഹൃദയം","path":"/adab/vasthradharana-maryada/","title":"വസ്ത്രധാരണ മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 7:26","slug":"vasthradharana-maryada","seoTitle":"വസ്ത്രധാരണ മര്യാദ: അതിരുകളും അർഥവും | മനാറ","updated":"2026-12-29","order":36,"desc":"വസ്ത്രം ശരീരം മറയ്ക്കുന്നു; അതിനൊപ്പം ഒരു സന്ദേശവും നൽകുന്നു. വചനം, ഹദീസ്, ആർഭാടത്തിന്റെ അതിര്, കുട്ടികളെ പഠിപ്പിക്കൽ.","related":["haya","iffath","takabbur"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"section":"അദബും ഹൃദയം","path":"/adab/vasthradharana-maryada/","title":"വസ്ത്രധാരണ മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 7:26","slug":"vasthradharana-maryada","seoTitle":"വസ്ത്രധാരണ മര്യാദ: അതിരുകളും അർഥവും | മനാറ","updated":"2026-12-29","order":36,"desc":"വസ്ത്രം ശരീരം മറയ്ക്കുന്നു; അതിനൊപ്പം ഒരു സന്ദേശവും നൽകുന്നു. വചനം, ഹദീസ്, ആർഭാടത്തിന്റെ അതിര്, കുട്ടികളെ പഠിപ്പിക്കൽ.","related":["haya","iffath","takabbur"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"9984d1dc7cbcd8c6"}
 ---
 :::answer
 വസ്ത്രം ശരീരം മറയ്ക്കുന്നു; അതിനൊപ്പം ഒരു സന്ദേശവും നൽകുന്നു. ഏറ്റവും നല്ല വസ്ത്രം തഖ്‍വ എന്ന "വസ്ത്ര"മാണ്. വിലകൂടിയ വസ്ത്രം തെറ്റല്ല; അത് മറ്റുള്ളവരെ താഴ്ത്താൻ ഉപയോഗിക്കുന്നതാണ് തെറ്റ്.

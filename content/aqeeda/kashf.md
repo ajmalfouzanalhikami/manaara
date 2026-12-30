@@ -1,5 +1,5 @@
 ---
-{"order":44,"title":"അകത്തെ അർത്ഥം എന്ന വാതിൽ","slug":"kashf","section":"aqeeda","updated":"2026-12-29","sources":["ഖുർആൻ 5:3"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"order":44,"title":"അകത്തെ അർത്ഥം എന്ന വാതിൽ","slug":"kashf","section":"aqeeda","updated":"2026-12-29","sources":["ഖുർആൻ 5:3"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"36dc7e0e484a6daa"}
 ---
 ഒരു ചോദ്യം.
 

@@ -1,5 +1,5 @@
 ---
-{"title":"കുട്ടികളുടെ വസ്ത്രവും മറയും","slug":"vasthram-kuttikal","desc":"കുട്ടികൾക്ക് മറയും വസ്ത്രധാരണവും പഠിപ്പിക്കേണ്ട പ്രായവും രീതിയും.","seoTitle":"കുട്ടികളുടെ വസ്ത്രവും മറയും","order":5,"sub":"vasthram","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"കുട്ടികളുടെ വസ്ത്രവും മറയും","slug":"vasthram-kuttikal","desc":"കുട്ടികൾക്ക് മറയും വസ്ത്രധാരണവും പഠിപ്പിക്കേണ്ട പ്രായവും രീതിയും.","seoTitle":"കുട്ടികളുടെ വസ്ത്രവും മറയും","order":5,"sub":"vasthram","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"61c811677a6d3d46"}
 ---
 ഒരു പെൺകുട്ടി ഏഴ് വയസ്സിൽ ഒരു തുണി എടുത്ത് തലയിൽ വയ്ക്കുന്നു.
 

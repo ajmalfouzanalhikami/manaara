@@ -1,5 +1,5 @@
 ---
-{"section":"tarikh","title":"അബൂ സുഫ്‌യാൻ: ഒരു നീണ്ട വഴി","slug":"abu-sufyan","desc":"വർഷങ്ങളോളം എതിർത്തു. പിന്നെ ഒരു ദിവസം മക്കയിൽ കീഴടങ്ങി. അബൂ സുഫ്‌യാന്റെ കഥ.","seoTitle":"അബൂ സുഫ്‌യാൻ: ഒരു നീണ്ട വഴി","era":"sahabah","order":"38","updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"section":"tarikh","title":"അബൂ സുഫ്‌യാൻ: ഒരു നീണ്ട വഴി","slug":"abu-sufyan","desc":"വർഷങ്ങളോളം എതിർത്തു. പിന്നെ ഒരു ദിവസം മക്കയിൽ കീഴടങ്ങി. അബൂ സുഫ്‌യാന്റെ കഥ.","seoTitle":"അബൂ സുഫ്‌യാൻ: ഒരു നീണ്ട വഴി","era":"sahabah","order":"38","updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"1613f9967b92945e"}
 ---
 അദ്ദേഹം വർഷങ്ങളോളം എതിർത്തു.
 

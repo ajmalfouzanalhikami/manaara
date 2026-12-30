@@ -1,5 +1,5 @@
 ---
-{"title":"അറബി സർവ്വനാമങ്ങൾ: ആളെയും എണ്ണത്തെയും കാണിക്കുന്ന വാക്കുകൾ","original_date":"2026-12-28","source_name":"അന്നഹ്വുൽ വാദിഹ്","source_url":"","section":"അറബി ഭാഷ","page_date":"2026-12-28","tags":"[അറബി, വ്യാകരണം, സർവ്വനാമം, പഠനം]","slug":"arabi-sarvvanamangal","seoTitle":"അറബി സർവ്വനാമങ്ങൾ: ആളെയും എണ്ണത്തെയും കാണിക്കുന്ന വാക്കുകൾ","updated":"2026-12-28","date":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അറബി സർവ്വനാമങ്ങൾ: ആളെയും എണ്ണത്തെയും കാണിക്കുന്ന വാക്കുകൾ","original_date":"2026-12-28","source_name":"അന്നഹ്വുൽ വാദിഹ്","source_url":"","section":"അറബി ഭാഷ","page_date":"2026-12-28","tags":"[അറബി, വ്യാകരണം, സർവ്വനാമം, പഠനം]","slug":"arabi-sarvvanamangal","seoTitle":"അറബി സർവ്വനാമങ്ങൾ: ആളെയും എണ്ണത്തെയും കാണിക്കുന്ന വാക്കുകൾ","updated":"2026-12-28","date":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"451a3678ed3240e5"}
 ---
 ## ചുരുക്കത്തിൽ
 

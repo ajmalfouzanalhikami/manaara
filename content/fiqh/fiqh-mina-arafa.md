@@ -1,5 +1,5 @@
 ---
-{"title":"മിന, അറഫ, മുസ്ദലിഫ","slug":"fiqh-mina-arafa","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"മിന\", \"അറഫ\", \"മുസ്ദലിഫ\", \"ജംറ\"]","page_date":"2026-12-28","seoTitle":"മിന, അറഫ, മുസ്ദലിഫ","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, ഹജ്ജിന്റെ ദിവസങ്ങൾ"],"order":161,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"മിന, അറഫ, മുസ്ദലിഫ","slug":"fiqh-mina-arafa","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"മിന\", \"അറഫ\", \"മുസ്ദലിഫ\", \"ജംറ\"]","page_date":"2026-12-28","seoTitle":"മിന, അറഫ, മുസ്ദലിഫ","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, ഹജ്ജിന്റെ ദിവസങ്ങൾ"],"order":161,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"25ceabb9b3ad6fac"}
 ---
 **ചുരുക്കത്തിൽ**
 

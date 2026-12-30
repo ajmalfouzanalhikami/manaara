@@ -1,5 +1,5 @@
 ---
-{"title":"ഈദ് നമസ്കാരം","slug":"fiqh-eid","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"ഈദ്\", \"പെരുന്നാൾ നമസ്കാരം\"]","page_date":"2026-12-28","seoTitle":"ഈദ് നമസ്കാരം","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, ഈദ് നമസ്കാരം"],"order":144,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഈദ് നമസ്കാരം","slug":"fiqh-eid","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"ഈദ്\", \"പെരുന്നാൾ നമസ്കാരം\"]","page_date":"2026-12-28","seoTitle":"ഈദ് നമസ്കാരം","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, ഈദ് നമസ്കാരം"],"order":144,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"6ad655612626d61e"}
 ---
 **ചുരുക്കത്തിൽ**
 

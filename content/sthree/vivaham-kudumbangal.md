@@ -1,5 +1,5 @@
 ---
-{"title":"വിവാഹവും കുടുംബങ്ങളും","slug":"vivaham-kudumbangal","desc":"വിവാഹത്തിന് ശേഷം ബന്ധുക്കളുമായുള്ള ബന്ധം: അതിരുകൾ, ബഹുമാനം, പ്രശ്നങ്ങൾ.","seoTitle":"വിവാഹവും കുടുംബങ്ങളും","order":31,"sub":"vivaham","updated":"2026-12-28","sources":["സ്വഹീഹുൽ ബുഖാരി: 5186"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വിവാഹവും കുടുംബങ്ങളും","slug":"vivaham-kudumbangal","desc":"വിവാഹത്തിന് ശേഷം ബന്ധുക്കളുമായുള്ള ബന്ധം: അതിരുകൾ, ബഹുമാനം, പ്രശ്നങ്ങൾ.","seoTitle":"വിവാഹവും കുടുംബങ്ങളും","order":31,"sub":"vivaham","updated":"2026-12-28","sources":["സ്വഹീഹുൽ ബുഖാരി: 5186"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"9caaf273c1bdb11a"}
 ---
 
 കല്യാണം കഴിഞ്ഞ് ഒരു മാസം.

@@ -1,5 +1,5 @@
 ---
-{"title":"സ്വഹാബിയമാർ: അറിവും സേവനവും","slug":"sahabiyat-panku","desc":"നബി (സ) യുടെ കാലത്തെ സ്ത്രീകൾ: പഠനം, ഹദീസ്, യുദ്ധസേവനം, ദാനം.","seoTitle":"സ്വഹാബിയമാർ: അറിവും സേവനവും","order":60,"sub":"sahabiyat","updated":"2026-12-28","sources":["ഖുർആൻ 33:35"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സ്വഹാബിയമാർ: അറിവും സേവനവും","slug":"sahabiyat-panku","desc":"നബി (സ) യുടെ കാലത്തെ സ്ത്രീകൾ: പഠനം, ഹദീസ്, യുദ്ധസേവനം, ദാനം.","seoTitle":"സ്വഹാബിയമാർ: അറിവും സേവനവും","order":60,"sub":"sahabiyat","updated":"2026-12-28","sources":["ഖുർആൻ 33:35"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"b1b6ddd0e2ddf5c4"}
 ---
 
 ഉഹ്ദ് യുദ്ധം കഴിഞ്ഞു. മുറിവേറ്റവർ കിടക്കുന്നു. വെള്ളം വേണം.

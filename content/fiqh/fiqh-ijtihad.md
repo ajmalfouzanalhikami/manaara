@@ -1,5 +1,5 @@
 ---
-{"title":"ഇജ്തിഹാദും ഫത്വയും","slug":"fiqh-ijtihad","section":"ഫിഖ്ഹ്","subsection":"അടിസ്ഥാനം","type":"ലഘു","search_variants":"[\"ഇജ്തിഹാദ്\", \"ഫത്വ\", \"മുഫ്തി\"]","page_date":"2026-12-28","seoTitle":"ഇജ്തിഹാദും ഫത്വയും","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഉസൂലുൽ ഫിഖ്ഹ് വിജ്ഞാനകോശം, ഇജ്തിഹാദ്"],"order":137,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഇജ്തിഹാദും ഫത്വയും","slug":"fiqh-ijtihad","section":"ഫിഖ്ഹ്","subsection":"അടിസ്ഥാനം","type":"ലഘു","search_variants":"[\"ഇജ്തിഹാദ്\", \"ഫത്വ\", \"മുഫ്തി\"]","page_date":"2026-12-28","seoTitle":"ഇജ്തിഹാദും ഫത്വയും","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഉസൂലുൽ ഫിഖ്ഹ് വിജ്ഞാനകോശം, ഇജ്തിഹാദ്"],"order":137,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"2356fbfdb713b5fc"}
 ---
 **ചുരുക്കത്തിൽ**
 

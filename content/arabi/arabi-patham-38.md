@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 38: لَا النَّاهِيَةُ (ചെയ്യരുത്)","level":"book-2","slug":"arabi-patham-38","desc":"രണ്ടാം ഭാഗം, പതിനഞ്ചാം പാഠം: നിഷേധ ആജ്ഞ, ما النافية, അത്ഭുത രൂപം സർവനാമത്തോട്.","seoTitle":"പാഠം 38: لَا النَّاهِيَةُ (ചെയ്യരുത്)","order":38,"updated":"2026-12-29","part":"course","volume":2,"lesson":15,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 38: لَا النَّاهِيَةُ (ചെയ്യരുത്)","level":"book-2","slug":"arabi-patham-38","desc":"രണ്ടാം ഭാഗം, പതിനഞ്ചാം പാഠം: നിഷേധ ആജ്ഞ, ما النافية, അത്ഭുത രൂപം സർവനാമത്തോട്.","seoTitle":"പാഠം 38: لَا النَّاهِيَةُ (ചെയ്യരുത്)","order":38,"updated":"2026-12-29","part":"course","volume":2,"lesson":15,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"ac8f4bad7e397f86"}
 ---
 
 # പാഠം 38: لَا النَّاهِيَةُ (ചെയ്യരുത്)

@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 40: أَنْ (എനിക്ക് പോകണം)","level":"book-2","slug":"arabi-patham-40","desc":"രണ്ടാം ഭാഗം, പതിനേഴാം പാഠം: أَنْ ശേഷം ക്രിയ, ലാമു തഅ്ലീൽ, مُنْذُ, رَأَى.","seoTitle":"പാഠം 40: أَنْ (എനിക്ക് പോകണം)","order":40,"part":"course","volume":2,"lesson":17,"total":31,"updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 40: أَنْ (എനിക്ക് പോകണം)","level":"book-2","slug":"arabi-patham-40","desc":"രണ്ടാം ഭാഗം, പതിനേഴാം പാഠം: أَنْ ശേഷം ക്രിയ, ലാമു തഅ്ലീൽ, مُنْذُ, رَأَى.","seoTitle":"പാഠം 40: أَنْ (എനിക്ക് പോകണം)","order":40,"part":"course","volume":2,"lesson":17,"total":31,"updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"6d35840640c2b7b3"}
 ---
 
 # പാഠം 40: أَنْ (എനിക്ക് പോകണം)

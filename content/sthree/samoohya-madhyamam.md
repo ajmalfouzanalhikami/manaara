@@ -1,5 +1,5 @@
 ---
-{"title":"സോഷ്യൽ മീഡിയയും സ്ത്രീയും","slug":"samoohya-madhyamam","desc":"ഫോട്ടോ, പോസ്റ്റ്, കമന്റ്: ഓൺലൈനിൽ ഒരു സ്ത്രീ എങ്ങനെ ഇടപെടണം.","seoTitle":"സോഷ്യൽ മീഡിയയും സ്ത്രീയും","order":52,"sub":"samaakalika","updated":"2026-12-28","sources":["ഖുർആൻ 103:1"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സോഷ്യൽ മീഡിയയും സ്ത്രീയും","slug":"samoohya-madhyamam","desc":"ഫോട്ടോ, പോസ്റ്റ്, കമന്റ്: ഓൺലൈനിൽ ഒരു സ്ത്രീ എങ്ങനെ ഇടപെടണം.","seoTitle":"സോഷ്യൽ മീഡിയയും സ്ത്രീയും","order":52,"sub":"samaakalika","updated":"2026-12-28","sources":["ഖുർആൻ 103:1"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"1751f9e2f4467f2b"}
 ---
 
 ഒരു ഫോട്ടോ പോസ്റ്റ് ചെയ്യുന്നു. അമ്പത് ലൈക്ക്.

@@ -1,5 +1,5 @@
 ---
-{"title":"വിവാഹത്തിലെ പ്രയാസങ്ങൾ","slug":"vivaham-prayasangal","desc":"ദാമ്പത്യ പ്രശ്നങ്ങൾ: വഴക്ക്, മൗനം, വിവാഹമോചനം എന്നതിന് മുൻപ്.","seoTitle":"വിവാഹത്തിലെ പ്രയാസങ്ങൾ","order":32,"sub":"vivaham","updated":"2026-12-28","sources":["ഖുർആൻ 4:35"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വിവാഹത്തിലെ പ്രയാസങ്ങൾ","slug":"vivaham-prayasangal","desc":"ദാമ്പത്യ പ്രശ്നങ്ങൾ: വഴക്ക്, മൗനം, വിവാഹമോചനം എന്നതിന് മുൻപ്.","seoTitle":"വിവാഹത്തിലെ പ്രയാസങ്ങൾ","order":32,"sub":"vivaham","updated":"2026-12-28","sources":["ഖുർആൻ 4:35"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"8c787892890c3602"}
 ---
 
 മൂന്ന് ദിവസമായി വീട്ടിൽ മൗനം.

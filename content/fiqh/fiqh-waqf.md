@@ -1,5 +1,5 @@
 ---
-{"title":"വഖഫ്: സമർപ്പണം","slug":"fiqh-waqf","section":"ഫിഖ്ഹ്","subsection":"സകാത്ത്","type":"ലഘു","search_variants":"[\"വഖഫ്\", \"സമർപ്പണം\", \"ട്രസ്റ്റ്\"]","page_date":"2026-12-28","seoTitle":"വഖഫ്: സമർപ്പണം","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, വഖഫ്"],"order":158,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വഖഫ്: സമർപ്പണം","slug":"fiqh-waqf","section":"ഫിഖ്ഹ്","subsection":"സകാത്ത്","type":"ലഘു","search_variants":"[\"വഖഫ്\", \"സമർപ്പണം\", \"ട്രസ്റ്റ്\"]","page_date":"2026-12-28","seoTitle":"വഖഫ്: സമർപ്പണം","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, വഖഫ്"],"order":158,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"881643881d8cd5f1"}
 ---
 **ചുരുക്കത്തിൽ**
 

@@ -1,5 +1,5 @@
 ---
-{"section":"മറ്റ് മതങ്ങൾ","path":"/mathangal/ella-mathangalum/","title":"എല്ലാ മതങ്ങളും ശരിയാണോ? \"ഇസ്‌ലാം മാത്രം ശരി\" എന്നത് വർഗീയതയാണോ?","status":"പുതിയ പേജ്","cross_check":"ഖുർആൻ 3:19, 3:83, 3:85, 5:48, 2:256, 109:6, 49:13, 60:8, 5:8, 7:158","slug":"mathangal-ella-mathangalum","seoTitle":"എല്ലാ മതങ്ങളും ശരിയാണോ? \"ഇസ്‌ലാം മാത്രം ശരി\" എന്നത് വർഗീയതയാണോ?","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"section":"മറ്റ് മതങ്ങൾ","path":"/mathangal/ella-mathangalum/","title":"എല്ലാ മതങ്ങളും ശരിയാണോ? \"ഇസ്‌ലാം മാത്രം ശരി\" എന്നത് വർഗീയതയാണോ?","status":"പുതിയ പേജ്","cross_check":"ഖുർആൻ 3:19, 3:83, 3:85, 5:48, 2:256, 109:6, 49:13, 60:8, 5:8, 7:158","slug":"mathangal-ella-mathangalum","seoTitle":"എല്ലാ മതങ്ങളും ശരിയാണോ? \"ഇസ്‌ലാം മാത്രം ശരി\" എന്നത് വർഗീയതയാണോ?","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"ecb529d48f5cdad7"}
 ---
 ## ചുരുക്കത്തിൽ
 

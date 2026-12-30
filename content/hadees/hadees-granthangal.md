@@ -1,5 +1,5 @@
 ---
-{"title":"ഹദീസ് ഗ്രന്ഥങ്ങൾ","slug":"hadees-granthangal","desc":"ബുഖാരി, മുസ്‌ലിം, സുനനുകൾ: ഏത് ഗ്രന്ഥം, എന്ത് വിശ്വാസ്യത.","seoTitle":"ഹദീസ് ഗ്രന്ഥങ്ങൾ","order":5,"updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഹദീസ് ഗ്രന്ഥങ്ങൾ","slug":"hadees-granthangal","desc":"ബുഖാരി, മുസ്‌ലിം, സുനനുകൾ: ഏത് ഗ്രന്ഥം, എന്ത് വിശ്വാസ്യത.","seoTitle":"ഹദീസ് ഗ്രന്ഥങ്ങൾ","order":5,"updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"9fe7c89af1115e70"}
 ---
 ഒരു കടയിൽ ഒരു ചെറുപ്പക്കാരൻ ചോദിക്കുന്നു: "ഏത് ഹദീസ് പുസ്തകം വാങ്ങണം?"
 

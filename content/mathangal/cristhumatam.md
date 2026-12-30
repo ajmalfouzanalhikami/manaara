@@ -1,5 +1,5 @@
 ---
-{"title":"ക്രിസ്തുമതം: ഈസാ (അ) യും ഇസ്‌ലാമും","slug":"cristhumatam","desc":"8 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ക്രിസ്തുമതം: ഈസാ (അ) യും ഇസ്‌ലാമും","updated":"2026-12-28","order":14,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ക്രിസ്തുമതം: ഈസാ (അ) യും ഇസ്‌ലാമും","slug":"cristhumatam","desc":"8 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ക്രിസ്തുമതം: ഈസാ (അ) യും ഇസ്‌ലാമും","updated":"2026-12-28","order":14,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"7faebd50c6ec694e"}
 ---
 ചുരുക്കത്തിൽ
 

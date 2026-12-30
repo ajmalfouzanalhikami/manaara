@@ -1,5 +1,5 @@
 ---
-{"title":"വസ്വിയ്യത്ത്: മരണശാസനം","slug":"fiqh-wasiyyat","section":"ഫിഖ്ഹ്","subsection":"സകാത്ത്","type":"ലഘു","search_variants":"[\"വസ്വിയ്യത്ത്\", \"മരണശാസനം\", \"ഓഹരി\"]","page_date":"2026-12-28","seoTitle":"വസ്വിയ്യത്ത്: മരണശാസനം","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, വസ്വിയ്യത്ത്"],"order":159,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വസ്വിയ്യത്ത്: മരണശാസനം","slug":"fiqh-wasiyyat","section":"ഫിഖ്ഹ്","subsection":"സകാത്ത്","type":"ലഘു","search_variants":"[\"വസ്വിയ്യത്ത്\", \"മരണശാസനം\", \"ഓഹരി\"]","page_date":"2026-12-28","seoTitle":"വസ്വിയ്യത്ത്: മരണശാസനം","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, വസ്വിയ്യത്ത്"],"order":159,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"773a53b947d1bf3e"}
 ---
 **ചുരുക്കത്തിൽ**
 

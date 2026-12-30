@@ -1,5 +1,5 @@
 ---
-{"title":"യഹൂദമതം: ഇസ്‌ലാം അതിനെ കാണുന്ന വിധം","slug":"yahoodam","desc":"7 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"യഹൂദമതം: ഇസ്‌ലാം അതിനെ കാണുന്ന വിധം","updated":"2026-12-28","order":16,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"യഹൂദമതം: ഇസ്‌ലാം അതിനെ കാണുന്ന വിധം","slug":"yahoodam","desc":"7 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"യഹൂദമതം: ഇസ്‌ലാം അതിനെ കാണുന്ന വിധം","updated":"2026-12-28","order":16,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"ce3ac08f9dbc6797"}
 ---
 ചുരുക്കത്തിൽ
 

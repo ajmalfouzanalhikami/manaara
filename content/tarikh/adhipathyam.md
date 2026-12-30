@@ -1,5 +1,5 @@
 ---
-{"title":"അധികാരം എങ്ങനെ ഉപയോഗിക്കാം","seoTitle":"അധികാരം അറിവിന് വേണ്ടി ഉപയോഗിച്ച ഒരു ഭരണാധികാരി | മനാറ","slug":"adhipathyam","section":"tarikh","page_date":"2026-12-29","updated":"2026-12-29","date":"2026-12-29","era":"ulama","approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"അധികാരം എങ്ങനെ ഉപയോഗിക്കാം","seoTitle":"അധികാരം അറിവിന് വേണ്ടി ഉപയോഗിച്ച ഒരു ഭരണാധികാരി | മനാറ","slug":"adhipathyam","section":"tarikh","page_date":"2026-12-29","updated":"2026-12-29","date":"2026-12-29","era":"ulama","approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"9ed5d013f3f914e5"}
 ---
 ഒരു ചോദ്യം.
 

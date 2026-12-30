@@ -1,5 +1,5 @@
 ---
-{"title":"നിങ്ങളുടെ ശ്രദ്ധ ആരുടെ കൈയിലാണ്","slug":"smartphone","section":"adab","updated":"2026-12-29","sources":["ഖുർആൻ 4:103"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"നിങ്ങളുടെ ശ്രദ്ധ ആരുടെ കൈയിലാണ്","slug":"smartphone","section":"adab","updated":"2026-12-29","sources":["ഖുർആൻ 4:103"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"a66d846282d473c2"}
 ---
 ഒരു കാര്യം സമ്മതിക്കണം.
 

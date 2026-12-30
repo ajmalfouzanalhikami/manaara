@@ -1,5 +1,5 @@
 ---
-{"title":"മാതാപിതാക്കളുടെ അവകാശങ്ങൾ","slug":"fiqh-mathapithakkal","section":"ഫിഖ്ഹ്","subsection":"കുടുംബം","type":"ലഘു","search_variants":"[\"മാതാപിതാക്കൾ\", \"ബിർറുൽ വാലിദൈൻ\"]","page_date":"2026-12-28","seoTitle":"മാതാപിതാക്കളുടെ അവകാശങ്ങൾ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ഇസ്റാഅ് 17:23-24; ലുഖ്മാൻ 31:14"],"order":181,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"മാതാപിതാക്കളുടെ അവകാശങ്ങൾ","slug":"fiqh-mathapithakkal","section":"ഫിഖ്ഹ്","subsection":"കുടുംബം","type":"ലഘു","search_variants":"[\"മാതാപിതാക്കൾ\", \"ബിർറുൽ വാലിദൈൻ\"]","page_date":"2026-12-28","seoTitle":"മാതാപിതാക്കളുടെ അവകാശങ്ങൾ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ഇസ്റാഅ് 17:23-24; ലുഖ്മാൻ 31:14"],"order":181,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"73df2bec6ad95e32"}
 ---
 **ചുരുക്കത്തിൽ**
 

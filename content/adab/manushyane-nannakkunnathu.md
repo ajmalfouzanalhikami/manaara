@@ -1,5 +1,5 @@
 ---
-{"title":"ഒരു മനുഷ്യനെ നന്നാക്കുന്നത് എങ്ങനെ","description":"കാർക്കശ്യമല്ല, കാരുണ്യമാണ് മനുഷ്യനെ നിലനിർത്തുന്നത്; നബി (സ)യുടെ മൂന്ന് രംഗങ്ങളിൽ നിന്ന് ഒരു പാഠം.","slug":"manushyane-nannakkunnathu","kicker":"അദബ്","updated":"2026-12-28","read_minutes":"3","related":["haya","hridayam","ayalkkar"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഒരു മനുഷ്യനെ നന്നാക്കുന്നത് എങ്ങനെ","description":"കാർക്കശ്യമല്ല, കാരുണ്യമാണ് മനുഷ്യനെ നിലനിർത്തുന്നത്; നബി (സ)യുടെ മൂന്ന് രംഗങ്ങളിൽ നിന്ന് ഒരു പാഠം.","slug":"manushyane-nannakkunnathu","kicker":"അദബ്","updated":"2026-12-28","read_minutes":"3","related":["haya","hridayam","ayalkkar"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"f1f977dec399c848"}
 ---
 
 ഒരു പള്ളിയിൽ ഒരു അറബി കടന്നുവന്നു. പള്ളിയുടെ ഉള്ളിൽ അദ്ദേഹം മൂത്രമൊഴിക്കാൻ തുടങ്ങി.

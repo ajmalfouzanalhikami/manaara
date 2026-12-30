@@ -1,5 +1,5 @@
 ---
-{"title":"നന്ദി: ചെറിയതിൽ വലിയത് കാണൽ","slug":"shukr","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"നന്ദി: ചെറിയതിൽ വലിയത് കാണൽ","updated":"2026-12-28","order":12,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"നന്ദി: ചെറിയതിൽ വലിയത് കാണൽ","slug":"shukr","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"നന്ദി: ചെറിയതിൽ വലിയത് കാണൽ","updated":"2026-12-28","order":12,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"73c3a150d4c14504"}
 ---
 ചുരുക്കത്തിൽ
 

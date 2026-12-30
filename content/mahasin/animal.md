@@ -1,5 +1,5 @@
 ---
-{"title":"മൃഗങ്ങളോടും പ്രകൃതിയോടും ഉള്ള കരുണ","slug":"animal","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"മൃഗങ്ങളോടും പ്രകൃതിയോടും ഉള്ള കരുണ","updated":"2026-12-28","order":9,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"മൃഗങ്ങളോടും പ്രകൃതിയോടും ഉള്ള കരുണ","slug":"animal","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"മൃഗങ്ങളോടും പ്രകൃതിയോടും ഉള്ള കരുണ","updated":"2026-12-28","order":9,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"5fbbe554a08bc3c7"}
 ---
 ചുരുക്കത്തിൽ
 

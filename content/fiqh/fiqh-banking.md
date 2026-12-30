@@ -1,5 +1,5 @@
 ---
-{"title":"ഇസ്‌ലാമിക ബാങ്കിംഗ്","slug":"fiqh-banking","section":"ഫിഖ്ഹ്","subsection":"ധനകാര്യം","type":"ലേഖനം","search_variants":"[\"ഇസ്‌ലാമിക ബാങ്ക്\", \"ബാങ്കിംഗ്\", \"പലിശ\"]","page_date":"2026-12-28","seoTitle":"ഇസ്‌ലാമിക ബാങ്കിംഗ്","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ബഖറ 2:275-279"],"order":165,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഇസ്‌ലാമിക ബാങ്കിംഗ്","slug":"fiqh-banking","section":"ഫിഖ്ഹ്","subsection":"ധനകാര്യം","type":"ലേഖനം","search_variants":"[\"ഇസ്‌ലാമിക ബാങ്ക്\", \"ബാങ്കിംഗ്\", \"പലിശ\"]","page_date":"2026-12-28","seoTitle":"ഇസ്‌ലാമിക ബാങ്കിംഗ്","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ബഖറ 2:275-279"],"order":165,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"3f1e91f8227a0b22"}
 ---
 **ചുരുക്കത്തിൽ**
 

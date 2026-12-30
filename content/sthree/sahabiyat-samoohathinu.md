@@ -1,5 +1,5 @@
 ---
-{"title":"അവർ സമൂഹത്തിന് നൽകിയത്","slug":"sahabiyat-samoohathinu","desc":"ആദ്യ തലമുറയിലെ സ്ത്രീകളുടെ സേവനം: അറിവ്, പരിചരണം, ധൈര്യം.","seoTitle":"അവർ സമൂഹത്തിന് നൽകിയത്","order":71,"sub":"sahabiyat","updated":"2026-12-28","sources":["സുനൻ നസാഈ: 688"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അവർ സമൂഹത്തിന് നൽകിയത്","slug":"sahabiyat-samoohathinu","desc":"ആദ്യ തലമുറയിലെ സ്ത്രീകളുടെ സേവനം: അറിവ്, പരിചരണം, ധൈര്യം.","seoTitle":"അവർ സമൂഹത്തിന് നൽകിയത്","order":71,"sub":"sahabiyat","updated":"2026-12-28","sources":["സുനൻ നസാഈ: 688"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"52ee71033bdfeb1f"}
 ---
 
 ഒരു പള്ളി നിറയെ ആളുകൾ.

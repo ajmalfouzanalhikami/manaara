@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 56: വാവുൽ ഹാൽ (അവസ്ഥ പറയാൻ)","level":"book-3","slug":"arabi-patham-56","desc":"മൂന്നാം ഭാഗം, രണ്ടാം പാഠം: واو الحال, لعلّ, ചേർക്കുന്ന مِنْ, ഭൂതം കൊണ്ട് ഭാവി.","seoTitle":"പാഠം 56: വാവുൽ ഹാൽ","order":56,"updated":"2026-12-29","part":"course","volume":3,"lesson":2,"total":17,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 56: വാവുൽ ഹാൽ (അവസ്ഥ പറയാൻ)","level":"book-3","slug":"arabi-patham-56","desc":"മൂന്നാം ഭാഗം, രണ്ടാം പാഠം: واو الحال, لعلّ, ചേർക്കുന്ന مِنْ, ഭൂതം കൊണ്ട് ഭാവി.","seoTitle":"പാഠം 56: വാവുൽ ഹാൽ","order":56,"updated":"2026-12-29","part":"course","volume":3,"lesson":2,"total":17,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"64ae0553fe9d24a0"}
 ---
 
 # പാഠം 56: വാവുൽ ഹാൽ (അവസ്ഥ പറയാൻ)

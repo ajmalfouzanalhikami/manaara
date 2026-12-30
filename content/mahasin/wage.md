@@ -1,5 +1,5 @@
 ---
-{"title":"കൂലി: തൊഴിലാളിയുടെ അവകാശം","slug":"wage","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"കൂലി: തൊഴിലാളിയുടെ അവകാശം","updated":"2026-12-28","order":13,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"കൂലി: തൊഴിലാളിയുടെ അവകാശം","slug":"wage","desc":"6 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"കൂലി: തൊഴിലാളിയുടെ അവകാശം","updated":"2026-12-28","order":13,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"8719e4fdea2af5f1"}
 ---
 ചുരുക്കത്തിൽ
 

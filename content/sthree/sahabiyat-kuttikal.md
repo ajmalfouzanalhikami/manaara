@@ -1,5 +1,5 @@
 ---
-{"title":"അവർ കുട്ടികളെ വളർത്തിയ വിധം","slug":"sahabiyat-kuttikal","desc":"ആദ്യ തലമുറയിലെ കുടുംബങ്ങളിൽ കുട്ടികളുടെ വളർച്ച.","seoTitle":"അവർ കുട്ടികളെ വളർത്തിയ വിധം","order":68,"sub":"sahabiyat","updated":"2026-12-28","sources":["സുനൻ അബൂദാവൂദ്: 495"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അവർ കുട്ടികളെ വളർത്തിയ വിധം","slug":"sahabiyat-kuttikal","desc":"ആദ്യ തലമുറയിലെ കുടുംബങ്ങളിൽ കുട്ടികളുടെ വളർച്ച.","seoTitle":"അവർ കുട്ടികളെ വളർത്തിയ വിധം","order":68,"sub":"sahabiyat","updated":"2026-12-28","sources":["സുനൻ അബൂദാവൂദ്: 495"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"ef90fbc11b68d408"}
 ---
 
 ഒരു കുട്ടി നാല് വയസ്സിൽ ഒരു ചെറിയ വാക്യം പഠിക്കുന്നു.

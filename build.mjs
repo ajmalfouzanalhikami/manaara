@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { stepRow } from './figs.mjs';
 import { execSync } from 'node:child_process';
+import crypto from 'node:crypto';
 import { guardFences } from './tools/fence-guard.mjs';
 import { checkProvenance } from './tools/refs-provenance.mjs';
 
@@ -357,12 +358,31 @@ const pages = [];
 const UNAPPROVED = [];
 let HELD_KEYS = new Set();
 let HELD_LINKS = 0;
+/* A page he signed off that now reads differently is not unapproved, so it stays
+   live; it is recorded so the change can be found without re-reading the site.
+   The stamp is a hash of the body taken when the article was approved. */
+const CHANGED_SINCE_APPROVAL = [];
+const bodyHash = (body) => crypto.createHash('sha1').update(String(body || '')).digest('hex').slice(0, 16);
+const STAMP = process.argv.includes('--stamp-approval');
+let STAMPED = 0;
 for (const s of SECTIONS) {
   const dir = path.join(ROOT, 'content', s.dir);
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
     const { meta, body } = parseFile(path.join(dir, f));
     if (meta.approved !== true) { UNAPPROVED.push({ file: `content/${s.dir}/${f}`, title: meta.title || f, key: `${s.dir}/${meta.slug || f.replace(/\.md$/, '')}` }); continue; }
+    const hash = bodyHash(body);
+    if (STAMP) {
+      const p = path.join(dir, f);
+      const raw = fs.readFileSync(p, 'utf8');
+      if (meta.approvedHash !== hash) {
+        const stamped = { ...meta, approvedHash: hash };
+        fs.writeFileSync(p, raw.replace(/^---\r?\n[\s\S]*?\r?\n---/, `---\n${JSON.stringify(stamped)}\n---`));
+        STAMPED++;
+      }
+    } else if (meta.approvedHash && meta.approvedHash !== hash) {
+      CHANGED_SINCE_APPROVAL.push({ file: `content/${s.dir}/${f}`, title: meta.title || f, key: `${s.dir}/${meta.slug || f.replace(/\.md$/, '')}`, approvedAt: meta.approvedAt || null });
+    }
     if (INTERNAL_SLUGS.has(meta.slug || f.replace(/\.md$/, ''))) continue;
     for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
       if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `${s.dir}/${meta.slug || f}:${k}`);
@@ -378,11 +398,21 @@ for (const s of SECTIONS) {
    guards that ask "where did this page go" must not count them. */
 const HELD_BACK = new Set(UNAPPROVED.map((u) => u.file.replace(/^content\//, '')));
 HELD_KEYS = new Set(UNAPPROVED.map((u) => u.key));
-if (UNAPPROVED.length) {
+if (STAMP) console.log(`stamped: ${STAMPED} article(s) recorded with the hash of the body they were approved at`);
+if (UNAPPROVED.length || CHANGED_SINCE_APPROVAL.length) {
   fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, 'reports', 'unapproved.json'), JSON.stringify({ count: UNAPPROVED.length, articles: UNAPPROVED }, null, 1) + '\n');
-  console.log(`unapproved: ${UNAPPROVED.length} article(s) held back, the rest of the site builds`);
-  for (const u of UNAPPROVED) console.log(`  - ${u.file}\t${u.title}`);
+  fs.writeFileSync(path.join(ROOT, 'reports', 'unapproved.json'), JSON.stringify({
+    heldBack: UNAPPROVED,
+    changedSinceApproval: CHANGED_SINCE_APPROVAL,
+  }, null, 1) + '\n');
+  if (UNAPPROVED.length) {
+    console.log(`unapproved: ${UNAPPROVED.length} article(s) held back, the rest of the site builds`);
+    for (const u of UNAPPROVED) console.log(`  - ${u.file}\t${u.title}`);
+  }
+  if (CHANGED_SINCE_APPROVAL.length) {
+    console.log(`changed since approval: ${CHANGED_SINCE_APPROVAL.length} live article(s) read differently from the version that was approved`);
+    for (const u of CHANGED_SINCE_APPROVAL) console.log(`  - ${u.file}\t${u.title}\tapproved ${u.approvedAt || 'unknown'}`);
+  }
 }
 /* ---------- drafts: only ever read in --drafts mode ---------- */
 if (DRAFT_MODE) {

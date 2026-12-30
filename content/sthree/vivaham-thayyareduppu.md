@@ -1,5 +1,5 @@
 ---
-{"title":"വിവാഹത്തിന് തയ്യാറെടുപ്പ്","slug":"vivaham-thayyareduppu","desc":"വിവാഹത്തിന് മുൻപ് എന്തെല്ലാം ഒരുക്കണം: പണം, വീട്, മനസ്സ്.","seoTitle":"വിവാഹത്തിന് തയ്യാറെടുപ്പ്","order":28,"sub":"vivaham","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"വിവാഹത്തിന് തയ്യാറെടുപ്പ്","slug":"vivaham-thayyareduppu","desc":"വിവാഹത്തിന് മുൻപ് എന്തെല്ലാം ഒരുക്കണം: പണം, വീട്, മനസ്സ്.","seoTitle":"വിവാഹത്തിന് തയ്യാറെടുപ്പ്","order":28,"sub":"vivaham","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"cb10242456b310a3"}
 ---
 ഒരു കല്യാണം കഴിഞ്ഞു. സദ്യ കഴിഞ്ഞു. അതിഥികൾ പോയി.
 

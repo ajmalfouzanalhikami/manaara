@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 67: ചെയ്യട്ടെ എന്ന് പറയാൻ (لام الأمر)","level":"book-3","slug":"arabi-patham-67","desc":"മൂന്നാം ഭാഗം, പതിമൂന്നാം പാഠം: മൂന്നാമനോട് ചെയ്യട്ടെ എന്ന് പറയുന്ന രൂപം, അതിന്റെ അവസാനം.","seoTitle":"പാഠം 67: ചെയ്യട്ടെ എന്ന് പറയാൻ","order":67,"updated":"2026-12-29","part":"course","volume":3,"lesson":13,"total":17,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 67: ചെയ്യട്ടെ എന്ന് പറയാൻ (لام الأمر)","level":"book-3","slug":"arabi-patham-67","desc":"മൂന്നാം ഭാഗം, പതിമൂന്നാം പാഠം: മൂന്നാമനോട് ചെയ്യട്ടെ എന്ന് പറയുന്ന രൂപം, അതിന്റെ അവസാനം.","seoTitle":"പാഠം 67: ചെയ്യട്ടെ എന്ന് പറയാൻ","order":67,"updated":"2026-12-29","part":"course","volume":3,"lesson":13,"total":17,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"661d995912281121"}
 ---
 
 # പാഠം 67: ചെയ്യട്ടെ എന്ന് പറയാൻ

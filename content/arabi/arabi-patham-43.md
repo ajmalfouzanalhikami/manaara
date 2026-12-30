@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 43: كَمْ (എത്ര?)","level":"book-2","slug":"arabi-patham-43","desc":"രണ്ടാം ഭാഗം, ഇരുപതാം പാഠം: كَمْ ചോദ്യം, രണ്ടെണ്ണത്തിന്റെ രൂപം (المثنى), بكم.","seoTitle":"പാഠം 43: كَمْ (എത്ര?)","order":43,"part":"course","volume":2,"lesson":20,"total":31,"updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 43: كَمْ (എത്ര?)","level":"book-2","slug":"arabi-patham-43","desc":"രണ്ടാം ഭാഗം, ഇരുപതാം പാഠം: كَمْ ചോദ്യം, രണ്ടെണ്ണത്തിന്റെ രൂപം (المثنى), بكم.","seoTitle":"പാഠം 43: كَمْ (എത്ര?)","order":43,"part":"course","volume":2,"lesson":20,"total":31,"updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"8a77023d149376ea"}
 ---
 
 # പാഠം 43: كَمْ (എത്ര?)

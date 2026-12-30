@@ -1,5 +1,5 @@
 ---
-{"title":"സ്ത്രീയും സമയവും","slug":"sthreeyum-samayavum","desc":"വീടും ജോലിയും ആരാധനയും ഒരുമിച്ച് കൊണ്ടുപോകാൻ സമയം കൈകാര്യം ചെയ്യൽ.","seoTitle":"സ്ത്രീയും സമയവും","order":56,"sub":"samaakalika","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സ്ത്രീയും സമയവും","slug":"sthreeyum-samayavum","desc":"വീടും ജോലിയും ആരാധനയും ഒരുമിച്ച് കൊണ്ടുപോകാൻ സമയം കൈകാര്യം ചെയ്യൽ.","seoTitle":"സ്ത്രീയും സമയവും","order":56,"sub":"samaakalika","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"fb2c55812f669401"}
 ---
 രാവിലെ അഞ്ച് മണി.
 

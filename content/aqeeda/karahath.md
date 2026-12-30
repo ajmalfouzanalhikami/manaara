@@ -1,5 +1,5 @@
 ---
-{"order":59,"title":"പണം കീശയിൽ ആകാം, ഖൽബിൽ പാടില്ല","slug":"karahath","section":"aqeeda","updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"order":59,"title":"പണം കീശയിൽ ആകാം, ഖൽബിൽ പാടില്ല","slug":"karahath","section":"aqeeda","updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"3aa25ef747defe67"}
 ---
 ഒരു മുസ്ലിമിന് പണം ഉണ്ടാകാം. സൗകര്യങ്ങൾ ഉണ്ടാകാം. നല്ല വീട്, നല്ല വാഹനം, നല്ല ഭക്ഷണം.
 

@@ -1,5 +1,5 @@
 ---
-{"title":"പാഠം 48: كَانَ (ആയിരുന്നു)","level":"book-2","slug":"arabi-patham-48","desc":"രണ്ടാം ഭാഗം, ഇരുപത്തിയഞ്ചാം പാഠം: كَانَ ചേർക്കുമ്പോൾ വാക്യത്തിന്റെ രൂപം, ഹാൽ.","seoTitle":"പാഠം 48: كَانَ (ആയിരുന്നു)","order":48,"updated":"2026-12-29","part":"course","volume":2,"lesson":25,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"പാഠം 48: كَانَ (ആയിരുന്നു)","level":"book-2","slug":"arabi-patham-48","desc":"രണ്ടാം ഭാഗം, ഇരുപത്തിയഞ്ചാം പാഠം: كَانَ ചേർക്കുമ്പോൾ വാക്യത്തിന്റെ രൂപം, ഹാൽ.","seoTitle":"പാഠം 48: كَانَ (ആയിരുന്നു)","order":48,"updated":"2026-12-29","part":"course","volume":2,"lesson":25,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"b44f1c6d5eb1c443"}
 ---
 
 # പാഠം 48: كَانَ (ആയിരുന്നു)

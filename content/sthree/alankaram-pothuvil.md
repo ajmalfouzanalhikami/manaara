@@ -1,5 +1,5 @@
 ---
-{"title":"അലങ്കാരം: പുറത്തിറങ്ങുമ്പോൾ","slug":"alankaram-pothuvil","desc":"ആഭരണം, സുഗന്ധം, അലങ്കാരം: അന്യരുടെ മുന്നിൽ എന്ത് അനുവദമാണ്.","seoTitle":"അലങ്കാരം: പുറത്തിറങ്ങുമ്പോൾ","order":6,"sub":"vasthram","updated":"2026-12-28","sources":["ഖുർആൻ 24:31"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"അലങ്കാരം: പുറത്തിറങ്ങുമ്പോൾ","slug":"alankaram-pothuvil","desc":"ആഭരണം, സുഗന്ധം, അലങ്കാരം: അന്യരുടെ മുന്നിൽ എന്ത് അനുവദമാണ്.","seoTitle":"അലങ്കാരം: പുറത്തിറങ്ങുമ്പോൾ","order":6,"sub":"vasthram","updated":"2026-12-28","sources":["ഖുർആൻ 24:31"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"ce1cf1176eb94989"}
 ---
 ഒരു കല്യാണം. സ്ത്രീകൾ ഒരുങ്ങുന്നു.
 

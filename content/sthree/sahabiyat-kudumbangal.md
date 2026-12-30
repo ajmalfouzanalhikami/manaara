@@ -1,5 +1,5 @@
 ---
-{"title":"സ്വഹാബിയാത്തിന്റെ വീടുകൾ","slug":"sahabiyat-kudumbangal","desc":"ആദ്യ തലമുറയിലെ സ്ത്രീകളുടെ വീടുകൾ: ലാളിത്യം, ഇൽമം, സ്വഭാവം.","seoTitle":"സ്വഹാബിയാത്തിന്റെ വീടുകൾ","order":63,"sub":"sahabiyat","updated":"2026-12-28","sources":["ഖുർആൻ 33:34"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സ്വഹാബിയാത്തിന്റെ വീടുകൾ","slug":"sahabiyat-kudumbangal","desc":"ആദ്യ തലമുറയിലെ സ്ത്രീകളുടെ വീടുകൾ: ലാളിത്യം, ഇൽമം, സ്വഭാവം.","seoTitle":"സ്വഹാബിയാത്തിന്റെ വീടുകൾ","order":63,"sub":"sahabiyat","updated":"2026-12-28","sources":["ഖുർആൻ 33:34"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"5d5c914cb53133e0"}
 ---
 
 മദീനയിലെ ഒരു വീട്.

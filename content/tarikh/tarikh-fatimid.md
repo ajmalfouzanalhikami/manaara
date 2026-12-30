@@ -1,5 +1,5 @@
 ---
-{"section":"താരീഖ്","path":"/tarikh/fatimid/","title":"ഫാത്വിമി യുഗം: കൈറോ പണിത ഒരു രാജവംശം","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"Fatimid dynasty\"); ഖുർആൻ 49:13","slug":"tarikh-fatimid","seoTitle":"ഫാത്വിമി യുഗം: കൈറോ പണിത ഒരു രാജവംശം","updated":"2026-12-28","era":"islamic","order":17,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"section":"താരീഖ്","path":"/tarikh/fatimid/","title":"ഫാത്വിമി യുഗം: കൈറോ പണിത ഒരു രാജവംശം","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"Fatimid dynasty\"); ഖുർആൻ 49:13","slug":"tarikh-fatimid","seoTitle":"ഫാത്വിമി യുഗം: കൈറോ പണിത ഒരു രാജവംശം","updated":"2026-12-28","era":"islamic","order":17,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"6c367af1df2d7d9c"}
 ---
 ## ചുരുക്കത്തിൽ
 

@@ -1,5 +1,5 @@
 ---
-{"title":"ഹിന്ദുമതം: ഇസ്‌ലാം എങ്ങനെ കാണുന്നു","slug":"hindumatham","desc":"8 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ഹിന്ദുമതം: ഇസ്‌ലാം എങ്ങനെ കാണുന്നു","updated":"2026-12-28","order":15,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ഹിന്ദുമതം: ഇസ്‌ലാം എങ്ങനെ കാണുന്നു","slug":"hindumatham","desc":"8 മിനിറ്റ് വായന · പുതുക്കിയത് 2026-12-28","seoTitle":"ഹിന്ദുമതം: ഇസ്‌ലാം എങ്ങനെ കാണുന്നു","updated":"2026-12-28","order":15,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"fb710f5f400889b3"}
 ---
 ചുരുക്കത്തിൽ
 

@@ -1,5 +1,5 @@
 ---
-{"title":"സുജൂദു തിലാവത്ത്","slug":"fiqh-sujud-tilawat","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"സുജൂദ്\", \"തിലാവത്ത്\", \"ഓത്ത് സുജൂദ്\"]","page_date":"2026-12-28","seoTitle":"സുജൂദു തിലാവത്ത്","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, സുജൂദു തിലാവത്ത്"],"order":146,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"സുജൂദു തിലാവത്ത്","slug":"fiqh-sujud-tilawat","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"സുജൂദ്\", \"തിലാവത്ത്\", \"ഓത്ത് സുജൂദ്\"]","page_date":"2026-12-28","seoTitle":"സുജൂദു തിലാവത്ത്","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, സുജൂദു തിലാവത്ത്"],"order":146,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"2a823811137b309d"}
 ---
 **ചുരുക്കത്തിൽ**
 

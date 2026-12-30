@@ -1,5 +1,5 @@
 ---
-{"title":"ബാങ്കും ഇഖാമയും","slug":"fiqh-bank","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"ബാങ്ക്\", \"അദാൻ\", \"ഇഖാമ\", \"വിളി\"]","page_date":"2026-12-28","seoTitle":"ബാങ്കും ഇഖാമയും","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-മാഇദ 5:58; അൽ-ജുമുഅ 62:9"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ബാങ്കും ഇഖാമയും","slug":"fiqh-bank","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"ബാങ്ക്\", \"അദാൻ\", \"ഇഖാമ\", \"വിളി\"]","page_date":"2026-12-28","seoTitle":"ബാങ്കും ഇഖാമയും","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-മാഇദ 5:58; അൽ-ജുമുഅ 62:9"],"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"840d04b8fe6b14ba"}
 ---
 **ചുരുക്കത്തിൽ**
 

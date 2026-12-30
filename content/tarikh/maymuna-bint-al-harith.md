@@ -1,5 +1,5 @@
 ---
-{"section":"tarikh","title":"മൈമൂന: ഒരു വഴിയിൽ നടന്ന വിവാഹം","slug":"maymuna-bint-al-harith","desc":"ഒരു യാത്രയിൽ, ഒരു വഴിയിൽ, ഒരു വിവാഹം നടന്നു. അതായിരുന്നു അവസാനത്തെ വിവാഹം. മൈമൂനയുടെ കഥ.","seoTitle":"മൈമൂന: ഒരു വഴിയിൽ നടന്ന വിവാഹം","era":"sahabah","order":"41","updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"section":"tarikh","title":"മൈമൂന: ഒരു വഴിയിൽ നടന്ന വിവാഹം","slug":"maymuna-bint-al-harith","desc":"ഒരു യാത്രയിൽ, ഒരു വഴിയിൽ, ഒരു വിവാഹം നടന്നു. അതായിരുന്നു അവസാനത്തെ വിവാഹം. മൈമൂനയുടെ കഥ.","seoTitle":"മൈമൂന: ഒരു വഴിയിൽ നടന്ന വിവാഹം","era":"sahabah","order":"41","updated":"2026-12-29","approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"ca0ab3491fd640fb"}
 ---
 ഒരു യാത്രയിൽ, ഒരു വഴിയിൽ, ഒരു വിവാഹം നടന്നു.
 

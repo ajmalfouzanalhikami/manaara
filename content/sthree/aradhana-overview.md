@@ -1,5 +1,5 @@
 ---
-{"title":"ആരാധന: ശുദ്ധി, നമസ്കാരം, നോമ്പ്","slug":"aradhana-overview","section":"വനിതകൾക്ക്","subsection":"ആരാധന","type":"ലേഖനം","search_variants":"[\"ആരാധന\", \"ശുദ്ധി\", \"നമസ്കാരം\", \"നോമ്പ്\"]","page_date":"2026-12-28","seoTitle":"ആരാധന: ശുദ്ധി, നമസ്കാരം, നോമ്പ്","updated":"2026-12-28","date":"2026-12-28","sub":"aradhana","order":62,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"ആരാധന: ശുദ്ധി, നമസ്കാരം, നോമ്പ്","slug":"aradhana-overview","section":"വനിതകൾക്ക്","subsection":"ആരാധന","type":"ലേഖനം","search_variants":"[\"ആരാധന\", \"ശുദ്ധി\", \"നമസ്കാരം\", \"നോമ്പ്\"]","page_date":"2026-12-28","seoTitle":"ആരാധന: ശുദ്ധി, നമസ്കാരം, നോമ്പ്","updated":"2026-12-28","date":"2026-12-28","sub":"aradhana","order":62,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"bf99763b8437b942"}
 ---
 **ചുരുക്കത്തിൽ**
 

@@ -1,5 +1,5 @@
 ---
-{"section":"താരീഖ്","path":"/tarikh/cordoba/","title":"കോർഡോബ: യൂറോപ്പിലെ ഏറ്റവും വലിയ നഗരം","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"Córdoba\", \"Mosque-Cathedral of Córdoba\"); ഖുർആൻ 49:13","slug":"tarikh-cordoba","seoTitle":"കോർഡോബ: യൂറോപ്പിലെ ഏറ്റവും വലിയ നഗരം","updated":"2026-12-28","era":"islamic","order":10,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"section":"താരീഖ്","path":"/tarikh/cordoba/","title":"കോർഡോബ: യൂറോപ്പിലെ ഏറ്റവും വലിയ നഗരം","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"Córdoba\", \"Mosque-Cathedral of Córdoba\"); ഖുർആൻ 49:13","slug":"tarikh-cordoba","seoTitle":"കോർഡോബ: യൂറോപ്പിലെ ഏറ്റവും വലിയ നഗരം","updated":"2026-12-28","era":"islamic","order":10,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"e6fd52b8f442f327"}
 ---
 ## ചുരുക്കത്തിൽ
 

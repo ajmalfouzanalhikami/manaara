@@ -1,5 +1,5 @@
 ---
-{"title":"ഏതു ജോലിയും നന്നായി ചെയ്യുക എന്നത്","slug":"joil","section":"adab","updated":"2026-12-29","sources":["ഖുർആൻ 2:195"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
+{"title":"ഏതു ജോലിയും നന്നായി ചെയ്യുക എന്നത്","slug":"joil","section":"adab","updated":"2026-12-29","sources":["ഖുർആൻ 2:195"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"e64aa6b7f7a030d3"}
 ---
 നിങ്ങൾ എന്ത് ജോലി ചെയ്യുന്നു എന്നതല്ല ഇവിടെ ചോദ്യം.
 

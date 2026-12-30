@@ -1,5 +1,5 @@
 ---
-{"title":"മദീന സിയാറത്ത്","slug":"fiqh-madina","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"മദീന\", \"സിയാറത്ത്\", \"മസ്ജിദുന്നബവി\"]","page_date":"2026-12-28","seoTitle":"മദീന സിയാറത്ത്","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, മസ്ജിദുന്നബവിയുടെ സിയാറത്ത്"],"order":173,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"title":"മദീന സിയാറത്ത്","slug":"fiqh-madina","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"മദീന\", \"സിയാറത്ത്\", \"മസ്ജിദുന്നബവി\"]","page_date":"2026-12-28","seoTitle":"മദീന സിയാറത്ത്","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, മസ്ജിദുന്നബവിയുടെ സിയാറത്ത്"],"order":173,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"415de3a391a3bf38"}
 ---
 **ചുരുക്കത്തിൽ**
 

@@ -1,5 +1,5 @@
 ---
-{"section":"താരീഖ്","path":"/tarikh/sanaa-palimpsest/","title":"സനഅ പാലിംപ്സെസ്റ്റ്: ഒരു തോലിൽ രണ്ട് എഴുത്തുകൾ","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"The Institute of Ismaili Studies (Asma Hilali, \"The Sanaa Palimpsest\", 2017); ഖുർആൻ 15:9","slug":"tarikh-sanaa-palimpsest","seoTitle":"സനഅ പാലിംപ്സെസ്റ്റ്: ഒരു തോലിൽ രണ്ട് എഴുത്തുകൾ","updated":"2026-12-28","era":"islamic","order":14,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
+{"section":"താരീഖ്","path":"/tarikh/sanaa-palimpsest/","title":"സനഅ പാലിംപ്സെസ്റ്റ്: ഒരു തോലിൽ രണ്ട് എഴുത്തുകൾ","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"The Institute of Ismaili Studies (Asma Hilali, \"The Sanaa Palimpsest\", 2017); ഖുർആൻ 15:9","slug":"tarikh-sanaa-palimpsest","seoTitle":"സനഅ പാലിംപ്സെസ്റ്റ്: ഒരു തോലിൽ രണ്ട് എഴുത്തുകൾ","updated":"2026-12-28","era":"islamic","order":14,"approved":true,"approvedAt":"2026-12-28","review":"pending","approvedHash":"54876d7ac7b3bd36"}
 ---
 ## ചുരുക്കത്തിൽ
 
