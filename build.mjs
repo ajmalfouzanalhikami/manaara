@@ -911,6 +911,49 @@ function renderChart(c, where) {
   throw new Error(`:::chart has an unknown kind "${kind}" in ${where}; known: bar, grouped, stacked, line, area, donut`);
 }
 
+/* ---------- blocks, with the lines they came from ----------
+   The review page lets him edit the article where it sits, and only what he
+   touches is written back. That needs the line range of every block, and the
+   only place that range is exactly known is here, where the markdown is walked.
+   splitBlocks uses the same rules renderBlocks does, keeps a ::: block whole,
+   and returns each block with its first and last line. renderBlocks then
+   renders one block at a time, so the HTML is identical to a plain render. */
+function splitBlocks(md) {
+  const lines = String(md || '').split('\n');
+  const blocks = [];
+  let i = 0;
+  const starts = (l) =>
+    /^\s*$/.test(l) || /^:::/.test(l) || /^#{2,3}\s/.test(l) || /^>\s?/.test(l) || /^[-*]\s/.test(l) || /^\d+\.\s/.test(l) || /^---+\s*$/.test(l);
+  while (i < lines.length) {
+    if (/^\s*$/.test(lines[i])) { i++; continue; }
+    const start = i;
+    if (/^:::/.test(lines[i])) {
+      i++;
+      while (i < lines.length && lines[i].trim() !== ':::') i++;
+      i++;
+      blocks.push({ start: start + 1, end: Math.min(i, lines.length), text: lines.slice(start, i).join('\n') });
+      continue;
+    }
+    i++;
+    while (i < lines.length && !starts(lines[i])) i++;
+    blocks.push({ start: start + 1, end: i, text: lines.slice(start, i).join('\n') });
+  }
+  return blocks;
+}
+
+/* Renders the same HTML as renderBlocks, but each block comes back wrapped in
+   the line range it was written on, so the review page can edit one block and
+   write back only that block's lines. */
+function renderBlocksRanged(md, page, state = { toc: [] }) {
+  const out = [];
+  for (const b of splitBlocks(md)) {
+    const html = renderBlocks(b.text, page, state).trim();
+    if (!html) continue;
+    out.push(`<div class="draft-block" data-src="${b.start}-${b.end}">${html}</div>`);
+  }
+  return out.join('\n');
+}
+
 function renderBlocks(md, page, state = { toc: [] }) {
   const lines = md.split('\n');
   let i = 0;
@@ -1247,7 +1290,7 @@ function faqBlock(p) {
 function renderArticle(p) {
   const sec = secOf(p.section);
   const state = { toc: [] };
-  const bodyHtml = renderBlocks(p.body, p, state);
+  const bodyHtml = DRAFT_MODE && p.draft ? renderBlocksRanged(p.body, p, state) : renderBlocks(p.body, p, state);
   const canonical = `${BASE}${urlOf(p)}`;
   const title = p.seoTitle || `${p.title} | ${cfg.name}`;
   const crumb = breadcrumbs(p, p.crumb || p.title);
@@ -1571,7 +1614,7 @@ ${foot(pseudo)}`;
 
 function renderPage(p) {
   const state = { toc: [] };
-  const bodyHtml = renderBlocks(p.body, p, state);
+  const bodyHtml = DRAFT_MODE && p.draft ? renderBlocksRanged(p.body, p, state) : renderBlocks(p.body, p, state);
   const canonical = `${BASE}${urlOf(p)}`;
   const crumb = breadcrumbs(p, p.title);
   const jsonld = [
@@ -1998,7 +2041,7 @@ function renderKidsPage(p) {
   const prev = i > 0 ? kidsPages[i - 1] : null;
   const next = i >= 0 && i < kidsPages.length - 1 ? kidsPages[i + 1] : null;
   const state = { toc: [] };
-  const bodyHtml = renderBlocks(p.body, p, state);
+  const bodyHtml = DRAFT_MODE && p.draft ? renderBlocksRanged(p.body, p, state) : renderBlocks(p.body, p, state);
   return kidsHead({ page: p, title: `${p.title} | റുമ്മാൻ`, desc: p.desc, canonical, jsonld }) + `
 <main id="main" class="k-wrap k-article">
   <nav class="k-crumbs" aria-label="പാത"><a href="../">ചെറിയവർക്ക്</a> <span aria-hidden="true">›</span> <span>${esc(p.title)}</span></nav>
