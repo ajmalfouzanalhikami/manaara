@@ -4,7 +4,10 @@
    draft. Nothing else on the host can write to content/. */
 import { requireAccess } from '../../lib/access.mjs';
 import { getFile, putFile, deleteFile } from '../../lib/github.mjs';
+import { parseArticle } from '../../lib/article.mjs';
+import path from 'node:path';
 import { approveArticle } from '../../lib/article.mjs';
+import { guardFences } from '../../../tools/fence-guard.mjs';
 
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
@@ -26,6 +29,18 @@ export async function onRequestPost({ request, env }) {
   /* Nothing but this endpoint sets approved: true, and it records who and when
      beside the hash of the body it approved, so the build can see that the
      field came from an approval rather than from a desk. */
+  /* Approving a page that would fail the build stops the deploy for the whole
+     site, so the same guard the build runs runs here first, and the page is
+     refused with the codes rather than approved into a broken build. */
+  const { meta: draftMeta, body: draftBody } = parseArticle(draft.text);
+  const faults = guardFences([{ slug, file: draftPath, body: draftBody, sources: draftMeta.sources }], path.join(process.cwd(), 'data/fence-baseline.json'));
+  if (faults.length) {
+    return json(409, {
+      error: 'this page would fail the build, so it cannot be approved yet',
+      faults: faults.map((f) => f.code),
+      hint: 'the frontmatter sources must equal the :::refs lines, one for one, in the same order',
+    });
+  }
   const approved = approveArticle(draft.text, new Date().toISOString(), who.email);
   const live = await getFile(env.GITHUB_REPO, livePath, env.GITHUB_TOKEN);
   await putFile(env.GITHUB_REPO, livePath, approved.text, env.GITHUB_TOKEN, `publish: ${section}/${slug} approved by ${who.email}`, live ? live.sha : undefined);
