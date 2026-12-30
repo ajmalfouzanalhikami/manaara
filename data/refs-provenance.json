@@ -505,6 +505,38 @@
     },
     "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
    }
+  ],
+  "keralam/kerala-muslim-inn": [
+   {
+    "ref": "5. സെൻസസ് ഓഫ് ഇന്ത്യ 1931, തിരുവിതാംകൂർ, പട്ടിക XIII (മതവും പ്രായവും തിരിച്ചുള്ള സാക്ഷരത), അച്ചടിച്ച പേജ് 122: [ഉറവിടം](https://archive.org/details/in.gov.ignca.31143)",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "Manaara source desk",
+     "date": "2026-12-30",
+     "edition": "Census of India 1931, Travancore, Table XIII, printed page 122 (archive.org in.gov.ignca.31143)"
+    }
+   },
+   {
+    "ref": "6. സെൻസസ് ഓഫ് ഇന്ത്യ 1931, കൊച്ചി, ഒന്നാം ഭാഗം, ഒമ്പതാം അധ്യായം (സാക്ഷരത), അച്ചടിച്ച പേജ് 195: [ഉറവിടം](https://archive.org/details/in.ernet.dli.2015.105676)",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "Manaara source desk",
+     "date": "2026-12-30",
+     "edition": "Census of India 1931, Cochin, Part I, Chapter IX, printed page 195 (archive.org in.ernet.dli.2015.105676)"
+    }
+   },
+   {
+    "ref": "7. സെൻസസ് ഓഫ് ഇന്ത്യ 1931, മദ്രാസ്, പട്ടിക XIII (ജില്ലകളും സംസ്ഥാനങ്ങളും തിരിച്ചുള്ള സാക്ഷരത), മലബാർ, അച്ചടിച്ച പേജ് 270: [ഉറവിടം](https://archive.org/details/in.gov.ignca.31121)",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "Manaara source desk",
+     "date": "2026-12-30",
+     "edition": "Census of India 1931, Madras, Table XIII, Malabar, printed page 270 (archive.org in.gov.ignca.31121)"
+    }
+   }
   ]
  }
 }
