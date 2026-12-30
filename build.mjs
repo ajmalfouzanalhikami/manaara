@@ -954,7 +954,10 @@ function renderBlocksRanged(md, page, state = { toc: [] }) {
   for (const b of splitBlocks(md)) {
     const html = renderBlocks(b.text, page, state).trim();
     if (!html) continue;
-    const editable = plain(b.text) ? ' data-editable="1"' : '';
+    /* The source travels base64'd: putting the raw markdown in an attribute
+       would print a ::: marker into the page, which the output guard reads as a
+       fence that reached a reader. */
+    const editable = plain(b.text) ? ' data-editable="1"' : ` data-source="${Buffer.from(b.text, 'utf8').toString('base64')}"`;
     out.push(`<div class="draft-block" data-src="${b.start}-${b.end}"${editable}>${html}</div>`);
   }
   return out.join('\n');
@@ -1641,6 +1644,27 @@ const DRAFT_UI = `
   function post(url, body) {
     return fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify(body) });
   }
+  document.querySelectorAll('.draft-block[data-source]').forEach(function (b) {
+    b.addEventListener('click', function (ev) {
+      if (ev.target.closest('a')) return;
+      var box = document.createElement('div');
+      box.className = 'draft-source';
+      box.innerHTML = '<p class="draft-source-hint">ഈ ഭാഗം നേരിട്ട് എഡിറ്റ് ചെയ്യാനാകില്ല. ഉറവിടം താഴെ.</p>' +
+        '<textarea spellcheck="false"></textarea>' +
+        '<div class="draft-source-row"><button class="ok">സേവ് ചെയ്യുക</button><button class="no">അടയ്ക്കുക</button></div>';
+      var ta = box.querySelector('textarea');
+      ta.value = new TextDecoder().decode(Uint8Array.from(atob(b.getAttribute('data-source')), function (c) { return c.charCodeAt(0); }));
+      box.querySelector('.no').onclick = function () { box.remove(); };
+      box.querySelector('.ok').onclick = function () {
+        var a = b.dataset.src.split('-');
+        dirty[b.dataset.src] = ta.value;
+        b.setAttribute('data-source', btoa(String.fromCharCode.apply(null, new TextEncoder().encode(ta.value))));
+        box.remove();
+      };
+      b.parentNode.insertBefore(box, b.nextSibling);
+      ta.focus();
+    });
+  });
   var bar = document.createElement('div');
   bar.className = 'draft-actions';
   bar.innerHTML = '<button id="d-save">സേവ് ചെയ്യുക</button><button id="d-approve" class="primary">അംഗീകരിച്ച് പ്രസിദ്ധീകരിക്കുക</button><span id="d-status"></span>';
@@ -1680,6 +1704,12 @@ const DRAFT_UI = `
   .draft-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 28px 0 64px; font: 16px/1.5 system-ui, sans-serif; }
   .draft-actions button { font: inherit; padding: 12px 18px; border-radius: 999px; border: 1px solid #0e5b43; background: #fff; color: #0e5b43; }
   .draft-actions button.primary { background: #0e5b43; color: #fff; }
+  .draft-source { margin: 14px 0 24px; padding: 12px; border: 1px solid #d9d3c4; border-radius: 10px; background: #fff; font: 15px/1.5 system-ui, sans-serif; }
+  .draft-source-hint { margin: 0 0 8px; color: #555; }
+  .draft-source textarea { width: 100%; min-height: 9em; padding: 10px; border: 1px solid #d9d3c4; border-radius: 8px; font: 14px/1.6 ui-monospace, Menlo, monospace; color: #1d1d1b; }
+  .draft-source-row { display: flex; gap: 8px; margin-top: 8px; }
+  .draft-source-row button { font: inherit; padding: 9px 16px; border-radius: 999px; border: 1px solid #0e5b43; background: #fff; color: #0e5b43; }
+  .draft-source-row button.ok { background: #0e5b43; color: #fff; }
 </style>`;
 
 function renderPage(p) {

@@ -22,8 +22,8 @@ export function applyBlocks(fileText, blocks) {
     const start = Number(b.start), end = Number(b.end);
     if (!Number.isInteger(start) || !Number.isInteger(end) || start < 1 || end < start || end > lines.length) throw new Error(`bad range ${b.start}-${b.end}`);
     if (typeof b.text !== 'string') throw new Error('block text must be a string');
-    if (b.text.includes('\n')) throw new Error('a block is one line; a multi-line change belongs in the source view');
-    lines.splice(start - 1, end - start + 1, b.text);
+    if (!b.text.trim()) throw new Error('a block cannot be left empty');
+    lines.splice(start - 1, end - start + 1, ...b.text.split('\n'));
   }
   return head + lead + lines.join('\n') + trail;
 }

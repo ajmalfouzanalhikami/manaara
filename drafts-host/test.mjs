@@ -11,10 +11,11 @@ assert.ok(saved.includes('"approved":false'), 'saving a draft must not approve i
 assert.ok(saved.includes('"updated":"2026-12-30"'));
 assert.equal(parseArticle(saved).body, 'first line\n\nsecond line, better');
 
-const appr = approveArticle(raw, '2026-12-30T10:00:00Z');
+const appr = approveArticle(raw, '2026-12-30T10:00:00Z', 'manaara-drafts@mail.instinct.com');
 assert.equal(appr.meta.approved, true);
 assert.equal(appr.meta.approvedAt, '2026-12-30');
 assert.equal(appr.meta.approvedHash, bodyHash(body));
+assert.equal(appr.meta.approvedBy, 'manaara-drafts@mail.instinct.com');
 assert.equal(changeKind(appr.text), 'unchanged');
 
 const edited = serialiseArticle(appr.meta, 'first line\n\nsecond line, changed later');

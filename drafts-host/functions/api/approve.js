@@ -23,7 +23,10 @@ export async function onRequestPost({ request, env }) {
   const draft = await getFile(env.GITHUB_REPO, draftPath, env.GITHUB_TOKEN);
   if (!draft) return json(404, { error: 'no such draft' });
 
-  const approved = approveArticle(draft.text, new Date().toISOString());
+  /* Nothing but this endpoint sets approved: true, and it records who and when
+     beside the hash of the body it approved, so the build can see that the
+     field came from an approval rather than from a desk. */
+  const approved = approveArticle(draft.text, new Date().toISOString(), who.email);
   const live = await getFile(env.GITHUB_REPO, livePath, env.GITHUB_TOKEN);
   await putFile(env.GITHUB_REPO, livePath, approved.text, env.GITHUB_TOKEN, `publish: ${section}/${slug} approved by ${who.email}`, live ? live.sha : undefined);
   await deleteFile(env.GITHUB_REPO, draftPath, env.GITHUB_TOKEN, `publish: ${section}/${slug} moved out of drafts`, draft.sha);

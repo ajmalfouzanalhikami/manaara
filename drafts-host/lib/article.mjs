@@ -28,9 +28,9 @@ export function saveDraft(raw, body, now) {
 
 /* Approval is a fact about a version of the text, so the hash is taken from the
    body being approved, in the same shape build.mjs takes it. */
-export function approveArticle(raw, now) {
+export function approveArticle(raw, now, by) {
   const { meta, body } = parseArticle(raw);
-  const approved = { ...meta, approved: true, approvedAt: now.slice(0, 10), approvedHash: bodyHash(body), review: 'pending' };
+  const approved = { ...meta, approved: true, approvedAt: now.slice(0, 10), approvedBy: by || null, approvedHash: bodyHash(body), review: 'pending' };
   return { path: null, meta: approved, body, text: serialiseArticle(approved, body) };
 }
 
