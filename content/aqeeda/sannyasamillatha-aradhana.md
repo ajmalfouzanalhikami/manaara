@@ -1,5 +1,5 @@
 ---
-{"title": "സംന്യാസമില്ലാത്ത ആരാധന", "seoTitle": "സംന്യാസമില്ലാത്ത ആരാധന: ആരാധന ആരാണ് നിശ്ചയിക്കുന്നത്", "desc": "സംന്യാസം, പ്രത്യേക ഇസ്‌ലാം എന്ന വിഭജനം, നമസ്കാരത്തിന്റെ അതിർത്തി, ആരാധനയിലെ ആനന്ദം: നാല് ചെറിയ പ്രഭാഷണങ്ങളിൽ നിന്ന് ഒരു മറുപടി.", "slug": "sannyasamillatha-aradhana", "section": "aqeeda", "page_date": "2026-12-29", "updated": "2026-12-29", "date": "2026-12-29", "order": 41, "related": ["sannyasavum-vahyum", "sufi-islam", "namaskaram-nirthiya", "santhosham"], "sources": ["profound tv (YouTube), \"ഈ ഉമ്മത്തിന് സംന്യാസവും വേണ്ട, തപസ്സും വേണ്ട!\", 2026-12-18, [വീഡിയോ](https://www.youtube.com/watch?v=Adx35ECnOcc)", "profound tv (YouTube), \"'സ്വൂഫീ ഇസ്‌ലാം' എന്ന 'പ്രത്യേക ഇസ്‌ലാം'!\", 2026-11-30, [വീഡിയോ](https://www.youtube.com/watch?v=kackr9JdiWI)", "profound tv (YouTube), \"നമസ്കാരം നിർത്തിയ സ്വൂഫി!!\", 2026-12-05, [വീഡിയോ](https://www.youtube.com/watch?v=UCT7U1NXeMs)", "profound tv (YouTube), \"ആരാധന ആനന്ദമാണ്, ആസ്വാദനമാണ്!\", 2026-12-03, [വീഡിയോ](https://www.youtube.com/watch?v=WWaQghjdJHo)", "സ്വഹീഹ് മുസ്‌ലിം 82, [വീഡിയോ](https://sunnah.com/muslim:82)", "ഖുർആൻ 57:27, 6:162 (data/quran-full.json-ൽ നിന്ന്)."]}
+{"title": "സംന്യാസമില്ലാത്ത ആരാധന", "seoTitle": "സംന്യാസമില്ലാത്ത ആരാധന: ആരാധന ആരാണ് നിശ്ചയിക്കുന്നത്", "desc": "സംന്യാസം, പ്രത്യേക ഇസ്‌ലാം എന്ന വിഭജനം, നമസ്കാരത്തിന്റെ അതിർത്തി, ആരാധനയിലെ ആനന്ദം: നാല് ചെറിയ പ്രഭാഷണങ്ങളിൽ നിന്ന് ഒരു മറുപടി.", "slug": "sannyasamillatha-aradhana", "section": "aqeeda", "page_date": "2026-12-29", "updated": "2026-12-29", "date": "2026-12-29", "order": 41, "related": ["sannyasavum-vahyum", "sufi-islam", "namaskaram-nirthiya", "santhosham"], "sources": ["സ്വഹീഹ് മുസ്‌ലിം 82, [വീഡിയോ](https://sunnah.com/muslim:82)", "ഖുർആൻ 57:27, 6:162 (data/quran-full.json-ൽ നിന്ന്)."]}
 ---
 ആരാധന ആരാണ് നിശ്ചയിക്കുന്നത് എന്നതാണ് ഇവിടെയുള്ള ഒരേയൊരു ചോദ്യം. മനുഷ്യനാണോ ദൈവമാണോ എന്നതിന്റെ ഉത്തരം നാല് ഭാഗങ്ങളായി വരുന്നു: സംന്യാസം, പ്രത്യേക ഇസ്‌ലാം എന്ന വിഭജനം, നമസ്കാരത്തിന്റെ അതിർത്തി, ആരാധനയിലെ ആനന്ദം.
 
@@ -39,13 +39,7 @@
 
 നാല് ഭാഗവും ഒരേ ഉത്തരത്തിൽ എത്തുന്നു: ആരാധന ദൈവം നിശ്ചയിച്ചതാണ്, മനുഷ്യൻ കണ്ടുപിടിക്കുന്നതല്ല. അതിനാൽ അതിൽ സ്വന്തം വഴി കൂട്ടിച്ചേർക്കാനോ അതിൽ നിന്ന് ഒരു ഭാഗം എടുത്തുകളയാനോ ഒരാൾക്കും അവകാശമില്ല.
 
-ഈ പേജിന്റെ നാല് പ്രഭാഷണങ്ങളും ഓരോ ഭാഗം മാത്രമാണ് പറയുന്നത്; പേജ് ഒരു മറുപടി പേജാണ്.
-
 :::refs
-- profound tv (YouTube), "ഈ ഉമ്മത്തിന് സംന്യാസവും വേണ്ട, തപസ്സും വേണ്ട!", 2026-12-18, [വീഡിയോ](https://www.youtube.com/watch?v=Adx35ECnOcc)
-- profound tv (YouTube), "'സ്വൂഫീ ഇസ്‌ലാം' എന്ന 'പ്രത്യേക ഇസ്‌ലാം'!", 2026-11-30, [വീഡിയോ](https://www.youtube.com/watch?v=kackr9JdiWI)
-- profound tv (YouTube), "നമസ്കാരം നിർത്തിയ സ്വൂഫി!!", 2026-12-05, [വീഡിയോ](https://www.youtube.com/watch?v=UCT7U1NXeMs)
-- profound tv (YouTube), "ആരാധന ആനന്ദമാണ്, ആസ്വാദനമാണ്!", 2026-12-03, [വീഡിയോ](https://www.youtube.com/watch?v=WWaQghjdJHo)
 - സ്വഹീഹ് മുസ്‌ലിം 82, [വീഡിയോ](https://sunnah.com/muslim:82)
 - ഖുർആൻ 57:27, 6:162 (data/quran-full.json-ൽ നിന്ന്).
 :::
