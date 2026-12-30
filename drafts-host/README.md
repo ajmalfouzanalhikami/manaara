@@ -1,84 +1,106 @@
 # The drafts host
 
-What this is: the review copy of the site, behind Cloudflare Access, where an
-article is read the way a reader will see it and approved from the bottom of the
-page.
+The review copy of the site: an article is read the way a reader will see it and
+approved from the bottom of the page. Nothing on it is public.
+
+## Read this line first
+
+**wrangler has to run from inside the directory that holds both the pages and
+`functions/`.** Cloudflare only finds Pages Functions in the directory being
+uploaded. On 30 December the host was deployed with wrangler pointed at
+`dist-drafts` from the repo root, the Functions were never uploaded, and ten
+unapproved chapters were readable by anyone with the URL for six minutes before
+the project was deleted. Everything else in this file is detail; that sentence
+is the difference between a gated host and a public one.
+
+## What it is
 
 - `build.mjs --drafts` builds the same site into `dist-drafts/`, folding in
-  `content/drafts/` and wrapping every block with the source lines it came from.
-  The public build never reads that folder.
+  `content/drafts/`, wrapping every block with the source lines it came from,
+  and copying the Functions, their `lib/`, the fence rules, the fence baseline
+  and a `wrangler.toml` into the output. The public build never reads that
+  folder.
+- Held-back articles (no `approved: true`, or held for a fault) render only here.
+- `/drafts/` is the queue: the book's chapters in reading order, with a sticky
+  bar showing position and the next title. karahath is listed separately because
+  it is held for a different reason.
+
+## The gate
+
+Cloudflare Access was abandoned: turning on Zero Trust Free wants a card and a
+standing charge authorization. The host carries its own gate instead.
+
+- `lib/session.mjs`: PBKDF2-SHA256 at the platform's ceiling of 100,000
+  iterations, **stacked ten times** (each round's output feeds the next) for a
+  million iterations of work, salt per hash, constant-time compare, and the
+  round count recorded in the hash (`pbkdf2$sha256$100000x10$…`) so a future
+  change cannot silently accept an old hash.
+- Cookie: HMAC-SHA256 signed, `HttpOnly; Secure; SameSite=Strict`, one month.
+- Throttle: five attempts an hour per address, then a wait. This is what carries
+  the security, because the platform caps a single PBKDF2 call.
+- `functions/_middleware.js` guards **everything**: pages, static files, and
+  every API route including approve and reject. Proven against directory
+  indexes, the `.html` behind them, plain assets and deep paths.
+- If `DRAFTS_SESSION_SECRET` is missing the host refuses everything with 503
+  rather than running on a secret called "undefined".
+
+## The endpoints
+
 - `functions/api/draft.js` returns a draft to the editor.
 - `functions/api/save-blocks.js` writes back only the blocks that changed, each
   into its own lines; frontmatter and untouched fences stay byte-identical.
-- `functions/api/approve.js` is the only thing that sets `approved: true`, and it
-  records `approvedAt`, `approvedBy` (the Access identity) and `approvedHash`
-  (a hash of the body it approved).
-- `functions/api/save.js` and `public/edit/` are the plain-text fallback and the
-  older form; the in-place editor on the rendered page is the one to use.
-- Every endpoint refuses a request whose Cloudflare Access token does not verify
-  against the team's signing keys, audience and expiry.
+- `functions/api/approve.js` is the only thing that sets `approved: true`. It
+  runs the build's own fence rule first — with the baseline carried in the
+  bundle as a module, because the Functions runtime has no filesystem — and
+  refuses with 409 and the codes rather than approving a page that would break
+  the deploy. Then it records `approvedAt`, `approvedBy`, `approvedHash`.
+- `functions/api/reject.js` records `review: "rejected"`, the reason, who and
+  when, appends a line to `reports/rejections.jsonl`, and publishes nothing.
+- `drafts-host/check-syntax.mjs` parses every Function and library module before
+  a deploy. A malformed object literal once reached the bundler and the only
+  place the error appeared was a log nobody could read.
 
-Deploy: `.github/workflows/drafts.yml` builds and deploys with wrangler to the
-`manaara-drafts` Pages project. It needs one repo secret, `CLOUDFLARE_PAGES_TOKEN`,
-a Pages:Edit token for the account that owns the project. Nothing is deployed
-until that exists.
+## Deploying
 
-## The runbook: what happens the moment the secret exists
+`.github/workflows/drafts.yml`. Two deliberate ways in, no automatic one:
 
-Nothing below has run yet. Everything above has been tested locally, and the
-one thing never exercised is the commit path against GitHub, because there is no
-host to run it on.
+- the **Run workflow** button, with `target: preview` (default, deploys to
+  `manaara-drafts-<sha7>`) or `target: stable` (the real hostname);
+- a commit that touches **`.deploy-drafts`**, whose first line is the target.
+  A push that does not touch that file deploys nothing.
 
-**1. Put the token where the workflow can see it.** In the repo: Settings →
-Secrets and variables → Actions → New repository secret, named
-`CLOUDFLARE_PAGES_TOKEN`. The value is a Pages:Edit API token for the Cloudflare
-account that owns the drafts project (account id `39fff6162d570f2796564d4a4aeae63a`,
-signed in as `manaara-drafts@mail.instinct.com`). Type it in with the vault
-(`tools vault fill`), never by reading it: an agent that reads a token has put it
-in its transcript. The vault entry it comes from is the one created for this host.
+Steps: build the review copy, parse every module, assert the gate is in the
+output (`functions/_middleware.js`, `lib/session.mjs`, `lib/fence-baseline.mjs`),
+create the project if absent, push the function secrets, deploy from inside
+`dist-drafts`.
 
-**2. Merge this branch into main.** The workflow `.github/workflows/drafts.yml`
-runs on any push that touches `content/drafts/**`, `drafts-host/**` or
-`build.mjs`, and on the manual button. The first run creates the
-`manaara-drafts` Pages project by deploying to it.
+Secrets on the repo: `CLOUDFLARE_PAGES_TOKEN` (Pages:Edit on the account),
+`DRAFTS_SESSION_SECRET`, `DRAFTS_OWNER_EMAIL`, `DRAFTS_GITHUB_TOKEN` (contents
+write, for the approve commit). The repository name is a constant in
+`lib/github.mjs`.
 
-**3. Watch the first deploy.** The run must end with the project created and a
-`https://manaara-drafts.pages.dev` URL. If it fails, the usual causes are the
-token missing Pages:Edit, or the account id being wrong; the workflow prints
-wrangler's own error.
+## Bringing it up from nothing
 
-**4. Put Access in front of the whole host, before anyone is told the URL
-works.** Zero Trust → Access → Applications → Add an application → Self-hosted:
-domain `manaara-drafts.pages.dev` with path `/*`, one policy that allows the
-owner's address and nothing else, identity provider **One-time PIN** (no OAuth
-client, no consent screen, a code by email), and the session duration set to one
-month so he signs in once on his phone. Then check it the way an attacker would:
-open a draft URL in a browser with no session and confirm the Access login
-appears, not the article.
+1. Set the four repo secrets.
+2. Deploy with no `DRAFTS_PASSWORD_HASH`. In that state every path 302s to
+   sign-in and no password can succeed; nothing is readable.
+3. Fill the saved password from the vault into the sign-in field, read it once,
+   hash it with `node drafts-host/hash-password.mjs`, and put the hash in
+   `DRAFTS_PASSWORD_HASH`.
+4. Redeploy and check from outside: signed out every path 302s, `/signin` 200,
+   `/api/approve` and `/api/reject` 401, a wrong password 401; signed in, the
+   queue loads.
 
-**5. The three proofs on the real host.** Anonymous visitor gets the Access
-login for every draft URL, the editor and its two endpoints included. Signed in,
-he opens a draft at 390, edits a paragraph, saves, and a commit appears on main
-touching only that line. He taps approve at the end, the file moves out of
-`content/drafts/` into `content/` with `approved: true`, `approvedAt`,
-`approvedBy` and `approvedHash`, the public build picks it up and the article is
-live. That last step is the one that has never run.
+The password passes through the agent's context once, between the vault and the
+hash, by the owner's explicit decision. Nothing else ever holds it.
 
-**6. Still to write: the date-scoped approval check.** The build should fail an
-article whose `approvedAt` is after the migration date but which carries no
-`approvedBy`, so that an approval can only have come from the endpoint. The
-1,256 articles carried over are exempt by decision, not by oversight: they were
-written or published by him before the gate existed, and backfilling a name that
-never clicked would be a lie in the record.
+## Rules learned the hard way
 
-## Constraints an agent will hit
-
-- **A token cannot be read into a tool.** The vault types secrets into pages; it
-  does not hand them to a command. That is why the workflow exists rather than a
-  `wrangler pages deploy` run from an agent's shell.
-- **`wrangler login` cannot complete from an agent box.** Its OAuth callback goes
-  to localhost on the machine running wrangler, and the browser an agent drives
-  is a separate machine; the consent works, the callback lands nowhere.
-- **The Cloudflare account is signed in on the browser** (config that keeps
-  cookies). If that session is lost, the password is in the vault and the address
-  is `manaara-drafts@mail.instinct.com`, which is the agent mailbox's primary.
+- Nothing is deployed until the thing that protects it is proven **in the
+  deployed environment**. Local tests are necessary and not sufficient.
+- Verify the **served page**, not the deploy log. A production alias can lag its
+  deploy.
+- Deleting the project is the only reliable takedown within the hour.
+- A workflow that recreates a project on a push is the same fault as a bot that
+  rewrites content: an action nobody asked for, triggered by something
+  unrelated.
