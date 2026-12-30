@@ -3087,6 +3087,35 @@ write('.nojekyll', '');
    _redirects and forgot this one, so every response took the platform default
    and an unapproved page stayed cached for a week after it was taken down. */
 if (fs.existsSync(path.join(ROOT, '_headers'))) write('_headers', fs.readFileSync(path.join(ROOT, '_headers'), 'utf8'));
+/* Cloudflare Pages Functions must sit inside the directory being deployed.
+   They live in drafts-host/functions, which is not the output, so without this
+   the host deploys with no gate at all and every draft is public. */
+if (DRAFT_MODE) {
+  const from = path.join(ROOT, 'drafts-host', 'functions');
+  const to = path.join(DIST, 'functions');
+  const copy = (src, dst) => {
+    fs.mkdirSync(dst, { recursive: true });
+    for (const e of fs.readdirSync(src, { withFileTypes: true })) {
+      const s2 = path.join(src, e.name), d2 = path.join(dst, e.name);
+      if (e.isDirectory()) copy(s2, d2); else fs.copyFileSync(s2, d2);
+    }
+  };
+  if (fs.existsSync(from)) copy(from, to);
+  const lib = path.join(ROOT, 'drafts-host', 'lib');
+  if (fs.existsSync(lib)) copy(lib, path.join(DIST, 'lib'));
+  /* approve.js asks the fence guard about a page before it publishes it; the
+     guard reads the baseline from disk, so the baseline has to travel with the
+     deployment too. */
+  const guardDir = path.join(DIST, 'tools');
+  fs.mkdirSync(guardDir, { recursive: true });
+  for (const f of ['fence-guard.mjs']) {
+    const src = path.join(ROOT, 'tools', f);
+    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(guardDir, f));
+  }
+  fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
+  const baseline = path.join(ROOT, 'data', 'fence-baseline.json');
+  if (fs.existsSync(baseline)) fs.copyFileSync(baseline, path.join(DIST, 'data', 'fence-baseline.json'));
+}
 /* ---------- heading guard ----------
    A page whose headings are numbered 1..N reads as a sequence, and a reader who
    is following it counts nothing: a missing 5 or a second 4 is invisible until
