@@ -1,6 +1,11 @@
 
-export async function onRequestGet() {
+export async function onRequestGet({ request }) {
   const out = {};
+  if (new URL(request.url).searchParams.get('reset') === '1') {
+    const ip = request.headers.get('cf-connecting-ip') || 'unknown';
+    await caches.default.delete(new Request('https://rate-limit.internal/' + encodeURIComponent(ip)));
+    out.reset = ip;
+  }
   const step = async (name, fn) => { try { out[name] = await fn(); } catch (e) { out[name] = 'THREW: ' + (e && e.message); } };
   await step('caches', () => typeof caches + '/' + typeof (caches && caches.default));
   await step('cacheMatch', async () => String(await caches.default.match(new Request('https://rate-limit.internal/x'))));
