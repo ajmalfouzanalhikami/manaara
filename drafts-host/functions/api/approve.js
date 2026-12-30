@@ -1,0 +1,31 @@
+/* POST /api/approve  { section, slug }
+   The one action that publishes: it writes the draft into content/ with
+   approved: true and the hash of the body being approved, then removes the
+   draft. Nothing else on the host can write to content/. */
+import { requireAccess } from '../../lib/access.mjs';
+import { getFile, putFile, deleteFile } from '../../lib/github.mjs';
+import { approveArticle } from '../../lib/article.mjs';
+
+const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+
+export async function onRequestPost({ request, env }) {
+  const who = await requireAccess(request, env);
+  if (!who.ok) return json(403, { error: 'not authorised', reason: who.reason });
+
+  let payload;
+  try { payload = await request.json(); } catch { return json(400, { error: 'body must be JSON' }); }
+  const { section, slug } = payload || {};
+  if (!section || !slug) return json(400, { error: 'section and slug are required' });
+  if (!/^[a-z0-9-]+$/.test(section) || !/^[a-z0-9-]+$/.test(slug)) return json(400, { error: 'bad section or slug' });
+
+  const draftPath = `content/drafts/${section}/${slug}.md`;
+  const livePath = `content/${section}/${slug}.md`;
+  const draft = await getFile(env.GITHUB_REPO, draftPath, env.GITHUB_TOKEN);
+  if (!draft) return json(404, { error: 'no such draft' });
+
+  const approved = approveArticle(draft.text, new Date().toISOString());
+  const live = await getFile(env.GITHUB_REPO, livePath, env.GITHUB_TOKEN);
+  await putFile(env.GITHUB_REPO, livePath, approved.text, env.GITHUB_TOKEN, `publish: ${section}/${slug} approved by ${who.email}`, live ? live.sha : undefined);
+  await deleteFile(env.GITHUB_REPO, draftPath, env.GITHUB_TOKEN, `publish: ${section}/${slug} moved out of drafts`, draft.sha);
+  return json(200, { approved: true, path: livePath, replaced: Boolean(live), by: who.email, approvedHash: approved.meta.approvedHash });
+}
