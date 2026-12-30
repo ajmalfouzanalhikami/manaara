@@ -3115,6 +3115,17 @@ if (DRAFT_MODE) {
     const parsed = JSON.parse(fs.readFileSync(baselineSrc, 'utf8'));
     fs.writeFileSync(path.join(DIST, 'lib', 'fence-baseline.mjs'), `export default ${JSON.stringify(parsed)};\n`);
   }
+  /* Compatibility flags are configuration, not command-line arguments:
+     `wrangler pages deploy` refuses them on the command line, and without
+     nodejs_compat the Functions bundle does not build at all. */
+  fs.writeFileSync(path.join(DIST, 'wrangler.toml'), [
+    'name = "manaara-drafts"',
+    'pages_build_output_dir = "."',
+    'compatibility_date = "2026-12-01"',
+    'compatibility_flags = ["nodejs_compat"]',
+    '',
+  ].join('\n'));
+
   const guardDir = path.join(DIST, 'tools');
   fs.mkdirSync(guardDir, { recursive: true });
   for (const f of ['fence-guard.mjs']) {

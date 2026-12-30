@@ -100,7 +100,6 @@ jobs:
         # wrangler runs from inside the output, because that is the only way
         # Cloudflare finds the Functions. Getting this wrong once put ten
         # unapproved chapters on a public URL.
-        # nodejs_compat, because the endpoints hash a body with node:crypto and
-        # build a commit with Buffer. Without the flag the Functions bundle
-        # fails to build and the deploy dies with nothing useful in the log.
-        run: npx --yes wrangler@3 pages deploy . --project-name ${{ steps.project.outputs.name }} --branch main --commit-dirty=true --compatibility-flags nodejs_compat --compatibility-date 2026-12-01
+        # The compatibility flags live in the wrangler.toml the build writes next to
+        # the Functions; the command line does not accept them.
+        run: npx --yes wrangler@3 pages deploy . --project-name ${{ steps.project.outputs.name }} --branch main --commit-dirty=true
