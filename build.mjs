@@ -2665,7 +2665,7 @@ for (const s of SECTIONS) write(`${s.dir}/index.html`, s.shell === 'sthree' ? re
 for (const s of SECTIONS) if (s.shell === 'sthree') for (const sub of (s.subsections || [])) write(`${s.dir}/${sub.key}/index.html`, renderSthreeSub(s, sub));
 /* The queue he opens first, and the "1 of 7, next" bar on each page, so he can
    walk the held-back articles in one sitting without hunting URLs. */
-const QUEUE = HELD_RENDER.slice().sort((a, b) => String(a.section).localeCompare(String(b.section)) || (Number(a.order) || 99) - (Number(b.order) || 99));
+const QUEUE = HELD_RENDER.slice().filter((p) => Number(p.order) >= 63).sort((a, b) => String(a.section).localeCompare(String(b.section)) || (Number(a.order) || 99) - (Number(b.order) || 99));
 const QUEUE_POS = new Map(QUEUE.map((p, i) => [`${p.section}/${p.slug}`, i]));
 const writeDraftQueue = () => {
   const rows = QUEUE.map((p, i) => `<li><a href="/${p.section}/${p.slug}/"><span class="n">${i + 1}</span><span class="t">${esc(p.title)}</span></a><span class="s">${esc(p.section)}</span></li>`).join('\n');
