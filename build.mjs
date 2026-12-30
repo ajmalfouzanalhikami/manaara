@@ -355,12 +355,14 @@ const pages = [];
    that flag stops the build instead of being published, which also stops the
    nightly redeploy: a failed build leaves the previous deployment live. */
 const UNAPPROVED = [];
+let HELD_KEYS = new Set();
+let HELD_LINKS = 0;
 for (const s of SECTIONS) {
   const dir = path.join(ROOT, 'content', s.dir);
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
     const { meta, body } = parseFile(path.join(dir, f));
-    if (meta.approved !== true) { UNAPPROVED.push(`content/${s.dir}/${f}`); continue; }
+    if (meta.approved !== true) { UNAPPROVED.push({ file: `content/${s.dir}/${f}`, title: meta.title || f, key: `${s.dir}/${meta.slug || f.replace(/\.md$/, '')}` }); continue; }
     if (INTERNAL_SLUGS.has(meta.slug || f.replace(/\.md$/, ''))) continue;
     for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
       if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `${s.dir}/${meta.slug || f}:${k}`);
@@ -368,9 +370,19 @@ for (const s of SECTIONS) {
     pages.push({ ...meta, body: stripDupTitle(dedash(body, `${s.dir}/${meta.slug || f}`), meta.title, `${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, file: path.join(dir, f), kind: 'article' });
   }
 }
+/* An unapproved article is not a broken page, it is a page waiting for a
+   decision, so it is held back and the rest of the site still builds and
+   deploys. The list is written out and printed, because the queue has to be
+   visible to whoever chases it, and it must never be a silent drop. */
+/* Pages held back for want of approval are not missing by accident, so the
+   guards that ask "where did this page go" must not count them. */
+const HELD_BACK = new Set(UNAPPROVED.map((u) => u.file.replace(/^content\//, '')));
+HELD_KEYS = new Set(UNAPPROVED.map((u) => u.key));
 if (UNAPPROVED.length) {
-  throw new Error('Not approved for publication, so the build stops here:\n  ' + UNAPPROVED.join('\n  ') +
-    '\nAn article is published by approving it, not by being in the folder. Drafts belong in content/drafts/.');
+  fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, 'reports', 'unapproved.json'), JSON.stringify({ count: UNAPPROVED.length, articles: UNAPPROVED }, null, 1) + '\n');
+  console.log(`unapproved: ${UNAPPROVED.length} article(s) held back, the rest of the site builds`);
+  for (const u of UNAPPROVED) console.log(`  - ${u.file}\t${u.title}`);
 }
 /* ---------- drafts: only ever read in --drafts mode ---------- */
 if (DRAFT_MODE) {
@@ -531,6 +543,9 @@ function zwnj(t) {
 
 const esc = (s) => zwnj(s == null ? '' : String(s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+/* Pages held back for want of approval still exist as files, so a hand-written
+   link to one is not a mistake in the page that carries it. The link renders as
+   its own label instead of a dead anchor, and the count is reported. */
 function inline(text, page) {
   let s = esc(text);
   s = s.replace(/(^|[\s])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" rel="noopener nofollow">$2</a>');
@@ -547,7 +562,11 @@ function inline(text, page) {
       const cand = map.get(rest.join('/'));
       if (cand && (cand.section === pre || topOf(cand.section) === pre)) target = cand;
     }
-    if (!target) throw new Error(`Unresolved internal link "${href}" on page ${page.slug}`);
+    if (!target) {
+      const bare = key.includes('/') ? key.split('/').slice(1).join('/') : key;
+      if (HELD_KEYS.has(key) || HELD_KEYS.has(bare)) { HELD_LINKS++; return label; }
+      throw new Error(`Unresolved internal link "${href}" on page ${page.slug}`);
+    }
     const r = rel(depthOf(page));
     const pathPart = target.section ? `${target.section}/${target.slug}/` : `${target.slug}/`;
     return `<a href="${r}${pathPart}">${label}</a>`;
@@ -2390,7 +2409,7 @@ const ORDER_BASELINE_FILE = 'docs/order-baseline.json';
   } else if (!process.env.SKIP_GUARD) {
     let baseline = {};
     if (fs.existsSync(ORDER_BASELINE_FILE)) baseline = JSON.parse(fs.readFileSync(ORDER_BASELINE_FILE, 'utf8'));
-    const lost = Object.keys(baseline).filter((k) => current[k] === undefined);
+    const lost = Object.keys(baseline).filter((k) => current[k] === undefined && !HELD_BACK.has(k));
     console.log(`orders: ${Object.keys(current).length} page(s) carry an order, ${lost.length} of the ${Object.keys(baseline).length} in the baseline lost theirs`);
     for (const k of lost.slice(0, 40)) console.log(`  - lost order: ${k} (had ${baseline[k]})`);
     if (lost.length) {
