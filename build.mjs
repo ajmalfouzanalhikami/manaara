@@ -1702,7 +1702,8 @@ const DRAFT_UI = `
   });
   var bar = document.createElement('div');
   bar.className = 'draft-actions';
-  bar.innerHTML = '<button id="d-save">സേവ് ചെയ്യുക</button><button id="d-approve" class="primary">അംഗീകരിച്ച് പ്രസിദ്ധീകരിക്കുക</button><span id="d-status"></span>';
+  bar.innerHTML = '<button id="d-save">സേവ് ചെയ്യുക</button><button id="d-approve" class="primary">അംഗീകരിച്ച് പ്രസിദ്ധീകരിക്കുക</button><button id="d-reject">അംഗീകരിക്കുന്നില്ല</button><span id="d-status"></span>'
+    + '<div id="d-reject-box" hidden><label for="d-reason">എന്താണ് തിരുത്തേണ്ടത്?</label><textarea id="d-reason" rows="3" placeholder="കാരണം ഇവിടെ എഴുതുക"></textarea><div class="row"><button id="d-reject-go" class="primary">അയയ്ക്കുക</button><button id="d-reject-cancel">റദ്ദാക്കുക</button></div></div>';
   var art = document.querySelector('article') || document.querySelector('main');
   art.parentNode.insertBefore(bar, art.nextSibling);
   var st = bar.querySelector('#d-status');
@@ -1721,12 +1722,32 @@ const DRAFT_UI = `
       if (r.ok) dirty = {};
     });
   };
+  /* The next chapter, taken from the queue bar the page already carries, so a
+     decision moves him on instead of leaving him on the page he just decided. */
+  var nextLink = document.querySelector('.queue-bar a[href]');
+  var nextHref = nextLink ? nextLink.getAttribute('href') : null;
+  function goNext(msg) {
+    if (!nextHref) { st.textContent = msg + ' · ഇതാണ് അവസാനത്തേത്'; return; }
+    st.textContent = msg + ' · അടുത്തതിലേക്ക്…';
+    setTimeout(function () { location.href = nextHref; }, 900);
+  }
   bar.querySelector('#d-approve').onclick = function () {
     if (!confirm('ഈ ലേഖനം അംഗീകരിച്ച് പ്രസിദ്ധീകരിക്കണോ?')) return;
     st.textContent = 'അംഗീകരിക്കുന്നു…';
     post('/api/save-blocks', payload())
       .then(function (r) { if (!r.ok) throw new Error(r.status); return post('/api/approve', { section: section, slug: slug }); })
-      .then(function (r) { st.textContent = r.ok ? 'അംഗീകരിച്ചു' : 'അംഗീകരണം പരാജയപ്പെട്ടു (' + r.status + ')'; })
+      .then(function (r) { if (!r.ok) { st.textContent = 'അംഗീകരണം പരാജയപ്പെട്ടു (' + r.status + ')'; return; } goNext('അംഗീകരിച്ചു'); })
+      .catch(function (e) { st.textContent = 'പരാജയപ്പെട്ടു (' + e.message + ')'; });
+  };
+  var rbox = bar.querySelector('#d-reject-box'), rta = bar.querySelector('#d-reason');
+  bar.querySelector('#d-reject').onclick = function () { rbox.hidden = false; rta.focus(); };
+  bar.querySelector('#d-reject-cancel').onclick = function () { rbox.hidden = true; rta.value = ''; };
+  bar.querySelector('#d-reject-go').onclick = function () {
+    var why = rta.value.trim();
+    if (why.length < 3) { st.textContent = 'കാരണം എഴുതേണ്ടതുണ്ട്'; rta.focus(); return; }
+    st.textContent = 'അയയ്ക്കുന്നു…';
+    post('/api/reject', { section: section, slug: slug, reason: why })
+      .then(function (r) { if (!r.ok) { st.textContent = 'അയയ്ക്കാനായില്ല (' + r.status + ')'; return; } goNext('അംഗീകരിച്ചിട്ടില്ല'); })
       .catch(function (e) { st.textContent = 'പരാജയപ്പെട്ടു (' + e.message + ')'; });
   };
 })();
@@ -1747,6 +1768,11 @@ const DRAFT_UI = `
   .draft-source-row { display: flex; gap: 8px; margin-top: 8px; }
   .draft-source-row button { font: inherit; padding: 9px 16px; border-radius: 999px; border: 1px solid #0e5b43; background: #fff; color: #0e5b43; }
   .draft-source-row button.ok { background: #0e5b43; color: #fff; }
+  .draft-actions #d-reject { border-color: #8a2b2b; color: #8a2b2b; }
+  #d-reject-box { flex-basis: 100%; margin-top: 6px; }
+  #d-reject-box label { display: block; margin-bottom: 6px; color: #8a2b2b; }
+  #d-reject-box textarea { width: 100%; padding: 10px; border: 1px solid #d9d3c4; border-radius: 8px; font: inherit; }
+  #d-reject-box .row { display: flex; gap: 8px; margin-top: 8px; }
 </style>`;
 
 function renderPage(p) {

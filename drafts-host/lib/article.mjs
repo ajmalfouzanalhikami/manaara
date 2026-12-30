@@ -42,3 +42,12 @@ export function changeKind(raw) {
   if (!meta.approvedHash) return 'unstamped';
   return meta.approvedHash === bodyHash(body) ? 'unchanged' : 'changed-since-approval';
 }
+
+/* A rejection is a decision about the text, not a deletion: the draft stays
+   where it is, marked, with the reason beside it so the desk reads the why
+   rather than guessing at it. Nothing here touches content/. */
+export function rejectArticle(raw, now, by, reason) {
+  const { meta, body } = parseArticle(raw);
+  const rejected = { ...meta, approved: false, review: 'rejected', reviewNote: String(reason || '').trim(), reviewedAt: now.slice(0, 10), reviewedBy: by || null };
+  return { meta: rejected, body, text: serialiseArticle(rejected, body) };
+}

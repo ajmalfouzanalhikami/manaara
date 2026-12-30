@@ -45,5 +45,18 @@ export async function onRequestPost({ request, env }) {
   const live = await getFile(env.GITHUB_REPO, livePath, env.GITHUB_TOKEN);
   await putFile(env.GITHUB_REPO, livePath, approved.text, env.GITHUB_TOKEN, `publish: ${section}/${slug} approved by ${who.email}`, live ? live.sha : undefined);
   await deleteFile(env.GITHUB_REPO, draftPath, env.GITHUB_TOKEN, `publish: ${section}/${slug} moved out of drafts`, draft.sha);
-  return json(200, { approved: true, path: livePath, replaced: Boolean(live), by: who.email, approvedHash: approved.meta.approvedHash });
+
+  /* The public site rebuilds on the nightly, which would put four hours between
+     his tap and any visible change. The deploy hook closes that gap: approval
+     means live in a couple of minutes. A hook failure does not undo the
+     approval; the nightly is still behind it. */
+  let deployed = false;
+  if (env.DEPLOY_HOOK) {
+    try {
+      const r = await fetch(env.DEPLOY_HOOK, { method: 'POST' });
+      deployed = r.ok;
+    } catch { deployed = false; }
+  }
+
+  return json(200, { deployed, { approved: true, path: livePath, replaced: Boolean(live), by: who.email, approvedHash: approved.meta.approvedHash });
 }
