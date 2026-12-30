@@ -3537,6 +3537,10 @@ if (provResult.fresh.length) {
 /* Hand-written apps that are not content pages. `static/` is not deployed by the
    Pages build, so anything a reader must reach from the site is copied into dist/ here.
    Copied last, after every check, because these files are not content pages. */
+if (DRAFT_MODE) {
+  const host = path.join(ROOT, 'drafts-host', 'public');
+  if (fs.existsSync(host)) fs.cpSync(host, DIST, { recursive: true });
+}
 for (const dir of ['games']) {
   const src = path.join(ROOT, 'static', dir);
   if (fs.existsSync(src)) fs.cpSync(src, path.join(DIST, dir), { recursive: true });
