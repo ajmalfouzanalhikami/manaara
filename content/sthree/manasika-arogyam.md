@@ -1,5 +1,5 @@
 ---
-{"title": "സ്ത്രീയുടെ മാനസികാരോഗ്യം", "slug": "manasika-arogyam", "section": "വനിതകൾക്ക്", "subsection": "ആരോഗ്യം", "type": "ലേഖനം", "search_variants": "[\"മാനസികാരോഗ്യം\", \"സമ്മർദ്ദം\", \"വിഷാദം\"]", "page_date": "2026-12-28", "seoTitle": "സ്ത്രീയുടെ മാനസികാരോഗ്യം", "updated": "2026-12-28", "date": "2026-12-28", "sub": "samaakalika", "order": 70}
+{"title":"സ്ത്രീയുടെ മാനസികാരോഗ്യം","slug":"manasika-arogyam","section":"വനിതകൾക്ക്","subsection":"ആരോഗ്യം","type":"ലേഖനം","search_variants":"[\"മാനസികാരോഗ്യം\", \"സമ്മർദ്ദം\", \"വിഷാദം\"]","page_date":"2026-12-28","seoTitle":"സ്ത്രീയുടെ മാനസികാരോഗ്യം","updated":"2026-12-28","date":"2026-12-28","sub":"samaakalika","order":70,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

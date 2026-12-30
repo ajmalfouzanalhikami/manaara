@@ -1,5 +1,5 @@
 ---
-{"title": "സമകാലിക ചോദ്യങ്ങൾ", "slug": "samakalika-chodyangal", "section": "വനിതകൾക്ക്", "subsection": "സമകാലികം", "type": "ലേഖനം", "search_variants": "[\"സമകാലികം\", \"ചോദ്യം\", \"സ്ത്രീ\"]", "page_date": "2026-12-28", "seoTitle": "സമകാലിക ചോദ്യങ്ങൾ", "updated": "2026-12-28", "date": "2026-12-28", "sub": "samaakalika", "order": 71}
+{"title":"സമകാലിക ചോദ്യങ്ങൾ","slug":"samakalika-chodyangal","section":"വനിതകൾക്ക്","subsection":"സമകാലികം","type":"ലേഖനം","search_variants":"[\"സമകാലികം\", \"ചോദ്യം\", \"സ്ത്രീ\"]","page_date":"2026-12-28","seoTitle":"സമകാലിക ചോദ്യങ്ങൾ","updated":"2026-12-28","date":"2026-12-28","sub":"samaakalika","order":71,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

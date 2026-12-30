@@ -1,5 +1,5 @@
 ---
-{"title": "ഓൺലൈൻ പഠനം", "slug": "online-padanam", "desc": "ഓൺലൈനിൽ ദീൻ പഠിക്കുമ്പോൾ ശ്രദ്ധിക്കേണ്ട കാര്യങ്ങൾ.", "seoTitle": "ഓൺലൈൻ പഠനം", "order": 44, "sub": "vidya", "updated": "2026-12-28"}
+{"title":"ഓൺലൈൻ പഠനം","slug":"online-padanam","desc":"ഓൺലൈനിൽ ദീൻ പഠിക്കുമ്പോൾ ശ്രദ്ധിക്കേണ്ട കാര്യങ്ങൾ.","seoTitle":"ഓൺലൈൻ പഠനം","order":44,"sub":"vidya","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ഒരു സ്ത്രീ രാത്രി ഒരു ക്ലാസ് കേൾക്കുന്നു.
 

@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/rogiye-sandarshikkal/", "title": "രോഗിയെ സന്ദർശിക്കൽ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 4:36", "slug": "rogiye-sandarshikkal", "seoTitle": "രോഗിയെ സന്ദർശിക്കൽ: മര്യാദയും പ്രതിഫലവും | മനാറ", "updated": "2026-12-29", "desc": "രോഗിയെ കാണാൻ പോകുന്നത് സന്ദർശനം മാത്രമല്ല; ആശ്വാസവും കടമയുമാണ്. ഹദീസ്, സന്ദർശനത്തിന്റെ മര്യാദ, എന്ത് പറയാം, സഹായം.", "related": ["athithi-satkaram", "samoohathile-utharavadithwam", "dua"]}
+{"section":"അദബും ഹൃദയം","path":"/adab/rogiye-sandarshikkal/","title":"രോഗിയെ സന്ദർശിക്കൽ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 4:36","slug":"rogiye-sandarshikkal","seoTitle":"രോഗിയെ സന്ദർശിക്കൽ: മര്യാദയും പ്രതിഫലവും | മനാറ","updated":"2026-12-29","desc":"രോഗിയെ കാണാൻ പോകുന്നത് സന്ദർശനം മാത്രമല്ല; ആശ്വാസവും കടമയുമാണ്. ഹദീസ്, സന്ദർശനത്തിന്റെ മര്യാദ, എന്ത് പറയാം, സഹായം.","related":["athithi-satkaram","samoohathile-utharavadithwam","dua"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 :::answer
 ഒരു രോഗിയെ കാണാൻ പോകുന്നത് ഒരു സന്ദർശനമല്ല മാത്രം; അത് ഒരു ആശ്വാസവും ഒരു കടമയുമാണ്. സന്ദർശനം ചെറുതാകണം, രോഗിക്ക് വിശ്രമം വേണം. സന്ദർശനം മാത്രം മതിയല്ല; ഭക്ഷണം, മരുന്ന്, യാത്ര എന്നിവയിൽ സഹായവും വേണം.

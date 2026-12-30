@@ -1,5 +1,5 @@
 ---
-{"title": "പഠനത്തിലെ തടസ്സങ്ങൾ", "slug": "padhana-thadassangal", "desc": "പഠിക്കാൻ തോന്നുന്നില്ല എന്നതിന് കാരണങ്ങളും പരിഹാരവും.", "seoTitle": "പഠനത്തിലെ തടസ്സങ്ങൾ", "order": 43, "sub": "vidya", "updated": "2026-12-28"}
+{"title":"പഠനത്തിലെ തടസ്സങ്ങൾ","slug":"padhana-thadassangal","desc":"പഠിക്കാൻ തോന്നുന്നില്ല എന്നതിന് കാരണങ്ങളും പരിഹാരവും.","seoTitle":"പഠനത്തിലെ തടസ്സങ്ങൾ","order":43,"sub":"vidya","updated":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ഒരു പെൺകുട്ടി പുസ്തകം തുറക്കുന്നു.
 

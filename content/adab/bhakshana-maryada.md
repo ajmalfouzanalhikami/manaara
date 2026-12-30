@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/bhakshana-maryada/", "title": "ഭക്ഷണ മര്യാദ", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 7:31", "slug": "bhakshana-maryada", "seoTitle": "ഭക്ഷണ മര്യാദ: മേശയിലെ അദബ് | മനാറ", "updated": "2026-12-29", "order": 35, "desc": "ഭക്ഷണം അനുഗ്രഹമാണ്; അത് എങ്ങനെ കഴിക്കുന്നു എന്നത് അദബാണ്. വചനം, ഹദീസ്, മേശയിലെ മര്യാദ, പാഴാക്കാതിരിക്കൽ, അതിഥികളോട്.", "related": ["athithi-satkaram", "vasthradharana-maryada", "shuhh"]}
+{"section":"അദബും ഹൃദയം","path":"/adab/bhakshana-maryada/","title":"ഭക്ഷണ മര്യാദ","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 7:31","slug":"bhakshana-maryada","seoTitle":"ഭക്ഷണ മര്യാദ: മേശയിലെ അദബ് | മനാറ","updated":"2026-12-29","order":35,"desc":"ഭക്ഷണം അനുഗ്രഹമാണ്; അത് എങ്ങനെ കഴിക്കുന്നു എന്നത് അദബാണ്. വചനം, ഹദീസ്, മേശയിലെ മര്യാദ, പാഴാക്കാതിരിക്കൽ, അതിഥികളോട്.","related":["athithi-satkaram","vasthradharana-maryada","shuhh"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 :::answer
 ഭക്ഷണം ഒരു അനുഗ്രഹമാണ്; അത് എങ്ങനെ കഴിക്കുന്നു എന്നത് ഒരു അദബാണ്. അളവിൽ കവിയരുത്, പാഴാക്കരുത്, അതിഥിക്ക് മുൻപ് താൻ കഴിക്കരുത്. ഭക്ഷണം ആരോഗ്യത്തിന്റെ കാര്യം കൂടിയാണ്; അമിതഭക്ഷണം ശരീരത്തോടുള്ള അനീതിയാണ്.

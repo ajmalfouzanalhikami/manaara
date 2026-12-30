@@ -1,5 +1,5 @@
 ---
-{"title": "വീട്ടിലെ ദഅവ", "slug": "kudumbathil-dawa", "desc": "മക്കളെയും കുടുംബത്തെയും ദീനിൽ വളർത്തൽ: എങ്ങനെ തുടങ്ങാം.", "seoTitle": "വീട്ടിലെ ദഅവ", "order": 81, "sub": "dawa", "updated": "2026-12-28", "sources": ["ഖുർആൻ 66:6"]}
+{"title":"വീട്ടിലെ ദഅവ","slug":"kudumbathil-dawa","desc":"മക്കളെയും കുടുംബത്തെയും ദീനിൽ വളർത്തൽ: എങ്ങനെ തുടങ്ങാം.","seoTitle":"വീട്ടിലെ ദഅവ","order":81,"sub":"dawa","updated":"2026-12-28","sources":["ഖുർആൻ 66:6"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ഒരു ഉപ്പ മകനോട് നമസ്കരിക്കാൻ പറയുന്നു.
 

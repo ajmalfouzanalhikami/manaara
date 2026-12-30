@@ -1,5 +1,5 @@
 ---
-{"order": 37, "title": "അല്ലാഹു ഉണ്ട് എന്ന് എല്ലാ മനുഷ്യർക്കും അറിയാം", "slug": "allahu-und", "section": "aqeeda", "updated": "2026-12-29", "sources": ["ഖുർആൻ 30:30"]}
+{"order":37,"title":"അല്ലാഹു ഉണ്ട് എന്ന് എല്ലാ മനുഷ്യർക്കും അറിയാം","slug":"allahu-und","section":"aqeeda","updated":"2026-12-29","sources":["ഖുർആൻ 30:30"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 ഒരു ചോദ്യം.
 

@@ -1,5 +1,5 @@
 ---
-{"title": "മുഹറം: നന്ദിയുടെ ഒരു ദിവസം", "slug": "muharram-nandiyude-oru-divacham", "section": "tarikh", "era": "seerah", "seoTitle": "മുഹറം: നന്ദിയുടെ ഒരു ദിവസം", "updated": "2026-12-29", "date": "2026-12-29", "order": 99}
+{"title":"മുഹറം: നന്ദിയുടെ ഒരു ദിവസം","slug":"muharram-nandiyude-oru-divacham","section":"tarikh","era":"seerah","seoTitle":"മുഹറം: നന്ദിയുടെ ഒരു ദിവസം","updated":"2026-12-29","date":"2026-12-29","order":99,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 ഒരു ചോദ്യം.
 

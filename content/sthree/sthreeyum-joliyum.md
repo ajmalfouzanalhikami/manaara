@@ -1,5 +1,5 @@
 ---
-{"title": "സ്ത്രീയും ജോലിയും", "slug": "sthreeyum-joliyum", "desc": "സ്ത്രീക്ക് ജോലി ചെയ്യാമോ, സമ്പാദ്യം ആർക്ക്, എന്ത് അതിരുകൾ.", "seoTitle": "സ്ത്രീയും ജോലിയും", "order": 51, "sub": "samaakalika", "updated": "2026-12-28", "sources": ["ഖുർആൻ 4:32"]}
+{"title":"സ്ത്രീയും ജോലിയും","slug":"sthreeyum-joliyum","desc":"സ്ത്രീക്ക് ജോലി ചെയ്യാമോ, സമ്പാദ്യം ആർക്ക്, എന്ത് അതിരുകൾ.","seoTitle":"സ്ത്രീയും ജോലിയും","order":51,"sub":"samaakalika","updated":"2026-12-28","sources":["ഖുർആൻ 4:32"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 
 ഒരു സ്ത്രീ ജോലിക്ക് പോകാൻ തീരുമാനിക്കുന്നു.

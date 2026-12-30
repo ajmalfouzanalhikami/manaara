@@ -1,5 +1,5 @@
 ---
-{"title": "ഖുശൂഅ്: ഏകാഗ്രത", "slug": "fiqh-khushu", "section": "ഫിഖ്ഹ്", "subsection": "നമസ്കാരം", "type": "ലഘു", "search_variants": "[\"ഖുശൂഅ്\", \"ഏകാഗ്രത\", \"ശ്രദ്ധ\"]", "page_date": "2026-12-28", "seoTitle": "ഖുശൂഅ്: ഏകാഗ്രത", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ: അൽ-മുഅ്മിനൂൻ 23:1-2"], "order": 143}
+{"title":"ഖുശൂഅ്: ഏകാഗ്രത","slug":"fiqh-khushu","section":"ഫിഖ്ഹ്","subsection":"നമസ്കാരം","type":"ലഘു","search_variants":"[\"ഖുശൂഅ്\", \"ഏകാഗ്രത\", \"ശ്രദ്ധ\"]","page_date":"2026-12-28","seoTitle":"ഖുശൂഅ്: ഏകാഗ്രത","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-മുഅ്മിനൂൻ 23:1-2"],"order":143,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

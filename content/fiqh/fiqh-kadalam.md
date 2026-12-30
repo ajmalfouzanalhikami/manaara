@@ -1,5 +1,5 @@
 ---
-{"title": "കടലാമ, ഞണ്ട്, കക്ക", "slug": "fiqh-kadalam", "section": "ഫിഖ്ഹ്", "subsection": "ഭക്ഷണം", "type": "ലഘു", "search_variants": "[\"കടലാമ\", \"ഞണ്ട്\", \"കക്ക\", \"മത്സ്യം\"]", "page_date": "2026-12-28", "seoTitle": "കടലാമ, ഞണ്ട്, കക്ക", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ: അൽ-മാഇദ 5:96"], "order": 171}
+{"title":"കടലാമ, ഞണ്ട്, കക്ക","slug":"fiqh-kadalam","section":"ഫിഖ്ഹ്","subsection":"ഭക്ഷണം","type":"ലഘു","search_variants":"[\"കടലാമ\", \"ഞണ്ട്\", \"കക്ക\", \"മത്സ്യം\"]","page_date":"2026-12-28","seoTitle":"കടലാമ, ഞണ്ട്, കക്ക","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-മാഇദ 5:96"],"order":171,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

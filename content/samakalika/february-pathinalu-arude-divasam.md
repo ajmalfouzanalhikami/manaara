@@ -1,5 +1,5 @@
 ---
-{"title": "ഫെബ്രുവരി പതിനാല്: ആരാണ് ഈ ദിവസം തീരുമാനിച്ചത്", "seoTitle": "വാലന്റൈൻസ് ഡേ: ആരാണ് ഈ ദിവസം തീരുമാനിച്ചത്", "slug": "february-pathinalu-arude-divasam", "section": "samakalika", "page_date": "2026-12-29", "updated": "2026-12-29", "date": "2026-12-29", "related": ["muthalali", "communism"]}
+{"title":"ഫെബ്രുവരി പതിനാല്: ആരാണ് ഈ ദിവസം തീരുമാനിച്ചത്","seoTitle":"വാലന്റൈൻസ് ഡേ: ആരാണ് ഈ ദിവസം തീരുമാനിച്ചത്","slug":"february-pathinalu-arude-divasam","section":"samakalika","page_date":"2026-12-29","updated":"2026-12-29","date":"2026-12-29","related":["muthalali","communism"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 ഫെബ്രുവരി പതിനാല്. കടകളിൽ ചുവന്ന ഹൃദയങ്ങൾ. കാർഡുകൾ. പൂക്കൾ. ഒരു ദിവസം മുഴുവൻ ഒരു വികാരത്തിന്റെ പേരിൽ.
 

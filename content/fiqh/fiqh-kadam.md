@@ -1,5 +1,5 @@
 ---
-{"title": "കടം (ഖർള്)", "slug": "fiqh-kadam", "section": "ഫിഖ്ഹ്", "subsection": "ധനകാര്യം", "type": "ലഘു", "search_variants": "[\"കടം\", \"ഖർള്\", \"കടക്കാരൻ\"]", "page_date": "2026-12-28", "seoTitle": "കടം (ഖർള്)", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ: അൽ-ബഖറ 2:280-282"], "order": 166}
+{"title":"കടം (ഖർള്)","slug":"fiqh-kadam","section":"ഫിഖ്ഹ്","subsection":"ധനകാര്യം","type":"ലഘു","search_variants":"[\"കടം\", \"ഖർള്\", \"കടക്കാരൻ\"]","page_date":"2026-12-28","seoTitle":"കടം (ഖർള്)","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ബഖറ 2:280-282"],"order":166,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

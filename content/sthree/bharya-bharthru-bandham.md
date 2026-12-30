@@ -1,5 +1,5 @@
 ---
-{"title": "ഭാര്യാ-ഭർതൃ ബന്ധം", "slug": "bharya-bharthru-bandham", "desc": "ദമ്പതികൾ തമ്മിലുള്ള ബന്ധം: സ്നേഹം, കാരുണ്യം, ക്ഷമ.", "seoTitle": "ഭാര്യാ-ഭർതൃ ബന്ധം", "order": 29, "sub": "vivaham", "updated": "2026-12-28", "sources": ["ഖുർആൻ 30:21"]}
+{"title":"ഭാര്യാ-ഭർതൃ ബന്ധം","slug":"bharya-bharthru-bandham","desc":"ദമ്പതികൾ തമ്മിലുള്ള ബന്ധം: സ്നേഹം, കാരുണ്യം, ക്ഷമ.","seoTitle":"ഭാര്യാ-ഭർതൃ ബന്ധം","order":29,"sub":"vivaham","updated":"2026-12-28","sources":["ഖുർആൻ 30:21"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ഒരു വീട്ടിൽ രാത്രി ഭക്ഷണം കഴിഞ്ഞു.
 

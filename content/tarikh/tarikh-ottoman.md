@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/ottoman/", "title": "ഓട്ടോമൻ സാമ്രാജ്യം: ആറ് നൂറ്റാണ്ടിന്റെ ഒരു ഭരണം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Ottoman Empire\", \"Al-Azhar University\"); ഖുർആൻ 4:59", "slug": "tarikh-ottoman", "seoTitle": "ഓട്ടോമൻ സാമ്രാജ്യം: ആറ് നൂറ്റാണ്ടിന്റെ ഒരു ഭരണം", "updated": "2026-12-28", "era": "islamic", "order": 16}
+{"section":"താരീഖ്","path":"/tarikh/ottoman/","title":"ഓട്ടോമൻ സാമ്രാജ്യം: ആറ് നൂറ്റാണ്ടിന്റെ ഒരു ഭരണം","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"Ottoman Empire\", \"Al-Azhar University\"); ഖുർആൻ 4:59","slug":"tarikh-ottoman","seoTitle":"ഓട്ടോമൻ സാമ്രാജ്യം: ആറ് നൂറ്റാണ്ടിന്റെ ഒരു ഭരണം","updated":"2026-12-28","era":"islamic","order":16,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ## ചുരുക്കത്തിൽ
 

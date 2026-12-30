@@ -1,5 +1,5 @@
 ---
-{"title": "ഖുൽഅ്, ഫസ്ഖ്", "slug": "fiqh-khulu-faskh", "section": "ഫിഖ്ഹ്", "subsection": "കുടുംബം", "type": "ലഘു", "search_variants": "[\"ഖുൽഅ്\", \"ഫസ്ഖ്\", \"ഭാര്യയുടെ വേർപിരിയൽ\"]", "page_date": "2026-12-28", "seoTitle": "ഖുൽഅ്, ഫസ്ഖ്", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, ഖുൽഅ്"], "order": 178}
+{"title":"ഖുൽഅ്, ഫസ്ഖ്","slug":"fiqh-khulu-faskh","section":"ഫിഖ്ഹ്","subsection":"കുടുംബം","type":"ലഘു","search_variants":"[\"ഖുൽഅ്\", \"ഫസ്ഖ്\", \"ഭാര്യയുടെ വേർപിരിയൽ\"]","page_date":"2026-12-28","seoTitle":"ഖുൽഅ്, ഫസ്ഖ്","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, ഖുൽഅ്"],"order":178,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

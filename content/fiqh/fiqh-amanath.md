@@ -1,5 +1,5 @@
 ---
-{"title": "അമാനത്ത്: വിശ്വസ്തത", "slug": "fiqh-amanath", "section": "ഫിഖ്ഹ്", "subsection": "ധനകാര്യം", "type": "ലഘു", "search_variants": "[\"അമാനത്ത്\", \"വിശ്വസ്തത\", \"സൂക്ഷിപ്പ്\"]", "page_date": "2026-12-28", "seoTitle": "അമാനത്ത്: വിശ്വസ്തത", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ: അന്നിസാഅ് 4:58"], "order": 167}
+{"title":"അമാനത്ത്: വിശ്വസ്തത","slug":"fiqh-amanath","section":"ഫിഖ്ഹ്","subsection":"ധനകാര്യം","type":"ലഘു","search_variants":"[\"അമാനത്ത്\", \"വിശ്വസ്തത\", \"സൂക്ഷിപ്പ്\"]","page_date":"2026-12-28","seoTitle":"അമാനത്ത്: വിശ്വസ്തത","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അന്നിസാഅ് 4:58"],"order":167,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

@@ -1,5 +1,5 @@
 ---
-{"title": "മൂസയും യേശുവും നമ്മുടെ ആരാണ്?", "slug": "moosa-yesu-muhammad", "section": "tarikh", "updated": "2026-12-29", "era": "seerah", "order": 99}
+{"title":"മൂസയും യേശുവും നമ്മുടെ ആരാണ്?","slug":"moosa-yesu-muhammad","section":"tarikh","updated":"2026-12-29","era":"seerah","order":99,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 ഒരു ചോദ്യം.
 

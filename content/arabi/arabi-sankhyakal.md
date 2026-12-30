@@ -1,5 +1,5 @@
 ---
-{"title": "അറബി സംഖ്യകൾ: ഒന്ന് മുതൽ ആയിരം വരെ", "original_date": "2026-12-28", "source_name": "അന്നഹ്വുൽ വാദിഹ്", "source_url": "", "section": "അറബി ഭാഷ", "page_date": "2026-12-28", "tags": "[അറബി, സംഖ്യകൾ, പഠനം, വാക്കുകൾ]", "slug": "arabi-sankhyakal", "seoTitle": "അറബി സംഖ്യകൾ: ഒന്ന് മുതൽ ആയിരം വരെ", "updated": "2026-12-28", "date": "2026-12-28"}
+{"title":"അറബി സംഖ്യകൾ: ഒന്ന് മുതൽ ആയിരം വരെ","original_date":"2026-12-28","source_name":"അന്നഹ്വുൽ വാദിഹ്","source_url":"","section":"അറബി ഭാഷ","page_date":"2026-12-28","tags":"[അറബി, സംഖ്യകൾ, പഠനം, വാക്കുകൾ]","slug":"arabi-sankhyakal","seoTitle":"അറബി സംഖ്യകൾ: ഒന്ന് മുതൽ ആയിരം വരെ","updated":"2026-12-28","date":"2026-12-28","approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ## ചുരുക്കത്തിൽ
 

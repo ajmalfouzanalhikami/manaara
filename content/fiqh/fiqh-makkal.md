@@ -1,5 +1,5 @@
 ---
-{"title": "മക്കളുടെ അവകാശങ്ങൾ", "slug": "fiqh-makkal", "section": "ഫിഖ്ഹ്", "subsection": "കുടുംബം", "type": "ലഘു", "search_variants": "[\"മക്കൾ\", \"പെരുമാറ്റം\", \"വിദ്യാഭ്യാസം\"]", "page_date": "2026-12-28", "seoTitle": "മക്കളുടെ അവകാശങ്ങൾ", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ: അൽ-ഇസ്റാഅ് 17:31"], "order": 180}
+{"title":"മക്കളുടെ അവകാശങ്ങൾ","slug":"fiqh-makkal","section":"ഫിഖ്ഹ്","subsection":"കുടുംബം","type":"ലഘു","search_variants":"[\"മക്കൾ\", \"പെരുമാറ്റം\", \"വിദ്യാഭ്യാസം\"]","page_date":"2026-12-28","seoTitle":"മക്കളുടെ അവകാശങ്ങൾ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-ഇസ്റാഅ് 17:31"],"order":180,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

@@ -1,5 +1,5 @@
 ---
-{"title": "അവരുടെ ക്ഷമ", "slug": "sahabiyat-kshama", "desc": "നഷ്ടത്തിലും വേദനയിലും ആദ്യ തലമുറയിലെ സ്ത്രീകളുടെ ക്ഷമ.", "seoTitle": "അവരുടെ ക്ഷമ", "order": 72, "sub": "sahabiyat", "updated": "2026-12-28", "sources": ["ഖുർആൻ 2:156"]}
+{"title":"അവരുടെ ക്ഷമ","slug":"sahabiyat-kshama","desc":"നഷ്ടത്തിലും വേദനയിലും ആദ്യ തലമുറയിലെ സ്ത്രീകളുടെ ക്ഷമ.","seoTitle":"അവരുടെ ക്ഷമ","order":72,"sub":"sahabiyat","updated":"2026-12-28","sources":["ഖുർആൻ 2:156"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 
 ഒരു ഉമ്മ നിൽക്കുന്നു.

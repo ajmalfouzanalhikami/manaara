@@ -1,5 +1,5 @@
 ---
-{"title": "പാഠം 31: ذُو (ഉള്ളവൻ)", "level": "book-2", "slug": "arabi-patham-31", "desc": "രണ്ടാം ഭാഗം, എട്ടാം പാഠം: ذُو، ذَات، ഒരു ഗുണം ഉള്ളവൻ എന്ന് പറയൽ.", "seoTitle": "പാഠം 31: ذُو (ഉള്ളവൻ)", "order": 31, "updated": "2026-12-28", "part": "course", "volume": 2, "lesson": 8, "total": 31}
+{"title":"പാഠം 31: ذُو (ഉള്ളവൻ)","level":"book-2","slug":"arabi-patham-31","desc":"രണ്ടാം ഭാഗം, എട്ടാം പാഠം: ذُو، ذَات، ഒരു ഗുണം ഉള്ളവൻ എന്ന് പറയൽ.","seoTitle":"പാഠം 31: ذُو (ഉള്ളവൻ)","order":31,"updated":"2026-12-28","part":"course","volume":2,"lesson":8,"total":31,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **പുസ്തകം: രണ്ടാം ഭാഗം, എട്ടാം പാഠം.**
 **മുൻപ് വേണ്ടത്: പാഠം 1-30.**

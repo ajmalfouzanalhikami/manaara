@@ -1,5 +1,5 @@
 ---
-{"title": "പാഠം 4: أَيْنَ؟ എവിടെ?", "slug": "arabi-patham-04", "desc": "ദുറൂസിന്റെ നാലാം പാഠം: في، على، أين، هو/هي، مِن، إلى.", "seoTitle": "പാഠം 4: أَيْنَ؟ എവിടെ?", "order": 4, "updated": "2026-12-28", "part": "course", "volume": 1, "total": 23, "level": "book-1", "lesson": 4}
+{"title":"പാഠം 4: أَيْنَ؟ എവിടെ?","slug":"arabi-patham-04","desc":"ദുറൂസിന്റെ നാലാം പാഠം: في، على، أين، هو/هي، مِن، إلى.","seoTitle":"പാഠം 4: أَيْنَ؟ എവിടെ?","order":4,"updated":"2026-12-28","part":"course","volume":1,"total":23,"level":"book-1","lesson":4,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 # പാഠം 4: أَيْنَ؟ എവിടെ?
 
