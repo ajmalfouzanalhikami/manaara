@@ -56,4 +56,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
           accountId: 39fff6162d570f2796564d4a4aeae63a
-          command: pages deploy dist-drafts --project-name manaara-drafts --branch main
+          # The Functions are not being picked up in this deployment mode, so
+          # the draft build is not published at all until that is fixed: a
+          # closed page goes up instead of ten unapproved chapters.
+          command: pages deploy drafts-host/closed --project-name manaara-drafts --branch main
