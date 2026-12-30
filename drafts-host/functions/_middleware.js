@@ -11,6 +11,12 @@ export async function onRequest(context) {
   const url = new URL(request.url);
   const path = url.pathname;
 
+  /* No secret, no door: an unconfigured host refuses everything rather than
+     falling through on a secret that happens to be the string "undefined". */
+  if (!env.DRAFTS_SESSION_SECRET) {
+    return new Response('the drafts host is not configured yet', { status: 503, headers: { 'cache-control': 'no-store' } });
+  }
+
   if (OPEN.has(path) || OPEN.has(path.replace(/\/$/, ''))) return next();
 
   const session = await readCookie(request, env.DRAFTS_SESSION_SECRET);
