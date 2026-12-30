@@ -1,5 +1,5 @@
 ---
-{"title": "ഖത്ന: സുന്നത്ത് കല്യാണം", "slug": "khatna", "section": "വനിതകൾക്ക്", "subsection": "സമകാലികം", "type": "ലേഖനം", "search_variants": "[\"ഖത്ന\", \"സുന്നത്ത് കല്യാണം\", \"ചെറുകിട\"]", "page_date": "2026-12-28", "seoTitle": "ഖത്ന: സുന്നത്ത് കല്യാണം", "updated": "2026-12-28", "date": "2026-12-28", "sub": "aradhana", "order": 72, "sources": []}
+{"title":"ഖത്ന: സുന്നത്ത് കല്യാണം","slug":"khatna","section":"വനിതകൾക്ക്","subsection":"സമകാലികം","type":"ലേഖനം","search_variants":"[\"ഖത്ന\", \"സുന്നത്ത് കല്യാണം\", \"ചെറുകിട\"]","page_date":"2026-12-28","seoTitle":"ഖത്ന: സുന്നത്ത് കല്യാണം","updated":"2026-12-28","date":"2026-12-28","sub":"aradhana","order":72,"sources":[],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

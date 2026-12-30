@@ -1,5 +1,5 @@
 ---
-{"title": "ഒരു കുരുവിയുടെ വിഷമം", "slug": "kuttikal-masjid", "section": "tarikh", "updated": "2026-12-29", "era": "seerah", "order": 98}
+{"title":"ഒരു കുരുവിയുടെ വിഷമം","slug":"kuttikal-masjid","section":"tarikh","updated":"2026-12-29","era":"seerah","order":98,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 മദീനയിലെ ഒരു വീട്. അനസിന്റെ വീട്.
 

@@ -343,17 +343,29 @@ function dedash(text, where) {
 }
 
 const pages = [];
+/* ---------- the publication gate ----------
+   An article reaches the site only when its own frontmatter says approved: true.
+   A draft lives in content/drafts/ and is never walked from here, so it has no
+   URL, no sitemap line and no feed item. A file that lands in a section without
+   that flag stops the build instead of being published, which also stops the
+   nightly redeploy: a failed build leaves the previous deployment live. */
+const UNAPPROVED = [];
 for (const s of SECTIONS) {
   const dir = path.join(ROOT, 'content', s.dir);
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
     const { meta, body } = parseFile(path.join(dir, f));
+    if (meta.approved !== true) { UNAPPROVED.push(`content/${s.dir}/${f}`); continue; }
     if (INTERNAL_SLUGS.has(meta.slug || f.replace(/\.md$/, ''))) continue;
     for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
       if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `${s.dir}/${meta.slug || f}:${k}`);
     }
     pages.push({ ...meta, body: stripDupTitle(dedash(body, `${s.dir}/${meta.slug || f}`), meta.title, `${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, file: path.join(dir, f), kind: 'article' });
   }
+}
+if (UNAPPROVED.length) {
+  throw new Error('Not approved for publication, so the build stops here:\n  ' + UNAPPROVED.join('\n  ') +
+    '\nAn article is published by approving it, not by being in the folder. Drafts belong in content/drafts/.');
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
 for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {

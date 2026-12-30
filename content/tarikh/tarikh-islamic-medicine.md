@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/islamic-medicine/", "title": "ഇസ്‌ലാമിക വൈദ്യശാസ്ത്രം: രണ്ട് വലിയ പേരുകളും ഒരു ചരിത്രവും", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"al-Rāzī\", \"Avicenna\"); ഖുർആൻ 26:80, 17:82", "slug": "tarikh-islamic-medicine", "seoTitle": "ഇസ്‌ലാമിക വൈദ്യശാസ്ത്രം: രണ്ട് വലിയ പേരുകളും ഒരു ചരിത്രവും", "updated": "2026-12-28", "era": "islamic", "order": 11}
+{"section":"താരീഖ്","path":"/tarikh/islamic-medicine/","title":"ഇസ്‌ലാമിക വൈദ്യശാസ്ത്രം: രണ്ട് വലിയ പേരുകളും ഒരു ചരിത്രവും","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"al-Rāzī\", \"Avicenna\"); ഖുർആൻ 26:80, 17:82","slug":"tarikh-islamic-medicine","seoTitle":"ഇസ്‌ലാമിക വൈദ്യശാസ്ത്രം: രണ്ട് വലിയ പേരുകളും ഒരു ചരിത്രവും","updated":"2026-12-28","era":"islamic","order":11,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ## ചുരുക്കത്തിൽ
 

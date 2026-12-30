@@ -1,5 +1,5 @@
 ---
-{"title": "മിസ്വാക്", "slug": "fiqh-miswak", "section": "ഫിഖ്ഹ്", "subsection": "ശുദ്ധി", "type": "ലഘു", "search_variants": "[\"മിസ്വാക്\", \"പല്ല്\", \"സിവാക്\"]", "page_date": "2026-12-28", "seoTitle": "മിസ്വാക്", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["സ്വഹീഹ് ബുഖാരി 887"], "order": 123}
+{"title":"മിസ്വാക്","slug":"fiqh-miswak","section":"ഫിഖ്ഹ്","subsection":"ശുദ്ധി","type":"ലഘു","search_variants":"[\"മിസ്വാക്\", \"പല്ല്\", \"സിവാക്\"]","page_date":"2026-12-28","seoTitle":"മിസ്വാക്","updated":"2026-12-28","date":"2026-12-28","sources":["സ്വഹീഹ് ബുഖാരി 887"],"order":123,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 
 **ചുരുക്കത്തിൽ**

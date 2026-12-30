@@ -1,5 +1,5 @@
 ---
-{"title": "മക്കളെ വളർത്തൽ", "slug": "makkal-valarthal", "desc": "കുട്ടികളെ ദീനിലും ജീവിതത്തിലും വളർത്തുന്നത് എങ്ങനെ.", "seoTitle": "മക്കളെ വളർത്തൽ", "order": 30, "sub": "vivaham", "updated": "2026-12-28", "sources": ["ഖുർആൻ 66:6"]}
+{"title":"മക്കളെ വളർത്തൽ","slug":"makkal-valarthal","desc":"കുട്ടികളെ ദീനിലും ജീവിതത്തിലും വളർത്തുന്നത് എങ്ങനെ.","seoTitle":"മക്കളെ വളർത്തൽ","order":30,"sub":"vivaham","updated":"2026-12-28","sources":["ഖുർആൻ 66:6"],"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ഒരു കുട്ടി മൂന്ന് വയസ്സിൽ ഒരു കാര്യം ചോദിക്കുന്നു.
 

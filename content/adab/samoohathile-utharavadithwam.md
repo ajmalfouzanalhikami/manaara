@@ -1,5 +1,5 @@
 ---
-{"section": "അദബും ഹൃദയം", "path": "/adab/samoohathile-utharavadithwam/", "title": "സമൂഹത്തിലെ ഉത്തരവാദിത്വം", "status": "പുതിയ പേജ്", "format": "ഭവന ഫോർമാറ്റ്", "cross_check": "ഖുർആൻ 3:104", "slug": "samoohathile-utharavadithwam", "seoTitle": "സമൂഹത്തിലെ ഉത്തരവാദിത്വം: എന്ത്, എങ്ങനെ | മനാറ", "updated": "2026-12-29", "desc": "ഒരു സമൂഹം നന്നാകുന്നത് ഓരോ വ്യക്തിയും തന്റെ ഭാഗം ചെയ്യുമ്പോഴാണ്. വചനം, ഉത്തരവാദിത്വത്തിന്റെ തലങ്ങൾ, എങ്ങനെ തുടങ്ങാം, അതിരുകൾ.", "related": ["ayalkkar", "maranaveettile-maryada", "sahapravarthakar"]}
+{"section":"അദബും ഹൃദയം","path":"/adab/samoohathile-utharavadithwam/","title":"സമൂഹത്തിലെ ഉത്തരവാദിത്വം","status":"പുതിയ പേജ്","format":"ഭവന ഫോർമാറ്റ്","cross_check":"ഖുർആൻ 3:104","slug":"samoohathile-utharavadithwam","seoTitle":"സമൂഹത്തിലെ ഉത്തരവാദിത്വം: എന്ത്, എങ്ങനെ | മനാറ","updated":"2026-12-29","desc":"ഒരു സമൂഹം നന്നാകുന്നത് ഓരോ വ്യക്തിയും തന്റെ ഭാഗം ചെയ്യുമ്പോഴാണ്. വചനം, ഉത്തരവാദിത്വത്തിന്റെ തലങ്ങൾ, എങ്ങനെ തുടങ്ങാം, അതിരുകൾ.","related":["ayalkkar","maranaveettile-maryada","sahapravarthakar"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 :::answer
 ഒരു സമൂഹം നന്നാകുന്നത് ഓരോ വ്യക്തിയും തന്റെ ഭാഗം ചെയ്യുമ്പോഴാണ്; "എന്റെ കാര്യമല്ല" എന്ന് പറയുന്നതാണ് ആദ്യത്തെ വീഴ്ച. ഉത്തരവാദിത്വം മറ്റുള്ളവരെ നിയന്ത്രിക്കലല്ല; അവരെ സഹായിക്കലാണ്. വ്യത്യസ്ത അഭിപ്രായങ്ങളെ മാനിക്കുക എന്നതും അതിൽ പെടും.

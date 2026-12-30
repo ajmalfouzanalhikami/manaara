@@ -1,5 +1,5 @@
 ---
-{"title": "ഞാൻ ഇവിടെ എന്തിനാണ്?", "slug": "njan-ivide-enthinanu", "section": "chintadharakal", "seoTitle": "ഞാൻ ഇവിടെ എന്തിനാണ്?", "updated": "2026-12-29", "date": "2026-12-29", "sources": ["ഖുർആൻ 52:35", "ഖുർആൻ 51:56"]}
+{"title":"ഞാൻ ഇവിടെ എന്തിനാണ്?","slug":"njan-ivide-enthinanu","section":"chintadharakal","seoTitle":"ഞാൻ ഇവിടെ എന്തിനാണ്?","updated":"2026-12-29","date":"2026-12-29","sources":["ഖുർആൻ 52:35","ഖുർആൻ 51:56"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 ഒരു ചോദ്യമുണ്ട്. ഏറ്റവും പഴയ ചോദ്യം.
 

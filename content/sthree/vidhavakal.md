@@ -1,5 +1,5 @@
 ---
-{"title": "വിധവകളുടെ അവകാശങ്ങൾ", "slug": "vidhavakal", "section": "വനിതകൾക്ക്", "subsection": "വിവാഹം", "type": "ലഘു", "search_variants": "[\"വിധവ\", \"അവകാശം\", \"സഹായം\"]", "page_date": "2026-12-28", "seoTitle": "വിധവകളുടെ അവകാശങ്ങൾ", "updated": "2026-12-28", "date": "2026-12-28", "sub": "vivaham", "order": 65}
+{"title":"വിധവകളുടെ അവകാശങ്ങൾ","slug":"vidhavakal","section":"വനിതകൾക്ക്","subsection":"വിവാഹം","type":"ലഘു","search_variants":"[\"വിധവ\", \"അവകാശം\", \"സഹായം\"]","page_date":"2026-12-28","seoTitle":"വിധവകളുടെ അവകാശങ്ങൾ","updated":"2026-12-28","date":"2026-12-28","sub":"vivaham","order":65,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

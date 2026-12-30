@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/arabic-grammar/", "title": "അറബി വ്യാകരണം: ഒരു ഭാഷയെ ക്രമപ്പെടുത്തിയ ശാസ്ത്രം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Sībawayh\"); ഖുർആൻ 12:2", "slug": "tarikh-arabic-grammar", "seoTitle": "അറബി വ്യാകരണം: ഒരു ഭാഷയെ ക്രമപ്പെടുത്തിയ ശാസ്ത്രം", "updated": "2026-12-28", "era": "islamic", "order": 12}
+{"section":"താരീഖ്","path":"/tarikh/arabic-grammar/","title":"അറബി വ്യാകരണം: ഒരു ഭാഷയെ ക്രമപ്പെടുത്തിയ ശാസ്ത്രം","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"Sībawayh\"); ഖുർആൻ 12:2","slug":"tarikh-arabic-grammar","seoTitle":"അറബി വ്യാകരണം: ഒരു ഭാഷയെ ക്രമപ്പെടുത്തിയ ശാസ്ത്രം","updated":"2026-12-28","era":"islamic","order":12,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ## ചുരുക്കത്തിൽ
 

@@ -1,5 +1,5 @@
 ---
-{"title": "മതത്തിൽ ബലാൽക്കാരമില്ല", "slug": "nirbandha-parivarthanam", "section": "samakalika", "updated": "2026-12-29", "sources": ["ഖുർആൻ 2:256"]}
+{"title":"മതത്തിൽ ബലാൽക്കാരമില്ല","slug":"nirbandha-parivarthanam","section":"samakalika","updated":"2026-12-29","sources":["ഖുർആൻ 2:256"],"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 ഒരു വാക്യം ഖുർആനിൽ ഉണ്ട്.
 

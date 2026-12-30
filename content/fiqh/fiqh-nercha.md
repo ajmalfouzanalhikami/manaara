@@ -1,5 +1,5 @@
 ---
-{"title": "നേർച്ച (നദ്ർ)", "slug": "fiqh-nercha", "section": "ഫിഖ്ഹ്", "subsection": "ഹജ്ജ്", "type": "ലഘു", "search_variants": "[\"നേർച്ച\", \"നദ്ർ\"]", "page_date": "2026-12-28", "seoTitle": "നേർച്ച (നദ്ർ)", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, നദ്ർ"], "order": 175}
+{"title":"നേർച്ച (നദ്ർ)","slug":"fiqh-nercha","section":"ഫിഖ്ഹ്","subsection":"ഹജ്ജ്","type":"ലഘു","search_variants":"[\"നേർച്ച\", \"നദ്ർ\"]","page_date":"2026-12-28","seoTitle":"നേർച്ച (നദ്ർ)","updated":"2026-12-28","date":"2026-12-28","sources":["ദുറർ അസ്സുന്നിയ്യ, ഫിഖ്ഹ് വിജ്ഞാനകോശം, നദ്ർ"],"order":175,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 

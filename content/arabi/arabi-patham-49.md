@@ -1,5 +1,5 @@
 ---
-{"title": "പാഠം 49: يَجِبُ عَلَى (വേണം)", "level": "book-2", "slug": "arabi-patham-49", "desc": "രണ്ടാം ഭാഗം, ഇരുപത്തിയാറാം പാഠം: يجب على أن, ആജ്ഞാരൂപം, മസ്ദർ.", "seoTitle": "പാഠം 49: يَجِبُ عَلَى (വേണം)", "order": 49, "updated": "2026-12-29", "part": "course", "volume": 2, "lesson": 26, "total": 31}
+{"title":"പാഠം 49: يَجِبُ عَلَى (വേണം)","level":"book-2","slug":"arabi-patham-49","desc":"രണ്ടാം ഭാഗം, ഇരുപത്തിയാറാം പാഠം: يجب على أن, ആജ്ഞാരൂപം, മസ്ദർ.","seoTitle":"പാഠം 49: يَجِبُ عَلَى (വേണം)","order":49,"updated":"2026-12-29","part":"course","volume":2,"lesson":26,"total":31,"approved":true,"approvedAt":"2026-12-29","review":"pending"}
 ---
 
 # പാഠം 49: يَجِبُ عَلَى (വേണം)

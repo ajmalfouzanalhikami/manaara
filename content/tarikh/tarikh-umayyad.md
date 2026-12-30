@@ -1,5 +1,5 @@
 ---
-{"section": "താരീഖ്", "path": "/tarikh/umayyad/", "title": "ഉമവി യുഗം: ഒരു സാമ്രാജ്യത്തിന്റെ ആദ്യ രാജവംശം", "status": "പുതിയ പേജ് (താരീഖ് വിഭാഗം)", "cross_check": "ബ്രിട്ടാനിക്ക (\"Umayyad dynasty\"); ഖുർആൻ 4:59", "slug": "tarikh-umayyad", "seoTitle": "ഉമവി യുഗം: ഒരു സാമ്രാജ്യത്തിന്റെ ആദ്യ രാജവംശം", "updated": "2026-12-28", "era": "islamic", "order": 7}
+{"section":"താരീഖ്","path":"/tarikh/umayyad/","title":"ഉമവി യുഗം: ഒരു സാമ്രാജ്യത്തിന്റെ ആദ്യ രാജവംശം","status":"പുതിയ പേജ് (താരീഖ് വിഭാഗം)","cross_check":"ബ്രിട്ടാനിക്ക (\"Umayyad dynasty\"); ഖുർആൻ 4:59","slug":"tarikh-umayyad","seoTitle":"ഉമവി യുഗം: ഒരു സാമ്രാജ്യത്തിന്റെ ആദ്യ രാജവംശം","updated":"2026-12-28","era":"islamic","order":7,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 ## ചുരുക്കത്തിൽ
 

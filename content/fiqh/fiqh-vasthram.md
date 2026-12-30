@@ -1,5 +1,5 @@
 ---
-{"title": "വസ്ത്രത്തിന്റെ വിധികൾ", "slug": "fiqh-vasthram", "section": "ഫിഖ്ഹ്", "subsection": "വസ്ത്രം", "type": "ലഘു", "search_variants": "[\"വസ്ത്രം\", \"മറ\", \"അവറ\"]", "page_date": "2026-12-28", "seoTitle": "വസ്ത്രത്തിന്റെ വിധികൾ", "updated": "2026-12-28", "date": "2026-12-28", "sources": ["ഖുർആൻ: അൽ-അഅ്റാഫ് 7:26; അന്നൂർ 24:30-31"], "order": 172}
+{"title":"വസ്ത്രത്തിന്റെ വിധികൾ","slug":"fiqh-vasthram","section":"ഫിഖ്ഹ്","subsection":"വസ്ത്രം","type":"ലഘു","search_variants":"[\"വസ്ത്രം\", \"മറ\", \"അവറ\"]","page_date":"2026-12-28","seoTitle":"വസ്ത്രത്തിന്റെ വിധികൾ","updated":"2026-12-28","date":"2026-12-28","sources":["ഖുർആൻ: അൽ-അഅ്റാഫ് 7:26; അന്നൂർ 24:30-31"],"order":172,"approved":true,"approvedAt":"2026-12-28","review":"pending"}
 ---
 **ചുരുക്കത്തിൽ**
 
