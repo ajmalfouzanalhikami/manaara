@@ -59,6 +59,9 @@ jobs:
         env:
           BASE_PATH: ''
           SITE_URL: 'https://manaara-drafts.pages.dev'
+      - name: Every Function must parse
+        run: node --experimental-vm-modules drafts-host/check-syntax.mjs
+
       - name: The review copy must have been produced, with its gate
         run: |
           set -euo pipefail

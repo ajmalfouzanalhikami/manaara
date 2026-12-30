@@ -61,5 +61,5 @@ export async function onRequestPost({ request, env }) {
     } catch { deployed = false; }
   }
 
-  return json(200, { deployed, { approved: true, path: livePath, replaced: Boolean(live), by: who.email, approvedHash: approved.meta.approvedHash });
+  return json(200, { approved: true, deployed, path: livePath, replaced: Boolean(live), by: who.email, approvedHash: approved.meta.approvedHash });
 }
