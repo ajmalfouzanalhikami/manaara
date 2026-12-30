@@ -1,0 +1,42 @@
+name: Gate probe
+
+# A throwaway project whose only job is to prove that the gate's Functions run
+# in the place they will be deployed, and that they refuse what they should.
+# Nothing here touches the real drafts host.
+on:
+  push:
+    paths:
+      - 'drafts-host/probe/**'
+      - 'drafts-host/make-probe.mjs'
+      - '.github/workflows/gate-probe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Make sure the probe project exists
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 39fff6162d570f2796564d4a4aeae63a
+        run: |
+          set -euo pipefail
+          if npx --yes wrangler@3 pages project list | grep -q 'manaara-gate-probe'; then
+            echo "probe project already exists"
+          else
+            npx --yes wrangler@3 pages project create manaara-gate-probe --production-branch main
+          fi
+      - name: Deploy the probe
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
+          accountId: 39fff6162d570f2796564d4a4aeae63a
+          workingDirectory: drafts-host/probe
+          command: pages deploy . --project-name manaara-gate-probe --branch main
