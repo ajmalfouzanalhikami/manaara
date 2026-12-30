@@ -22,7 +22,10 @@
    row, a row naming a brief the index does not declare, an unseen row and a
    wrong row are all faults. Pages already carrying unowned references are
    grandfathered in data/refs-provenance-baseline.json, so the class cannot grow
-   and shrinks as rows are added. REFS_PROV_BASELINE_WRITE=1 rewrites it. */
+   and shrinks as rows are added. The baseline is only ever changed by a
+   hand-written commit that says which ids it adds and why; there is no
+   environment variable that rewrites it, because a one-line switch that
+   grandfathers everything is the hole under the whole gate. */
 import fs from 'node:fs';
 
 export function refsLinesOf(body) {
@@ -112,9 +115,6 @@ export function checkProvenance(pagesIn, provenancePath, briefsPath, baselinePat
     }
   }
   for (const v of violations) { v.id = `${v.id}::${v.code}`; seen.add(v.id); }
-  if (process.env.REFS_PROV_BASELINE_WRITE) {
-    fs.writeFileSync(baselinePath, JSON.stringify([...new Set(violations.map((v) => v.id))].sort(), null, 1) + '\n');
-  }
   const fresh = violations.filter((v) => !baseSet.has(v.id));
   return { pages, refs, violations, fresh, baselineCount: baseSet.size, stale: [...baseSet].filter((id) => !seen.has(id)).length };
 }

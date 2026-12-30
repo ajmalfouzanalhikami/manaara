@@ -20,9 +20,13 @@ Checks per page:
   - no verse in the refs that the body never uses, and no verse used in the
     body that the refs omit  (the defect that makes a page look sourced)
   - no സലഫി, no ﷺ ligature in the title, seoTitle, desc or description (body not policed)
-Exit code 1 if any page fails.
+  - the site's own fence guard (tools/fence-guard.mjs, the one the build refuses
+    on) reports nothing the baseline does not already record. It is run through
+    tools/guard-cli.mjs rather than reimplemented, so this checker and the build
+    cannot disagree: a page that passes here must also pass there.
+Exit code 1 if any page fails, or if the guard cannot be run at all.
 """
-import json, os, re, sys
+import json, os, re, shutil, subprocess, sys
 
 def load():
     for root in ('.', '/workspace/manaara-repo'):
@@ -240,6 +244,36 @@ def check(p):
             errs.append(f'body uses {a}:{b} but the refs omit it')
     return errs
 
+def guard_codes(targets):
+    """Run the site's fence guard and map path -> its fresh violation codes.
+
+    The guard is the authority: it is what the build refuses on. Running it
+    rather than copying its rules is the only way the two cannot drift apart.
+    A guard that cannot run returns an error for every page, because silence
+    from the publisher's own check is not a pass.
+    """
+    if not shutil.which('node'):
+        return {}, ['the site fence guard could not be run: node is not available']
+    if not os.path.exists('tools/guard-cli.mjs'):
+        return {}, ['the site fence guard could not be run: tools/guard-cli.mjs is missing (run from the repo root)']
+    try:
+        r = subprocess.run(['node', 'tools/guard-cli.mjs'] + targets,
+                           capture_output=True, text=True, timeout=300)
+    except Exception as e:                                    # noqa: BLE001
+        return {}, [f'the site fence guard could not be run: {e}']
+    out = (r.stdout or '') + (r.stderr or '')
+    codes, current = {}, None
+    for line in out.splitlines():
+        if line.startswith('GUARD FAIL '):
+            current = os.path.normpath(line[len('GUARD FAIL '):].strip())
+            codes.setdefault(current, [])
+        elif line.strip().startswith('- ') and current:
+            codes[current].append(line.strip()[2:])
+    if r.returncode != 0 and not codes:
+        return {}, ['the site fence guard failed without naming a page: ' + out.strip()[:300]]
+    return codes, []
+
+
 targets = []
 for t in sys.argv[1:]:
     if os.path.isdir(t):
@@ -250,9 +284,10 @@ for t in sys.argv[1:]:
 if not targets:
     sys.exit('nothing to check: pass a .md file or a folder')
 
+guard_map, guard_err = guard_codes(targets)
 bad = 0
 for p in targets:
-    errs = check(p)
+    errs = check(p) + guard_map.get(os.path.normpath(p), []) + guard_err
     if errs:
         bad += 1
         print('FAIL ' + p)

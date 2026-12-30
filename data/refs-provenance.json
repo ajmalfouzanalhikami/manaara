@@ -579,6 +579,988 @@
     "brief": "brief-tarikh-series.md",
     "status": "confirmed"
    }
+  ],
+  "aqeeda/nifaq": [
+   {
+    "ref": "ഖുർആൻ അത്തൗബ 9:67",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:145",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:142",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:9",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:18",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി: 34; സ്വഹീഹു മുസ്‌ലിം: 58 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുത്താലിഥ്, അൽ-ഫസ്‌ലുറാബിഅ്: അന്നിഫാഖ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹു മുസ്‌ലിം: 132 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുത്താലിഥ്, അൽ-ഫസ്‌ലുറാബിഅ്: അന്നിഫാഖ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുത്താലിഥ്, അൽ-ഫസ്‌ലുറാബിഅ്: അന്നിഫാഖ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "ഇബ്നു തൈമിയ്യ, മജ്മൂഉൽ ഫതാവ (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുത്താലിഥ്, അൽ-ഫസ്‌ലുറാബിഅ്: അന്നിഫാഖ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/jahiliyya-fisq-dalal-ridda": [
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:50",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-കഹ്ഫ് 18:50",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അസ്-സജദ 32:20",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അന്നൂർ 24:4",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:197",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ഇസ്റാഅ് 17:15",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:136",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:116",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അശ്-ശുഅറാഅ് 26:20",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:21",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:217",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹു മുസ്‌ലിം: 82 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുത്താലിഥ്, അൽ-ഫസ്‌ലുൽഖാമിസ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി: 3017, 6922 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുത്താലിഥ്, അൽ-ഫസ്‌ലുൽഖാമിസ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുത്താലിഥ്, അൽ-ഫസ്‌ലുൽഖാമിസ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/bidah": [
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:3",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ്, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി: 2697 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുൽഅവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹു മുസ്‌ലിം: 1718 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുൽഅവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "സുന്നൻ അബൂ ദാവൂദ്: 4607; ജാമിഉ തിർമിദി: 2676 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുൽഅവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ഇബ്നു രജബ്, ശർഹുൽ അർബഈൻ (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുൽഅവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുൽഅവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "വിശദീകരണത്തിന്: അൽ-ഇഅ്തിസ്വാം; കിതാബുത്തൗഹീദ്; ഫത്ഹുൽ മജീദ് (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുൽഅവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/bidath-engane-kadannu": [
+   {
+    "ref": "ഖുർആൻ അൽ-അൻആം 6:153",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ഖസസ്വ 28:50",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ജാഥിയ 45:23",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:170",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-അഅ്റാഫ് 7:138",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സുന്നൻ അബൂ ദാവൂദ്: 4607; ജാമിഉ തിർമിദി: 2676 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ജാമിഉ തിർമിദി: 2180 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി: 100; സ്വഹീഹു മുസ്‌ലിം: 2673 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ഇബ്നു തൈമിയ്യ, മജ്മൂഉൽ ഫതാവ (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/bidathukaril-nilapad": [
+   {
+    "ref": "ഖുർആൻ അന്നൂർ 24:63",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:104",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി: ഉമ്മുൽ ദർദാഇൽ നിന്നുള്ള റിവായത്ത്; അബൂ മൂസൽ അശ്അരിയും അബ്ദുല്ലാഹ് ബിൻ മസ്ഊദും (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ഇമാം മാലിക്, ഇഹ്‌റാമിന്റെ സ്ഥലത്തെക്കുറിച്ചുള്ള ഉത്തരം (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "അശ്-ശാത്വിബി, അൽ-ഇഅ്തിസ്വാം; ഇബ്നു തൈമിയ്യ, ഇഖ്തിദാഉസ്സിറാത്വിൽ മുസ്തഖീം; തുർത്വൂശി, അൽ-ഹവാദിഥ് വൽ ബിദഅ്; അബൂ ശാമ, അൽ-ബാഇഥ് (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "അലി മഹ്‌ഫൂള്, അൽ-ഇബ്ദാഅ് ഫീ മദ്വാറിൽ ഇബ്തിദാഅ്; അശ്-ശുഖൈരി, അസ്സുനൻ വൽ മുബ്തദആത്; ഇബ്നു ബാസ്, രിസാലത്തുത്തഹ്ദീർ (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/innathe-bidathukal": [
+   {
+    "ref": "ഖുർആൻ അൽ-ഹദീദ് 57:27",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:103",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹു മുസ്‌ലിം: 867 (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുറാബിഅ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ഇബ്നു തൈമിയ്യ, ഇഖ്തിദാഉസ്സിറാത്വിൽ മുസ്തഖീം (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുറാബിഅ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുസ്സാദിസ്, അൽ-ഫസ്‌ലുറാബിഅ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/kairekhayum-kappikkopayum": [
+   {
+    "ref": "ഖുർആൻ അൻ-നംൽ 27:65",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ ലുഖ്മാൻ 31:34",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹു മുസ്‌ലിം: കാഹിന്റെ അടുത്ത് ചെന്ന് ചോദിക്കുന്നവനെക്കുറിച്ചുള്ള ഹദീസ് (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുൽ അവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ഇബ്നു തൈമിയ്യ, മജ്മൂഉൽ ഫതാവ (അൽ-ഫുർഖാൻ ബൈന ഔലിയാഇർറഹ്മാൻ വ ഔലിയാഇശ്ശൈത്വാൻ) (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുൽ അവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുൽ അവ്വൽ)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/mantravadavum-bhaviparayalum": [
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:102",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ഹിജ്ർ 15:18",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി, സ്വഹീഹു മുസ്‌ലിം: നഷ്ടപ്പെടുത്തുന്ന ഏഴ് കാര്യങ്ങളെക്കുറിച്ചുള്ള ഹദീസ് (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "അഹ്‌മദ്: കാഹിനന്റെ അടുത്ത് ചെന്ന് സത്യമാക്കുന്നവനെക്കുറിച്ചുള്ള ഹദീസ് (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ഇബ്നു തൈമിയ്യ, മജ്മൂഉൽ ഫതാവ (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുത്ഥാനി)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/qabarukalum-makhamukalum": [
+   {
+    "ref": "ഖുർആൻ അൽ-ഹജ്ജ് 22:11",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-കഹ്ഫ് 18:110",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി: ഇബ്നു അബ്ബാസിൽ നിന്ന്, ദീനിൽ അതിരുകടക്കുന്നതിനെതിരെയുള്ള ഹദീസ്; ആയിഷയിൽ നിന്ന്, ഖബറുകളെ ആരാധനാലയമാക്കിയവരെക്കുറിച്ചുള്ള ഹദീസ് (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹു മുസ്‌ലിം: അബുൽ ഹയ്യാജിൽ നിന്ന്, ഉയർന്ന ഖബർ നിരപ്പാക്കാനുള്ള നിർദേശം; ജാബിറിൽ നിന്ന്, ഖബറിന് മേൽ കെട്ടിടം, കുമ്മായം, അതിൽ ഇരിക്കൽ; ജുന്ദബിൽ നിന്ന്, ഖബറുകളെ മസ്ജിദാക്കരുതെന്ന വിലക്ക്; ഫുദ്വാല ബിൻ ഉബൈദ് ഖബർ നിരപ്പാക്കിയത് (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ഇബ്നുൽ ഖയ്യിം: ഖബറുകളുടെ കാര്യത്തിൽ സുന്നത്തും ഇന്നത്തെ ആളുകളുടെ നടപടിയും തമ്മിലുള്ള വൈരുദ്ധ്യം (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുത്ഥാലിഥ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/prathimakalum-smarakangalum": [
+   {
+    "ref": "ഖുർആൻ നൂഹ് 71:23",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ ഇബ്രാഹീം 14:35",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹുൽ ബുഖാരി: നൂഹിന്റെ ജനതയിൽ പ്രതിമകൾ നാട്ടിയതിന്റെ തുടക്കം; ചിത്രം വരയ്ക്കുന്നവരെക്കുറിച്ചുള്ള ശാപം; ചിത്രമുള്ള വീട്ടിൽ മലക്കുകൾ കയറില്ല എന്നത് (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുറാബിഅ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "സ്വഹീഹു മുസ്‌ലിം: ചിത്രം വരയ്ക്കുന്നവർ ഖിയാമത്തിൽ ഏറ്റവും കഠിനമായി ശിക്ഷിക്കപ്പെടുന്നവർ; ചിത്രങ്ങൾ മായ്ക്കാനുള്ള നിർദേശം (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുറാബിഅ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഫൗസാൻ പുസ്തകത്തിലെ ഫുട്നോട്ട് നൽകുന്ന ഹദീസ് നമ്പർ (ഈ പതിപ്പ്)",
+     "basis": "cited-in-book",
+     "note": "ഹദീസ് കോർപ്പസ് സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിന്റെ പേജിൽ കണ്ട ഫുട്നോട്ട് പ്രകാരമാണ് ഈ ഹദീസ് ഇവിടെ ചേർത്തിരിക്കുന്നത്."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുറാബിഅ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
+  ],
+  "aqeeda/deenine-paribhasikkal": [
+   {
+    "ref": "ഖുർആൻ അത്തൗബ 9:65",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അത്തൗബ 9:66",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:14",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (data/quran-full.json)",
+     "basis": "original-opened",
+     "note": "ആയത്ത് നേരിട്ട് ഒത്തുനോക്കി: data/quran-full.json."
+    }
+   },
+   {
+    "ref": "ഇബ്നു ഉമറിൽ നിന്നുള്ള ഹദീസ്: തബൂക്കിന്റെ യാത്രയിൽ ഒരാൾ പറഞ്ഞ വാക്കുകളും ആയത്ത് ഇറങ്ങിയതും (ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചത്, അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുൽഖാമിസ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "cited-in-book",
+     "note": "ഈ കൃതി സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; ഫൗസാൻ പുസ്തകത്തിൽ ഉദ്ധരിച്ചതിൽ നിന്നാണ് ഈ പരാമർശം എടുത്തത്, പേജ് നമ്പർ നൽകിയിട്ടുമില്ല."
+    }
+   },
+   {
+    "ref": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ അൽ-ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (അൽ-ബാബുറാബിഅ്, അൽ-ഫസ്‌ലുൽഖാമിസ്)",
+    "brief": "brief-fawzan-aqeeda.md",
+    "status": "confirmed",
+    "verification": {
+     "desk": "aqeeda desk (Fawzan book, desk 2)",
+     "date": "2026-12-30",
+     "edition": "ശൈഖ് സ്വാലിഹ് ബിൻ ഫൗസാൻ, അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ (desk 2 പുസ്തക PDF)",
+     "basis": "original-opened",
+     "note": "പുസ്തകത്തിന്റെ പേജ് നേരിട്ട് വായിച്ചു."
+    }
+   }
   ]
  }
 }
