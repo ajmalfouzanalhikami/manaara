@@ -104,4 +104,15 @@ export async function onRequestGet({ request }) {
 fs.writeFileSync(path.join(OUT, 'index.html'), '<!doctype html><meta charset="utf-8"><title>probe</title><p id="probe">this page is behind the gate</p>\n');
 fs.mkdirSync(path.join(OUT, 'protected'), { recursive: true });
 fs.writeFileSync(path.join(OUT, 'protected', 'index.html'), '<!doctype html><meta charset="utf-8"><title>probe protected</title><p>signed in</p>\n');
+
+/* The shapes a real article takes: a directory index, the file behind it, and
+   a plain asset. If the middleware runs in front of routes but not in front of
+   files, this is where a "closed" host leaks. */
+for (const dir of ['aqeeda/nifaq', 'drafts']) {
+  fs.mkdirSync(path.join(OUT, dir), { recursive: true });
+  fs.writeFileSync(path.join(OUT, dir, 'index.html'), `<!doctype html><meta charset="utf-8"><title>${dir}</title><p>ARTICLE BODY ${dir}</p>\n`);
+}
+fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
+fs.writeFileSync(path.join(OUT, 'assets', 'probe.txt'), 'PLAIN ASSET BODY\n');
+fs.writeFileSync(path.join(OUT, 'aqeeda', 'nifaq', 'plain.txt'), 'PLAIN FILE IN AN ARTICLE DIRECTORY\n');
 console.log('probe written to drafts-host/probe');

@@ -1,6 +1,6 @@
 /* POST /api/signin { password } — the only way in. */
 const PROBE_SECRET = "probe-session-secret-not-the-real-one";
-const PROBE_HASH = "pbkdf2$sha256$100000x10$sxwqD8c4/fIk+PShSfJlKQ==$hRzZFRSLQKASu8yrp5CxOZTqhaBct5Y5j9PxSIDkQIs=";
+const PROBE_HASH = "pbkdf2$sha256$100000x10$sNy/uosv1RXSuC922xKSaA==$RF5PxEt9nwL3gGKXkihLOKvH+AYF60oOxKEkXAUYF1k=";
 import { checkPassword, makeCookie, tooManyAttempts, clearAttempts } from '../../lib/session.mjs';
 
 const json = (status, body, headers = {}) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', ...headers } });
