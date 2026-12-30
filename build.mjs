@@ -9,7 +9,12 @@ import { guardFences } from './tools/fence-guard.mjs';
 import { checkProvenance } from './tools/refs-provenance.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const DIST = path.join(ROOT, 'dist');
+/* --drafts builds the review copy: the same site, the same templates, but with
+   content/drafts/ folded in and the output in dist-drafts/ for the drafts host.
+   It is the only mode that reads content/drafts/, so a draft has no URL, no
+   sitemap line and no feed item on the public site. */
+const DRAFT_MODE = process.argv.includes('--drafts');
+const DIST = path.join(ROOT, DRAFT_MODE ? 'dist-drafts' : 'dist');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.json'), 'utf8'));
 
 /* Every key a section carries must be one the build reads. "empty": true used to
@@ -366,6 +371,30 @@ for (const s of SECTIONS) {
 if (UNAPPROVED.length) {
   throw new Error('Not approved for publication, so the build stops here:\n  ' + UNAPPROVED.join('\n  ') +
     '\nAn article is published by approving it, not by being in the folder. Drafts belong in content/drafts/.');
+}
+/* ---------- drafts: only ever read in --drafts mode ---------- */
+if (DRAFT_MODE) {
+  const drafts = [];
+  for (const s of SECTIONS) {
+    const dir = path.join(ROOT, 'content', 'drafts', s.dir);
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md'))) {
+      const { meta, body } = parseFile(path.join(dir, f));
+      for (const k of ['title', 'seoTitle', 'desc', 'description', 'summary', 'kicker', 'reference', 'source']) {
+        if (typeof meta[k] === 'string') meta[k] = dedash(meta[k], `drafts/${s.dir}/${meta.slug || f}:${k}`);
+      }
+      drafts.push({ ...meta, body: stripDupTitle(dedash(body, `drafts/${s.dir}/${meta.slug || f}`), meta.title, `drafts/${s.dir}/${meta.slug || f}`), section: s.dir, srcFile: f, file: path.join(dir, f), kind: 'article', draft: true });
+    }
+  }
+  /* a draft of an article that is still published replaces it in the review copy,
+     so the reviewer sees the edit, not two versions of the same page */
+  const draftKeys = new Set(drafts.map((d) => `${d.section}/${d.slug || d.srcFile.replace(/\.md$/, '')}`));
+  for (let i = pages.length - 1; i >= 0; i--) {
+    const p = pages[i];
+    if (p.kind === 'article' && draftKeys.has(`${p.section}/${p.slug || p.srcFile.replace(/\.md$/, '')}`)) pages.splice(i, 1);
+  }
+  pages.push(...drafts);
+  console.log(`drafts: ${drafts.length} draft(s) folded in for the review copy`);
 }
 const pagesDir = path.join(ROOT, 'content', 'pages');
 for (const f of fs.readdirSync(pagesDir).filter((f) => f.endsWith('.md'))) {
