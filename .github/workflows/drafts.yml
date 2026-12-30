@@ -67,6 +67,22 @@ jobs:
 
       # The Functions run against these at request time; they are set on the
       # Pages project, not baked into the build.
+      # The Functions read these at request time. They are project secrets, not
+      # build inputs, and none of them is ever printed.
+      - name: Push the function secrets to the project
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 39fff6162d570f2796564d4a4aeae63a
+          DRAFTS_SESSION_SECRET: ${{ secrets.DRAFTS_SESSION_SECRET }}
+          DRAFTS_OWNER_EMAIL: ${{ secrets.DRAFTS_OWNER_EMAIL }}
+          DRAFTS_GITHUB_TOKEN: ${{ secrets.DRAFTS_GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          for k in DRAFTS_SESSION_SECRET DRAFTS_OWNER_EMAIL DRAFTS_GITHUB_TOKEN; do
+            printf '%s' "${!k}" | npx --yes wrangler@3 pages secret put "$k" --project-name ${{ steps.project.outputs.name }}
+            echo "set $k"
+          done
+
       - name: Deploy to the drafts project
         uses: cloudflare/wrangler-action@v3
         with:

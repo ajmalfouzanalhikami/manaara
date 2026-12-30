@@ -3,7 +3,7 @@
    Everything he did not touch, fences and citations included, is left exactly
    as the desk wrote it. */
 import { whoami } from '../../lib/session.mjs';
-import { getFile, putFile } from '../../lib/github.mjs';
+import { getFile, putFile, DEFAULT_REPO } from '../../lib/github.mjs';
 
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
@@ -38,10 +38,10 @@ export async function onRequestPost({ request, env }) {
   if (!/^[a-z0-9-]+$/.test(section) || !/^[a-z0-9-]+$/.test(slug)) return json(400, { error: 'bad section or slug' });
 
   const path = `content/drafts/${section}/${slug}.md`;
-  const file = await getFile(env.GITHUB_REPO, path, env.GITHUB_TOKEN);
+  const file = await getFile((env.GITHUB_REPO || DEFAULT_REPO), path, env.GITHUB_TOKEN);
   if (!file) return json(404, { error: 'no such draft' });
   let next;
   try { next = applyBlocks(file.text, blocks); } catch (e) { return json(400, { error: e.message }); }
-  await putFile(env.GITHUB_REPO, path, next, env.GITHUB_TOKEN, `draft: ${section}/${slug}, ${blocks.length} block(s) edited by ${who.email}`, file.sha);
+  await putFile((env.GITHUB_REPO || DEFAULT_REPO), path, next, env.GITHUB_TOKEN, `draft: ${section}/${slug}, ${blocks.length} block(s) edited by ${who.email}`, file.sha);
   return json(200, { saved: true, blocks: blocks.length, by: who.email });
 }

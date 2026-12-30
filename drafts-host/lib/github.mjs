@@ -2,6 +2,10 @@
    decides anything, it only moves bytes the caller has already checked. */
 const API = 'https://api.github.com';
 
+/* The repository is a constant, not a secret: a wrong value here would be
+   visible immediately and the alternative was another setting to forget. */
+export const DEFAULT_REPO = 'ajmalfouzanalhikami/manaara';
+
 function headers(token) {
   return { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json', 'user-agent': 'manaara-drafts', 'content-type': 'application/json' };
 }

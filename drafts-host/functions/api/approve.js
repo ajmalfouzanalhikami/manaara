@@ -3,7 +3,7 @@
    approved: true and the hash of the body being approved, then removes the
    draft. Nothing else on the host can write to content/. */
 import { whoami } from '../../lib/session.mjs';
-import { getFile, putFile, deleteFile } from '../../lib/github.mjs';
+import { getFile, putFile, deleteFile, DEFAULT_REPO } from '../../lib/github.mjs';
 import { parseArticle } from '../../lib/article.mjs';
 import { approveArticle } from '../../lib/article.mjs';
 import { checkPages } from '../../lib/fence-rules.mjs';
@@ -23,7 +23,7 @@ export async function onRequestPost({ request, env }) {
 
   const draftPath = `content/drafts/${section}/${slug}.md`;
   const livePath = `content/${section}/${slug}.md`;
-  const draft = await getFile(env.GITHUB_REPO, draftPath, env.GITHUB_TOKEN);
+  const draft = await getFile((env.GITHUB_REPO || DEFAULT_REPO), draftPath, env.GITHUB_TOKEN);
   if (!draft) return json(404, { error: 'no such draft' });
 
   /* Nothing but this endpoint sets approved: true, and it records who and when
@@ -45,9 +45,9 @@ export async function onRequestPost({ request, env }) {
     });
   }
   const approved = approveArticle(draft.text, new Date().toISOString(), who.email);
-  const live = await getFile(env.GITHUB_REPO, livePath, env.GITHUB_TOKEN);
-  await putFile(env.GITHUB_REPO, livePath, approved.text, env.GITHUB_TOKEN, `publish: ${section}/${slug} approved by ${who.email}`, live ? live.sha : undefined);
-  await deleteFile(env.GITHUB_REPO, draftPath, env.GITHUB_TOKEN, `publish: ${section}/${slug} moved out of drafts`, draft.sha);
+  const live = await getFile((env.GITHUB_REPO || DEFAULT_REPO), livePath, env.GITHUB_TOKEN);
+  await putFile((env.GITHUB_REPO || DEFAULT_REPO), livePath, approved.text, env.GITHUB_TOKEN, `publish: ${section}/${slug} approved by ${who.email}`, live ? live.sha : undefined);
+  await deleteFile((env.GITHUB_REPO || DEFAULT_REPO), draftPath, env.GITHUB_TOKEN, `publish: ${section}/${slug} moved out of drafts`, draft.sha);
 
   /* The public site rebuilds on the nightly, which would put four hours between
      his tap and any visible change. The deploy hook closes that gap: approval
