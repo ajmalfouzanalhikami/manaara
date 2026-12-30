@@ -94,6 +94,26 @@ write, for the approve commit). The repository name is a constant in
 The password passes through the agent's context once, between the vault and the
 hash, by the owner's explicit decision. Nothing else ever holds it.
 
+## When the Integrity run goes red
+
+`.github/workflows/integrity.yml` runs on every push to main and fails when a
+commit carries GitHub's web-flow signature (`committer GitHub
+<noreply@github.com>`), which means it was made in the browser while signed in
+as the owner rather than pushed by a desk.
+
+A red run means **a change reached the site without passing through anyone**.
+It is not a flaky check and it is not noise.
+
+- Read the commits it names, and compare them with what you or a desk actually
+  did in that window.
+- Tell the owner, in one line, naming the commits. He is the only person who
+  can say whether the commit was his.
+- **Never re-run it to make it green.** A green re-run on an unchanged commit
+  means the check lied, not that the change was fine.
+- If he says the commits were not his, the account has a session he does not
+  control, and the next step is branch protection on main — which needs his
+  sudo verification, so ask him to do it rather than asking for the code.
+
 ## Rules learned the hard way
 
 - Nothing is deployed until the thing that protects it is proven **in the
