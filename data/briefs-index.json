@@ -52,6 +52,10 @@
   "msg-a8-pack.md": {
    "article": 8,
    "held_by": "bukhari desk"
+  },
+  "brief-tarikh-series.md": {
+   "held_by": "encyclopedia desk (tarikh)",
+   "note": "the tarikh series brief: the batch that produced the six katha pages and the Umar page (site-manara-tarikh-final15.zip, commit 8bcfd70). Each row below names a source that batch actually wrote on the page; the brief is where that material came from."
   }
  }
 }

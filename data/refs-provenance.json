@@ -505,6 +505,80 @@
     },
     "note": "Quran text matched against the site's own quran data; the rest as printed in the book's footnotes, the cited works not opened."
    }
+  ],
+  "tarikh/katha-elephant": [
+   {
+    "ref": "ഇബ്നു ഹിഷാം, സീറത്ത്: അബ്റഹയുടെ മക്കയിലേക്കുള്ള പടയോട്ടം",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അല്‍-ഫീല്‍ 105:1-5",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/katha-first-believers": [
+   {
+    "ref": "ഇബ്നു ഹിഷാം, സീറത്ത്: ആദ്യം ഇസ്‌ലാം സ്വീകരിച്ചവർ",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/katha-halima": [
+   {
+    "ref": "ഇബ്നു ഹിഷാം, സീറത്ത്: ഹലീമ സഅ്ദിയയുടെ വീട്ടിലെ മുലകുടി",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/katha-hilf": [
+   {
+    "ref": "ഇബ്നു ഹിഷാം, സീറത്ത്: ഹിൽഫുൽ ഫുദൂൽ",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/katha-khadija-words": [
+   {
+    "ref": "ബുഖാരി 3 (പുസ്തകം 1: വഹ്യ്, ഹദീസ് 3)",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/katha-waraqa": [
+   {
+    "ref": "ബുഖാരി 3 (പുസ്തകം 1: വഹ്യ്, ഹദീസ് 3)",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/umar-ibn-al-khattab": [
+   {
+    "ref": "ബുഖാരി 3689 (പുസ്തകം 62, ഹദീസ് 39): മുഹദ്ദത്ത് ഹദീസ്",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഇബ്നു ഹിഷാം, സീറത്ത് റസൂലുല്ലാഹ് (ഗിയോം പരിഭാഷ)",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "അൽ-ത്വബരി, താരീഖ്: ഉമറിന്റെ ഖിലാഫത്ത്",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഇബ്നു സഅ്‌ദ്, ത്വബഖാത്",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ബുഖാരി 3700 (പുസ്തകം 62, ഹദീസ് 50): ഉമറിന്റെ ശേഷമുള്ള ബൈഅത്ത്, ആറംഗ സമിതി, ഉസ്മാന്റെ തിരഞ്ഞെടുപ്പ്; ഇതിൽ ഉമറിന്റെ വധവുമുണ്ട്",
+    "brief": "brief-tarikh-series.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
