@@ -7,8 +7,14 @@ name: Drafts host
 # it served ten unapproved chapters to anyone with the URL, and a push must not
 # bring it back: the host goes up when a person runs this, after the gate has
 # been proven on a probe, and not before.
+# Two ways in, both deliberate: the Run workflow button, and a commit that
+# touches .deploy-drafts whose first line says which target it means. A push
+# that does not touch that file deploys nothing.
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.deploy-drafts'
     inputs:
       target:
         description: 'preview = manaara-drafts-<commit>; stable = the real hostname'
@@ -34,7 +40,11 @@ jobs:
       - name: Decide the project name
         id: project
         run: |
-          if [ "${{ inputs.target }}" = "stable" ]; then
+          TARGET="${{ inputs.target }}"
+          if [ -z "$TARGET" ] && [ -f .deploy-drafts ]; then
+            TARGET="$(head -n1 .deploy-drafts | tr -d '[:space:]')"
+          fi
+          if [ "$TARGET" = "stable" ]; then
             echo "name=manaara-drafts" >> "$GITHUB_OUTPUT"
             echo "This run targets the stable hostname." >> "$GITHUB_STEP_SUMMARY"
           else
