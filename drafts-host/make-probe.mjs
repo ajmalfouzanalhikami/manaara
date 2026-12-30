@@ -29,6 +29,8 @@ copy('functions/_middleware.js', 'functions/_middleware.js', [
   ['if (!env.DRAFTS_SESSION_SECRET) {', 'if (!(env.DRAFTS_SESSION_SECRET || PROBE_SECRET)) {'],
   ['const session = await readCookie(request, env.DRAFTS_SESSION_SECRET);', 'const session = await readCookie(request, env.DRAFTS_SESSION_SECRET || PROBE_SECRET);'],
   ['import { readCookie }', `const PROBE_SECRET = ${JSON.stringify(PROBE_SECRET)};\nimport { readCookie }`],
+  ["const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/favicon.ico', '/robots.txt']);",
+   "const OPEN = new Set(['/signin', '/signin/', '/api/signin', '/api/debug', '/favicon.ico', '/robots.txt']);"],
 ]);
 copy('functions/signin.js', 'functions/signin.js');
 copy('functions/api/signin.js', 'functions/api/signin.js', [
@@ -37,8 +39,28 @@ copy('functions/api/signin.js', 'functions/api/signin.js', [
   ['import { checkPassword', `const PROBE_SECRET = ${JSON.stringify(PROBE_SECRET)};\nconst PROBE_HASH = ${JSON.stringify(PROBE_HASH)};\nimport { checkPassword`],
 ]);
 
+
+/* A read-only check of what the runtime actually offers, so a failure can be
+   named instead of guessed at. */
+fs.mkdirSync(path.join(OUT, 'functions', 'api'), { recursive: true });
+fs.writeFileSync(path.join(OUT, 'functions', 'api', 'debug.js'), `
+export async function onRequestGet() {
+  const out = {};
+  const step = async (name, fn) => { try { out[name] = await fn(); } catch (e) { out[name] = 'THREW: ' + (e && e.message); } };
+  await step('caches', () => typeof caches + '/' + typeof (caches && caches.default));
+  await step('cacheMatch', async () => String(await caches.default.match(new Request('https://rate-limit.internal/x'))));
+  await step('cachePut', async () => { await caches.default.put(new Request('https://rate-limit.internal/x'), new Response('1', { headers: { 'cache-control': 'max-age=3600' } })); return 'put ok'; });
+  await step('btoa', () => btoa(String.fromCharCode(...new Uint8Array(4))));
+  await step('pbkdf2-1000', async () => {
+    const key = await crypto.subtle.importKey('raw', new TextEncoder().encode('x'), 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: new Uint8Array(16), iterations: 1000 }, key, 256);
+    return 'bits ' + new Uint8Array(bits).length;
+  });
+  return new Response(JSON.stringify(out, null, 1), { headers: { 'content-type': 'application/json' } });
+}
+`);
+
 fs.writeFileSync(path.join(OUT, 'index.html'), '<!doctype html><meta charset="utf-8"><title>probe</title><p id="probe">this page is behind the gate</p>\n');
 fs.mkdirSync(path.join(OUT, 'protected'), { recursive: true });
 fs.writeFileSync(path.join(OUT, 'protected', 'index.html'), '<!doctype html><meta charset="utf-8"><title>probe protected</title><p>signed in</p>\n');
-fs.writeFileSync(path.join(OUT, 'PROBE-PASSWORD.txt'), PROBE_PASSWORD + '\n');
 console.log('probe written to drafts-host/probe');
