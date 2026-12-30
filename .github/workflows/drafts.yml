@@ -3,14 +3,11 @@ name: Drafts host
 # Builds the review copy and deploys it to the drafts Pages project. No GitHub
 # integration on the Cloudflare side: wrangler does the deploy, so nothing has
 # to be authorised in a popup and the token lives in a repo secret.
+# Nothing deploys on a push any more. The project was deleted on 30 Dec after
+# it served ten unapproved chapters to anyone with the URL, and a push must not
+# bring it back: the host goes up when a person runs this, after the gate has
+# been proven on a probe, and not before.
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'content/drafts/**'
-      - 'drafts-host/**'
-      - 'build.mjs'
-      - '.github/workflows/drafts.yml'
   workflow_dispatch:
 
 permissions:
