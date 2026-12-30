@@ -9,6 +9,12 @@ name: Drafts host
 # been proven on a probe, and not before.
 on:
   workflow_dispatch:
+    inputs:
+      target:
+        description: 'preview = manaara-drafts-<commit>; stable = the real hostname'
+        type: choice
+        options: [preview, stable]
+        default: preview
 
 permissions:
   contents: read
@@ -22,6 +28,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # A dispatch defaults to a name that carries the commit, so a stray run
+      # cannot put drafts on the hostname a link points at. The stable name is
+      # only ever reached by choosing it on purpose.
+      - name: Decide the project name
+        id: project
+        run: |
+          if [ "${{ inputs.target }}" = "stable" ]; then
+            echo "name=manaara-drafts" >> "$GITHUB_OUTPUT"
+            echo "This run targets the stable hostname." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "name=manaara-drafts-${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+            echo "This run targets manaara-drafts-${GITHUB_SHA::7}." >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -40,10 +59,10 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: 39fff6162d570f2796564d4a4aeae63a
         run: |
           set -euo pipefail
-          if npx --yes wrangler@3 pages project list | grep -q 'manaara-drafts'; then
+          if npx --yes wrangler@3 pages project list | grep -q '${{ steps.project.outputs.name }}'; then
             echo "project already exists"
           else
-            npx --yes wrangler@3 pages project create manaara-drafts --production-branch main
+            npx --yes wrangler@3 pages project create ${{ steps.project.outputs.name }} --production-branch main
           fi
 
       # The Functions run against these at request time; they are set on the
@@ -56,4 +75,4 @@ jobs:
           # The Functions are not being picked up in this deployment mode, so
           # the draft build is not published at all until that is fixed: a
           # closed page goes up instead of ten unapproved chapters.
-          command: pages deploy drafts-host/closed --project-name manaara-drafts --branch main
+          command: pages deploy drafts-host/closed --project-name ${{ steps.project.outputs.name }} --branch main
