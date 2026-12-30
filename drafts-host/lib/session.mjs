@@ -5,12 +5,15 @@
    WASM; PBKDF2 is what WebCrypto gives us, and the throttle below is the rest
    of the answer. The cookie is signed with HMAC-SHA256 and lives a month. */
 
-/* 100,000 is the platform's ceiling, not a preference: Cloudflare's WebCrypto
-   refuses any PBKDF2 count above it ("iteration counts above 100000 are not
-   supported"), which I found by deploying a probe rather than by reading the
-   docs. So the KDF is as slow as this runtime allows, and the throttle in
-   front of it is what makes guessing hopeless. */
+/* Cloudflare refuses any single PBKDF2 call above 100,000 iterations, so one
+   call cannot be made slow enough. The work is stacked instead: the output of
+   each round is the input of the next, ten rounds deep, which is a million
+   iterations of PBKDF2 for one password check. It costs about a fifth of a
+   second on the one sign-in he does a month, and it puts an offline attack on
+   a leaked hash back out of reach. Found by measuring on a deployed probe, not
+   by reading documentation. */
 const ITER = 100000;
+const ROUNDS = 10;
 const COOKIE = 'drafts_session';
 const MAX_AGE = 60 * 60 * 24 * 30;
 
@@ -21,14 +24,23 @@ const unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 export function parseHash(stored) {
   const [scheme, alg, iter, salt, hash] = String(stored || '').split('$');
   if (scheme !== 'pbkdf2' || alg !== 'sha256' || !iter || !salt || !hash) return null;
-  return { iter: Number(iter), salt: unb64(salt), hash: unb64(hash) };
+  const [count, rounds] = String(iter).split('x');
+  const n = Number(count);
+  const r = rounds === undefined ? 1 : Number(rounds);
+  if (!Number.isFinite(n) || n <= 0 || !Number.isFinite(r) || r <= 0) return null;
+  return { iter: n, rounds: r, salt: unb64(salt), hash: unb64(hash) };
 }
 
-export async function hashPassword(password, saltBytes, iter = ITER) {
+export async function hashPassword(password, saltBytes, iter = ITER, rounds = ROUNDS) {
   const salt = saltBytes || crypto.getRandomValues(new Uint8Array(16));
-  const key = await crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits']);
-  const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: iter }, key, 256);
-  return `pbkdf2$sha256$${iter}$${b64(salt)}$${b64(bits)}`;
+  let material = enc.encode(password);
+  for (let r = 0; r < rounds; r += 1) {
+    const key = await crypto.subtle.importKey('raw', material, 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: iter }, key, 256);
+    material = new Uint8Array(bits);
+  }
+  const label = rounds === 1 ? `${iter}` : `${iter}x${rounds}`;
+  return `pbkdf2$sha256$${label}$${b64(salt)}$${b64(material)}`;
 }
 
 /* A constant-time compare, because a byte-by-byte one leaks how much of the
@@ -43,7 +55,7 @@ function equal(a, b) {
 export async function checkPassword(password, stored) {
   const parsed = parseHash(stored);
   if (!parsed) return false;
-  const candidate = await hashPassword(password, parsed.salt, parsed.iter);
+  const candidate = await hashPassword(password, parsed.salt, parsed.iter, parsed.rounds);
   return equal(unb64(candidate.split('$')[4]), parsed.hash);
 }
 

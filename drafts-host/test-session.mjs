@@ -6,11 +6,12 @@ const ok = (name, cond) => { if (cond) { pass++; console.log('ok   ', name); } e
 
 const secret = 'test-secret-not-the-real-one';
 const hash = await hashPassword('correct horse battery staple');
-ok('hash has the documented shape', /^pbkdf2\$sha256\$100000\$[^$]+\$[^$]+$/.test(hash));
+ok('hash has the documented shape', /^pbkdf2\$sha256\$100000x10\$[^$]+\$[^$]+$/.test(hash));
 ok('the password verifies', await checkPassword('correct horse battery staple', hash));
 ok('a wrong password does not', !(await checkPassword('correct horse battery stapl', hash)));
 ok('an empty password does not', !(await checkPassword('', hash)));
 ok('a malformed stored hash fails closed', !(await checkPassword('x', 'garbage')));
+ok('a one-round hash of the same password does not verify against a ten-round one', !(await checkPassword('correct horse battery staple', hash.replace('100000x10','100000'))))
 ok('two hashes of the same password differ (salt)', (await hashPassword('same')) !== (await hashPassword('same')));
 
 const setCookie = await makeCookie(secret);
