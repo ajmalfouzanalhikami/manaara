@@ -1,12 +1,12 @@
 /* GET /api/draft?section=&slug=  the draft as it stands, for the editor. */
-import { requireAccess } from '../../lib/access.mjs';
+import { whoami } from '../../lib/session.mjs';
 import { getFile } from '../../lib/github.mjs';
 import { parseArticle } from '../../lib/article.mjs';
 
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
 export async function onRequestGet({ request, env }) {
-  const who = await requireAccess(request, env);
+  const who = await whoami(request, env);
   if (!who.ok) return json(403, { error: 'not authorised', reason: who.reason });
   const url = new URL(request.url);
   const section = url.searchParams.get('section');

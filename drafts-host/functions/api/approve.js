@@ -2,7 +2,7 @@
    The one action that publishes: it writes the draft into content/ with
    approved: true and the hash of the body being approved, then removes the
    draft. Nothing else on the host can write to content/. */
-import { requireAccess } from '../../lib/access.mjs';
+import { whoami } from '../../lib/session.mjs';
 import { getFile, putFile, deleteFile } from '../../lib/github.mjs';
 import { parseArticle } from '../../lib/article.mjs';
 import path from 'node:path';
@@ -12,7 +12,7 @@ import { guardFences } from '../../../tools/fence-guard.mjs';
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
 export async function onRequestPost({ request, env }) {
-  const who = await requireAccess(request, env);
+  const who = await whoami(request, env);
   if (!who.ok) return json(403, { error: 'not authorised', reason: who.reason });
 
   let payload;

@@ -2,7 +2,7 @@
    Writes back only the blocks he changed, each into the lines it came from.
    Everything he did not touch, fences and citations included, is left exactly
    as the desk wrote it. */
-import { requireAccess } from '../../lib/access.mjs';
+import { whoami } from '../../lib/session.mjs';
 import { getFile, putFile } from '../../lib/github.mjs';
 
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
@@ -29,7 +29,7 @@ export function applyBlocks(fileText, blocks) {
 }
 
 export async function onRequestPost({ request, env }) {
-  const who = await requireAccess(request, env);
+  const who = await whoami(request, env);
   if (!who.ok) return json(403, { error: 'not authorised', reason: who.reason });
   let payload;
   try { payload = await request.json(); } catch { return json(400, { error: 'body must be JSON' }); }

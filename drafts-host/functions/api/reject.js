@@ -2,14 +2,14 @@
    The counterpart to approve: it keeps the draft a draft, records why it was
    refused, and commits that so the desk can read the reason in the file
    itself. It publishes nothing and deletes nothing. */
-import { requireAccess } from '../../lib/access.mjs';
+import { whoami } from '../../lib/session.mjs';
 import { getFile, putFile } from '../../lib/github.mjs';
 import { parseArticle, rejectArticle } from '../../lib/article.mjs';
 
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 
 export async function onRequestPost({ request, env }) {
-  const who = await requireAccess(request, env);
+  const who = await whoami(request, env);
   if (!who.ok) return json(403, { error: 'not authorised', reason: who.reason });
 
   let payload;

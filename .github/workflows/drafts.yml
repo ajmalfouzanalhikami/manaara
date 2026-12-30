@@ -35,6 +35,8 @@ jobs:
           SITE_URL: 'https://manaara-drafts.pages.dev'
       - name: The review copy must have been produced
         run: test -s dist-drafts/index.html
+      # The Functions run against these at request time; they are set on the
+      # Pages project, not baked into the build.
       - name: Deploy to the drafts project
         uses: cloudflare/wrangler-action@v3
         with:
