@@ -61,6 +61,25 @@
    "held_by": "aqeeda desk (Fawzan book, desk 2)",
    "note": "ഫൗസാൻ രചിച്ച അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ എന്ന കൃതി മലയാളത്തിലേക്ക് പരിഭാഷപ്പെടുത്തിയ ഡെസ്ക്. ഓരോ വരിയും ആ പുസ്തകത്തിന്റെ വായിച്ച പേജിൽ നിന്നാണ്. ഖുർആൻ ആയത്തുകൾ data/quran-full.json നോട് നേരിട്ട് ഒത്തുനോക്കി (basis: original-opened). ഹദീസ് സമാഹാരങ്ങളും ഉദ്ധരിക്കപ്പെട്ട കൃതികളും സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; അവ പുസ്തകത്തിൽ ഉദ്ധരിച്ച രൂപത്തിൽ മാത്രമാണ് ഒത്തുനോക്കിയത് (basis: traced-in-book), അത് ഓരോ വരിയുടെയും note-ൽ ആദ്യവാചകമായി തന്നെ പറയുന്നു."
   },
+  "brief-hadith-collections.md": {
+   "held_by": "publisher (Manaara build)",
+   "scope": "site-wide",
+   "source": "the collections themselves as primary texts, named as the site's own data names them",
+   "collections": {
+    "\u0d2c\u0d41\u0d16\u0d3e\u0d30\u0d3f": "Sahih al-Bukhari; data prefix b, 47 entries in data/hadith.json",
+    "\u0d2e\u0d41\u0d38\u0d4d\u200c\u0d32\u0d3f\u0d02": "Sahih Muslim; data prefix m, 4 entries (one of them written without the joining character in the data)",
+    "\u0d05\u0d2c\u0d42\u0d26\u0d3e\u0d35\u0d42\u0d26\u0d4d": "Sunan Abi Dawud; data prefix ad, 3 entries",
+    "\u0d07\u0d2c\u0d4d\u0d28\u0d41 \u0d2e\u0d3e\u0d1c": "Sunan Ibn Majah; data prefix im, 1 entry",
+    "\u0d24\u0d3f\u0d7c\u0d2e\u0d3f\u0d26\u0d3f": "Jami at-Tirmidhi; cited on the site, no text and no number in the data",
+    "\u0d28\u0d38\u0d3e\u0d08": "Sunan an-Nasa'i; cited, no text and no number in the data",
+    "\u0d2e\u0d3e\u0d32\u0d3f\u0d15\u0d4d": "al-Muwatta of Imam Malik; cited, no text and no number in the data",
+    "\u0d05\u0d39\u0d4d\u200c\u0d2e\u0d26\u0d4d": "Musnad Ahmad; cited, no text and no number in the data"
+   },
+   "numbering": "the number on a data entry is the collection's own hadith number as the page cites it; a page gives the number without naming an edition, so the data file is the edition this brief holds, and a number the data does not carry has no edition here",
+   "covers": "a hadith reference naming one of these collections on any page, as far as data/hadith.json carries that number",
+   "does_not_cover": "a cited number the data does not carry, a reference that names no number at all, and the four collections the data has no text for",
+   "data": "data/hadith.json (55 entries) and data/hadith-missing-keys.json (9 of the same keys, with grading fields), plus the six single-hadith files data/hadith-b3015.json, data/hadith-b5136.json, data/hadith-b5208.json, data/hadith-b5678.json, data/hadith-b6045.json, data/hadith-ad3681.json that the build renders one hadith from"
+  },
   "brief-quran-text.md": {
    "held_by": "publisher (Manaara build)",
    "scope": "site-wide",
