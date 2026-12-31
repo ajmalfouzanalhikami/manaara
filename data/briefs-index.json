@@ -1,590 +1,606 @@
 {
- "briefs": {
-  "brief-bukhari-a4.md": {
-   "article": 4,
-   "held_by": "bukhari desk"
-  },
-  "brief-bukhari-a5.md": {
-   "article": 5,
-   "held_by": "bukhari desk"
-  },
-  "brief-bukhari-a6.md": {
-   "article": 6,
-   "held_by": "bukhari desk"
-  },
-  "brief-bukhari-a7.md": {
-   "article": 7,
-   "held_by": "bukhari desk"
-  },
-  "brief-bukhari-a8.md": {
-   "article": 8,
-   "held_by": "bukhari desk",
-   "note": "article 8 unpublished, no page"
-  },
-  "sourcepack-bukhari-a8.md": {
-   "article": 8,
-   "held_by": "bukhari desk"
-  },
-  "sourcepack-bukhari-a8-b.md": {
-   "article": 8,
-   "held_by": "bukhari desk"
-  },
-  "desk-a8-proofs.md": {
-   "article": 8,
-   "held_by": "bukhari desk"
-  },
-  "desk-a8-streams.md": {
-   "article": 8,
-   "held_by": "bukhari desk"
-  },
-  "msg-a6-brief.md": {
-   "article": 6,
-   "held_by": "bukhari desk"
-  },
-  "msg-a7-brief.md": {
-   "article": 7,
-   "held_by": "bukhari desk"
-  },
-  "msg-a8-brief.md": {
-   "article": 8,
-   "held_by": "bukhari desk"
-  },
-  "msg-a8-pack.md": {
-   "article": 8,
-   "held_by": "bukhari desk"
-  },
-  "brief-tarikh-series.md": {
-   "held_by": "encyclopedia desk (tarikh)",
-   "note": "the tarikh series brief: the batch that produced the six katha pages and the Umar page (site-manara-tarikh-final15.zip, commit 8bcfd70). Each row below names a source that batch actually wrote on the page; the brief is where that material came from."
-  },
-  "brief-fawzan-aqeeda.md": {
-   "held_by": "aqeeda desk (Fawzan book, desk 2)",
-   "note": "ഫൗസാൻ രചിച്ച അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ എന്ന കൃതി മലയാളത്തിലേക്ക് പരിഭാഷപ്പെടുത്തിയ ഡെസ്ക്. ഓരോ വരിയും ആ പുസ്തകത്തിന്റെ വായിച്ച പേജിൽ നിന്നാണ്. ഖുർആൻ ആയത്തുകൾ data/quran-full.json നോട് നേരിട്ട് ഒത്തുനോക്കി (basis: original-opened). ഹദീസ് സമാഹാരങ്ങളും ഉദ്ധരിക്കപ്പെട്ട കൃതികളും സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; അവ പുസ്തകത്തിൽ ഉദ്ധരിച്ച രൂപത്തിൽ മാത്രമാണ് ഒത്തുനോക്കിയത് (basis: traced-in-book), അത് ഓരോ വരിയുടെയും note-ൽ ആദ്യവാചകമായി തന്നെ പറയുന്നു."
-  },
-  "brief-ws-taliban-cosmetics-market.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/taliban-cosmetics-market/"
-  },
-  "brief-ws-indyakk-vendi-arokke.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/indyakk-vendi-arokke/"
-  },
-  "brief-ws-islam-no1.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/islam-no1/"
-  },
-  "brief-ws-veluppikkan-visham.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/veluppikkan-visham/"
-  },
-  "brief-ws-marupadiyillathe-marunadan.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/marupadiyillathe-marunadan/"
-  },
-  "brief-ws-vimaanam-parakkatha-america.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/vimaanam-parakkatha-america/"
-  },
-  "brief-ws-balapeedanangal-thudarkkatha.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/balapeedanangal-thudarkkatha/"
-  },
-  "brief-ws-juvenail-justice-bhedagathi.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/juvenail-justice-bhedagathi/"
-  },
-  "brief-ws-valathinte-pathanam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/valathinte-pathanam/"
-  },
-  "brief-ws-draiving-seatil-kaumarangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/draiving-seatil-kaumarangal/"
-  },
-  "brief-ws-garhika-peedanam-kanakkukal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/garhika-peedanam-kanakkukal/"
-  },
-  "brief-ws-maranam-koyyunna-madyam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/maranam-koyyunna-madyam/"
-  },
-  "brief-ws-nishedhikkappedunna-samvarana-anukoolyangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/nishedhikkappedunna-samvarana-anukoolyangal/"
-  },
-  "brief-ws-aathmeeyathayude-athyanandam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/aathmeeyathayude-athyanandam/"
-  },
-  "brief-ws-flydubai-vimanam-ranchal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/flydubai-vimanam-ranchal/"
-  },
-  "brief-ws-surakshithathvam-nashtappedunna-vidyalayangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/ep164-surakshithathvam-janassankhya/"
-  },
-  "brief-ws-breaking-news-prahasanangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/breaking-news-prahasanangal/"
-  },
-  "brief-ws-chadangakunna-bhinnashedhi-niyamanam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/chadangakunna-bhinnashedhi-niyamanam/"
-  },
-  "brief-ws-mathachihnangal-bheekaramudrakalo.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/mathachihnangal-bheekaramudrakalo/"
-  },
-  "brief-ws-avasanikkatha-thattippukal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/avasanikkatha-thattippukal/"
-  },
-  "brief-ws-thudarunna-bulldozer-rashtreeyam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/thudarunna-bulldozer-rashtreeyam/"
-  },
-  "brief-ws-lipstick-free-schoolukal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/lipstick-free-schoolukal/"
-  },
-  "brief-ws-hajine-prasamsichu-lokarogya-samghadana.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/hajine-prasamsichu-lokarogya-samghadana/"
-  },
-  "brief-ws-kavivalkarikkappedunna-sarvakalasalakal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/kavivalkarikkappedunna-sarvakalasalakal/"
-  },
-  "brief-ws-thanal-thedunna-vardhakyam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/thanal-thedunna-vardhakyam/"
-  },
-  "brief-ws-naduvedikkunna-kendra-vidyabhyasa-parishkaranangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/naduvedikkunna-kendra-vidyabhyasa-parishkaranangal/"
-  },
-  "brief-ws-neet-tragedy.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/neet-tragedy/"
-  },
-  "brief-ws-puthiya-sarkkar-keralam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/puthiya-sarkkar-keralam-pratheekshikkunnathu/"
-  },
-  "brief-ws-puthiya-adhyayana-varsham.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/puthiya-adhyayana-varsham/"
-  },
-  "brief-ws-pampukatiyum-chootan-varthakalum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/pampukatiyum-chootan-varthakalum/"
-  },
-  "brief-ws-venalavadhiyum-kuttikalum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/venalavadhiyum-kuttikalum/"
-  },
-  "brief-ws-schoolile-sent-of-partikal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/schoolile-sent-of-partikal/"
-  },
-  "brief-ws-jeevanedukkunna-korean-bhramam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/jeevanedukkunna-korean-bhramam/"
-  },
-  "brief-ws-islamophobia-virudha-dinam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/islamophobia-virudha-dinam/"
-  },
-  "brief-ws-perum-nunakalude-beef-story.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/perum-nunakalude-beef-story-spotlight-145/"
-  },
-  "brief-ws-social-media-nirodhanam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/social-media-nirodhanam-spotlight-155/"
-  },
-  "brief-ws-bharana-ghatana-kaval.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/bharana-ghatana-kaval-spotlight-153/"
-  },
-  "brief-ws-dveepil-madyam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/dveepil-madyam-ozhukkumpol-spotlight-144/"
-  },
-  "brief-ws-siriyayile-ahlaadangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/siriyayile-ahlaadangal/"
-  },
-  "brief-ws-unnatapadanam-atmahatya.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/unnatapadanam-atmahatya-spotlight-154/"
-  },
-  "brief-ws-palli-nirmanavum-kotathi-paramarshavum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/nooru-pallikal-spotlight-158/"
-  },
-  "brief-ws-easter-bheekarakkramanam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/easter-bheekarakkramanam-churulazhiyumpol/"
-  },
-  "brief-ws-paschimyeshya-pukayumpol.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/paschimyeshya-pukayumpol-spotlight-142/"
-  },
-  "brief-ws-india-america-bandhangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/india-america-bandhangalil-nigoodhathakalo/"
-  },
-  "brief-ws-manipur-vibhajanam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/manipur-vibhajanam-spotlight-147/"
-  },
-  "brief-ws-spa-mamsakkenikal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/spa-mamsa-kenikal-spotlight-148/"
-  },
-  "brief-ws-polinja-tcs-jihad.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/polinja-tcs-jihad/"
-  },
-  "brief-ws-perunnal-bakkiyakkunnathu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/perunnal-bakkiyakkunnathu/"
-  },
-  "brief-ws-keralam-prathikarikkenda-vidham.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/keralam-prathikarikkenda-vidham/"
-  },
-  "brief-ws-ilakshanil-marakkan-padillathathu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/ilakshanil-marakkan-padillathathu/"
-  },
-  "brief-ws-ilakshan-sambhavikkaruthathu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/idathupaksha-samaram/"
-  },
-  "brief-ws-abhimanam-morph-cheyyappedumpol.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/abhimanam-morph-cheyyappedumpol/"
-  },
-  "brief-ws-ozhinju-kidakkunna-kasera.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/ozhinju-kidakkunna-mukhyamanthrikkaseera/"
-  },
-  "brief-ws-nyoonapaksha-manthrisabha.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/nyoonapaksha-manthrisabhaye-bhayakkunnathenthe/"
-  },
-  "brief-ws-taliban-pennungal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/taliban-cosmetics-market/"
-  },
-  "brief-ws-indyakk-vendi-nilkkunnavar.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/indyakk-vendi-arokke/"
-  },
-  "brief-ws-islam-number-one.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/islam-no1/"
-  },
-  "brief-ws-saudiyum-huthikalum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/saudiyum-huthikalum/"
-  },
-  "brief-ws-veendetuppinte-samarukham.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/veendetuppinte-samarukham/"
-  },
-  "brief-ws-beechile-avivekam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/beechile-avivekam/"
-  },
-  "brief-ws-narcissistic-abuse.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/narcissistic-abuse-charchayavumbol/"
-  },
-  "brief-ws-vandemataram-nirbandham.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/vandemataram-nirbandham/"
-  },
-  "brief-ws-duranthamukhathe-jagratha.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/duranthamukhathe-jagratha/"
-  },
-  "brief-ws-muslim-janasankhya-bheethi.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/ep163-janassankhya-vazhapazham-full/"
-  },
-  "brief-ws-chanal-pothubodhangalkku-thiruthu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/chanal-pothubodhangalkku-thiruthu/"
-  },
-  "brief-ws-gazayile-chorappanam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/gazayile-chorappanam/"
-  },
-  "brief-ws-apakadangal-aavarthikkathirikkan.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/apakadangal-aavarthikkathirikkan/"
-  },
-  "brief-ws-bus-driver-wakkukal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/bus-driver-wakkukal/"
-  },
-  "brief-ws-neettakki-pattakal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/neettakki-pattakal/"
-  },
-  "brief-ws-vazhikattendavar-vazhithettikkumbol.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/vazhikattendavar-vazhithettikkumbol/"
-  },
-  "brief-ws-therikkunna-thoppikal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/therikkunna-thoppikal/"
-  },
-  "brief-ws-pallikal-pothuyidangalakkumbol.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/pallikal-pothuyidangalakkumbol/"
-  },
-  "brief-ws-tholkunna-football-manthravadikal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/tholkunna-football-manthravadikal/"
-  },
-  "brief-ws-yuddham-adukkalayil-ethumpol.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/yuddham-adukkalayil-ethumpol/"
-  },
-  "brief-ws-blank-budgetum-blue-printerum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/blank-budget-spotlight-150/"
-  },
-  "brief-ws-theranjeduppu-pratheekshakalum-aashankakalum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/theranjeduppu-pratheekshakalum-aashankakalum/"
-  },
-  "brief-ws-aalkootta-kolapathakam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/aalkootta-kolapathakam-keralathil-ep125/"
-  },
-  "brief-ws-kanadakaunna-kuttikal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/kuttikal-evide-ep125/"
-  },
-  "brief-ws-mukham-marunna-thozhilurappu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/mukham-marunna-thozhilurappu-ep125/"
-  },
-  "brief-ws-sanchar-saathi-unnam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/sanchar-saathi-unnamenthu-ep123/"
-  },
-  "brief-ws-puthiya-chief-justice.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/puthiya-chief-justice-sthanamelkkumbol/"
-  },
-  "brief-ws-christmas-akramangalum-kraisthava-nilapadum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/christmas-akramathinethire-kraisthava-nilapad-ep126/"
-  },
-  "brief-ws-keralam-2026.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/keralam-2026-spotlight-160/"
-  },
-  "brief-ws-sir-aashanka.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/sir-aashanka-ozhinjuvo-ep126/"
-  },
-  "brief-ws-madhyama-agendakal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/madhyama-agendakalude-munganana-ep123/"
-  },
-  "brief-ws-palathayiyum-vaargeeyathayum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/palathayiyum-vaargeeyathayum/"
-  },
-  "brief-ws-sphodanangal-bakkiyakkunnath.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/sphodanangal-bakkiyakkunnath/"
-  },
-  "brief-ws-online-thattippukal-jeevanedukkumbol.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/online-thattippukal-jeevanedukkumbol/"
-  },
-  "brief-ws-theruvunaya-niyantranam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/theruvunaya-niyantranam/"
-  },
-  "brief-ws-pm-shri-iniyenthu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/pm-shri-iniyenthu/"
-  },
-  "brief-ws-sumud-flotilla.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/sumud-flotilla-tadayappedumbol/"
-  },
-  "brief-ws-lahariyil-mungunna-aaghosham.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/lahariyil-mungunna-aaghosham-ep110/"
-  },
-  "brief-ws-ews-samvaranam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/ews-samvaranam/"
-  },
-  "brief-ws-kettikidakkunna-kesukal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/kettikidakkunna-kesukal/"
-  },
-  "brief-ws-maravippikkunna-maranangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/maravippikkunna-maranangal/"
-  },
-  "brief-ws-school-valappile-bomb.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/school-valappile-bomb/"
-  },
-  "brief-ws-thudarunna-kraisthava-veda.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/thudarunna-kraisthava-veda/"
-  },
-  "brief-ws-vargeeyatha-vilambunna-rashtreeyam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/vargeeyatha-vilambunna-rashtreeyam/"
-  },
-  "brief-ws-onam-aaghosham-vivaadam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/onam-aaghosham-vivaadam-ep109/"
-  },
-  "brief-ws-prakruthi-malineekaranavum-talibanum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/prakruthi-malineekaranavum-talibanum/"
-  },
-  "brief-ws-phalastheen-amgeekaram.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/phalastheen-amgeekaram-sammatha-tanthrame-ep110/"
-  },
-  "brief-ws-mazha-kanakkumpol.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/mazha-kanakkumpol/"
-  },
-  "brief-ws-vimanapakadam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/vimanapakadam-vilichu-parayunnathu/"
-  },
-  "brief-ws-gameil-kodathi-paranjathu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/gameil-kodathi-paranjathu/"
-  },
-  "brief-ws-sslc-result-parayunnathu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/sslc-result-parayunnathu/"
-  },
-  "brief-ws-vayojana-commission.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/vayojana-commission-chila-aashankakal/"
-  },
-  "brief-ws-transgender-athikramam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/transgender-athikramam/"
-  },
-  "brief-ws-perunnal-avathi-vivadam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/perunnal-avathi-vivadamukthamavan/"
-  },
-  "brief-ws-tharangal-lahariyil.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/tharangal-lahariyil-thilangumpol/"
-  },
-  "brief-ws-ettil-potti-kuttikal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/ettil-potti-kuttikal/"
-  },
-  "brief-ws-zoomba-viyojipum-vargeeyathayum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/zoomba-viyojipum-vargeeyathayum/"
-  },
-  "brief-ws-vivahaghosham-margarekha.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/vivahaghosham-vanitha-commission-margarekha/"
-  },
-  "brief-ws-grokkinte-thurannu-parayalukal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/grokkinte-thurannu-parayalukal/"
-  },
-  "brief-ws-hajj-yathra-charges.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/hajj-yathrayum-thudarunna-neethi-nishedhavum/"
-  },
-  "brief-ws-nilamburile-nilapadukal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/nilamburile-nilapadukal/"
-  },
-  "brief-ws-swapnangal-kadam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/swapnangal-kadam-kodukkanundu/"
-  },
-  "brief-ws-waqf-bill-iniyenthu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/waqf-bill-iniyenthu/",
-   "note": "official status read from sansad.in bill record on 31 Dec 2026"
-  },
-  "brief-ws-kuttikal-odippokunnath.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/nammude-kuttikal-odippokunnath-engott/"
-  },
-  "brief-ws-jeevanedukkunna-ragging.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/jeevanedukkunna-ragging/"
-  },
-  "brief-ws-athyadhunika-parasyangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/adhunika-kalathe-athyadhunika-parasyangal/"
-  },
-  "brief-ws-jeevanedukkunna-vanyamrugangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/jeevanedukkunna-vanyamrugangal/"
-  },
-  "brief-ws-madrasakalil-padhippikkunnath.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/madrasakalil-padhippikkunnath/"
-  },
-  "brief-ws-marimariyunna-madyanayam.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/marimariyunna-madyanayam/"
-  },
-  "brief-ws-aided-niyamanangal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/aided-niyamanangal-ennu-varum/"
-  },
-  "brief-ws-mathapithakkal-kollappedumbol.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/kollappedunna-mathapithakkal/"
-  },
-  "brief-ws-holiyil-marachu-pidikkunnathu.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/holiyil-marachu-pidikkunnathu/"
-  },
-  "brief-ws-nombukalathe-trendukal.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/nombukalathe-trendukal/"
-  },
-  "brief-ws-thamashayil-dharmikatha.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/thamashayil-thamaskarikkunna-dharmikatha/"
-  },
-  "brief-ws-indyan-pratheeksha.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/indyan-pratheeksha-asthamikkumo/"
-  },
-  "brief-ws-kolapathakavum-kolaviliyum.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/kolapathakam-kolavili-pinnilenth/"
-  },
-  "brief-ws-lahariyude-matham.md": {
-   "held_by": "wisdom spotlight desk",
-   "source": "https://wisdom-spotlight.vercel.app/articles/lahariyude-matham/"
+  "briefs": {
+    "brief-bukhari-a4.md": {
+      "article": 4,
+      "held_by": "bukhari desk"
+    },
+    "brief-bukhari-a5.md": {
+      "article": 5,
+      "held_by": "bukhari desk"
+    },
+    "brief-bukhari-a6.md": {
+      "article": 6,
+      "held_by": "bukhari desk"
+    },
+    "brief-bukhari-a7.md": {
+      "article": 7,
+      "held_by": "bukhari desk"
+    },
+    "brief-bukhari-a8.md": {
+      "article": 8,
+      "held_by": "bukhari desk",
+      "note": "article 8 unpublished, no page"
+    },
+    "sourcepack-bukhari-a8.md": {
+      "article": 8,
+      "held_by": "bukhari desk"
+    },
+    "sourcepack-bukhari-a8-b.md": {
+      "article": 8,
+      "held_by": "bukhari desk"
+    },
+    "desk-a8-proofs.md": {
+      "article": 8,
+      "held_by": "bukhari desk"
+    },
+    "desk-a8-streams.md": {
+      "article": 8,
+      "held_by": "bukhari desk"
+    },
+    "msg-a6-brief.md": {
+      "article": 6,
+      "held_by": "bukhari desk"
+    },
+    "msg-a7-brief.md": {
+      "article": 7,
+      "held_by": "bukhari desk"
+    },
+    "msg-a8-brief.md": {
+      "article": 8,
+      "held_by": "bukhari desk"
+    },
+    "msg-a8-pack.md": {
+      "article": 8,
+      "held_by": "bukhari desk"
+    },
+    "brief-tarikh-series.md": {
+      "held_by": "encyclopedia desk (tarikh)",
+      "note": "the tarikh series brief: the batch that produced the six katha pages and the Umar page (site-manara-tarikh-final15.zip, commit 8bcfd70). Each row below names a source that batch actually wrote on the page; the brief is where that material came from."
+    },
+    "brief-fawzan-aqeeda.md": {
+      "held_by": "aqeeda desk (Fawzan book, desk 2)",
+      "note": "ഫൗസാൻ രചിച്ച അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ എന്ന കൃതി മലയാളത്തിലേക്ക് പരിഭാഷപ്പെടുത്തിയ ഡെസ്ക്. ഓരോ വരിയും ആ പുസ്തകത്തിന്റെ വായിച്ച പേജിൽ നിന്നാണ്. ഖുർആൻ ആയത്തുകൾ data/quran-full.json നോട് നേരിട്ട് ഒത്തുനോക്കി (basis: original-opened). ഹദീസ് സമാഹാരങ്ങളും ഉദ്ധരിക്കപ്പെട്ട കൃതികളും സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; അവ പുസ്തകത്തിൽ ഉദ്ധരിച്ച രൂപത്തിൽ മാത്രമാണ് ഒത്തുനോക്കിയത് (basis: traced-in-book), അത് ഓരോ വരിയുടെയും note-ൽ ആദ്യവാചകമായി തന്നെ പറയുന്നു."
+    },
+    "brief-ws-taliban-cosmetics-market.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/taliban-cosmetics-market/"
+    },
+    "brief-ws-indyakk-vendi-arokke.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/indyakk-vendi-arokke/"
+    },
+    "brief-ws-islam-no1.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/islam-no1/"
+    },
+    "brief-ws-veluppikkan-visham.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/veluppikkan-visham/"
+    },
+    "brief-ws-marupadiyillathe-marunadan.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/marupadiyillathe-marunadan/"
+    },
+    "brief-ws-vimaanam-parakkatha-america.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/vimaanam-parakkatha-america/"
+    },
+    "brief-ws-balapeedanangal-thudarkkatha.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/balapeedanangal-thudarkkatha/"
+    },
+    "brief-ws-juvenail-justice-bhedagathi.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/juvenail-justice-bhedagathi/"
+    },
+    "brief-ws-valathinte-pathanam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/valathinte-pathanam/"
+    },
+    "brief-ws-draiving-seatil-kaumarangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/draiving-seatil-kaumarangal/"
+    },
+    "brief-ws-garhika-peedanam-kanakkukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/garhika-peedanam-kanakkukal/"
+    },
+    "brief-ws-maranam-koyyunna-madyam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/maranam-koyyunna-madyam/"
+    },
+    "brief-ws-nishedhikkappedunna-samvarana-anukoolyangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/nishedhikkappedunna-samvarana-anukoolyangal/"
+    },
+    "brief-ws-aathmeeyathayude-athyanandam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/aathmeeyathayude-athyanandam/"
+    },
+    "brief-ws-flydubai-vimanam-ranchal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/flydubai-vimanam-ranchal/"
+    },
+    "brief-ws-surakshithathvam-nashtappedunna-vidyalayangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/ep164-surakshithathvam-janassankhya/"
+    },
+    "brief-ws-breaking-news-prahasanangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/breaking-news-prahasanangal/"
+    },
+    "brief-ws-chadangakunna-bhinnashedhi-niyamanam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/chadangakunna-bhinnashedhi-niyamanam/"
+    },
+    "brief-ws-mathachihnangal-bheekaramudrakalo.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/mathachihnangal-bheekaramudrakalo/"
+    },
+    "brief-ws-avasanikkatha-thattippukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/avasanikkatha-thattippukal/"
+    },
+    "brief-ws-thudarunna-bulldozer-rashtreeyam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/thudarunna-bulldozer-rashtreeyam/"
+    },
+    "brief-ws-lipstick-free-schoolukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/lipstick-free-schoolukal/"
+    },
+    "brief-ws-hajine-prasamsichu-lokarogya-samghadana.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/hajine-prasamsichu-lokarogya-samghadana/"
+    },
+    "brief-ws-kavivalkarikkappedunna-sarvakalasalakal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/kavivalkarikkappedunna-sarvakalasalakal/"
+    },
+    "brief-ws-thanal-thedunna-vardhakyam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/thanal-thedunna-vardhakyam/"
+    },
+    "brief-ws-naduvedikkunna-kendra-vidyabhyasa-parishkaranangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/naduvedikkunna-kendra-vidyabhyasa-parishkaranangal/"
+    },
+    "brief-ws-neet-tragedy.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/neet-tragedy/"
+    },
+    "brief-ws-puthiya-sarkkar-keralam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/puthiya-sarkkar-keralam-pratheekshikkunnathu/"
+    },
+    "brief-ws-puthiya-adhyayana-varsham.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/puthiya-adhyayana-varsham/"
+    },
+    "brief-ws-pampukatiyum-chootan-varthakalum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/pampukatiyum-chootan-varthakalum/"
+    },
+    "brief-ws-venalavadhiyum-kuttikalum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/venalavadhiyum-kuttikalum/"
+    },
+    "brief-ws-schoolile-sent-of-partikal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/schoolile-sent-of-partikal/"
+    },
+    "brief-ws-jeevanedukkunna-korean-bhramam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/jeevanedukkunna-korean-bhramam/"
+    },
+    "brief-ws-islamophobia-virudha-dinam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/islamophobia-virudha-dinam/"
+    },
+    "brief-ws-perum-nunakalude-beef-story.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/perum-nunakalude-beef-story-spotlight-145/"
+    },
+    "brief-ws-social-media-nirodhanam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/social-media-nirodhanam-spotlight-155/"
+    },
+    "brief-ws-bharana-ghatana-kaval.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/bharana-ghatana-kaval-spotlight-153/"
+    },
+    "brief-ws-dveepil-madyam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/dveepil-madyam-ozhukkumpol-spotlight-144/"
+    },
+    "brief-ws-siriyayile-ahlaadangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/siriyayile-ahlaadangal/"
+    },
+    "brief-ws-unnatapadanam-atmahatya.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/unnatapadanam-atmahatya-spotlight-154/"
+    },
+    "brief-ws-palli-nirmanavum-kotathi-paramarshavum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/nooru-pallikal-spotlight-158/"
+    },
+    "brief-ws-easter-bheekarakkramanam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/easter-bheekarakkramanam-churulazhiyumpol/"
+    },
+    "brief-ws-paschimyeshya-pukayumpol.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/paschimyeshya-pukayumpol-spotlight-142/"
+    },
+    "brief-ws-india-america-bandhangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/india-america-bandhangalil-nigoodhathakalo/"
+    },
+    "brief-ws-manipur-vibhajanam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/manipur-vibhajanam-spotlight-147/"
+    },
+    "brief-ws-spa-mamsakkenikal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/spa-mamsa-kenikal-spotlight-148/"
+    },
+    "brief-ws-polinja-tcs-jihad.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/polinja-tcs-jihad/"
+    },
+    "brief-ws-perunnal-bakkiyakkunnathu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/perunnal-bakkiyakkunnathu/"
+    },
+    "brief-ws-keralam-prathikarikkenda-vidham.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/keralam-prathikarikkenda-vidham/"
+    },
+    "brief-ws-ilakshanil-marakkan-padillathathu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/ilakshanil-marakkan-padillathathu/"
+    },
+    "brief-ws-ilakshan-sambhavikkaruthathu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/idathupaksha-samaram/"
+    },
+    "brief-ws-abhimanam-morph-cheyyappedumpol.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/abhimanam-morph-cheyyappedumpol/"
+    },
+    "brief-ws-ozhinju-kidakkunna-kasera.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/ozhinju-kidakkunna-mukhyamanthrikkaseera/"
+    },
+    "brief-ws-nyoonapaksha-manthrisabha.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/nyoonapaksha-manthrisabhaye-bhayakkunnathenthe/"
+    },
+    "brief-ws-taliban-pennungal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/taliban-cosmetics-market/"
+    },
+    "brief-ws-indyakk-vendi-nilkkunnavar.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/indyakk-vendi-arokke/"
+    },
+    "brief-ws-islam-number-one.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/islam-no1/"
+    },
+    "brief-ws-saudiyum-huthikalum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/saudiyum-huthikalum/"
+    },
+    "brief-ws-veendetuppinte-samarukham.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/veendetuppinte-samarukham/"
+    },
+    "brief-ws-beechile-avivekam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/beechile-avivekam/"
+    },
+    "brief-ws-narcissistic-abuse.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/narcissistic-abuse-charchayavumbol/"
+    },
+    "brief-ws-vandemataram-nirbandham.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/vandemataram-nirbandham/"
+    },
+    "brief-ws-duranthamukhathe-jagratha.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/duranthamukhathe-jagratha/"
+    },
+    "brief-ws-muslim-janasankhya-bheethi.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/ep163-janassankhya-vazhapazham-full/"
+    },
+    "brief-ws-chanal-pothubodhangalkku-thiruthu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/chanal-pothubodhangalkku-thiruthu/"
+    },
+    "brief-ws-gazayile-chorappanam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/gazayile-chorappanam/"
+    },
+    "brief-ws-apakadangal-aavarthikkathirikkan.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/apakadangal-aavarthikkathirikkan/"
+    },
+    "brief-ws-bus-driver-wakkukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/bus-driver-wakkukal/"
+    },
+    "brief-ws-neettakki-pattakal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/neettakki-pattakal/"
+    },
+    "brief-ws-vazhikattendavar-vazhithettikkumbol.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/vazhikattendavar-vazhithettikkumbol/"
+    },
+    "brief-ws-therikkunna-thoppikal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/therikkunna-thoppikal/"
+    },
+    "brief-ws-pallikal-pothuyidangalakkumbol.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/pallikal-pothuyidangalakkumbol/"
+    },
+    "brief-ws-tholkunna-football-manthravadikal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/tholkunna-football-manthravadikal/"
+    },
+    "brief-ws-yuddham-adukkalayil-ethumpol.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/yuddham-adukkalayil-ethumpol/"
+    },
+    "brief-ws-blank-budgetum-blue-printerum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/blank-budget-spotlight-150/"
+    },
+    "brief-ws-theranjeduppu-pratheekshakalum-aashankakalum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/theranjeduppu-pratheekshakalum-aashankakalum/"
+    },
+    "brief-ws-aalkootta-kolapathakam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/aalkootta-kolapathakam-keralathil-ep125/"
+    },
+    "brief-ws-kanadakaunna-kuttikal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/kuttikal-evide-ep125/"
+    },
+    "brief-ws-mukham-marunna-thozhilurappu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/mukham-marunna-thozhilurappu-ep125/"
+    },
+    "brief-ws-sanchar-saathi-unnam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/sanchar-saathi-unnamenthu-ep123/"
+    },
+    "brief-ws-puthiya-chief-justice.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/puthiya-chief-justice-sthanamelkkumbol/"
+    },
+    "brief-ws-christmas-akramangalum-kraisthava-nilapadum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/christmas-akramathinethire-kraisthava-nilapad-ep126/"
+    },
+    "brief-ws-keralam-2026.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/keralam-2026-spotlight-160/"
+    },
+    "brief-ws-sir-aashanka.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/sir-aashanka-ozhinjuvo-ep126/"
+    },
+    "brief-ws-madhyama-agendakal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/madhyama-agendakalude-munganana-ep123/"
+    },
+    "brief-ws-palathayiyum-vaargeeyathayum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/palathayiyum-vaargeeyathayum/"
+    },
+    "brief-ws-sphodanangal-bakkiyakkunnath.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/sphodanangal-bakkiyakkunnath/"
+    },
+    "brief-ws-online-thattippukal-jeevanedukkumbol.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/online-thattippukal-jeevanedukkumbol/"
+    },
+    "brief-ws-theruvunaya-niyantranam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/theruvunaya-niyantranam/"
+    },
+    "brief-ws-pm-shri-iniyenthu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/pm-shri-iniyenthu/"
+    },
+    "brief-ws-sumud-flotilla.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/sumud-flotilla-tadayappedumbol/"
+    },
+    "brief-ws-lahariyil-mungunna-aaghosham.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/lahariyil-mungunna-aaghosham-ep110/"
+    },
+    "brief-ws-ews-samvaranam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/ews-samvaranam/"
+    },
+    "brief-ws-kettikidakkunna-kesukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/kettikidakkunna-kesukal/"
+    },
+    "brief-ws-maravippikkunna-maranangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/maravippikkunna-maranangal/"
+    },
+    "brief-ws-school-valappile-bomb.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/school-valappile-bomb/"
+    },
+    "brief-ws-thudarunna-kraisthava-veda.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/thudarunna-kraisthava-veda/"
+    },
+    "brief-ws-vargeeyatha-vilambunna-rashtreeyam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/vargeeyatha-vilambunna-rashtreeyam/"
+    },
+    "brief-ws-onam-aaghosham-vivaadam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/onam-aaghosham-vivaadam-ep109/"
+    },
+    "brief-ws-prakruthi-malineekaranavum-talibanum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/prakruthi-malineekaranavum-talibanum/"
+    },
+    "brief-ws-phalastheen-amgeekaram.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/phalastheen-amgeekaram-sammatha-tanthrame-ep110/"
+    },
+    "brief-ws-mazha-kanakkumpol.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/mazha-kanakkumpol/"
+    },
+    "brief-ws-vimanapakadam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/vimanapakadam-vilichu-parayunnathu/"
+    },
+    "brief-ws-gameil-kodathi-paranjathu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/gameil-kodathi-paranjathu/"
+    },
+    "brief-ws-sslc-result-parayunnathu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/sslc-result-parayunnathu/"
+    },
+    "brief-ws-vayojana-commission.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/vayojana-commission-chila-aashankakal/"
+    },
+    "brief-ws-transgender-athikramam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/transgender-athikramam/"
+    },
+    "brief-ws-perunnal-avathi-vivadam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/perunnal-avathi-vivadamukthamavan/"
+    },
+    "brief-ws-tharangal-lahariyil.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/tharangal-lahariyil-thilangumpol/"
+    },
+    "brief-ws-ettil-potti-kuttikal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/ettil-potti-kuttikal/"
+    },
+    "brief-ws-zoomba-viyojipum-vargeeyathayum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/zoomba-viyojipum-vargeeyathayum/"
+    },
+    "brief-ws-vivahaghosham-margarekha.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/vivahaghosham-vanitha-commission-margarekha/"
+    },
+    "brief-ws-grokkinte-thurannu-parayalukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/grokkinte-thurannu-parayalukal/"
+    },
+    "brief-ws-hajj-yathra-charges.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/hajj-yathrayum-thudarunna-neethi-nishedhavum/"
+    },
+    "brief-ws-nilamburile-nilapadukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/nilamburile-nilapadukal/"
+    },
+    "brief-ws-swapnangal-kadam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/swapnangal-kadam-kodukkanundu/"
+    },
+    "brief-ws-waqf-bill-iniyenthu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/waqf-bill-iniyenthu/",
+      "note": "official status read from sansad.in bill record on 31 Dec 2026"
+    },
+    "brief-ws-kuttikal-odippokunnath.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/nammude-kuttikal-odippokunnath-engott/"
+    },
+    "brief-ws-jeevanedukkunna-ragging.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/jeevanedukkunna-ragging/"
+    },
+    "brief-ws-athyadhunika-parasyangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/adhunika-kalathe-athyadhunika-parasyangal/"
+    },
+    "brief-ws-jeevanedukkunna-vanyamrugangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/jeevanedukkunna-vanyamrugangal/"
+    },
+    "brief-ws-madrasakalil-padhippikkunnath.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/madrasakalil-padhippikkunnath/"
+    },
+    "brief-ws-marimariyunna-madyanayam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/marimariyunna-madyanayam/"
+    },
+    "brief-ws-aided-niyamanangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/aided-niyamanangal-ennu-varum/"
+    },
+    "brief-ws-mathapithakkal-kollappedumbol.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/kollappedunna-mathapithakkal/"
+    },
+    "brief-ws-holiyil-marachu-pidikkunnathu.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/holiyil-marachu-pidikkunnathu/"
+    },
+    "brief-ws-nombukalathe-trendukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/nombukalathe-trendukal/"
+    },
+    "brief-ws-thamashayil-dharmikatha.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/thamashayil-thamaskarikkunna-dharmikatha/"
+    },
+    "brief-ws-indyan-pratheeksha.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/indyan-pratheeksha-asthamikkumo/"
+    },
+    "brief-ws-kolapathakavum-kolaviliyum.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/kolapathakam-kolavili-pinnilenth/"
+    },
+    "brief-ws-lahariyude-matham.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/lahariyude-matham/"
+    },
+    "brief-ws-youtube-nunayanmarude-lokam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/youtube-nunayanmarude-lokam/"
+    },
+    "brief-ws-balavakasha-commission-bodhyangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/balavakasha-commission-bodhyangal/"
+    },
+    "brief-ws-charchayillatha-synagogue-akramanam.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/charchayillatha-synagogue-akramanam/"
+    },
+    "brief-ws-nedumpassery-apakadam-thiricharivukal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/nedumpassery-apakadam-thiricharivukal/"
+    }
   }
- }
 }
