@@ -2307,6 +2307,42 @@
     "brief": "brief-ws-spa-mamsakkenikal.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/polinja-tcs-jihad": [
+   {
+    "ref": "ഖുർആൻ 49:6",
+    "brief": "brief-ws-polinja-tcs-jihad.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-polinja-tcs-jihad.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/perunnal-bakkiyakkunnathu": [
+   {
+    "ref": "ഖുർആൻ 7:31",
+    "brief": "brief-ws-perunnal-bakkiyakkunnathu.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-perunnal-bakkiyakkunnathu.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/keralam-prathikarikkenda-vidham": [
+   {
+    "ref": "ഖുർആൻ 41:34",
+    "brief": "brief-ws-keralam-prathikarikkenda-vidham.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-keralam-prathikarikkenda-vidham.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
