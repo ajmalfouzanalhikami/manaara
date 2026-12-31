@@ -2895,6 +2895,42 @@
     "brief": "brief-ws-maravippikkunna-maranangal.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/school-valappile-bomb": [
+   {
+    "ref": "ഖുർആൻ 5:2",
+    "brief": "brief-ws-school-valappile-bomb.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-school-valappile-bomb.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/thudarunna-kraisthava-veda": [
+   {
+    "ref": "ഖുർആൻ 60:8",
+    "brief": "brief-ws-thudarunna-kraisthava-veda.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-thudarunna-kraisthava-veda.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/vargeeyatha-vilambunna-rashtreeyam": [
+   {
+    "ref": "ഖുർആൻ 9:71",
+    "brief": "brief-ws-vargeeyatha-vilambunna-rashtreeyam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-vargeeyatha-vilambunna-rashtreeyam.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
