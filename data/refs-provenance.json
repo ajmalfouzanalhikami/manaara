@@ -2967,6 +2967,66 @@
     "brief": "brief-ws-phalastheen-amgeekaram.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/mazha-kanakkumpol": [
+   {
+    "ref": "ഖുർആൻ 30:41",
+    "brief": "brief-ws-mazha-kanakkumpol.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-mazha-kanakkumpol.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/vimanapakadam": [
+   {
+    "ref": "ഖുർആൻ 2:156",
+    "brief": "brief-ws-vimanapakadam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-vimanapakadam.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/gameil-kodathi-paranjathu": [
+   {
+    "ref": "ഖുർആൻ 5:91",
+    "brief": "brief-ws-gameil-kodathi-paranjathu.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-gameil-kodathi-paranjathu.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/sslc-result-parayunnathu": [
+   {
+    "ref": "ഖുർആൻ 20:114",
+    "brief": "brief-ws-sslc-result-parayunnathu.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-sslc-result-parayunnathu.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/vayojana-commission": [
+   {
+    "ref": "ഖുർആൻ 17:23",
+    "brief": "brief-ws-vayojana-commission.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-vayojana-commission.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
