@@ -2571,6 +2571,42 @@
     "brief": "brief-ws-bus-driver-wakkukal.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/neettakki-pattakal": [
+   {
+    "ref": "ഖുർആൻ 2:188",
+    "brief": "brief-ws-neettakki-pattakal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-neettakki-pattakal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/vazhikattendavar-vazhithettikkumbol": [
+   {
+    "ref": "ഖുർആൻ 66:6",
+    "brief": "brief-ws-vazhikattendavar-vazhithettikkumbol.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-vazhikattendavar-vazhithettikkumbol.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/therikkunna-thoppikal": [
+   {
+    "ref": "ഖുർആൻ 49:11",
+    "brief": "brief-ws-therikkunna-thoppikal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-therikkunna-thoppikal.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
