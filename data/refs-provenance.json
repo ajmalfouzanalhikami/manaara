@@ -3027,6 +3027,54 @@
     "brief": "brief-ws-vayojana-commission.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/transgender-athikramam": [
+   {
+    "ref": "ഖുർആൻ 17:70",
+    "brief": "brief-ws-transgender-athikramam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-transgender-athikramam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/perunnal-avathi-vivadam": [
+   {
+    "ref": "ഖുർആൻ 2:189",
+    "brief": "brief-ws-perunnal-avathi-vivadam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-perunnal-avathi-vivadam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/tharangal-lahariyil": [
+   {
+    "ref": "ഖുർആൻ 2:44",
+    "brief": "brief-ws-tharangal-lahariyil.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-tharangal-lahariyil.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/ettil-potti-kuttikal": [
+   {
+    "ref": "ഖുർആൻ 96:1",
+    "brief": "brief-ws-ettil-potti-kuttikal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-ettil-potti-kuttikal.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
