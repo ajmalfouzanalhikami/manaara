@@ -60,6 +60,8 @@ So a fault on the live site that no build caught may not have passed a check at
 all. That is the first thing to establish when one turns up: which road the
 commit came in on.
 
+**Verse text.** A verse rendered from the site's own data, `data/quran-full.json` (QuranEnc Uthmani, Kunhi Muhammad Malayalam), is owned by the standing brief `brief-quran-text.md`; adding the missing refs line for a verse the page already renders from that file is transcription, not provenance invention. The repair is three parts and they land together: the bullet in the fence, the same line in the frontmatter `sources` array, and the provenance row naming that brief.
+
 ## The fence baseline is a to-do list, and a fix takes its row with it
 
 `data/fence-baseline.json` holds every page that carried a guard fault on

@@ -60,6 +60,13 @@
   "brief-fawzan-aqeeda.md": {
    "held_by": "aqeeda desk (Fawzan book, desk 2)",
    "note": "ഫൗസാൻ രചിച്ച അഖീദത്തുത്തൗഹീദ് വ ബയാനു മാ യുദാദ്ദുഹാ എന്ന കൃതി മലയാളത്തിലേക്ക് പരിഭാഷപ്പെടുത്തിയ ഡെസ്ക്. ഓരോ വരിയും ആ പുസ്തകത്തിന്റെ വായിച്ച പേജിൽ നിന്നാണ്. ഖുർആൻ ആയത്തുകൾ data/quran-full.json നോട് നേരിട്ട് ഒത്തുനോക്കി (basis: original-opened). ഹദീസ് സമാഹാരങ്ങളും ഉദ്ധരിക്കപ്പെട്ട കൃതികളും സ്വതന്ത്രമായി തുറന്നിട്ടില്ല; അവ പുസ്തകത്തിൽ ഉദ്ധരിച്ച രൂപത്തിൽ മാത്രമാണ് ഒത്തുനോക്കിയത് (basis: traced-in-book), അത് ഓരോ വരിയുടെയും note-ൽ ആദ്യവാചകമായി തന്നെ പറയുന്നു."
+  },
+  "brief-quran-text.md": {
+   "held_by": "publisher (Manaara build)",
+   "scope": "site-wide",
+   "source": "QuranEnc malayalam_kunhi v1.0.3 (Abdul Hamid Haidar & Kunhi Muhammad)",
+   "edition": "QuranEnc Uthmani Arabic with the Kunhi Muhammad Malayalam translation",
+   "covers": "verse text rendered from data/quran-full.json on any page"
   }
  }
 }
