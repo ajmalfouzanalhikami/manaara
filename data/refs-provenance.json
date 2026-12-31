@@ -2847,6 +2847,54 @@
     "brief": "brief-ws-sumud-flotilla.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/lahariyil-mungunna-aaghosham": [
+   {
+    "ref": "ഖുർആൻ 2:219",
+    "brief": "brief-ws-lahariyil-mungunna-aaghosham.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-lahariyil-mungunna-aaghosham.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/ews-samvaranam": [
+   {
+    "ref": "ഖുർആൻ 59:7",
+    "brief": "brief-ws-ews-samvaranam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-ews-samvaranam.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/kettikidakkunna-kesukal": [
+   {
+    "ref": "ഖുർആൻ 4:105",
+    "brief": "brief-ws-kettikidakkunna-kesukal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-kettikidakkunna-kesukal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/maravippikkunna-maranangal": [
+   {
+    "ref": "ഖുർആൻ 2:195",
+    "brief": "brief-ws-maravippikkunna-maranangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-maravippikkunna-maranangal.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
