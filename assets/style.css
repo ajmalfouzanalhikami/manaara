@@ -931,3 +931,6 @@ html[data-theme="dark"] .about-logo img{background:#F7F3EB}
 }
 .sec-card h2{line-height:1.55}
 .sec-card p{line-height:1.8}
+/* Audience buttons carry plain labels, keep each label on one line */
+.head-actions .kids-link{white-space:nowrap}
+@media (max-width:639px){.head-actions .kids-link{padding-inline:.55rem}}

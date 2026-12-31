@@ -44,7 +44,7 @@ const RUMMAN_URL = 'https://rumman-kids.pages.dev/';
 const audienceUrl = (dir) => dir === 'sthree' ? SIDRA_URL : dir === 'kids' ? RUMMAN_URL : null;
 function treeNumber(dir) { return AUDIENCE.has(topOf(dir)) ? '' : (NUM.get(topOf(dir)) || 99); }
 function treeLabel(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.title : dir; }
-function treeShort(dir) { if (dir === 'kids') return 'റുമ്മാൻ'; if (dir === 'sthree') return 'സിദ്ര'; const s = sectionByDir(dir); return s ? s.short : dir; }
+function treeShort(dir) { if (dir === 'kids') return 'കുട്ടികൾക്ക്'; if (dir === 'sthree') return 'വനിതകൾക്ക്'; const s = sectionByDir(dir); return s ? s.short : dir; }
 function treeCount(dir) { if (dir === 'kids') return kidsPages.length; return pagesIn(dir).length; }
 
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quizzes.json'), 'utf8'));
@@ -1262,8 +1262,8 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</sc
     ${navHtml(page)}
     <div class="head-actions">
       <a class="btn search-link" href="${r}search/" aria-label="തിരയുക">തിരയുക</a>
-      <a class="btn kids-link" href="https://sidra-women.pages.dev/">സിദ്ര</a>
-      <a class="btn kids-link" href="https://rumman-kids.pages.dev/">റുമ്മാൻ</a>
+      <a class="btn kids-link" href="https://sidra-women.pages.dev/">വനിതകൾക്ക്</a>
+      <a class="btn kids-link" href="https://rumman-kids.pages.dev/">കുട്ടികൾക്ക്</a>
       <a class="btn saved-link" href="${r}saved/">സൂക്ഷിച്ചവ</a>
       <button class="font-dec" type="button" aria-label="അക്ഷരം ചെറുതാക്കുക">A−</button>
       <button class="font-inc" type="button" aria-label="അക്ഷരം വലുതാക്കുക">A+</button>
