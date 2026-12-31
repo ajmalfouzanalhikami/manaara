@@ -1703,6 +1703,478 @@
      "edition": "ദാറുൽ ആസിമ, രിയാദ്, ഒന്നാം പതിപ്പ് 1423ഹി"
     }
    }
+  ],
+  "samakalika/thaliban-pennungal": [
+   {
+    "ref": "ഖുർആൻ 49:6",
+    "brief": "brief-ws-taliban-cosmetics-market.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-taliban-cosmetics-market.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/mandalam-punarnirnayam-ennavum-adhikaravum": [
+   {
+    "ref": "ഭരണഘടന, അനുച്ഛേദം 82",
+    "brief": "brief-ws-indyakk-vendi-arokke.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഭരണഘടന, അനുച്ഛേദം 170(3)",
+    "brief": "brief-ws-indyakk-vendi-arokke.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഭരണഘടന (42-ാം ഭേദഗതി) ആക്ട്, 1976",
+    "brief": "brief-ws-indyakk-vendi-arokke.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഭരണഘടന (84-ാം ഭേദഗതി) ആക്ട്, 2002",
+    "brief": "brief-ws-indyakk-vendi-arokke.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/oru-kanakkum-oru-bheethiyum": [
+   {
+    "ref": "Pew Research Center, The Future of World Religions: Population Growth Projections",
+    "brief": "brief-ws-islam-no1.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-ws-islam-no1.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-islam-no1.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/veluppikkan-visham": [
+   {
+    "ref": "ഖുർആൻ 30:22",
+    "brief": "brief-ws-veluppikkan-visham.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-ws-veluppikkan-visham.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-veluppikkan-visham.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/vidvesham-oru-business-aakumbol": [
+   {
+    "ref": "ഖുർആൻ 49:11",
+    "brief": "brief-ws-marupadiyillathe-marunadan.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 49:12",
+    "brief": "brief-ws-marupadiyillathe-marunadan.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 5:8",
+    "brief": "brief-ws-marupadiyillathe-marunadan.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-marupadiyillathe-marunadan.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/vimaanam-parakkatha-america": [
+   {
+    "ref": "ഖുർആൻ 79:42",
+    "brief": "brief-ws-vimaanam-parakkatha-america.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-vimaanam-parakkatha-america.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/balapeedanangal-thudarkkatha": [
+   {
+    "ref": "ഖുർആൻ 49:6",
+    "brief": "brief-ws-balapeedanangal-thudarkkatha.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-balapeedanangal-thudarkkatha.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/juvenail-justice-bhedagathi": [
+   {
+    "ref": "ഖുർആൻ 4:58",
+    "brief": "brief-ws-juvenail-justice-bhedagathi.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-juvenail-justice-bhedagathi.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/valathinte-pathanam": [
+   {
+    "ref": "ഖുർആൻ 41:34",
+    "brief": "brief-ws-valathinte-pathanam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-valathinte-pathanam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/draiving-seatil-kaumarangal": [
+   {
+    "ref": "ഖുർആൻ 2:195",
+    "brief": "brief-ws-draiving-seatil-kaumarangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-draiving-seatil-kaumarangal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/garhika-peedanam-kanakkukal": [
+   {
+    "ref": "ഖുർആൻ 30:21",
+    "brief": "brief-ws-garhika-peedanam-kanakkukal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-garhika-peedanam-kanakkukal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/maranam-koyyunna-madyam": [
+   {
+    "ref": "ഖുർആൻ 5:90",
+    "brief": "brief-ws-maranam-koyyunna-madyam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-maranam-koyyunna-madyam.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/nishedhikkappedunna-samvarana-anukoolyangal": [
+   {
+    "ref": "ഖുർആൻ 16:90",
+    "brief": "brief-ws-nishedhikkappedunna-samvarana-anukoolyangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-nishedhikkappedunna-samvarana-anukoolyangal.md",
+    "status": "confirmed"
+   }
+  ],
+  "chintadharakal/aathmeeyathayude-athyanandam": [
+   {
+    "ref": "ഖുർആൻ 45:23",
+    "brief": "brief-ws-aathmeeyathayude-athyanandam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-aathmeeyathayude-athyanandam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/flydubai-vimanam-ranchal": [
+   {
+    "ref": "ഖുർആൻ 4:135",
+    "brief": "brief-ws-flydubai-vimanam-ranchal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-flydubai-vimanam-ranchal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/surakshithathvam-nashtappedunna-vidyalayangal": [
+   {
+    "ref": "ഖുർആൻ 4:58",
+    "brief": "brief-ws-surakshithathvam-nashtappedunna-vidyalayangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-surakshithathvam-nashtappedunna-vidyalayangal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/breaking-news-prahasanangal": [
+   {
+    "ref": "ഖുർആൻ 17:36",
+    "brief": "brief-ws-breaking-news-prahasanangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-breaking-news-prahasanangal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/chadangakunna-bhinnashedhi-niyamanam": [
+   {
+    "ref": "ഖുർആൻ 2:188",
+    "brief": "brief-ws-chadangakunna-bhinnashedhi-niyamanam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-chadangakunna-bhinnashedhi-niyamanam.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/mathachihnangal-bheekaramudrakalo": [
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-ws-mathachihnangal-bheekaramudrakalo.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-mathachihnangal-bheekaramudrakalo.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/avasanikkatha-thattippukal": [
+   {
+    "ref": "ഖുർആൻ 4:29",
+    "brief": "brief-ws-avasanikkatha-thattippukal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-avasanikkatha-thattippukal.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/thudarunna-bulldozer-rashtreeyam": [
+   {
+    "ref": "ഖുർആൻ 6:164",
+    "brief": "brief-ws-thudarunna-bulldozer-rashtreeyam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-thudarunna-bulldozer-rashtreeyam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/lipstick-free-schoolukal": [
+   {
+    "ref": "ഖുർആൻ 7:31",
+    "brief": "brief-ws-lipstick-free-schoolukal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-lipstick-free-schoolukal.md",
+    "status": "confirmed"
+   }
+  ],
+  "adab/hajj-sevanam-patangal": [
+   {
+    "ref": "ഖുർആൻ 22:27",
+    "brief": "brief-ws-hajine-prasamsichu-lokarogya-samghadana.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-hajine-prasamsichu-lokarogya-samghadana.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/kavivalkarikkappedunna-sarvakalasalakal": [
+   {
+    "ref": "ഖുർആൻ 39:9",
+    "brief": "brief-ws-kavivalkarikkappedunna-sarvakalasalakal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-kavivalkarikkappedunna-sarvakalasalakal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/thanal-thedunna-vardhakyam": [
+   {
+    "ref": "ഖുർആൻ 17:23",
+    "brief": "brief-ws-thanal-thedunna-vardhakyam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-thanal-thedunna-vardhakyam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/naduvedikkunna-kendra-vidyabhyasa-parishkaranangal": [
+   {
+    "ref": "ഖുർആൻ 20:114",
+    "brief": "brief-ws-naduvedikkunna-kendra-vidyabhyasa-parishkaranangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-naduvedikkunna-kendra-vidyabhyasa-parishkaranangal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/avasanikkatha-athmahatyakal": [
+   {
+    "ref": "ഖുർആൻ 4:29",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "manaara quran data",
+     "date": "2026-12-31",
+     "edition": "data/quran-full.json (QuranEnc Uthmani + Kunhi Muhammad Malayalam)"
+    }
+   },
+   {
+    "ref": "ഖുർആൻ 2:195",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "manaara quran data",
+     "date": "2026-12-31",
+     "edition": "data/quran-full.json (QuranEnc Uthmani + Kunhi Muhammad Malayalam)"
+    }
+   }
+  ],
+  "samooham/neet-tragedy": [
+   {
+    "ref": "ഖുർആൻ 58:11",
+    "brief": "brief-ws-neet-tragedy.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-neet-tragedy.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/puthiya-sarkkar-keralam-pratheekshikkunnathu": [
+   {
+    "ref": "ഖുർആൻ 8:27",
+    "brief": "brief-ws-puthiya-sarkkar-keralam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-puthiya-sarkkar-keralam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/puthiya-adhyayana-varsham": [
+   {
+    "ref": "ഖുർആൻ 96:1",
+    "brief": "brief-ws-puthiya-adhyayana-varsham.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-puthiya-adhyayana-varsham.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/pampukatiyum-chootan-varthakalum": [
+   {
+    "ref": "ഖുർആൻ 49:12",
+    "brief": "brief-ws-pampukatiyum-chootan-varthakalum.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-pampukatiyum-chootan-varthakalum.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/venalavadhiyum-kuttikalum": [
+   {
+    "ref": "ഖുർആൻ 66:6",
+    "brief": "brief-ws-venalavadhiyum-kuttikalum.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-venalavadhiyum-kuttikalum.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/schoolile-sent-of-partikal": [
+   {
+    "ref": "ഖുർആൻ 17:27",
+    "brief": "brief-ws-schoolile-sent-of-partikal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-schoolile-sent-of-partikal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/jeevanedukkunna-korean-bhramam": [
+   {
+    "ref": "ഖുർആൻ 13:28",
+    "brief": "brief-ws-jeevanedukkunna-korean-bhramam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-jeevanedukkunna-korean-bhramam.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/islamophobia-virudha-dinam": [
+   {
+    "ref": "ഖുർആൻ 60:8",
+    "brief": "brief-ws-islamophobia-virudha-dinam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-islamophobia-virudha-dinam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/perum-nunakalude-beef-story": [
+   {
+    "ref": "ഖുർആൻ 24:13",
+    "brief": "brief-ws-perum-nunakalude-beef-story.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-perum-nunakalude-beef-story.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
