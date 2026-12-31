@@ -2403,6 +2403,42 @@
     "brief": "brief-ws-nyoonapaksha-manthrisabha.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/taliban-pennungal": [
+   {
+    "ref": "ഖുർആൻ 4:19",
+    "brief": "brief-ws-taliban-pennungal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-taliban-pennungal.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/indyakk-vendi-nilkkunnavar": [
+   {
+    "ref": "ഖുർആൻ 57:25",
+    "brief": "brief-ws-indyakk-vendi-nilkkunnavar.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-indyakk-vendi-nilkkunnavar.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/islam-number-one": [
+   {
+    "ref": "ഖുർആൻ 3:104",
+    "brief": "brief-ws-islam-number-one.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-islam-number-one.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
