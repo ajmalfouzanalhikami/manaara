@@ -2439,6 +2439,30 @@
     "brief": "brief-ws-islam-number-one.md",
     "status": "confirmed"
    }
+  ],
+  "samakalika/saudiyum-huthikalum": [
+   {
+    "ref": "ഖുർആൻ 2:190",
+    "brief": "brief-ws-saudiyum-huthikalum.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-saudiyum-huthikalum.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/veendetuppinte-samarukham": [
+   {
+    "ref": "ഖുർആൻ 4:135",
+    "brief": "brief-ws-veendetuppinte-samarukham.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-veendetuppinte-samarukham.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
