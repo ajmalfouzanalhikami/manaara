@@ -3052,7 +3052,7 @@ function sitemapDirs(dir = DIST, rel = '') {
 }
 const urls = [
   { loc: BASE + '/', lastmod: BUILD_DATE, priority: '1.0' },
-  ...sitemapDirs().map((d) => {
+  ...sitemapDirs().filter((d) => d !== '').map((d) => {
     const loc = d === '' ? BASE + '/' : `${BASE}/${d}`;
     const p = pageByUrl.get(loc.replace(BASE, ''));
     return { loc, lastmod: p?.updated || BUILD_DATE, priority: d === '' ? '1.0' : d === 'search/' ? '0.3' : d === 'tree/' || d === 'kids/' ? '0.6' : p?.kind === 'article' ? '0.7' : '0.8' };
