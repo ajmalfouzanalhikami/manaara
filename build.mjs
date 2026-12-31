@@ -3463,6 +3463,38 @@ if (italicNoRefs.length) {
   for (const p of italicNoRefs.slice(0, 40)) console.error('  -', `${p.section || ''}/${p.slug}`);
   throw new Error(`${italicNoRefs.length} page(s) carry italic sources that nothing renders`);
 }
+
+/* ---------- a page that cites nothing cannot ship, whoever approved it ----------
+   The check above only failed a page that carried approvedBy, so a page
+   approved before the review gate could lose its sources and still build. On
+   2026-12-30 the tarikh final15 update rebuilt khalid-ibn-al-walid from an
+   older copy, turned its :::refs fence into a plain "ഉറവിടം:" line and dropped
+   the sources array, and the page went live citing nothing. The class is closed
+   by a named baseline: a page that cites nothing is a fault unless
+   data/citation-baseline.json names it, and that file moves only in a
+   hand-written commit that says which page and why. */
+const CITE_SOURCES_HEADING = /(^|\n)#{1,6}[ \t]*(ഉറവിടങ്ങൾ|അവലംബം|സ്രോതസ്സുകൾ)[ \t]*\r?\n/;
+const citesNothing = (p) => !/(^|\n):::refs\b/.test(p.body || '')
+  && !CITE_SOURCES_HEADING.test(p.body || '')
+  && sourcesOf(p).length === 0
+  && flatSourcesOf(p).length === 0;
+{
+  const citeBaselinePath = path.join(ROOT, 'data/citation-baseline.json');
+  const citeBaseline = fs.existsSync(citeBaselinePath)
+    ? (JSON.parse(fs.readFileSync(citeBaselinePath, 'utf8')).pages || [])
+    : [];
+  const citeKnown = new Set(citeBaseline);
+  const citeEmpty = pages.filter((p) => p.kind === 'article' && notRedirect(p) && p.section !== 'arabi' && citesNothing(p))
+    .map((p) => `${p.section}/${p.slug}`);
+  const citeFresh = citeEmpty.filter((k) => !citeKnown.has(k));
+  const citeStale = citeBaseline.filter((k) => !citeEmpty.includes(k));
+  if (!SKIP_GUARD) console.log(`citations: ${citeEmpty.length} page(s) cite nothing, ${citeKnown.size} named in data/citation-baseline.json, ${citeStale.length} baseline row(s) now stale`);
+  if (citeFresh.length) {
+    console.error(`\nFAIL: ${citeFresh.length} page(s) cite nothing and data/citation-baseline.json does not name them.`);
+    for (const k of citeFresh.slice(0, 40)) console.error('  -', k);
+    throw new Error(`${citeFresh.length} page(s) cite nothing: give the page its sources back, or name it in data/citation-baseline.json with a reason`);
+  }
+}
 /* ---------- related-card line: a card that goes dark ----------
    A related slug the tree does not carry is filtered out of the card list in
    silence, so a page can look finished with one of its cards missing. This line

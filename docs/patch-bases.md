@@ -31,6 +31,13 @@ system, so this is the rule.
 - A closing patch against a page whose closing had already been rewritten: the
   removed paragraph was not on the page at all, so nothing could be applied.
 
+- The tarikh final15 update of 2026-12-30 rebuilt `tarikh/khalid-ibn-al-walid`
+  from an older working copy: the `:::refs` fence came out as a plain
+  "ഉറവിടം: ..." line and the `sources` array left the frontmatter, so a live,
+  approved page cited nothing until the next morning's audit found it. It is
+  the fourth case of the same road, and the reason the build now refuses a page
+  that cites nothing unless `data/citation-baseline.json` names it.
+
 ## Why the base matters more than the hash
 
 A sha256 proves a patch describes the file the desk was looking at. It says
