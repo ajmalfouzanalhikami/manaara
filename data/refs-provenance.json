@@ -2511,6 +2511,30 @@
     "brief": "brief-ws-duranthamukhathe-jagratha.md",
     "status": "confirmed"
    }
+  ],
+  "rashtreeyam/muslim-janasankhya-bheethi": [
+   {
+    "ref": "ഖുർആൻ 49:12",
+    "brief": "brief-ws-muslim-janasankhya-bheethi.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-muslim-janasankhya-bheethi.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/chanal-pothubodhangalkku-thiruthu": [
+   {
+    "ref": "ഖുർആൻ 2:42",
+    "brief": "brief-ws-chanal-pothubodhangalkku-thiruthu.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-chanal-pothubodhangalkku-thiruthu.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
