@@ -3075,6 +3075,54 @@
     "brief": "brief-ws-ettil-potti-kuttikal.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/zoomba-viyojipum-vargeeyathayum": [
+   {
+    "ref": "ഖുർആൻ 2:204",
+    "brief": "brief-ws-zoomba-viyojipum-vargeeyathayum.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-zoomba-viyojipum-vargeeyathayum.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/vivahaghosham-margarekha": [
+   {
+    "ref": "ഖുർആൻ 25:67",
+    "brief": "brief-ws-vivahaghosham-margarekha.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-vivahaghosham-margarekha.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/grokkinte-thurannu-parayalukal": [
+   {
+    "ref": "ഖുർആൻ 24:15",
+    "brief": "brief-ws-grokkinte-thurannu-parayalukal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-grokkinte-thurannu-parayalukal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/hajj-yathra-charges": [
+   {
+    "ref": "ഖുർആൻ 2:196",
+    "brief": "brief-ws-hajj-yathra-charges.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-hajj-yathra-charges.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
