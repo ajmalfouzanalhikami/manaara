@@ -2931,6 +2931,42 @@
     "brief": "brief-ws-vargeeyatha-vilambunna-rashtreeyam.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/onam-aaghosham-vivaadam": [
+   {
+    "ref": "ഖുർആൻ 5:48",
+    "brief": "brief-ws-onam-aaghosham-vivaadam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-onam-aaghosham-vivaadam.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/prakruthi-malineekaranavum-talibanum": [
+   {
+    "ref": "ഖുർആൻ 7:56",
+    "brief": "brief-ws-prakruthi-malineekaranavum-talibanum.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-prakruthi-malineekaranavum-talibanum.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/phalastheen-amgeekaram": [
+   {
+    "ref": "ഖുർആൻ 4:128",
+    "brief": "brief-ws-phalastheen-amgeekaram.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-phalastheen-amgeekaram.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
