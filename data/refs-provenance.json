@@ -2487,6 +2487,30 @@
     "brief": "brief-ws-narcissistic-abuse.md",
     "status": "confirmed"
    }
+  ],
+  "rashtreeyam/vandemataram-nirbandham": [
+   {
+    "ref": "ഖുർആൻ 2:256",
+    "brief": "brief-ws-vandemataram-nirbandham.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-vandemataram-nirbandham.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/duranthamukhathe-jagratha": [
+   {
+    "ref": "ഖുർആൻ 4:71",
+    "brief": "brief-ws-duranthamukhathe-jagratha.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-duranthamukhathe-jagratha.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
