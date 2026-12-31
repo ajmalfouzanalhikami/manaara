@@ -62,6 +62,8 @@ commit came in on.
 
 **Verse text.** A verse rendered from the site's own data, `data/quran-full.json` (QuranEnc Uthmani, Kunhi Muhammad Malayalam), is owned by the standing brief `brief-quran-text.md`; adding the missing refs line for a verse the page already renders from that file is transcription, not provenance invention. The repair is three parts and they land together: the bullet in the fence, the same line in the frontmatter `sources` array, and the provenance row naming that brief.
 
+**Dashes.** No em dash and no en dash in content: a comma where the dash is parenthetical, a full stop where it joins two sentences, a colon where the second half explains the first, chosen per sentence. A citation range keeps its dash, because `24:30–31` is a range and a comma there would misstate the reference; the build's dash guard exempts exactly that pattern and nothing else.
+
 ## The fence baseline is a to-do list, and a fix takes its row with it
 
 `data/fence-baseline.json` holds every page that carried a guard fault on
