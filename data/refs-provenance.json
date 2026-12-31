@@ -2343,6 +2343,42 @@
     "brief": "brief-ws-keralam-prathikarikkenda-vidham.md",
     "status": "confirmed"
    }
+  ],
+  "rashtreeyam/ilakshanil-marakkan-padillathathu": [
+   {
+    "ref": "ഖുർആൻ 3:159",
+    "brief": "brief-ws-ilakshanil-marakkan-padillathathu.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-ilakshanil-marakkan-padillathathu.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/ilakshan-sambhavikkaruthathu": [
+   {
+    "ref": "ഖുർആൻ 4:58",
+    "brief": "brief-ws-ilakshan-sambhavikkaruthathu.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-ilakshan-sambhavikkaruthathu.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/abhimanam-morph-cheyyappedumpol": [
+   {
+    "ref": "ഖുർആൻ 33:58",
+    "brief": "brief-ws-abhimanam-morph-cheyyappedumpol.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-abhimanam-morph-cheyyappedumpol.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
