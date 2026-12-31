@@ -3495,6 +3495,36 @@ const citesNothing = (p) => !/(^|\n):::refs\b/.test(p.body || '')
     throw new Error(`${citeFresh.length} page(s) cite nothing: give the page its sources back, or name it in data/citation-baseline.json with a reason`);
   }
 }
+
+/* ---------- no em dashes, and no en dashes but a verse range ----------
+   He asked for this in his own words on 2026-12-31: an em dash reads as
+   machine-written, and that will not stop being true. There is no baseline and
+   no warning: a page that carries one does not build. The one exemption is a
+   citation range, "24:30-31", where the dash is the range and a comma would
+   misstate the reference. */
+{
+  const EM = '\u2014', EN = '\u2013';
+  const VERSE_RANGE = /\d+:\d+\u2013\d+/g;
+  const offenders = [];
+  for (const p of pages) {
+    if (p.kind !== 'article') continue;
+    if (REDIRECT_SET.has(`${p.section || ''}/${p.slug}`)) continue;
+    /* the raw file, not the parsed page: the build already rewrites an em dash
+       to a comma on the way out, so a check on the parsed body would never see
+       a new one arrive in the source and the habit would come back unseen. */
+    let text;
+    try { text = fs.readFileSync(p.file, 'utf-8'); } catch { text = [p.title, p.body].filter((x) => typeof x === 'string').join('\n'); }
+    const em = (text.match(new RegExp(EM, 'g')) || []).length;
+    const en = (text.replace(VERSE_RANGE, '').match(new RegExp(EN, 'g')) || []).length;
+    if (em || en) offenders.push({ key: `${p.section}/${p.slug}`, em, en });
+  }
+  if (!SKIP_GUARD) console.log(`dashes: ${offenders.length} page(s) carry an em dash or an en dash outside a verse range`);
+  if (offenders.length) {
+    console.error(`\nFAIL: ${offenders.length} page(s) carry an em dash or an en dash. A comma, a full stop or a colon, chosen per sentence.`);
+    for (const o of offenders.slice(0, 40)) console.error(`  - ${o.key} em=${o.em} en=${o.en}`);
+    throw new Error(`${offenders.length} page(s) carry an em dash or an en dash`);
+  }
+}
 /* ---------- related-card line: a card that goes dark ----------
    A related slug the tree does not carry is filtered out of the card list in
    silence, so a page can look finished with one of its cards missing. This line
