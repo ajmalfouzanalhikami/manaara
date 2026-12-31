@@ -3159,6 +3159,54 @@
     "brief": "brief-ws-waqf-bill-iniyenthu.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/kuttikal-odippokunnath": [
+   {
+    "ref": "ഖുർആൻ 4:9",
+    "brief": "brief-ws-kuttikal-odippokunnath.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-kuttikal-odippokunnath.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/jeevanedukkunna-ragging": [
+   {
+    "ref": "ഖുർആൻ 25:63",
+    "brief": "brief-ws-jeevanedukkunna-ragging.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-jeevanedukkunna-ragging.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/athyadhunika-parasyangal": [
+   {
+    "ref": "ഖുർആൻ 104:1",
+    "brief": "brief-ws-athyadhunika-parasyangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-athyadhunika-parasyangal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/jeevanedukkunna-vanyamrugangal": [
+   {
+    "ref": "ഖുർആൻ 55:7",
+    "brief": "brief-ws-jeevanedukkunna-vanyamrugangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-jeevanedukkunna-vanyamrugangal.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
