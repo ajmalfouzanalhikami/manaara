@@ -93,12 +93,12 @@
 
 സീറയിലെ പ്രധാന സംഭവങ്ങൾ ക്രമത്തിൽ:
 
-- ജനനവും ബാല്യവും - [ഒരു വെളുപ്പാൻ കാലത്ത്](/tarikh/katha-birth/), [വരൾച്ച മാറിയ വീട്](/tarikh/katha-halima/), [അബ്വയിലെ ഒരു കല്ലറ](/tarikh/katha-abwa/)
-- യൗവനം - [മക്കയിലെ ആടുകൾ](/tarikh/katha-shepherd/), [ഒരു അന്യായത്തിനെതിരെ ഒരു ഉടമ്പടി](/tarikh/katha-hilf/), [ഒരു വ്യാപാരവും ഒരു സത്യവും](/tarikh/katha-khadija-trade/)
-- പ്രവാചകത്വത്തിന്റെ തുടക്കം - [ഗുഹയിൽ കേട്ട ആദ്യ വാക്ക്](/tarikh/katha-iqra/), [ഒരു ഭാര്യയുടെ വാക്കുകൾ](/tarikh/katha-khadija-words/), [പഴയ പുസ്തകങ്ങൾ വായിച്ച വൃദ്ധൻ](/tarikh/katha-waraqa/)
-- ആദ്യകാല വിശ്വാസികൾ - [ആദ്യം വന്ന നാലു പേർ](/tarikh/katha-first-believers/), [പത്തു വയസ്സുള്ള ഒരു ആൺകുട്ടി](/tarikh/katha-ali/), [ചോദ്യം ചെയ്യാതെ വിശ്വസിച്ചവൻ](/tarikh/katha-abubakr/), [ഒരു പിതാവും ഒരു തിരഞ്ഞെടുപ്പും](/tarikh/katha-zayd/)
-- മദീനയിലെ കാലം - [ബദ്ർ](/tarikh/badr/), [ഉഹുദ്](/tarikh/uhud/), [ഖന്ദഖ്](/tarikh/khandaq/), [ഹുദൈബിയ്യ](/tarikh/hudaybiyyah/), [ഖൈബർ](/tarikh/khaybar/), [മക്കയുടെ വിജയം](/tarikh/makkah/)
-- അന്ത്യഘട്ടം - [ഹുനൈൻ](/tarikh/hunayn/), [തബൂക്ക്](/tarikh/tabuk/), [അറഫയിലെ ഒരു പ്രഭാഷണം](/tarikh/hajjatul-wada/), [അവസാനത്തെ തിങ്കളാഴ്ച](/tarikh/wafat/)
+- ജനനവും ബാല്യവും: [ഒരു വെളുപ്പാൻ കാലത്ത്](/tarikh/katha-birth/), [വരൾച്ച മാറിയ വീട്](/tarikh/katha-halima/), [അബ്വയിലെ ഒരു കല്ലറ](/tarikh/katha-abwa/)
+- യൗവനം: [മക്കയിലെ ആടുകൾ](/tarikh/katha-shepherd/), [ഒരു അന്യായത്തിനെതിരെ ഒരു ഉടമ്പടി](/tarikh/katha-hilf/), [ഒരു വ്യാപാരവും ഒരു സത്യവും](/tarikh/katha-khadija-trade/)
+- പ്രവാചകത്വത്തിന്റെ തുടക്കം: [ഗുഹയിൽ കേട്ട ആദ്യ വാക്ക്](/tarikh/katha-iqra/), [ഒരു ഭാര്യയുടെ വാക്കുകൾ](/tarikh/katha-khadija-words/), [പഴയ പുസ്തകങ്ങൾ വായിച്ച വൃദ്ധൻ](/tarikh/katha-waraqa/)
+- ആദ്യകാല വിശ്വാസികൾ: [ആദ്യം വന്ന നാലു പേർ](/tarikh/katha-first-believers/), [പത്തു വയസ്സുള്ള ഒരു ആൺകുട്ടി](/tarikh/katha-ali/), [ചോദ്യം ചെയ്യാതെ വിശ്വസിച്ചവൻ](/tarikh/katha-abubakr/), [ഒരു പിതാവും ഒരു തിരഞ്ഞെടുപ്പും](/tarikh/katha-zayd/)
+- മദീനയിലെ കാലം: [ബദ്ർ](/tarikh/badr/), [ഉഹുദ്](/tarikh/uhud/), [ഖന്ദഖ്](/tarikh/khandaq/), [ഹുദൈബിയ്യ](/tarikh/hudaybiyyah/), [ഖൈബർ](/tarikh/khaybar/), [മക്കയുടെ വിജയം](/tarikh/makkah/)
+- അന്ത്യഘട്ടം: [ഹുനൈൻ](/tarikh/hunayn/), [തബൂക്ക്](/tarikh/tabuk/), [അറഫയിലെ ഒരു പ്രഭാഷണം](/tarikh/hajjatul-wada/), [അവസാനത്തെ തിങ്കളാഴ്ച](/tarikh/wafat/)
 
 ഈ ക്രമം പഠനത്തിനുള്ള ഒരു ചട്ടക്കൂട് മാത്രമാണ്. ഓരോ സംഭവത്തിന്റെയും വിശദാംശങ്ങൾ അതാത് ലേഖനങ്ങളിൽ നിന്ന് വായിക്കണം.
 

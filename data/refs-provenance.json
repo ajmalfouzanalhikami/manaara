@@ -1703,6 +1703,562 @@
      "edition": "ദാറുൽ ആസിമ, രിയാദ്, ഒന്നാം പതിപ്പ് 1423ഹി"
     }
    }
+  ],
+  "samooham/avasanikkatha-athmahatyakal": [
+   {
+    "ref": "ഖുർആൻ 2:195",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 4:29",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/padanayathra-pariharangal": [
+   {
+    "ref": "ഖുർആൻ 2:195",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 4:58",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/puthuvarshathil-kandathu": [
+   {
+    "ref": "ഖുർആൻ 7:31",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 17:27",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 25:67",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham": [
+   {
+    "ref": "ഖുർആൻ 2:156",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 17:23",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 90:4",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 94:5",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/vishuvum-matetharatvavum": [
+   {
+    "ref": "ഖുർആൻ 2:256",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 109:6",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/karippurile-kallakkadath": [
+   {
+    "ref": "ഖുർആൻ 8:27",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/karippurinodu-mathram-enthinee-avaganana": [
+   {
+    "ref": "ഖുർആൻ 22:27",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-aided": [
+   {
+    "ref": "ഖുർആൻ 26:183",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-fortkochi": [
+   {
+    "ref": "ഖുർആൻ 49:11",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-hajj": [
+   {
+    "ref": "ഖുർആൻ 22:27",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-idayalekhanam": [
+   {
+    "ref": "ഖുർആൻ 5:2",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-kalamassery": [
+   {
+    "ref": "ഖുർആൻ 5:32",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-nightlife": [
+   {
+    "ref": "ഖുർആൻ 24:30",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-perunnal": [
+   {
+    "ref": "ഖുർആൻ 7:31",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-samastha": [
+   {
+    "ref": "ഖുർആൻ 42:38",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-vellappally": [
+   {
+    "ref": "ഖുർആൻ 49:6",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/kerala-velliyazhcha": [
+   {
+    "ref": "ഖുർആൻ 62:9",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/munambam-munnariyippinte-munamb": [
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/munambathu-sambhavikkunnathu": [
+   {
+    "ref": "ഖുർആൻ 4:58",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/wayanad-punaradhivasam-prathikkoottile-aaru": [
+   {
+    "ref": "ഖുർആൻ 4:58",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/wayanad-thiricharivinte-padangal": [
+   {
+    "ref": "ഖുർആൻ 2:156",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "keralam/wayanadinte-bakkipathram": [
+   {
+    "ref": "ഖുർആൻ 90:16",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "aqeeda/jeevanedukkunna-andhaviswasam": [
+   {
+    "ref": "ഖുർആൻ 6:17",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "aqeeda/thonnyasamano-pariharam": [
+   {
+    "ref": "ഖുർആൻ 16:125",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/babari-vidhiyum-cji-prarthanayum": [
+   {
+    "ref": "ഖുർആൻ 16:90",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/babaril-ninnu-gyanvapiyilekku": [
+   {
+    "ref": "ഖുർആൻ 5:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/babri-adhyayangal": [
+   {
+    "ref": "ഖുർആൻ 2:11",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/dharmma-samarathinte-vidyarthi-kalam": [
+   {
+    "ref": "ഖുർആൻ 39:9",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/keralathile-phalastin-aikyadardhyangal-oralokhanam": [
+   {
+    "ref": "ഖുർആൻ 2:190",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/madhyama-vicharana-neridunna-jamaathe-islami": [
+   {
+    "ref": "ഖുർആൻ 49:12",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/samasthayil-sambhavikkunnathu": [
+   {
+    "ref": "ഖുർആൻ 8:46",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/sanghparivarum-indian-charithravum": [
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/sdpi-nilapadile-kapatyam": [
+   {
+    "ref": "ഖുർആൻ 4:58",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "tarikh/vivadangaleodu-pallilikkunna-padapusthakangal": [
+   {
+    "ref": "ഖുർആൻ 39:18",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/americayil-aanum-pennum-mathram": [
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/gender-sauhrida-shuchimurikal": [
+   {
+    "ref": "ഖുർആൻ 49:11",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/hijab-adichamarthanayo-adarikkalayo": [
+   {
+    "ref": "ഖുർആൻ 2:256",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 24:31",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 33:59",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/hijab-vidhi-supreme-court-nireekshanangal": [
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/janasankhya-niyantranam": [
+   {
+    "ref": "ഖുർആൻ 17:31",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/janassankhya-vazhapazham": [
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/lgbtq-liberalukalkku-gender-samvadam": [
+   {
+    "ref": "ഖുർആൻ 5:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/matham-maattam-nirodhicho": [
+   {
+    "ref": "ഖുർആൻ 2:256",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/matham-purogamanam-lgbtq-open-debate-kakkanad": [
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/media-claims": [
+   {
+    "ref": "ഖുർആൻ 60:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/pm-ayyoob-kai-vettumo": [
+   {
+    "ref": "ഖുർആൻ 2:256",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/quran-vivadangal": [
+   {
+    "ref": "ഖുർആൻ 5:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/sthreeyum-purushanum-idakalaran": [
+   {
+    "ref": "ഖുർആൻ 24:31",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/waqf": [
+   {
+    "ref": "ഖുർആൻ 4:58",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/bahubharyathvam-charcha-cheyyappedumbol": [
+   {
+    "ref": "ഖുർആൻ 4:3",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/fiqh-hajj": [
+   {
+    "ref": "ഖുർആൻ 22:27",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/fiqh-ihram": [
+   {
+    "ref": "ഖുർആൻ 5:95",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/fiqh-riba": [
+   {
+    "ref": "ഖുർആൻ 4:29",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/fiqh-tawaf": [
+   {
+    "ref": "ഖുർആൻ 2:125",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 22:26",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/fiqh-umrah": [
+   {
+    "ref": "ഖുർആൻ 2:196",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/garbhachidram-vidhiyile-aashankakal": [
+   {
+    "ref": "ഖുർആൻ 17:31",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/nishad-salafi-divorce-kallukkesu": [
+   {
+    "ref": "ഖുർആൻ 24:4",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/swarnakkadathinte-mathavidhi": [
+   {
+    "ref": "ഖുർആൻ 2:188",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/vivahangalil-sambhavikkunnath": [
+   {
+    "ref": "ഖുർആൻ 30:21",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "chintadharakal/jayichathu-mathetharathvamo": [
+   {
+    "ref": "ഖുർആൻ 4:135",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "chintadharakal/libralism-sarvvanasham-janakeeya-vicharana": [
+   {
+    "ref": "ഖുർആൻ 45:23",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "chintadharakal/mathaveriyanmarude-lokam": [
+   {
+    "ref": "ഖുർആൻ 6:108",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "chintadharakal/motivation": [
+   {
+    "ref": "ഖുർആൻ 53:39",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "chintadharakal/nasthika-morcha-veendum-charchayakumbol": [
+   {
+    "ref": "ഖുർആൻ 2:256",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "chintadharakal/puthu-rakshakane-thedunna-pashchathyam": [
+   {
+    "ref": "ഖുർആൻ 13:11",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/fiqh-daily": [
+   {
+    "ref": "ഖുർആൻ 5:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 6:108",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 16:90",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/fiqh-madhhabs": [
+   {
+    "ref": "ഖുർആൻ 4:59",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/maqasid-shariah-academic": [
+   {
+    "ref": "ഖുർആൻ 2:185",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 5:6",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "fiqh/usul-evidence-hierarchy-academic": [
+   {
+    "ref": "ഖുർആൻ 4:59",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 16:44",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 59:7",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
   ]
  }
 }

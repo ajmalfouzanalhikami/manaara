@@ -17,35 +17,35 @@
 
 :::chart
 kind: bar
-title: ഉദാഹരണം — നിരകൾ
+title: ഉദാഹരണം: നിരകൾ
 labels: [ഒന്ന്, രണ്ട്, മൂന്ന്, നാല്]
 values: [12, 30, 18, 42]
 :::
 
 :::chart
 kind: line
-title: ഉദാഹരണം — രേഖ
+title: ഉദാഹരണം: രേഖ
 labels: [2019, 2020, 2021, 2022, 2023]
 values: [5, 9, 7, 14, 20]
 :::
 
 :::chart
 kind: area
-title: ഉദാഹരണം — പ്രവണത
+title: ഉദാഹരണം: പ്രവണത
 labels: [2019, 2020, 2021, 2022]
 values: [4, 8, 6, 12]
 :::
 
 :::chart
 kind: donut
-title: ഉദാഹരണം — വിഹിതം
+title: ഉദാഹരണം: വിഹിതം
 labels: [ഒന്ന്, രണ്ട്, മൂന്ന്]
 values: [50, 30, 20]
 :::
 
 :::chart
 kind: grouped
-title: ഉദാഹരണം — കൂട്ടം
+title: ഉദാഹരണം: കൂട്ടം
 labels: [എ, ബി, സി]
 series:
 - ആദ്യം: [10, 20, 14]
@@ -54,7 +54,7 @@ series:
 
 :::chart
 kind: stacked
-title: ഉദാഹരണം — അടുക്ക്
+title: ഉദാഹരണം: അടുക്ക്
 labels: [എ, ബി, സി]
 series:
 - ഒന്ന്: [10, 8, 6]

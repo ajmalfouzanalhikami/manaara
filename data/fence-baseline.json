@@ -15,9 +15,6 @@
   "shown-not-listed:5:5",
   "shown-not-listed:60:8"
  ],
- "americayil-aanum-pennum-mathram": [
-  "shown-not-listed:49:13"
- ],
  "amr-ibn-al-as": [
   "missing-sources"
  ],
@@ -26,9 +23,6 @@
  ],
  "appeasement-2006-11-17": [
   "missing-sources"
- ],
- "aqeedayil-madhyamargam": [
-  "em-dash"
  ],
  "arab-medhavithwam": [
   "missing-sources"
@@ -57,13 +51,6 @@
  "athmahathya": [
   "missing-sources"
  ],
- "auliyakal-karamath": [
-  "em-dash"
- ],
- "avasanikkatha-athmahatyakal": [
-  "shown-not-listed:2:195",
-  "shown-not-listed:4:29"
- ],
  "avishwasam": [
   "shown-not-listed:18:29",
   "shown-not-listed:2:256",
@@ -77,20 +64,8 @@
  "azhar": [
   "missing-sources"
  ],
- "babari-vidhiyum-cji-prarthanayum": [
-  "shown-not-listed:16:90"
- ],
- "babaril-ninnu-gyanvapiyilekku": [
-  "shown-not-listed:5:8"
- ],
- "babri-adhyayangal": [
-  "shown-not-listed:2:11"
- ],
  "badr": [
   "missing-sources"
- ],
- "bahubharyathvam-charcha-cheyyappedumbol": [
-  "shown-not-listed:4:3"
  ],
  "balalsangam": [
   "missing-sources"
@@ -101,9 +76,6 @@
  "balfourinu-mump-oru-malayala-masika": [
   "missing-sources"
  ],
- "barzakh": [
-  "em-dash"
- ],
  "bayt-al-hikma": [
   "missing-sources"
  ],
@@ -112,9 +84,6 @@
  ],
  "bharanakoota-samvardham": [
   "missing-sources"
- ],
- "bidath-athirukal": [
-  "em-dash"
  ],
  "buddhism": [
   "shown-not-listed:16:36"
@@ -140,18 +109,11 @@
  "dampathya-maryada": [
   "missing-sources"
  ],
- "dharmma-samarathinte-vidyarthi-kalam": [
-  "shown-not-listed:39:9"
- ],
  "dhimma": [
-  "em-dash",
   "missing-sources"
  ],
  "dua": [
   "missing-sources"
- ],
- "dua-aradhana": [
-  "em-dash"
  ],
  "dua-phalikkunnilla": [
   "missing-sources"
@@ -159,59 +121,11 @@
  "evil": [
   "missing-sources"
  ],
- "ezhupathimoonnu-vibhagam": [
-  "em-dash"
- ],
  "february-pathinalu-arude-divasam": [
   "missing-sources"
  ],
- "fiqh-daily": [
-  "shown-not-listed:16:90",
-  "shown-not-listed:5:8",
-  "shown-not-listed:6:108"
- ],
- "fiqh-dath": [
-  "em-dash"
- ],
- "fiqh-hajj": [
-  "shown-not-listed:22:27"
- ],
- "fiqh-ihram": [
-  "shown-not-listed:5:95"
- ],
- "fiqh-madhhabs": [
-  "shown-not-listed:4:59"
- ],
- "fiqh-makkal": [
-  "em-dash"
- ],
- "fiqh-nikah": [
-  "em-dash"
- ],
- "fiqh-riba": [
-  "shown-not-listed:4:29"
- ],
- "fiqh-tawaf": [
-  "shown-not-listed:22:26",
-  "shown-not-listed:2:125"
- ],
- "fiqh-umrah": [
-  "shown-not-listed:2:196"
- ],
- "fiqh-waqf": [
-  "em-dash"
- ],
  "foreign-funding-2021-09-13": [
   "missing-sources"
- ],
- "garbha-week-guide": [
-  "em-dash"
- ],
- "garbhachidram-vidhiyile-aashankakal": [
-  "shown-not-listed:17:31"
- ],
- "gender-sauhrida-shuchimurikal": [
-  "shown-not-listed:49:11"
  ],
  "gheebath": [
   "missing-sources"
@@ -244,14 +158,6 @@
  "hijab-2022-10-13": [
   "missing-sources"
  ],
- "hijab-adichamarthanayo-adarikkalayo": [
-  "shown-not-listed:24:31",
-  "shown-not-listed:2:256",
-  "shown-not-listed:33:59"
- ],
- "hijab-vidhi-supreme-court-nireekshanangal": [
-  "shown-not-listed:49:13"
- ],
  "hijra": [
   "missing-sources"
  ],
@@ -275,15 +181,9 @@
  "ikhlas": [
   "missing-sources"
  ],
- "ikhlas-aqeeda": [
-  "em-dash"
- ],
  "iman": [
   "shown-not-listed:4:136",
   "shown-not-listed:6:82"
- ],
- "iman-vakkinum-pravarthiyum": [
-  "em-dash"
  ],
  "islam-daridryam": [
   "missing-sources"
@@ -307,42 +207,17 @@
  "janadhipathyam": [
   "missing-sources"
  ],
- "janasankhya-niyantranam": [
-  "shown-not-listed:17:31"
- ],
- "janassankhya-vazhapazham": [
-  "shown-not-listed:49:13"
- ],
- "jannathu-jahannam": [
-  "em-dash"
- ],
- "jayichathu-mathetharathvamo": [
-  "shown-not-listed:4:135"
- ],
- "jeevanedukkunna-andhaviswasam": [
-  "shown-not-listed:6:17"
- ],
  "jeevithathinte-artham": [
   "missing-sources"
- ],
- "jihad": [
-  "em-dash"
  ],
  "jihadun-nafs": [
   "missing-sources"
  ],
- "jinnum-sihrum": [
-  "em-dash"
- ],
  "jizya": [
-  "em-dash",
   "missing-sources"
  ],
  "juwayriyya-bint-al-harith": [
   "missing-sources"
- ],
- "kall-eriyal": [
-  "em-dash"
  ],
  "kallam": [
   "missing-sources"
@@ -350,35 +225,14 @@
  "kannu-vyabhicharam": [
   "missing-sources"
  ],
- "karippurile-kallakkadath": [
-  "shown-not-listed:8:27"
- ],
- "karippurinodu-mathram-enthinee-avaganana": [
-  "shown-not-listed:22:27"
- ],
  "kerala-aadyamosques": [
   "missing-sources"
- ],
- "kerala-aided": [
-  "shown-not-listed:26:183"
  ],
  "kerala-arabi-malayalam": [
   "missing-sources"
  ],
  "kerala-charithra-srothas": [
   "missing-sources"
- ],
- "kerala-fortkochi": [
-  "shown-not-listed:49:11"
- ],
- "kerala-hajj": [
-  "shown-not-listed:22:27"
- ],
- "kerala-idayalekhanam": [
-  "shown-not-listed:5:2"
- ],
- "kerala-kalamassery": [
-  "shown-not-listed:5:32"
  ],
  "kerala-mappila-sahithyam": [
   "missing-sources"
@@ -389,32 +243,11 @@
  "kerala-navodhanam": [
   "missing-sources"
  ],
- "kerala-nightlife": [
-  "shown-not-listed:24:30"
- ],
  "kerala-pathrapravarthanam": [
   "missing-sources"
  ],
- "kerala-perunnal": [
-  "shown-not-listed:7:31"
- ],
- "kerala-samastha": [
-  "shown-not-listed:42:38"
- ],
  "kerala-sthapangangal": [
   "missing-sources"
- ],
- "kerala-vellappally": [
-  "shown-not-listed:49:6"
- ],
- "kerala-velliyazhcha": [
-  "shown-not-listed:62:9"
- ],
- "keralathile-phalastin-aikyadardhyangal-oralokhanam": [
-  "shown-not-listed:2:190"
- ],
- "khabarukalum-pallikalum": [
-  "em-dash"
  ],
  "khanaa": [
   "missing-sources"
@@ -422,14 +255,8 @@
  "khawf-raja": [
   "missing-sources"
  ],
- "khilafath": [
-  "em-dash"
- ],
  "kopam": [
   "missing-sources"
- ],
- "kuthubussittha": [
-  "em-dash"
  ],
  "kuttikal-masjid": [
   "missing-sources"
@@ -437,17 +264,8 @@
  "kuttikale-valarthal": [
   "missing-sources"
  ],
- "lgbtq-liberalukalkku-gender-samvadam": [
-  "shown-not-listed:5:8"
- ],
- "libralism-sarvvanasham-janakeeya-vicharana": [
-  "shown-not-listed:45:23"
- ],
  "life-settled": [
   "missing-sources"
- ],
- "madhyama-vicharana-neridunna-jamaathe-islami": [
-  "shown-not-listed:49:12"
  ],
  "madina": [
   "missing-sources"
@@ -464,30 +282,14 @@
   "shown-not-listed:35:1",
   "shown-not-listed:72:1"
  ],
- "manasika-arogyam": [
-  "em-dash"
- ],
  "manushyane-nannakkunnathu": [
   "missing-sources"
  ],
  "manushyavakasham": [
   "missing-sources"
  ],
- "maqasid-shariah-academic": [
-  "shown-not-listed:2:185",
-  "shown-not-listed:5:6"
- ],
  "maranaveettile-maryada": [
   "missing-sources"
- ],
- "matham-maattam-nirodhicho": [
-  "shown-not-listed:2:256"
- ],
- "matham-purogamanam-lgbtq-open-debate-kakkanad": [
-  "shown-not-listed:49:13"
- ],
- "mathapithakkal-paricharanam": [
-  "em-dash"
  ],
  "mathastharodu-nilapad": [
   "missing-sources"
@@ -495,23 +297,14 @@
  "mathaswathantryam": [
   "missing-sources"
  ],
- "mathaveriyanmarude-lokam": [
-  "shown-not-listed:6:108"
- ],
  "maymuna-bint-al-harith": [
   "missing-sources"
- ],
- "media-claims": [
-  "shown-not-listed:60:8"
  ],
  "milad-2026-12-28": [
   "missing-sources"
  ],
  "moosa-yesu-muhammad": [
   "missing-sources"
- ],
- "motivation": [
-  "shown-not-listed:53:39"
  ],
  "muallaq-hadeesukal": [
   "missing-sources"
@@ -524,15 +317,6 @@
  ],
  "mukham-maraykkal": [
   "missing-sources"
- ],
- "mulayoottal": [
-  "em-dash"
- ],
- "munambam-munnariyippinte-munamb": [
-  "shown-not-listed:49:13"
- ],
- "munambathu-sambhavikkunnathu": [
-  "shown-not-listed:4:58"
  ],
  "muraqaba": [
   "missing-sources"
@@ -549,9 +333,6 @@
  "narakam": [
   "missing-sources"
  ],
- "nasthika-morcha-veendum-charchayakumbol": [
-  "shown-not-listed:2:256"
- ],
  "nasthikath-adisthana-vadangal": [
   "missing-sources"
  ],
@@ -560,12 +341,6 @@
  ],
  "neighbour": [
   "shown-not-listed:4:36"
- ],
- "nifas-vidhikal": [
-  "em-dash"
- ],
- "nishad-salafi-divorce-kallukkesu": [
-  "shown-not-listed:24:4"
  ],
  "one-god": [
   "missing-sources"
@@ -582,10 +357,6 @@
  "padanam-vazhi": [
   "missing-sources"
  ],
- "padanayathra-pariharangal": [
-  "shown-not-listed:2:195",
-  "shown-not-listed:4:58"
- ],
  "parihasam": [
   "missing-sources"
  ],
@@ -597,9 +368,6 @@
  ],
  "phone-maryada": [
   "missing-sources"
- ],
- "pm-ayyoob-kai-vettumo": [
-  "shown-not-listed:2:256"
  ],
  "population-2015-08-27": [
   "missing-sources"
@@ -617,14 +385,6 @@
   "shown-not-listed:60:8",
   "shown-not-listed:94:5",
   "shown-not-listed:94:6"
- ],
- "puthu-rakshakane-thedunna-pashchathyam": [
-  "shown-not-listed:13:11"
- ],
- "puthuvarshathil-kandathu": [
-  "shown-not-listed:17:27",
-  "shown-not-listed:25:67",
-  "shown-not-listed:7:31"
  ],
  "qibla-kaal-neettal": [
   "missing-sources"
@@ -656,23 +416,11 @@
  "quran-vairodhyam": [
   "missing-sources"
  ],
- "quran-vivadangal": [
-  "shown-not-listed:5:8"
- ],
- "rabb-ilah-allah": [
-  "em-dash"
- ],
  "rajyangal-keezhadakkam": [
   "missing-sources"
  ],
  "rogiye-sandarshikkal": [
   "missing-sources"
- ],
- "rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham": [
-  "shown-not-listed:17:23",
-  "shown-not-listed:2:156",
-  "shown-not-listed:90:4",
-  "shown-not-listed:94:5"
  ],
  "roopakalpana-thelivu": [
   "missing-sources"
@@ -685,17 +433,8 @@
  "sadaqa-sakath-vendo": [
   "missing-sources"
  ],
- "safar": [
-  "em-dash"
- ],
  "sahapravarthakar": [
   "missing-sources"
- ],
- "samakalika-chodyangal": [
-  "em-dash"
- ],
- "samasthayil-sambhavikkunnathu": [
-  "shown-not-listed:8:46"
  ],
  "sambhashana-maryada": [
   "missing-sources"
@@ -706,26 +445,17 @@
  "sandarshana-maryada": [
   "missing-sources"
  ],
- "sanghparivarum-indian-charithravum": [
-  "shown-not-listed:49:13"
- ],
  "sasthravum-mathavum": [
   "missing-sources"
  ],
  "sathyasakshyam": [
   "missing-sources"
  ],
- "sdpi-nilapadile-kapatyam": [
-  "shown-not-listed:4:58"
- ],
  "shapikkal": [
   "missing-sources"
  ],
  "shirachedanam": [
   "missing-sources"
- ],
- "shirk-valuthum-cheruthum": [
-  "em-dash"
  ],
  "shuhh": [
   "missing-sources"
@@ -739,9 +469,6 @@
  ],
  "silathur-rahim": [
   "missing-sources"
- ],
- "sirath": [
-  "em-dash"
  ],
  "sthree-adhikaram": [
   "shown-not-listed:27:23",
@@ -779,17 +506,8 @@
  "sthreedhanam": [
   "missing-sources"
  ],
- "sthreeyum-purushanum-idakalaran": [
-  "shown-not-listed:24:31"
- ],
- "sunnath-pinthudaral": [
-  "em-dash"
- ],
  "swahabikalude-swabhavam": [
   "missing-sources"
- ],
- "swarnakkadathinte-mathavidhi": [
-  "shown-not-listed:2:188"
  ],
  "takabbur": [
   "missing-sources"
@@ -809,17 +527,8 @@
  "tawakkul": [
   "missing-sources"
  ],
- "tawakkul-aqeeda": [
-  "em-dash"
- ],
  "tawba": [
   "missing-sources"
- ],
- "tawba-thirike-varam": [
-  "em-dash"
- ],
- "tawhid-vibhagangal": [
-  "em-dash"
  ],
  "thelivu-arude-mel": [
   "missing-sources"
@@ -827,17 +536,11 @@
  "thinmayude-prashnam": [
   "missing-sources"
  ],
- "thonnyasamano-pariharam": [
-  "shown-not-listed:16:125"
- ],
  "thrithwam": [
   "missing-sources"
  ],
  "triple-talaq-2017-08-22-keralam": [
   "missing-sources"
- ],
- "ubudiyya": [
-  "em-dash"
  ],
  "uhud": [
   "missing-sources"
@@ -848,14 +551,6 @@
  "umm-habiba": [
   "missing-sources"
  ],
- "ummath": [
-  "em-dash"
- ],
- "usul-evidence-hierarchy-academic": [
-  "shown-not-listed:16:44",
-  "shown-not-listed:4:59",
-  "shown-not-listed:59:7"
- ],
  "vagdanam": [
   "missing-sources"
  ],
@@ -865,30 +560,11 @@
  "veppatti": [
   "missing-sources"
  ],
- "vidhavakal": [
-  "em-dash"
- ],
- "vidya-joli": [
-  "em-dash"
- ],
  "vidya-svabhavam": [
   "missing-sources"
  ],
  "vigrahangal": [
   "missing-sources"
- ],
- "vishuvum-matetharatvavum": [
-  "shown-not-listed:109:6",
-  "shown-not-listed:2:256"
- ],
- "vivadangaleodu-pallilikkunna-padapusthakangal": [
-  "shown-not-listed:39:18"
- ],
- "vivaham-mump": [
-  "em-dash"
- ],
- "vivahangalil-sambhavikkunnath": [
-  "shown-not-listed:30:21"
  ],
  "wage": [
   "shown-not-listed:11:85",
@@ -896,18 +572,6 @@
   "shown-not-listed:83:1",
   "shown-not-listed:83:2",
   "shown-not-listed:83:3"
- ],
- "waqf": [
-  "shown-not-listed:4:58"
- ],
- "wayanad-punaradhivasam-prathikkoottile-aaru": [
-  "shown-not-listed:4:58"
- ],
- "wayanad-thiricharivinte-padangal": [
-  "shown-not-listed:2:156"
- ],
- "wayanadinte-bakkipathram": [
-  "shown-not-listed:90:16"
  ],
  "weak-mercy": [
   "shown-not-listed:4:36",
