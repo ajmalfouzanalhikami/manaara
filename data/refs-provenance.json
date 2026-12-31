@@ -2259,6 +2259,152 @@
     "brief": "brief-quran-text.md",
     "status": "confirmed"
    }
+  ],
+  "mahasin/animal": [
+   {
+    "ref": "ഖുർആൻ അൽ-അൻആം 6:38",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mahasin/neighbour": [
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:36",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mahasin/sabr": [
+   {
+    "ref": "ഖുർആൻ അലംനശ്‌റഹ്‌ 94:5",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അലംനശ്‌റഹ്‌ 94:6",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:286",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mahasin/shukr": [
+   {
+    "ref": "ഖുർആൻ ഇബ്രാഹീം 14:7",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:152",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mahasin/wage": [
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:1",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അല്‍-മുത്വഫ്ഫിഫീന്‍ 83:1",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അല്‍-മുത്വഫ്ഫിഫീന്‍ 83:2",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അല്‍-മുത്വഫ്ഫിഫീന്‍ 83:3",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ ഹൂദ് 11:85",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mahasin/weak-mercy": [
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:36",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബലദ് 90:14",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബലദ് 90:15",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബലദ് 90:16",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mathangal/ahlulkitab": [
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:5",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-മുംതഹിന 60:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mathangal/avishwasam": [
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:256",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-കഹ്ഫ് 18:29",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽഗാശിയ 88:21",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽഗാശിയ 88:22",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ ഖാഫ് 50:45",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:20",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:99",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-അൻആം 6:108",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
