@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { stepRow } from './figs.mjs';
 import { execSync } from 'node:child_process';
 import crypto from 'node:crypto';
-import { guardFences } from './tools/fence-guard.mjs';
+import { guardFences, staleBaseline } from './tools/fence-guard.mjs';
 import { checkProvenance } from './tools/refs-provenance.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -3790,6 +3790,17 @@ if (HELD_FAULTS.length) {
 }
 const fenceViolations = guardFences(fenceEntries, path.join(ROOT, 'data/fence-baseline.json'));
 if (!SKIP_GUARD) console.log(`fences: checked ${fenceEntries.length} page(s), ${fenceViolations.length} fault(s) not in the baseline`);
+/* The other half of the ratchet: the rows whose fault is gone. A fixed page
+   whose entry stays behind is a page that can regress unnoticed, so the number
+   is printed every run and goes down as fixes remove their own rows. The build
+   never edits the baseline; a repair takes its row out in the same commit. */
+{
+  const stale = staleBaseline(fenceEntries, path.join(ROOT, 'data/fence-baseline.json'));
+  const stalePages = new Set(stale.map((s) => s.slug)).size;
+  if (!SKIP_GUARD) console.log(`fences: ${stale.length} baseline row(s) stale on ${stalePages} page(s) - the fault is gone, the exemption stayed`);
+  for (const s of stale.slice(0, 20)) console.log(`  - stale row: ${s.slug} ${s.code}`);
+  if (stale.length > 20) console.log(`  - ... and ${stale.length - 20} more stale row(s)`);
+}
 if (fenceViolations.length) {
   console.error(`\nFAIL: ${fenceViolations.length} fence fault(s) that data/fence-baseline.json does not record.`);
   for (const v of fenceViolations.slice(0, 40)) console.error('  -', v.slug, v.code);

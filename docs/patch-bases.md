@@ -60,6 +60,25 @@ So a fault on the live site that no build caught may not have passed a check at
 all. That is the first thing to establish when one turns up: which road the
 commit came in on.
 
+## The fence baseline is a to-do list, and a fix takes its row with it
+
+`data/fence-baseline.json` holds every page that carried a guard fault on
+2026-12-29, when the fence guard landed: 536 pages, 821 rows, written by
+`b43cfcbb` and never edited since. It let the guard ship against a site that
+already failed. It is not a permission to fail; it is the list of repairs owed.
+
+1. A repair that clears a page's fault removes that page's row in the same
+   commit. A row left behind is worse than no row: the page passes today, and
+   when it regresses later the old entry absorbs the fault and the build says
+   nothing.
+2. The build prints, on every run, how many baseline rows are stale and how many
+   pages they sit on, and names the first twenty. The number is meant to fall.
+   On 2026-12-31 it read 382 rows on 243 pages.
+3. The guard's codes are the definition of the fault. `check.py` is a second
+   opinion, never a second definition: a repair has to satisfy the guard,
+   because the guard is what stops a build.
+4. The build never edits the baseline. It reports; a person removes.
+
 ## Frontmatter passes through untouched, and a patch never carries a baseline
 
 Two rules from the night of 2026-12-30, both about what a patch may not do.

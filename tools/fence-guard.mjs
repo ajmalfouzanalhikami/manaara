@@ -90,6 +90,28 @@ export function codesOf(raw) {
   return codes.sort();
 }
 
+/* The baseline is a to-do list, so the build has to be able to see the items
+   that are done. A row whose fault no longer exists is stale: the page is fixed
+   and the exemption stayed behind, which means a page that regresses later
+   passes silently behind it. This reports those rows; it never edits them. */
+export function staleBaseline(pages, baselinePath) {
+  if (!fs.existsSync(baselinePath)) return [];
+  const baseline = JSON.parse(fs.readFileSync(baselinePath, 'utf8'));
+  const current = new Set();
+  for (const p of pages) {
+    let raw;
+    if (typeof p.raw === 'string') raw = p.raw;
+    else if (p.file && fs.existsSync(p.file)) raw = fs.readFileSync(p.file, 'utf8');
+    else raw = '---\n' + JSON.stringify({ sources: p.sources }) + '\n---\n' + (p.body || '');
+    for (const c of codesOf(raw)) current.add(`${p.slug}::${c}`);
+  }
+  const stale = [];
+  for (const [slug, codes] of Object.entries(baseline)) {
+    for (const code of codes) if (!current.has(`${slug}::${code}`)) stale.push({ slug, code });
+  }
+  return stale;
+}
+
 export function guardFences(pages, baselinePath) {
   let baseline = {};
   if (fs.existsSync(baselinePath)) {
