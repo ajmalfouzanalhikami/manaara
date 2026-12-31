@@ -2787,6 +2787,66 @@
     "brief": "brief-ws-palathayiyum-vaargeeyathayum.md",
     "status": "confirmed"
    }
+  ],
+  "samooham/sphodanangal-bakkiyakkunnath": [
+   {
+    "ref": "ഖുർആൻ 2:205",
+    "brief": "brief-ws-sphodanangal-bakkiyakkunnath.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-sphodanangal-bakkiyakkunnath.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/online-thattippukal-jeevanedukkumbol": [
+   {
+    "ref": "ഖുർആൻ 17:35",
+    "brief": "brief-ws-online-thattippukal-jeevanedukkumbol.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-online-thattippukal-jeevanedukkumbol.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/theruvunaya-niyantranam": [
+   {
+    "ref": "ഖുർആൻ 6:38",
+    "brief": "brief-ws-theruvunaya-niyantranam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-theruvunaya-niyantranam.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/pm-shri-iniyenthu": [
+   {
+    "ref": "ഖുർആൻ 39:9",
+    "brief": "brief-ws-pm-shri-iniyenthu.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-pm-shri-iniyenthu.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/sumud-flotilla": [
+   {
+    "ref": "ഖുർആൻ 76:8",
+    "brief": "brief-ws-sumud-flotilla.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-sumud-flotilla.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
