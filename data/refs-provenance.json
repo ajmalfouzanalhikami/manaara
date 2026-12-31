@@ -2271,6 +2271,42 @@
     "brief": "brief-ws-paschimyeshya-pukayumpol.md",
     "status": "confirmed"
    }
+  ],
+  "rashtreeyam/india-america-bandhangal": [
+   {
+    "ref": "ഖുർആൻ 49:13",
+    "brief": "brief-ws-india-america-bandhangal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-india-america-bandhangal.md",
+    "status": "confirmed"
+   }
+  ],
+  "rashtreeyam/manipur-vibhajanam": [
+   {
+    "ref": "ഖുർആൻ 49:10",
+    "brief": "brief-ws-manipur-vibhajanam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-manipur-vibhajanam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/spa-mamsakkenikal": [
+   {
+    "ref": "ഖുർആൻ 24:30",
+    "brief": "brief-ws-spa-mamsakkenikal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-spa-mamsakkenikal.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
