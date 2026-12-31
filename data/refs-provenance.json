@@ -2607,6 +2607,30 @@
     "brief": "brief-ws-therikkunna-thoppikal.md",
     "status": "confirmed"
    }
+  ],
+  "rashtreeyam/pallikal-pothuyidangalakkumbol": [
+   {
+    "ref": "ഖുർആൻ 2:114",
+    "brief": "brief-ws-pallikal-pothuyidangalakkumbol.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-pallikal-pothuyidangalakkumbol.md",
+    "status": "confirmed"
+   }
+  ],
+  "samakalika/tholkunna-football-manthravadikal": [
+   {
+    "ref": "ഖുർആൻ 5:90",
+    "brief": "brief-ws-tholkunna-football-manthravadikal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-tholkunna-football-manthravadikal.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
