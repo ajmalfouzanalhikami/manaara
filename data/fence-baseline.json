@@ -1,1895 +1,1105 @@
 {
-"1857-scholars": [
-"sources-mismatch"
-],
-"2500-roopayude-vazhapazham": [
-"shown-not-listed:72:6"
-],
-"aadu-thinna-quran": [
-"shown-not-listed:2:106"
-],
-"aaldaivangalum-darkakalum-mantrimalarum": [
-"shown-not-listed:35:14"
-],
-"aale-kollunna-aaldaivangal": [
-"ligature",
-"shown-not-listed:18:110"
-],
-"aarthava-aradhana": [
-"em-dash",
-"missing-sources"
-],
-"aarthavam": [
-"shown-not-listed:2:222"
-],
-"aarthavavum-dhampathyavum": [
-"shown-not-listed:2:222"
-],
-"aathmeeyatha": [
-"shown-not-listed:42:21"
-],
-"abu-sufyan": [
-"missing-sources"
-],
-"adab-enthu": [
-"em-dash",
-"missing-sources"
-],
-"adhipathyam": [
-"missing-sources"
-],
-"age": [
-"sources-mismatch"
-],
-"ahlul-kitab-bhakshanam": [
-"missing-sources"
-],
-"ahlulkitab": [
-"shown-not-listed:5:5",
-"shown-not-listed:60:8"
-],
-"ai": [
-"missing-sources"
-],
-"akhirah": [
-"sources-mismatch"
-],
-"alankaram": [
-"missing-sources"
-],
-"alankaram-pothuvil": [
-"missing-sources"
-],
-"allahu-evide-isthivaa": [
-"em-dash",
-"ligature",
-"shown-not-listed:20:5",
-"shown-not-listed:2:186",
-"shown-not-listed:57:3"
-],
-"allahuvine-pedikkal": [
-"missing-sources"
-],
-"allahuvinte-namangalum-viseshanangalum": [
-"em-dash",
-"ligature",
-"shown-not-listed:42:11",
-"shown-not-listed:7:180"
-],
-"americayil-aanum-pennum-mathram": [
-"shown-not-listed:49:13"
-],
-"amr-ibn-al-as": [
-"missing-sources"
-],
-"ananthara-ohari": [
-"shown-not-listed:4:11"
-],
-"animal": [
-"shown-not-listed:6:38"
-],
-"appeasement-2006-11-17": [
-"missing-sources"
-],
-"aqeeda-athisthanam": [
-"shown-not-listed:16:36",
-"shown-not-listed:18:110",
-"shown-not-listed:20:14",
-"shown-not-listed:39:2",
-"shown-not-listed:39:65",
-"shown-not-listed:7:59",
-"shown-not-listed:7:65",
-"shown-not-listed:7:73",
-"shown-not-listed:7:85"
-],
-"aqeedayil-madhyamargam": [
-"em-dash",
-"ligature",
-"shown-not-listed:2:143",
-"shown-not-listed:3:103"
-],
-"aqeedayile-vyathichalanam": [
-"shown-not-listed:23:51",
-"shown-not-listed:2:170",
-"shown-not-listed:39:49",
-"shown-not-listed:41:50",
-"shown-not-listed:71:23",
-"sources-mismatch"
-],
-"aqeedayude-uravukal": [
-"shown-not-listed:20:123",
-"sources-mismatch"
-],
-"arab-medhavithwam": [
-"missing-sources"
-],
-"arabi-patham-01": [
-"shown-not-listed:6:76"
-],
-"arabi-patham-02": [
-"shown-not-listed:2:2"
-],
-"arabi-patham-03": [
-"shown-not-listed:1:2"
-],
-"arabi-patham-07": [
-"shown-not-listed:2:2"
-],
-"arabi-patham-08": [
-"shown-not-listed:2:156"
-],
-"ariv-nedunna-sthree": [
-"em-dash",
-"missing-sources"
-],
-"asama-wa-sifat": [
-"shown-not-listed:112:1",
-"shown-not-listed:112:2",
-"shown-not-listed:112:3",
-"shown-not-listed:112:4",
-"shown-not-listed:17:110",
-"shown-not-listed:19:42",
-"shown-not-listed:20:110",
-"shown-not-listed:2:255",
-"shown-not-listed:37:101",
-"shown-not-listed:38:75",
-"shown-not-listed:42:11",
-"shown-not-listed:55:27",
-"shown-not-listed:6:103",
-"shown-not-listed:76:2",
-"shown-not-listed:7:148",
-"shown-not-listed:7:180",
-"sources-mismatch"
-],
-"ashariyya-maturidiyya": [
-"em-dash"
-],
-"asma": [
-"ligature"
-],
-"athikramam": [
-"ligature",
-"missing-sources"
-],
-"athithi-satkaram": [
-"em-dash",
-"missing-sources"
-],
-"athmahathya": [
-"ligature",
-"missing-sources"
-],
-"auliyakal-karamath": [
-"em-dash",
-"shown-not-listed:10:62",
-"shown-not-listed:72:18"
-],
-"avakashangal": [
-"missing-sources"
-],
-"avasanikkatha-athmahatyakal": [
-"shown-not-listed:2:195",
-"shown-not-listed:4:29"
-],
-"avishwasam": [
-"shown-not-listed:18:29",
-"shown-not-listed:2:256",
-"shown-not-listed:3:20",
-"shown-not-listed:50:45",
-"shown-not-listed:5:99",
-"shown-not-listed:6:108",
-"shown-not-listed:88:21",
-"shown-not-listed:88:22"
-],
-"ayalkkar": [
-"em-dash",
-"sources-mismatch"
-],
-"azhar": [
-"missing-sources"
-],
-"babari-vidhiyum-cji-prarthanayum": [
-"shown-not-listed:16:90"
-],
-"babaril-ninnu-gyanvapiyilekku": [
-"shown-not-listed:5:8"
-],
-"babri-adhyayangal": [
-"shown-not-listed:2:11"
-],
-"badr": [
-"missing-sources"
-],
-"bahubharyathvam-charcha-cheyyappedumbol": [
-"shown-not-listed:4:3"
-],
-"balalsangam": [
-"missing-sources"
-],
-"balavivaham": [
-"missing-sources"
-],
-"balfourinu-mump-oru-malayala-masika": [
-"missing-sources"
-],
-"balyavivaham": [
-"ligature"
-],
-"bandhangal": [
-"em-dash",
-"sources-mismatch"
-],
-"bandhu-koode-nirttal": [
-"missing-sources"
-],
-"bank-deposit": [
-"ligature"
-],
-"bank-palisa": [
-"missing-sources"
-],
-"banu-qurayza": [
-"sources-mismatch"
-],
-"baranaghatanayum-mathavishwasavum": [
-"shown-not-listed:4:58"
-],
-"barzakh": [
-"em-dash",
-"sources-mismatch"
-],
-"bayt-al-hikma": [
-"missing-sources"
-],
-"bhakshana-maryada": [
-"em-dash",
-"missing-sources"
-],
-"bharanakoota-samvardham": [
-"missing-sources"
-],
-"bharya-bharthru-bandham": [
-"missing-sources"
-],
-"bhava-ariyan-chodikkal": [
-"missing-sources"
-],
-"bidah": [
-"ligature",
-"shown-not-listed:5:3"
-],
-"bidath-athirukal": [
-"em-dash",
-"shown-not-listed:5:3"
-],
-"birthday": [
-"shown-not-listed:60:8"
-],
-"buddhism": [
-"shown-not-listed:16:36"
-],
-"buhtan": [
-"missing-sources"
-],
-"bukhari": [
-"missing-sources"
-],
-"bukhari-manushyan": [
-"sources-mismatch"
-],
-"car-loan": [
-"ligature"
-],
-"chikitsayum-vidhiyum": [
-"missing-sources"
-],
-"chootaditham": [
-"missing-sources"
-],
-"christmas": [
-"missing-sources"
-],
-"cinema": [
-"shown-not-listed:24:30"
-],
-"cloning": [
-"missing-sources"
-],
-"credit-card": [
-"missing-sources"
-],
-"cristhumatam": [
-"shown-not-listed:3:59",
-"shown-not-listed:4:171",
-"shown-not-listed:5:82",
-"shown-not-listed:61:6"
-],
-"crowdfunding": [
-"missing-sources"
-],
-"crypto": [
-"shown-not-listed:4:29"
-],
-"daivam-undennu-quran-parayunnathu": [
-"sources-mismatch"
-],
-"daivathine-kanan": [
-"missing-sources"
-],
-"dampathya-maryada": [
-"missing-sources"
-],
-"dance": [
-"shown-not-listed:24:30"
-],
-"dawa-sthree": [
-"ligature",
-"missing-sources"
-],
-"dawa-suhurthukalil": [
-"missing-sources"
-],
-"debit-card": [
-"shown-not-listed:2:282"
-],
-"deen": [
-"ligature",
-"sources-mismatch"
-],
-"dhampathya-samsaram": [
-"missing-sources"
-],
-"dharmma-samarathinte-vidyarthi-kalam": [
-"shown-not-listed:39:9"
-],
-"dhimma": [
-"em-dash",
-"missing-sources"
-],
-"digital-photo": [
-"shown-not-listed:24:30"
-],
-"dikr": [
-"em-dash",
-"sources-mismatch"
-],
-"drugs": [
-"shown-not-listed:5:90"
-],
-"dua": [
-"missing-sources"
-],
-"dua-aradhana": [
-"em-dash",
-"shown-not-listed:2:186",
-"shown-not-listed:40:60",
-"shown-not-listed:72:18"
-],
-"dua-phalikkunnilla": [
-"missing-sources"
-],
-"education-loan": [
-"shown-not-listed:2:280"
-],
-"elements-demo": [
-"em-dash"
-],
-"euthanasia": [
-"shown-not-listed:6:151"
-],
-"evil": [
-"missing-sources"
-],
-"ezhupathimoonnu-vibhagam": [
-"em-dash",
-"shown-not-listed:3:103"
-],
-"family-planning": [
-"shown-not-listed:6:151"
-],
-"fcra-vivadathinte-kanappurangal": [
-"sources-mismatch"
-],
-"february-pathinalu-arude-divasam": [
-"ligature",
-"missing-sources"
-],
-"fiqh-daily": [
-"shown-not-listed:16:90",
-"shown-not-listed:5:8",
-"shown-not-listed:6:108"
-],
-"fiqh-dath": [
-"em-dash"
-],
-"fiqh-enthu": [
-"shown-not-listed:2:43"
-],
-"fiqh-hajj": [
-"shown-not-listed:22:27"
-],
-"fiqh-ihram": [
-"shown-not-listed:5:95"
-],
-"fiqh-madhhabs": [
-"shown-not-listed:4:59"
-],
-"fiqh-makkal": [
-"em-dash"
-],
-"fiqh-nikah": [
-"em-dash",
-"ligature",
-"sources-mismatch"
-],
-"fiqh-nomb": [
-"sources-mismatch"
-],
-"fiqh-palisa": [
-"ligature"
-],
-"fiqh-riba": [
-"shown-not-listed:4:29"
-],
-"fiqh-sakath": [
-"sources-mismatch"
-],
-"fiqh-salah": [
-"ligature",
-"sources-mismatch"
-],
-"fiqh-tahara": [
-"sources-mismatch"
-],
-"fiqh-tawaf": [
-"shown-not-listed:22:26",
-"shown-not-listed:2:125"
-],
-"fiqh-umrah": [
-"shown-not-listed:2:196"
-],
-"fiqh-waqf": [
-"em-dash"
-],
-"fitra": [
-"ligature",
-"sources-mismatch"
-],
-"football": [
-"shown-not-listed:103:1",
-"shown-not-listed:5:90"
-],
-"foreign-funding-2021-09-13": [
-"missing-sources"
-],
-"games": [
-"shown-not-listed:5:90"
-],
-"garbha-week-guide": [
-"em-dash",
-"missing-sources"
-],
-"garbhachidram": [
-"shown-not-listed:17:31"
-],
-"garbhachidram-vidhiyile-aashankakal": [
-"shown-not-listed:17:31"
-],
-"gender-determination": [
-"shown-not-listed:42:49"
-],
-"gender-sauhrida-shuchimurikal": [
-"shown-not-listed:49:11"
-],
-"gene-editing": [
-"shown-not-listed:4:119"
-],
-"gheebath": [
-"missing-sources"
-],
-"god-exists": [
-"missing-sources"
-],
-"granthangal": [
-"shown-not-listed:29:48",
-"shown-not-listed:3:3",
-"shown-not-listed:3:4",
-"shown-not-listed:42:52",
-"shown-not-listed:5:46",
-"shown-not-listed:5:48",
-"shown-not-listed:87:18",
-"shown-not-listed:87:19"
-],
-"gulf-job": [
-"shown-not-listed:17:34"
-],
-"hadana": [
-"shown-not-listed:2:233"
-],
-"hadees-kettichamachathano": [
-"missing-sources"
-],
-"hadees-pramanam": [
-"shown-not-listed:16:44",
-"shown-not-listed:4:65",
-"shown-not-listed:4:80",
-"shown-not-listed:53:3",
-"shown-not-listed:53:4",
-"shown-not-listed:59:7"
-],
-"hadith": [
-"missing-sources"
-],
-"haqq-batil": [
-"sources-mismatch"
-],
-"hasad": [
-"missing-sources"
-],
-"haya": [
-"missing-sources"
-],
-"hidayath": [
-"sources-mismatch"
-],
-"hijab-2022-10-13": [
-"missing-sources"
-],
-"hijab-adichamarthanayo-adarikkalayo": [
-"shown-not-listed:24:31",
-"shown-not-listed:2:256",
-"shown-not-listed:33:59"
-],
-"hijab-hikmath": [
-"em-dash",
-"missing-sources"
-],
-"hijab-prayasangal": [
-"missing-sources"
-],
-"hijab-vidhi-supreme-court-nireekshanangal": [
-"shown-not-listed:49:13"
-],
-"hijra": [
-"missing-sources"
-],
-"hindu-muslim-maithri": [
-"ligature"
-],
-"hindumatham": [
-"shown-not-listed:109:6",
-"shown-not-listed:112:1",
-"shown-not-listed:112:2",
-"shown-not-listed:2:256",
-"shown-not-listed:60:8",
-"shown-not-listed:6:108"
-],
-"home-loan": [
-"shown-not-listed:2:275"
-],
-"hridayam": [
-"em-dash",
-"sources-mismatch"
-],
-"hubbud-dunya": [
-"em-dash",
-"missing-sources"
-],
-"hudaybiyyah": [
-"sources-mismatch"
-],
-"ibadath-arthavum-vyapthiyum": [
-"ligature"
-],
-"ibn-taymiyya": [
-"em-dash",
-"ligature"
-],
-"ibn-uthaymeen": [
-"sources-mismatch"
-],
-"ibtila-imtihan": [
-"sources-mismatch"
-],
-"idathu-kai": [
-"missing-sources"
-],
-"iddah": [
-"missing-sources"
-],
-"iffath": [
-"missing-sources"
-],
-"ikhlas": [
-"em-dash",
-"missing-sources"
-],
-"ikhlas-aqeeda": [
-"em-dash",
-"shown-not-listed:18:110",
-"shown-not-listed:39:2"
-],
-"iman": [
-"shown-not-listed:4:136",
-"shown-not-listed:6:82"
-],
-"iman-vakkinum-pravarthiyum": [
-"em-dash",
-"ligature",
-"shown-not-listed:49:14"
-],
-"iman-vishwasam": [
-"ligature",
-"sources-mismatch"
-],
-"influencer": [
-"shown-not-listed:61:2"
-],
-"insurance": [
-"shown-not-listed:5:90"
-],
-"iqra-niraksharanaya-nabi": [
-"shown-not-listed:29:48",
-"shown-not-listed:96:1"
-],
-"islam-daridryam": [
-"ligature",
-"missing-sources"
-],
-"islam-enthu": [
-"shown-not-listed:16:36",
-"shown-not-listed:3:19"
-],
-"islam-iman-ihsan": [
-"em-dash",
-"ligature"
-],
-"islam-kalaye-ethirkkunuvo": [
-"missing-sources"
-],
-"islam-mattathe-ethirkkunuvo": [
-"missing-sources"
-],
-"islam-pazhanchan": [
-"missing-sources"
-],
-"islam-swathanthryam": [
-"missing-sources"
-],
-"istighatha": [
-"shown-not-listed:17:56",
-"shown-not-listed:2:186",
-"shown-not-listed:35:14",
-"shown-not-listed:40:60"
-],
-"itikaf": [
-"shown-not-listed:2:187"
-],
-"ivf": [
-"shown-not-listed:42:49"
-],
-"jainam": [
-"ligature"
-],
-"janadhipathyam": [
-"missing-sources"
-],
-"janasankhya-niyantranam": [
-"shown-not-listed:17:31"
-],
-"janassankhya-vazhapazham": [
-"shown-not-listed:49:13",
-"sources-mismatch"
-],
-"jannathu-jahannam": [
-"em-dash",
-"sources-mismatch"
-],
-"jayichathu-mathetharathvamo": [
-"shown-not-listed:4:135"
-],
-"jeevanedukkunna-andhaviswasam": [
-"shown-not-listed:27:65",
-"shown-not-listed:6:17"
-],
-"jeevithathinte-artham": [
-"ligature",
-"missing-sources"
-],
-"jihad": [
-"em-dash",
-"sources-mismatch"
-],
-"jihadun-nafs": [
-"missing-sources"
-],
-"jim-kayikam": [
-"ligature"
-],
-"jinnum-sihrum": [
-"em-dash",
-"ligature",
-"shown-not-listed:2:102"
-],
-"jizya": [
-"em-dash",
-"missing-sources"
-],
-"joli-margganirdesham": [
-"em-dash",
-"missing-sources"
-],
-"juwayriyya-bint-al-harith": [
-"missing-sources"
-],
-"jyothisham": [
-"shown-not-listed:27:65",
-"shown-not-listed:31:34",
-"shown-not-listed:6:59"
-],
-"kafir": [
-"shown-not-listed:49:11",
-"shown-not-listed:5:8"
-],
-"kai-murikkal": [
-"ligature"
-],
-"kall-eriyal": [
-"em-dash",
-"sources-mismatch"
-],
-"kallam": [
-"em-dash",
-"missing-sources"
-],
-"kannu-vyabhicharam": [
-"missing-sources"
-],
-"karahath": [
-"ligature"
-],
-"karippurile-kallakkadath": [
-"shown-not-listed:8:27"
-],
-"karippurinodu-mathram-enthinee-avaganana": [
-"shown-not-listed:22:27"
-],
-"kashf": [
-"ligature"
-],
-"kashtathayil-dua": [
-"missing-sources"
-],
-"katha-ali": [
-"ligature"
-],
-"kerala-aadyamosques": [
-"ligature",
-"missing-sources"
-],
-"kerala-aided": [
-"shown-not-listed:26:183"
-],
-"kerala-arab-vanijyam": [
-"ligature"
-],
-"kerala-arabi-malayalam": [
-"missing-sources"
-],
-"kerala-avadhikkalam": [
-"shown-not-listed:94:6"
-],
-"kerala-charithra-srothas": [
-"missing-sources"
-],
-"kerala-fortkochi": [
-"shown-not-listed:49:11"
-],
-"kerala-hajj": [
-"shown-not-listed:22:27"
-],
-"kerala-idayalekhanam": [
-"shown-not-listed:5:2"
-],
-"kerala-kalamassery": [
-"shown-not-listed:5:32"
-],
-"kerala-mappila-sahithyam": [
-"missing-sources"
-],
-"kerala-muslim-inn": [
-"missing-sources"
-],
-"kerala-navodhanam": [
-"ligature",
-"missing-sources"
-],
-"kerala-nightlife": [
-"shown-not-listed:24:30"
-],
-"kerala-pathrapravarthanam": [
-"ligature",
-"missing-sources"
-],
-"kerala-perunnal": [
-"shown-not-listed:7:31"
-],
-"kerala-samastha": [
-"shown-not-listed:42:38"
-],
-"kerala-sthapangangal": [
-"missing-sources"
-],
-"kerala-vellappally": [
-"shown-not-listed:49:6"
-],
-"kerala-velliyazhcha": [
-"shown-not-listed:62:9"
-],
-"keralathile-phalastin-aikyadardhyangal-oralokhanam": [
-"shown-not-listed:2:190"
-],
-"khabarukalum-pallikalum": [
-"em-dash",
-"ligature",
-"shown-not-listed:72:18"
-],
-"khadija": [
-"ligature"
-],
-"khalq-amr": [
-"sources-mismatch"
-],
-"khanaa": [
-"em-dash",
-"missing-sources"
-],
-"khandaq": [
-"sources-mismatch"
-],
-"khawf-raja": [
-"em-dash",
-"missing-sources"
-],
-"khawla-bint-thalaba": [
-"ligature",
-"shown-not-listed:58:1"
-],
-"khaybar": [
-"sources-mismatch"
-],
-"khilafath": [
-"em-dash",
-"sources-mismatch"
-],
-"kootathi-avakasham": [
-"ligature",
-"shown-not-listed:2:229"
-],
-"kopam": [
-"missing-sources"
-],
-"kudumbajeevitham": [
-"missing-sources"
-],
-"kudumbathil-dawa": [
-"missing-sources"
-],
-"kufr-arthavum-vibhagangal": [
-"sources-mismatch"
-],
-"kuthubussittha": [
-"em-dash",
-"sources-mismatch"
-],
-"kuttikal-masjid": [
-"missing-sources"
-],
-"kuttikal-quran-padippikkal": [
-"missing-sources"
-],
-"kuttikale-valarthal": [
-"em-dash",
-"missing-sources"
-],
-"lgbtq-liberalukalkku-gender-samvadam": [
-"shown-not-listed:5:8"
-],
-"libralism-sarvvanasham-janakeeya-vicharana": [
-"shown-not-listed:45:23"
-],
-"life-settled": [
-"missing-sources"
-],
-"lottery": [
-"shown-not-listed:5:90"
-],
-"love-jihad-2020-01-15": [
-"ligature"
-],
-"madhyama-vicharana-neridunna-jamaathe-islami": [
-"shown-not-listed:49:12"
-],
-"madina": [
-"missing-sources"
-],
-"madyam": [
-"ligature",
-"missing-sources"
-],
-"mahr": [
-"shown-not-listed:4:4"
-],
-"mahram-bandhangal": [
-"shown-not-listed:4:23"
-],
-"makkah": [
-"sources-mismatch"
-],
-"makkal-valarthal": [
-"missing-sources"
-],
-"malabar-mosque-inscriptions": [
-"missing-sources"
-],
-"malakukal": [
-"shown-not-listed:15:27",
-"shown-not-listed:2:285",
-"shown-not-listed:35:1",
-"shown-not-listed:72:1"
-],
-"manasika-arogyam": [
-"em-dash"
-],
-"manasika-swasthyam": [
-"missing-sources"
-],
-"manushyane-nannakkunnathu": [
-"missing-sources"
-],
-"manushyavakasham": [
-"missing-sources"
-],
-"maqasid-shariah-academic": [
-"shown-not-listed:2:185",
-"shown-not-listed:5:6"
-],
-"maranam-orkkuka": [
-"sources-mismatch"
-],
-"maranaveettile-maryada": [
-"missing-sources"
-],
-"marriage-checklist": [
-"missing-sources"
-],
-"matham-maattam-nirodhicho": [
-"shown-not-listed:2:256"
-],
-"matham-purogamanam-lgbtq-open-debate-kakkanad": [
-"shown-not-listed:49:13"
-],
-"mathangal-ellam-orupoleyo": [
-"ligature",
-"missing-sources"
-],
-"mathanindha": [
-"ligature",
-"sources-mismatch"
-],
-"mathapithakkal": [
-"em-dash",
-"sources-mismatch"
-],
-"mathapithakkal-paricharanam": [
-"em-dash",
-"missing-sources"
-],
-"mathastharodu-nilapad": [
-"ligature",
-"missing-sources"
-],
-"mathaswathantryam": [
-"ligature",
-"missing-sources"
-],
-"mathaveriyanmarude-lokam": [
-"shown-not-listed:6:108"
-],
-"mathavum-manthravadavum": [
-"shown-not-listed:113:1",
-"shown-not-listed:2:102"
-],
-"mawlid": [
-"shown-not-listed:33:56"
-],
-"maymuna-bint-al-harith": [
-"missing-sources"
-],
-"media-claims": [
-"shown-not-listed:60:8"
-],
-"milad-2026-12-28": [
-"missing-sources"
-],
-"moosa-yesu-muhammad": [
-"missing-sources"
-],
-"mortgage": [
-"ligature"
-],
-"motivation": [
-"shown-not-listed:53:39"
-],
-"muallaq-hadeesukal": [
-"missing-sources"
-],
-"muhammad-moosa": [
-"sources-mismatch"
-],
-"muharram-nandiyude-oru-divacham": [
-"missing-sources"
-],
-"muhasaba": [
-"missing-sources"
-],
-"mukham-maraykkal": [
-"missing-sources"
-],
-"mulayoottal": [
-"em-dash"
-],
-"mulayoottal-joli": [
-"missing-sources"
-],
-"munambam-munnariyippinte-munamb": [
-"shown-not-listed:49:13"
-],
-"munambathu-sambhavikkunnathu": [
-"shown-not-listed:4:58"
-],
-"muraqaba": [
-"em-dash",
-"missing-sources"
-],
-"music-streaming": [
-"shown-not-listed:31:6"
-],
-"muslim-theevravadam": [
-"ligature",
-"missing-sources"
-],
-"musnad-ahmad": [
-"sources-mismatch"
-],
-"muthalali": [
-"sources-mismatch"
-],
-"mutual-fund": [
-"shown-not-listed:4:29"
-],
-"muwathwa": [
-"em-dash",
-"sources-mismatch"
-],
-"naav": [
-"em-dash",
-"sources-mismatch"
-],
-"nabi": [
-"sources-mismatch"
-],
-"nabi-yuddhangal": [
-"ligature",
-"missing-sources"
-],
-"nabiyude-maryada": [
-"em-dash",
-"missing-sources"
-],
-"nabiyude-samsaram": [
-"sources-mismatch"
-],
-"nafaqa": [
-"shown-not-listed:65:6"
-],
-"nameema": [
-"em-dash",
-"missing-sources"
-],
-"nandi-shukr": [
-"missing-sources"
-],
-"narakam": [
-"missing-sources"
-],
-"nasthika-morcha-veendum-charchayakumbol": [
-"shown-not-listed:2:256"
-],
-"nasthikath-adisthana-vadangal": [
-"missing-sources"
-],
-"nastikatwam": [
-"ligature"
-],
-"naya-pookcha": [
-"missing-sources"
-],
-"neighbour": [
-"shown-not-listed:4:36"
-],
-"new-year": [
-"shown-not-listed:49:13"
-],
-"nifas-vidhikal": [
-"em-dash",
-"missing-sources"
-],
-"nilavilakku-2026-06-05": [
-"ligature",
-"sources-mismatch"
-],
-"nirbandha-parivarthanam": [
-"ligature"
-],
-"nishad-salafi-divorce-kallukkesu": [
-"shown-not-listed:24:4"
-],
-"niyamam-nalkkunnathu": [
-"sources-mismatch"
-],
-"nombu-rogi": [
-"ligature"
-],
-"office-namaskaram": [
-"shown-not-listed:62:10"
-],
-"onam": [
-"shown-not-listed:4:36",
-"shown-not-listed:60:8"
-],
-"one-god": [
-"missing-sources"
-],
-"online-business": [
-"shown-not-listed:4:29"
-],
-"online-sannidhyam": [
-"ligature"
-],
-"online-trading": [
-"shown-not-listed:5:90"
-],
-"only-islam": [
-"missing-sources"
-],
-"ore-daivamo-vere-daivamo": [
-"em-dash"
-],
-"organ-donation": [
-"shown-not-listed:5:32"
-],
-"oru-daivam-mathram": [
-"missing-sources"
-],
-"oru-divacham-jeevichittundo": [
-"missing-sources"
-],
-"oru-mukhathekurichu-oru-chattam": [
-"sources-mismatch"
-],
-"padanam-vazhi": [
-"missing-sources"
-],
-"padanayathra-pariharangal": [
-"shown-not-listed:2:195",
-"shown-not-listed:4:58"
-],
-"parenting-corner": [
-"missing-sources"
-],
-"pariharam-mathalayanamo": [
-"shown-not-listed:109:6",
-"shown-not-listed:6:108"
-],
-"parihasam": [
-"missing-sources"
-],
-"parinamavadam": [
-"ligature",
-"shown-not-listed:15:26"
-],
-"patham-1-02": [
-"shown-not-listed:112:1"
-],
-"pazhaya-terrukal-maayumo": [
-"missing-sources"
-],
-"penkuttikalude-vidya": [
-"ligature"
-],
-"pension": [
-"shown-not-listed:4:9"
-],
-"phone-maryada": [
-"missing-sources"
-],
-"plastic-surgery": [
-"shown-not-listed:4:119"
-],
-"pm-ayyoob-kai-vettumo": [
-"shown-not-listed:2:256"
-],
-"population-2015-08-27": [
-"missing-sources"
-],
-"pork": [
-"missing-sources"
-],
-"purpose": [
-"missing-sources"
-],
-"puthiya-muslim": [
-"shown-not-listed:25:70",
-"shown-not-listed:2:185",
-"shown-not-listed:4:28",
-"shown-not-listed:60:8",
-"shown-not-listed:94:5",
-"shown-not-listed:94:6"
-],
-"puthu-rakshakane-thedunna-pashchathyam": [
-"shown-not-listed:13:11"
-],
-"puthuvarshathil-kandathu": [
-"shown-not-listed:17:27",
-"shown-not-listed:25:67",
-"shown-not-listed:7:31"
-],
-"qabar": [
-"shown-not-listed:27:80"
-],
-"qada-namaskaram-nombu": [
-"shown-not-listed:2:184"
-],
-"qadar-vidhiyum-ichchayum": [
-"shown-not-listed:4:78",
-"shown-not-listed:4:79",
-"shown-not-listed:54:49",
-"shown-not-listed:57:22",
-"shown-not-listed:76:30",
-"shown-not-listed:9:51"
-],
-"qibla-kaal-neettal": [
-"missing-sources"
-],
-"quran-arabic": [
-"missing-sources"
-],
-"quran-arachana": [
-"missing-sources"
-],
-"quran-chihnangal": [
-"missing-sources"
-],
-"quran-chinta-sthree": [
-"missing-sources"
-],
-"quran-divine": [
-"missing-sources"
-],
-"quran-kathakal": [
-"missing-sources"
-],
-"quran-kroreekaranam": [
-"shown-not-listed:75:17"
-],
-"quran-padippikkal": [
-"em-dash",
-"sources-mismatch"
-],
-"quran-pakartthal": [
-"missing-sources"
-],
-"quran-paribhasha": [
-"missing-sources"
-],
-"quran-pathanam": [
-"missing-sources"
-],
-"quran-srishtamo": [
-"shown-not-listed:41:42",
-"shown-not-listed:85:21"
-],
-"quran-suryasthamayam": [
-"shown-not-listed:18:86"
-],
-"quran-vairodhyam": [
-"missing-sources"
-],
-"quran-vijnanangal": [
-"em-dash"
-],
-"quran-vishayangal": [
-"missing-sources",
-"shown-not-listed:16:36"
-],
-"quran-vivadangal": [
-"shown-not-listed:5:8"
-],
-"quran-yuddha-vachanangal": [
-"ligature",
-"missing-sources"
-],
-"rabb-ennu-vakku": [
-"shown-not-listed:10:18",
-"shown-not-listed:10:32",
-"shown-not-listed:112:1",
-"shown-not-listed:112:2",
-"shown-not-listed:112:3",
-"shown-not-listed:112:4",
-"shown-not-listed:12:39",
-"shown-not-listed:12:40",
-"shown-not-listed:1:1",
-"shown-not-listed:23:91",
-"shown-not-listed:26:72",
-"shown-not-listed:26:74",
-"shown-not-listed:26:77",
-"shown-not-listed:30:30",
-"shown-not-listed:39:3",
-"shown-not-listed:41:37",
-"shown-not-listed:53:19",
-"shown-not-listed:53:20",
-"shown-not-listed:6:101",
-"shown-not-listed:7:172",
-"sources-mismatch"
-],
-"rabb-ilah-allah": [
-"em-dash"
-],
-"rabubiyya-artham": [
-"sources-mismatch"
-],
-"rajyangal-keezhadakkam": [
-"missing-sources"
-],
-"riya": [
-"sources-mismatch"
-],
-"rogiye-sandarshikkal": [
-"em-dash",
-"missing-sources"
-],
-"rogiyude-namaskaram": [
-"ligature"
-],
-"rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham": [
-"shown-not-listed:17:23",
-"shown-not-listed:2:156",
-"shown-not-listed:90:4",
-"shown-not-listed:94:5"
-],
-"roopakalpana-thelivu": [
-"missing-sources"
-],
-"saakshyavakyangal": [
-"sources-mismatch"
-],
-"sabarimala-kada": [
-"missing-sources"
-],
-"sabr": [
-"shown-not-listed:2:286",
-"shown-not-listed:94:5",
-"shown-not-listed:94:6"
-],
-"sabr-sthree": [
-"missing-sources"
-],
-"sadaqa-sakath-vendo": [
-"missing-sources"
-],
-"safar": [
-"em-dash"
-],
-"sahabiyat-dhairyam": [
-"em-dash",
-"missing-sources"
-],
-"sahabiyat-profiles": [
-"missing-sources"
-],
-"sahabiyat-sthreekal": [
-"ligature"
-],
-"sahapravarthakar": [
-"missing-sources"
-],
-"sakshyam": [
-"shown-not-listed:2:282"
-],
-"salam": [
-"em-dash",
-"sources-mismatch"
-],
-"samakalika-chodyangal": [
-"em-dash"
-],
-"samasthayil-sambhavikkunnathu": [
-"shown-not-listed:8:46"
-],
-"samayam": [
-"missing-sources"
-],
-"sambhashana-maryada": [
-"missing-sources"
-],
-"samoohathile-utharavadithwam": [
-"missing-sources"
-],
-"sandarshana-maryada": [
-"em-dash",
-"missing-sources"
-],
-"sanghparivarum-indian-charithravum": [
-"shown-not-listed:49:13"
-],
-"sannyasavum-vahyum": [
-"ligature",
-"missing-sources"
-],
-"santhosham": [
-"sources-mismatch"
-],
-"santhosham-vilakkunnuvo": [
-"ligature",
-"missing-sources"
-],
-"sasthravum-mathavum": [
-"ligature",
-"missing-sources"
-],
-"sathyasakshyam": [
-"missing-sources"
-],
-"sdpi-nilapadile-kapatyam": [
-"shown-not-listed:4:58"
-],
-"seeing-god": [
-"missing-sources"
-],
-"shafa-ath": [
-"sources-mismatch"
-],
-"shahada": [
-"ligature"
-],
-"shapikkal": [
-"missing-sources"
-],
-"share-market": [
-"shown-not-listed:2:275"
-],
-"shirachedanam": [
-"missing-sources"
-],
-"shirk": [
-"shown-not-listed:31:13",
-"shown-not-listed:39:3",
-"shown-not-listed:39:53",
-"shown-not-listed:39:65",
-"shown-not-listed:4:48",
-"shown-not-listed:57:25",
-"shown-not-listed:6:88",
-"shown-not-listed:81:29",
-"sources-mismatch"
-],
-"shirk-engane-thudangi": [
-"sources-mismatch"
-],
-"shirk-valuthum-cheruthum": [
-"em-dash",
-"shown-not-listed:18:110",
-"shown-not-listed:31:13",
-"shown-not-listed:4:48"
-],
-"shudhi-enthu": [
-"shown-not-listed:2:222"
-],
-"shudhi-lakshanangal": [
-"shown-not-listed:2:222"
-],
-"shuhh": [
-"em-dash",
-"missing-sources"
-],
-"shukr": [
-"shown-not-listed:14:7",
-"shown-not-listed:2:152"
-],
-"sidq": [
-"em-dash",
-"missing-sources"
-],
-"silathur-rahim": [
-"em-dash",
-"missing-sources"
-],
-"sira": [
-"sources-mismatch"
-],
-"sirath": [
-"em-dash",
-"sources-mismatch"
-],
-"smoking": [
-"shown-not-listed:2:195"
-],
-"snehadaram": [
-"em-dash",
-"sources-mismatch"
-],
-"social-media": [
-"shown-not-listed:24:19"
-],
-"social-media-suraksha": [
-"missing-sources",
-"shown-not-listed:49:12"
-],
-"srishtiyude-vidheyathwam": [
-"sources-mismatch"
-],
-"sthree-adhikaram": [
-"shown-not-listed:27:23",
-"shown-not-listed:60:12"
-],
-"sthree-adikkal": [
-"shown-not-listed:4:34"
-],
-"sthree-idda": [
-"missing-sources"
-],
-"sthree-joili": [
-"missing-sources"
-],
-"sthree-joliyidathu": [
-"ligature"
-],
-"sthree-krishi": [
-"shown-not-listed:2:223",
-"shown-not-listed:4:19"
-],
-"sthree-sakshi": [
-"shown-not-listed:2:282"
-],
-"sthree-tulyata": [
-"missing-sources"
-],
-"sthree-vidyabhyasam": [
-"missing-sources"
-],
-"sthree-vivaham": [
-"shown-not-listed:2:229",
-"shown-not-listed:2:231"
-],
-"sthree-yathra": [
-"shown-not-listed:4:34"
-],
-"sthreedhanam": [
-"missing-sources"
-],
-"sthreeyude-sthanam": [
-"shown-not-listed:16:58",
-"shown-not-listed:30:21",
-"shown-not-listed:31:14",
-"shown-not-listed:33:35",
-"shown-not-listed:4:1",
-"shown-not-listed:4:19",
-"shown-not-listed:4:32",
-"shown-not-listed:4:7"
-],
-"sthreeyum-purushanum-idakalaran": [
-"shown-not-listed:24:31"
-],
-"sufi-islam": [
-"ligature"
-],
-"sumayyah": [
-"ligature"
-],
-"sunnath-pinthudaral": [
-"em-dash",
-"shown-not-listed:3:31"
-],
-"sunnathinte-sthanavum-vimarshanavum": [
-"missing-sources",
-"shown-not-listed:61:8"
-],
-"suprem-court-upadeshangal": [
-"sources-mismatch"
-],
-"surrogacy": [
-"shown-not-listed:42:49"
-],
-"swahabikal": [
-"shown-not-listed:48:29",
-"shown-not-listed:59:9",
-"shown-not-listed:9:100"
-],
-"swahabikalude-swabhavam": [
-"missing-sources"
-],
-"swarnakkadathinte-mathavidhi": [
-"shown-not-listed:2:188"
-],
-"tahajjud-duha": [
-"shown-not-listed:17:79"
-],
-"takabbur": [
-"missing-sources"
-],
-"talaq-nadapadikal": [
-"shown-not-listed:2:229"
-],
-"talaq-vibhagangal": [
-"shown-not-listed:2:229"
-],
-"taqwa": [
-"missing-sources"
-],
-"tarikh-al-khwarizmi": [
-"missing-sources"
-],
-"tarikh-ibn-khaldun": [
-"missing-sources"
-],
-"tasbih-mala-vidhi": [
-"missing-sources"
-],
-"taubah-engane-cheyyam": [
-"missing-sources"
-],
-"tawadu": [
-"missing-sources"
-],
-"tawakkul": [
-"missing-sources"
-],
-"tawakkul-aqeeda": [
-"em-dash",
-"shown-not-listed:3:159",
-"shown-not-listed:65:3"
-],
-"tawassul": [
-"em-dash",
-"shown-not-listed:17:57",
-"shown-not-listed:5:35"
-],
-"tawba": [
-"em-dash",
-"missing-sources"
-],
-"tawba-thirike-varam": [
-"em-dash"
-],
-"tawhid": [
-"sources-mismatch"
-],
-"tawhid-vibhagangal": [
-"em-dash",
-"shown-not-listed:16:36",
-"shown-not-listed:2:21",
-"shown-not-listed:59:22"
-],
-"tax": [
-"shown-not-listed:6:141"
-],
-"tayammum": [
-"ligature",
-"shown-not-listed:5:6"
-],
-"thaqif-delegation": [
-"ligature"
-],
-"thelivu-arude-mel": [
-"missing-sources"
-],
-"thinmayude-prashnam": [
-"ligature",
-"missing-sources"
-],
-"thonnyasamano-pariharam": [
-"shown-not-listed:16:125"
-],
-"thrithwam": [
-"missing-sources"
-],
-"tracker": [
-"missing-sources"
-],
-"triple-talaq-2017-08-22-keralam": [
-"missing-sources"
-],
-"ubudiyya": [
-"em-dash",
-"sources-mismatch"
-],
-"uhud": [
-"missing-sources"
-],
-"ujub": [
-"missing-sources"
-],
-"umm-habiba": [
-"missing-sources"
-],
-"umma-hifz": [
-"missing-sources"
-],
-"ummath": [
-"em-dash",
-"sources-mismatch"
-],
-"upadravam-undenkil": [
-"ligature"
-],
-"usul-evidence-hierarchy-academic": [
-"shown-not-listed:16:44",
-"shown-not-listed:4:59",
-"shown-not-listed:59:7"
-],
-"utharamillatha-chodyangal": [
-"sources-mismatch"
-],
-"vaccine": [
-"shown-not-listed:2:195"
-],
-"vagdanam": [
-"em-dash",
-"missing-sources"
-],
-"valentines": [
-"shown-not-listed:17:32"
-],
-"vanchana-rajyathethanne": [
-"sources-mismatch"
-],
-"vasthradharana-maryada": [
-"em-dash",
-"missing-sources"
-],
-"veedu-orungunnathu-evideyanu": [
-"sources-mismatch"
-],
-"veettile-perumattam": [
-"missing-sources"
-],
-"vehicle-loan": [
-"shown-not-listed:2:275"
-],
-"veppatti": [
-"missing-sources"
-],
-"vidhavakal": [
-"em-dash"
-],
-"vidya-joli": [
-"em-dash"
-],
-"vidya-svabhavam": [
-"missing-sources"
-],
-"vidyasala-videsham": [
-"ligature"
-],
-"vigrahangal": [
-"ligature",
-"missing-sources"
-],
-"visa-citizenship": [
-"shown-not-listed:49:13"
-],
-"vishuvum-matetharatvavum": [
-"shown-not-listed:109:6",
-"shown-not-listed:2:256"
-],
-"vishwasam-maari-nilkkumbol": [
-"sources-mismatch"
-],
-"viswasam-svabhavikam": [
-"ligature",
-"missing-sources"
-],
-"vivadangaleodu-pallilikkunna-padapusthakangal": [
-"shown-not-listed:39:18",
-"sources-mismatch"
-],
-"vivaham-mump": [
-"em-dash",
-"missing-sources"
-],
-"vivaham-sthanam": [
-"shown-not-listed:30:21"
-],
-"vivahangalil-sambhavikkunnath": [
-"shown-not-listed:30:21"
-],
-"wage": [
-"shown-not-listed:11:85",
-"shown-not-listed:5:1",
-"shown-not-listed:83:1",
-"shown-not-listed:83:2",
-"shown-not-listed:83:3"
-],
-"wali": [
-"shown-not-listed:4:19"
-],
-"waqf": [
-"shown-not-listed:4:58"
-],
-"wasatiyya": [
-"sources-mismatch"
-],
-"wayanad-punaradhivasam-prathikkoottile-aaru": [
-"shown-not-listed:4:58"
-],
-"wayanad-thiricharivinte-padangal": [
-"shown-not-listed:2:156"
-],
-"wayanadinte-bakkipathram": [
-"shown-not-listed:90:16"
-],
-"weak-mercy": [
-"shown-not-listed:4:36",
-"shown-not-listed:90:14",
-"shown-not-listed:90:15",
-"shown-not-listed:90:16"
-],
-"women-masjid-2026-12-28-keralam": [
-"missing-sources"
-],
-"yahoodam": [
-"shown-not-listed:2:40",
-"shown-not-listed:2:83",
-"shown-not-listed:3:199",
-"shown-not-listed:3:3"
-],
-"yaqeen": [
-"missing-sources"
-],
-"yathra-maryada": [
-"missing-sources"
-],
-"youtube": [
-"shown-not-listed:4:29"
-],
-"yuddha-thadavukar": [
-"missing-sources"
-],
-"zakath-swarnam": [
-"em-dash",
-"missing-sources"
-],
-"zuhd": [
-"missing-sources"
-]
+ "1857-scholars": [
+  "sources-mismatch"
+ ],
+ "abu-sufyan": [
+  "missing-sources"
+ ],
+ "adab-enthu": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "adhipathyam": [
+  "missing-sources"
+ ],
+ "age": [
+  "sources-mismatch"
+ ],
+ "ahlul-kitab-bhakshanam": [
+  "missing-sources"
+ ],
+ "ahlulkitab": [
+  "shown-not-listed:5:5",
+  "shown-not-listed:60:8"
+ ],
+ "americayil-aanum-pennum-mathram": [
+  "shown-not-listed:49:13"
+ ],
+ "amr-ibn-al-as": [
+  "missing-sources"
+ ],
+ "animal": [
+  "shown-not-listed:6:38"
+ ],
+ "appeasement-2006-11-17": [
+  "missing-sources"
+ ],
+ "aqeedayil-madhyamargam": [
+  "em-dash"
+ ],
+ "arab-medhavithwam": [
+  "missing-sources"
+ ],
+ "arabi-patham-01": [
+  "shown-not-listed:6:76"
+ ],
+ "arabi-patham-02": [
+  "shown-not-listed:2:2"
+ ],
+ "arabi-patham-03": [
+  "shown-not-listed:1:2"
+ ],
+ "arabi-patham-07": [
+  "shown-not-listed:2:2"
+ ],
+ "arabi-patham-08": [
+  "shown-not-listed:2:156"
+ ],
+ "athikramam": [
+  "missing-sources"
+ ],
+ "athithi-satkaram": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "athmahathya": [
+  "missing-sources"
+ ],
+ "auliyakal-karamath": [
+  "em-dash"
+ ],
+ "avasanikkatha-athmahatyakal": [
+  "shown-not-listed:2:195",
+  "shown-not-listed:4:29"
+ ],
+ "avishwasam": [
+  "shown-not-listed:18:29",
+  "shown-not-listed:2:256",
+  "shown-not-listed:3:20",
+  "shown-not-listed:50:45",
+  "shown-not-listed:5:99",
+  "shown-not-listed:6:108",
+  "shown-not-listed:88:21",
+  "shown-not-listed:88:22"
+ ],
+ "ayalkkar": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "azhar": [
+  "missing-sources"
+ ],
+ "babari-vidhiyum-cji-prarthanayum": [
+  "shown-not-listed:16:90"
+ ],
+ "babaril-ninnu-gyanvapiyilekku": [
+  "shown-not-listed:5:8"
+ ],
+ "babri-adhyayangal": [
+  "shown-not-listed:2:11"
+ ],
+ "badr": [
+  "missing-sources"
+ ],
+ "bahubharyathvam-charcha-cheyyappedumbol": [
+  "shown-not-listed:4:3"
+ ],
+ "balalsangam": [
+  "missing-sources"
+ ],
+ "balavivaham": [
+  "missing-sources"
+ ],
+ "balfourinu-mump-oru-malayala-masika": [
+  "missing-sources"
+ ],
+ "bandhangal": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "banu-qurayza": [
+  "sources-mismatch"
+ ],
+ "barzakh": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "bayt-al-hikma": [
+  "missing-sources"
+ ],
+ "bhakshana-maryada": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "bharanakoota-samvardham": [
+  "missing-sources"
+ ],
+ "bidath-athirukal": [
+  "em-dash"
+ ],
+ "buddhism": [
+  "shown-not-listed:16:36"
+ ],
+ "buhtan": [
+  "missing-sources"
+ ],
+ "bukhari": [
+  "missing-sources"
+ ],
+ "bukhari-manushyan": [
+  "sources-mismatch"
+ ],
+ "chootaditham": [
+  "missing-sources"
+ ],
+ "cristhumatam": [
+  "shown-not-listed:3:59",
+  "shown-not-listed:4:171",
+  "shown-not-listed:5:82",
+  "shown-not-listed:61:6"
+ ],
+ "daivathine-kanan": [
+  "missing-sources"
+ ],
+ "dampathya-maryada": [
+  "missing-sources"
+ ],
+ "deen": [
+  "sources-mismatch"
+ ],
+ "dharmma-samarathinte-vidyarthi-kalam": [
+  "shown-not-listed:39:9"
+ ],
+ "dhimma": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "dikr": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "dua": [
+  "missing-sources"
+ ],
+ "dua-aradhana": [
+  "em-dash"
+ ],
+ "dua-phalikkunnilla": [
+  "missing-sources"
+ ],
+ "evil": [
+  "missing-sources"
+ ],
+ "ezhupathimoonnu-vibhagam": [
+  "em-dash"
+ ],
+ "fcra-vivadathinte-kanappurangal": [
+  "sources-mismatch"
+ ],
+ "february-pathinalu-arude-divasam": [
+  "missing-sources"
+ ],
+ "fiqh-daily": [
+  "shown-not-listed:16:90",
+  "shown-not-listed:5:8",
+  "shown-not-listed:6:108"
+ ],
+ "fiqh-dath": [
+  "em-dash"
+ ],
+ "fiqh-hajj": [
+  "shown-not-listed:22:27"
+ ],
+ "fiqh-ihram": [
+  "shown-not-listed:5:95"
+ ],
+ "fiqh-madhhabs": [
+  "shown-not-listed:4:59"
+ ],
+ "fiqh-makkal": [
+  "em-dash"
+ ],
+ "fiqh-nikah": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "fiqh-nomb": [
+  "sources-mismatch"
+ ],
+ "fiqh-riba": [
+  "shown-not-listed:4:29"
+ ],
+ "fiqh-sakath": [
+  "sources-mismatch"
+ ],
+ "fiqh-salah": [
+  "sources-mismatch"
+ ],
+ "fiqh-tahara": [
+  "sources-mismatch"
+ ],
+ "fiqh-tawaf": [
+  "shown-not-listed:22:26",
+  "shown-not-listed:2:125"
+ ],
+ "fiqh-umrah": [
+  "shown-not-listed:2:196"
+ ],
+ "fiqh-waqf": [
+  "em-dash"
+ ],
+ "fitra": [
+  "sources-mismatch"
+ ],
+ "foreign-funding-2021-09-13": [
+  "missing-sources"
+ ],
+ "garbha-week-guide": [
+  "em-dash"
+ ],
+ "garbhachidram-vidhiyile-aashankakal": [
+  "shown-not-listed:17:31"
+ ],
+ "gender-sauhrida-shuchimurikal": [
+  "shown-not-listed:49:11"
+ ],
+ "gheebath": [
+  "missing-sources"
+ ],
+ "god-exists": [
+  "missing-sources"
+ ],
+ "granthangal": [
+  "shown-not-listed:29:48",
+  "shown-not-listed:3:3",
+  "shown-not-listed:3:4",
+  "shown-not-listed:42:52",
+  "shown-not-listed:5:46",
+  "shown-not-listed:5:48",
+  "shown-not-listed:87:18",
+  "shown-not-listed:87:19"
+ ],
+ "hadees-kettichamachathano": [
+  "missing-sources"
+ ],
+ "hadith": [
+  "missing-sources"
+ ],
+ "haqq-batil": [
+  "sources-mismatch"
+ ],
+ "hasad": [
+  "missing-sources"
+ ],
+ "haya": [
+  "missing-sources"
+ ],
+ "hidayath": [
+  "sources-mismatch"
+ ],
+ "hijab-2022-10-13": [
+  "missing-sources"
+ ],
+ "hijab-adichamarthanayo-adarikkalayo": [
+  "shown-not-listed:24:31",
+  "shown-not-listed:2:256",
+  "shown-not-listed:33:59"
+ ],
+ "hijab-vidhi-supreme-court-nireekshanangal": [
+  "shown-not-listed:49:13"
+ ],
+ "hijra": [
+  "missing-sources"
+ ],
+ "hindumatham": [
+  "shown-not-listed:109:6",
+  "shown-not-listed:112:1",
+  "shown-not-listed:112:2",
+  "shown-not-listed:2:256",
+  "shown-not-listed:60:8",
+  "shown-not-listed:6:108"
+ ],
+ "hridayam": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "hubbud-dunya": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "hudaybiyyah": [
+  "sources-mismatch"
+ ],
+ "ibtila-imtihan": [
+  "sources-mismatch"
+ ],
+ "idathu-kai": [
+  "missing-sources"
+ ],
+ "iffath": [
+  "missing-sources"
+ ],
+ "ikhlas": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "ikhlas-aqeeda": [
+  "em-dash"
+ ],
+ "iman": [
+  "shown-not-listed:4:136",
+  "shown-not-listed:6:82"
+ ],
+ "iman-vakkinum-pravarthiyum": [
+  "em-dash"
+ ],
+ "islam-daridryam": [
+  "missing-sources"
+ ],
+ "islam-enthu": [
+  "shown-not-listed:16:36",
+  "shown-not-listed:3:19"
+ ],
+ "islam-kalaye-ethirkkunuvo": [
+  "missing-sources"
+ ],
+ "islam-mattathe-ethirkkunuvo": [
+  "missing-sources"
+ ],
+ "islam-pazhanchan": [
+  "missing-sources"
+ ],
+ "islam-swathanthryam": [
+  "missing-sources"
+ ],
+ "janadhipathyam": [
+  "missing-sources"
+ ],
+ "janasankhya-niyantranam": [
+  "shown-not-listed:17:31"
+ ],
+ "janassankhya-vazhapazham": [
+  "shown-not-listed:49:13",
+  "sources-mismatch"
+ ],
+ "jannathu-jahannam": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "jayichathu-mathetharathvamo": [
+  "shown-not-listed:4:135"
+ ],
+ "jeevanedukkunna-andhaviswasam": [
+  "shown-not-listed:6:17"
+ ],
+ "jeevithathinte-artham": [
+  "missing-sources"
+ ],
+ "jihad": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "jihadun-nafs": [
+  "missing-sources"
+ ],
+ "jinnum-sihrum": [
+  "em-dash"
+ ],
+ "jizya": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "juwayriyya-bint-al-harith": [
+  "missing-sources"
+ ],
+ "kall-eriyal": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "kallam": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "kannu-vyabhicharam": [
+  "missing-sources"
+ ],
+ "karippurile-kallakkadath": [
+  "shown-not-listed:8:27"
+ ],
+ "karippurinodu-mathram-enthinee-avaganana": [
+  "shown-not-listed:22:27"
+ ],
+ "kerala-aadyamosques": [
+  "missing-sources"
+ ],
+ "kerala-aided": [
+  "shown-not-listed:26:183"
+ ],
+ "kerala-arabi-malayalam": [
+  "missing-sources"
+ ],
+ "kerala-charithra-srothas": [
+  "missing-sources"
+ ],
+ "kerala-fortkochi": [
+  "shown-not-listed:49:11"
+ ],
+ "kerala-hajj": [
+  "shown-not-listed:22:27"
+ ],
+ "kerala-idayalekhanam": [
+  "shown-not-listed:5:2"
+ ],
+ "kerala-kalamassery": [
+  "shown-not-listed:5:32"
+ ],
+ "kerala-mappila-sahithyam": [
+  "missing-sources"
+ ],
+ "kerala-muslim-inn": [
+  "missing-sources"
+ ],
+ "kerala-navodhanam": [
+  "missing-sources"
+ ],
+ "kerala-nightlife": [
+  "shown-not-listed:24:30"
+ ],
+ "kerala-pathrapravarthanam": [
+  "missing-sources"
+ ],
+ "kerala-perunnal": [
+  "shown-not-listed:7:31"
+ ],
+ "kerala-samastha": [
+  "shown-not-listed:42:38"
+ ],
+ "kerala-sthapangangal": [
+  "missing-sources"
+ ],
+ "kerala-vellappally": [
+  "shown-not-listed:49:6"
+ ],
+ "kerala-velliyazhcha": [
+  "shown-not-listed:62:9"
+ ],
+ "keralathile-phalastin-aikyadardhyangal-oralokhanam": [
+  "shown-not-listed:2:190"
+ ],
+ "khabarukalum-pallikalum": [
+  "em-dash"
+ ],
+ "khalq-amr": [
+  "sources-mismatch"
+ ],
+ "khanaa": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "khandaq": [
+  "sources-mismatch"
+ ],
+ "khawf-raja": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "khaybar": [
+  "sources-mismatch"
+ ],
+ "khilafath": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "kopam": [
+  "missing-sources"
+ ],
+ "kuthubussittha": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "kuttikal-masjid": [
+  "missing-sources"
+ ],
+ "kuttikale-valarthal": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "lgbtq-liberalukalkku-gender-samvadam": [
+  "shown-not-listed:5:8"
+ ],
+ "libralism-sarvvanasham-janakeeya-vicharana": [
+  "shown-not-listed:45:23"
+ ],
+ "life-settled": [
+  "missing-sources"
+ ],
+ "madhyama-vicharana-neridunna-jamaathe-islami": [
+  "shown-not-listed:49:12"
+ ],
+ "madina": [
+  "missing-sources"
+ ],
+ "madyam": [
+  "missing-sources"
+ ],
+ "makkah": [
+  "sources-mismatch"
+ ],
+ "malabar-mosque-inscriptions": [
+  "missing-sources"
+ ],
+ "malakukal": [
+  "shown-not-listed:15:27",
+  "shown-not-listed:2:285",
+  "shown-not-listed:35:1",
+  "shown-not-listed:72:1"
+ ],
+ "manasika-arogyam": [
+  "em-dash"
+ ],
+ "manushyane-nannakkunnathu": [
+  "missing-sources"
+ ],
+ "manushyavakasham": [
+  "missing-sources"
+ ],
+ "maqasid-shariah-academic": [
+  "shown-not-listed:2:185",
+  "shown-not-listed:5:6"
+ ],
+ "maranam-orkkuka": [
+  "sources-mismatch"
+ ],
+ "maranaveettile-maryada": [
+  "missing-sources"
+ ],
+ "matham-maattam-nirodhicho": [
+  "shown-not-listed:2:256"
+ ],
+ "matham-purogamanam-lgbtq-open-debate-kakkanad": [
+  "shown-not-listed:49:13"
+ ],
+ "mathanindha": [
+  "sources-mismatch"
+ ],
+ "mathapithakkal": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "mathapithakkal-paricharanam": [
+  "em-dash"
+ ],
+ "mathastharodu-nilapad": [
+  "missing-sources"
+ ],
+ "mathaswathantryam": [
+  "missing-sources"
+ ],
+ "mathaveriyanmarude-lokam": [
+  "shown-not-listed:6:108"
+ ],
+ "maymuna-bint-al-harith": [
+  "missing-sources"
+ ],
+ "media-claims": [
+  "shown-not-listed:60:8"
+ ],
+ "milad-2026-12-28": [
+  "missing-sources"
+ ],
+ "moosa-yesu-muhammad": [
+  "missing-sources"
+ ],
+ "motivation": [
+  "shown-not-listed:53:39"
+ ],
+ "muallaq-hadeesukal": [
+  "missing-sources"
+ ],
+ "muhammad-moosa": [
+  "sources-mismatch"
+ ],
+ "muharram-nandiyude-oru-divacham": [
+  "missing-sources"
+ ],
+ "muhasaba": [
+  "missing-sources"
+ ],
+ "mukham-maraykkal": [
+  "missing-sources"
+ ],
+ "mulayoottal": [
+  "em-dash"
+ ],
+ "munambam-munnariyippinte-munamb": [
+  "shown-not-listed:49:13"
+ ],
+ "munambathu-sambhavikkunnathu": [
+  "shown-not-listed:4:58"
+ ],
+ "muraqaba": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "muslim-theevravadam": [
+  "missing-sources"
+ ],
+ "musnad-ahmad": [
+  "sources-mismatch"
+ ],
+ "muthalali": [
+  "sources-mismatch"
+ ],
+ "muwathwa": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "naav": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "nabi-yuddhangal": [
+  "missing-sources"
+ ],
+ "nabiyude-maryada": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "nabiyude-samsaram": [
+  "sources-mismatch"
+ ],
+ "narakam": [
+  "missing-sources"
+ ],
+ "nasthika-morcha-veendum-charchayakumbol": [
+  "shown-not-listed:2:256"
+ ],
+ "nasthikath-adisthana-vadangal": [
+  "missing-sources"
+ ],
+ "naya-pookcha": [
+  "missing-sources"
+ ],
+ "neighbour": [
+  "shown-not-listed:4:36"
+ ],
+ "nifas-vidhikal": [
+  "em-dash"
+ ],
+ "nishad-salafi-divorce-kallukkesu": [
+  "shown-not-listed:24:4"
+ ],
+ "one-god": [
+  "missing-sources"
+ ],
+ "only-islam": [
+  "missing-sources"
+ ],
+ "oru-daivam-mathram": [
+  "missing-sources"
+ ],
+ "oru-divacham-jeevichittundo": [
+  "missing-sources"
+ ],
+ "oru-mukhathekurichu-oru-chattam": [
+  "sources-mismatch"
+ ],
+ "padanam-vazhi": [
+  "missing-sources"
+ ],
+ "padanayathra-pariharangal": [
+  "shown-not-listed:2:195",
+  "shown-not-listed:4:58"
+ ],
+ "parihasam": [
+  "missing-sources"
+ ],
+ "patham-1-02": [
+  "shown-not-listed:112:1"
+ ],
+ "pazhaya-terrukal-maayumo": [
+  "missing-sources"
+ ],
+ "phone-maryada": [
+  "missing-sources"
+ ],
+ "pm-ayyoob-kai-vettumo": [
+  "shown-not-listed:2:256"
+ ],
+ "population-2015-08-27": [
+  "missing-sources"
+ ],
+ "pork": [
+  "missing-sources"
+ ],
+ "purpose": [
+  "missing-sources"
+ ],
+ "puthiya-muslim": [
+  "shown-not-listed:25:70",
+  "shown-not-listed:2:185",
+  "shown-not-listed:4:28",
+  "shown-not-listed:60:8",
+  "shown-not-listed:94:5",
+  "shown-not-listed:94:6"
+ ],
+ "puthu-rakshakane-thedunna-pashchathyam": [
+  "shown-not-listed:13:11"
+ ],
+ "puthuvarshathil-kandathu": [
+  "shown-not-listed:17:27",
+  "shown-not-listed:25:67",
+  "shown-not-listed:7:31"
+ ],
+ "qibla-kaal-neettal": [
+  "missing-sources"
+ ],
+ "quran-arabic": [
+  "missing-sources"
+ ],
+ "quran-arachana": [
+  "missing-sources"
+ ],
+ "quran-chihnangal": [
+  "missing-sources"
+ ],
+ "quran-divine": [
+  "missing-sources"
+ ],
+ "quran-kathakal": [
+  "missing-sources"
+ ],
+ "quran-pakartthal": [
+  "missing-sources"
+ ],
+ "quran-paribhasha": [
+  "missing-sources"
+ ],
+ "quran-pathanam": [
+  "missing-sources"
+ ],
+ "quran-vairodhyam": [
+  "missing-sources"
+ ],
+ "quran-vivadangal": [
+  "shown-not-listed:5:8"
+ ],
+ "rabb-ilah-allah": [
+  "em-dash"
+ ],
+ "rajyangal-keezhadakkam": [
+  "missing-sources"
+ ],
+ "rogiye-sandarshikkal": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "rogiyum-paricharikkunnavarum-santhoshikkunna-nimisham": [
+  "shown-not-listed:17:23",
+  "shown-not-listed:2:156",
+  "shown-not-listed:90:4",
+  "shown-not-listed:94:5"
+ ],
+ "roopakalpana-thelivu": [
+  "missing-sources"
+ ],
+ "sabr": [
+  "shown-not-listed:2:286",
+  "shown-not-listed:94:5",
+  "shown-not-listed:94:6"
+ ],
+ "sadaqa-sakath-vendo": [
+  "missing-sources"
+ ],
+ "safar": [
+  "em-dash"
+ ],
+ "sahapravarthakar": [
+  "missing-sources"
+ ],
+ "salam": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "samakalika-chodyangal": [
+  "em-dash"
+ ],
+ "samasthayil-sambhavikkunnathu": [
+  "shown-not-listed:8:46"
+ ],
+ "sambhashana-maryada": [
+  "missing-sources"
+ ],
+ "samoohathile-utharavadithwam": [
+  "missing-sources"
+ ],
+ "sandarshana-maryada": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "sanghparivarum-indian-charithravum": [
+  "shown-not-listed:49:13"
+ ],
+ "santhosham": [
+  "sources-mismatch"
+ ],
+ "sasthravum-mathavum": [
+  "missing-sources"
+ ],
+ "sathyasakshyam": [
+  "missing-sources"
+ ],
+ "sdpi-nilapadile-kapatyam": [
+  "shown-not-listed:4:58"
+ ],
+ "shafa-ath": [
+  "sources-mismatch"
+ ],
+ "shapikkal": [
+  "missing-sources"
+ ],
+ "shirachedanam": [
+  "missing-sources"
+ ],
+ "shirk-valuthum-cheruthum": [
+  "em-dash"
+ ],
+ "shuhh": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "shukr": [
+  "shown-not-listed:14:7",
+  "shown-not-listed:2:152"
+ ],
+ "sidq": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "silathur-rahim": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "sira": [
+  "sources-mismatch"
+ ],
+ "sirath": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "snehadaram": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "sthree-adhikaram": [
+  "shown-not-listed:27:23",
+  "shown-not-listed:60:12"
+ ],
+ "sthree-adikkal": [
+  "shown-not-listed:4:34"
+ ],
+ "sthree-idda": [
+  "missing-sources"
+ ],
+ "sthree-joili": [
+  "missing-sources"
+ ],
+ "sthree-krishi": [
+  "shown-not-listed:2:223",
+  "shown-not-listed:4:19"
+ ],
+ "sthree-sakshi": [
+  "shown-not-listed:2:282"
+ ],
+ "sthree-tulyata": [
+  "missing-sources"
+ ],
+ "sthree-vidyabhyasam": [
+  "missing-sources"
+ ],
+ "sthree-vivaham": [
+  "shown-not-listed:2:229",
+  "shown-not-listed:2:231"
+ ],
+ "sthree-yathra": [
+  "shown-not-listed:4:34"
+ ],
+ "sthreedhanam": [
+  "missing-sources"
+ ],
+ "sthreeyum-purushanum-idakalaran": [
+  "shown-not-listed:24:31"
+ ],
+ "sunnath-pinthudaral": [
+  "em-dash"
+ ],
+ "suprem-court-upadeshangal": [
+  "sources-mismatch"
+ ],
+ "swahabikalude-swabhavam": [
+  "missing-sources"
+ ],
+ "swarnakkadathinte-mathavidhi": [
+  "shown-not-listed:2:188"
+ ],
+ "takabbur": [
+  "missing-sources"
+ ],
+ "taqwa": [
+  "missing-sources"
+ ],
+ "tarikh-al-khwarizmi": [
+  "missing-sources"
+ ],
+ "tarikh-ibn-khaldun": [
+  "missing-sources"
+ ],
+ "tawadu": [
+  "missing-sources"
+ ],
+ "tawakkul": [
+  "missing-sources"
+ ],
+ "tawakkul-aqeeda": [
+  "em-dash"
+ ],
+ "tawba": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "tawba-thirike-varam": [
+  "em-dash"
+ ],
+ "tawhid-vibhagangal": [
+  "em-dash"
+ ],
+ "thelivu-arude-mel": [
+  "missing-sources"
+ ],
+ "thinmayude-prashnam": [
+  "missing-sources"
+ ],
+ "thonnyasamano-pariharam": [
+  "shown-not-listed:16:125"
+ ],
+ "thrithwam": [
+  "missing-sources"
+ ],
+ "triple-talaq-2017-08-22-keralam": [
+  "missing-sources"
+ ],
+ "ubudiyya": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "uhud": [
+  "missing-sources"
+ ],
+ "ujub": [
+  "missing-sources"
+ ],
+ "umm-habiba": [
+  "missing-sources"
+ ],
+ "ummath": [
+  "em-dash",
+  "sources-mismatch"
+ ],
+ "usul-evidence-hierarchy-academic": [
+  "shown-not-listed:16:44",
+  "shown-not-listed:4:59",
+  "shown-not-listed:59:7"
+ ],
+ "utharamillatha-chodyangal": [
+  "sources-mismatch"
+ ],
+ "vagdanam": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "vanchana-rajyathethanne": [
+  "sources-mismatch"
+ ],
+ "vasthradharana-maryada": [
+  "em-dash",
+  "missing-sources"
+ ],
+ "veppatti": [
+  "missing-sources"
+ ],
+ "vidhavakal": [
+  "em-dash"
+ ],
+ "vidya-joli": [
+  "em-dash"
+ ],
+ "vidya-svabhavam": [
+  "missing-sources"
+ ],
+ "vigrahangal": [
+  "missing-sources"
+ ],
+ "vishuvum-matetharatvavum": [
+  "shown-not-listed:109:6",
+  "shown-not-listed:2:256"
+ ],
+ "vishwasam-maari-nilkkumbol": [
+  "sources-mismatch"
+ ],
+ "vivadangaleodu-pallilikkunna-padapusthakangal": [
+  "shown-not-listed:39:18",
+  "sources-mismatch"
+ ],
+ "vivaham-mump": [
+  "em-dash"
+ ],
+ "vivahangalil-sambhavikkunnath": [
+  "shown-not-listed:30:21"
+ ],
+ "wage": [
+  "shown-not-listed:11:85",
+  "shown-not-listed:5:1",
+  "shown-not-listed:83:1",
+  "shown-not-listed:83:2",
+  "shown-not-listed:83:3"
+ ],
+ "waqf": [
+  "shown-not-listed:4:58"
+ ],
+ "wasatiyya": [
+  "sources-mismatch"
+ ],
+ "wayanad-punaradhivasam-prathikkoottile-aaru": [
+  "shown-not-listed:4:58"
+ ],
+ "wayanad-thiricharivinte-padangal": [
+  "shown-not-listed:2:156"
+ ],
+ "wayanadinte-bakkipathram": [
+  "shown-not-listed:90:16"
+ ],
+ "weak-mercy": [
+  "shown-not-listed:4:36",
+  "shown-not-listed:90:14",
+  "shown-not-listed:90:15",
+  "shown-not-listed:90:16"
+ ],
+ "yahoodam": [
+  "shown-not-listed:2:40",
+  "shown-not-listed:2:83",
+  "shown-not-listed:3:199",
+  "shown-not-listed:3:3"
+ ],
+ "yaqeen": [
+  "missing-sources"
+ ],
+ "yathra-maryada": [
+  "missing-sources"
+ ],
+ "yuddha-thadavukar": [
+  "missing-sources"
+ ],
+ "zuhd": [
+  "missing-sources"
+ ]
 }
