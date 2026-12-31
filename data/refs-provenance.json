@@ -2535,6 +2535,42 @@
     "brief": "brief-ws-chanal-pothubodhangalkku-thiruthu.md",
     "status": "confirmed"
    }
+  ],
+  "rashtreeyam/gazayile-chorappanam": [
+   {
+    "ref": "ഖുർആൻ 5:32",
+    "brief": "brief-ws-gazayile-chorappanam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-gazayile-chorappanam.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/apakadangal-aavarthikkathirikkan": [
+   {
+    "ref": "ഖുർആൻ 4:29",
+    "brief": "brief-ws-apakadangal-aavarthikkathirikkan.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-apakadangal-aavarthikkathirikkan.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/bus-driver-wakkukal": [
+   {
+    "ref": "ഖുർആൻ 83:1",
+    "brief": "brief-ws-bus-driver-wakkukal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-bus-driver-wakkukal.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
