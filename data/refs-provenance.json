@@ -3123,6 +3123,30 @@
     "brief": "brief-ws-hajj-yathra-charges.md",
     "status": "confirmed"
    }
+  ],
+  "rashtreeyam/nilamburile-nilapadukal": [
+   {
+    "ref": "ഖുർആൻ 2:143",
+    "brief": "brief-ws-nilamburile-nilapadukal.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-nilamburile-nilapadukal.md",
+    "status": "confirmed"
+   }
+  ],
+  "samooham/swapnangal-kadam": [
+   {
+    "ref": "ഖുർആൻ 2:280",
+    "brief": "brief-ws-swapnangal-kadam.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+    "brief": "brief-ws-swapnangal-kadam.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
