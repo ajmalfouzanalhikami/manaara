@@ -53,3 +53,17 @@ Two notes from the publisher, 2026-12-29, on the state of the tree when this was
 - Line 1's count, 81 Fath al-Bari references across 39 pages, is the publisher's and was
   measured over the tree; the desk has not verified it and has said so. Nothing in the tree
   names a print for any of the 81.
+
+---
+
+Two notes from the citation sweep, 2026-12-31:
+
+- **A fence dash blocks a sources repair.** Fixing a `sources-mismatch` means copying the
+  refs fence into the frontmatter `sources` array. If any fence bullet carries an em dash,
+  the copied text puts one in the frontmatter, and check.py's frontmatter rule fails the
+  page. Do the fence dash first, in the same commit, then transcribe. 37 dashes on 32
+  pages were fixed for exactly this reason.
+- **Stale rows and slugs.** Recomputing the stale baseline from the pages agrees with the
+  guard everywhere except where a page's `slug` differs from its filename: the baseline is
+  keyed by slug, so a filename-derived key reports a row stale that is not, and misses one
+  that is. `elements-demo` is the known case. Drop those by hand.
