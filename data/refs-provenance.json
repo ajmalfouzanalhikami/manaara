@@ -2405,6 +2405,18 @@
     "brief": "brief-quran-text.md",
     "status": "confirmed"
    }
+  ],
+  "sanshayam/kannu-vyabhicharam": [
+   {
+    "ref": "അബൂദാവൂദ് 2149, കിതാബുന്നികാഹ് (രണ്ടാമത്തെ നോട്ടം പിന്തുടരരുത്; ഹസൻ, അൽബാനി)",
+    "brief": "",
+    "status": "confirmed",
+    "verification": {
+     "desk": "Manaara source desk",
+     "date": "2027-01-01",
+     "edition": "sunnah.com: അബൂദാവൂദ് 2149, കിതാബുന്നികാഹ് (ബുക്ക് 12, ഹദീസ് 104), ബുറൈദ ഇബ്നുൽ ഹസീബിൽ നിന്ന്; ഗ്രേഡ്: ഹസൻ (അൽ-ബാനി)"
+    }
+   }
   ]
  }
 }
