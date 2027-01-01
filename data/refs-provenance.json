@@ -2988,6 +2988,28 @@
      "edition": "sunnah.com, Sahih al-Bukhari 5678, Book 76 (Medicine), in-book hadith 1, USC-MSA 7/71/582"
     }
    }
+  ],
+  "fiqh/fiqh-drushti": [
+   {
+    "ref": "ഖുർആൻ 90:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 23:78",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 17:36",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ 24:30",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
