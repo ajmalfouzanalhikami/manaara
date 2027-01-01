@@ -15,10 +15,18 @@ Checks per page:
     written as a > V:s:a blockquote or as a :::ayah directive (both shapes are
     in use: 188 pages use :::ayah, and a check that knew only the blockquote
     read those pages as showing nothing)
+  - a verse quoted inline in Malayalam next to its number in brackets counts as
+    shown (see inline_verses). data/check-known-inline-quotes.json records the
+    fourteen verses on eight pages the checker used to call unsourced, so they
+    are not re-opened as faults; if one stops matching, the page fails here and
+    the record is what explains why it must not be fixed by deleting a citation
   - every > H:key fence exists in data/hadith.json
   - a :::refs fence exists and every line starts with "- "
   - no verse in the refs that the body never uses, and no verse used in the
-    body that the refs omit  (the defect that makes a page look sourced)
+    body that the refs omit  (the defect that makes a page look sourced).
+    A verse counts as shown three ways: a > V: blockquote, a :::ayah directive,
+    or a Malayalam quote sitting next to its number in brackets, compared with
+    orthography folded (see inline_verses)
   - no സലഫി, no ﷺ ligature in the title, seoTitle, desc or description (body not policed)
   - the site's own fence guard (tools/fence-guard.mjs, the one the build refuses
     on) reports nothing the baseline does not already record. It is run through
@@ -33,12 +41,14 @@ def load():
         q = os.path.join(root, 'data/quran-full.json')
         h = os.path.join(root, 'data/hadith.json')
         if os.path.exists(q) and os.path.exists(h):
-            verses = {(x['s'], x['a']) for x in json.load(open(q, encoding='utf-8'))['ayahs']}
+            ayahs = json.load(open(q, encoding='utf-8'))['ayahs']
+            verses = {(x['s'], x['a']) for x in ayahs}
+            ml = {(x['s'], x['a']): x.get('ml', '') for x in ayahs}
             hadiths = set(json.load(open(h, encoding='utf-8')))
-            return verses, hadiths
+            return verses, ml, hadiths
     sys.exit('cannot find data/quran-full.json — run from the repo root')
 
-VERSES, HADITHS = load()
+VERSES, ML_VERSES, HADITHS = load()
 
 
 def _surah_names():
@@ -76,6 +86,71 @@ SURAH_NAMES = surah_names()
 
 AYAH_DIRECTIVE = re.compile(r'^:::[ \t]*ayah\b[^\n]*', re.M)
 
+# ---- inline quotes -----------------------------------------------------------
+# A desk often quotes a verse inside a sentence, in Malayalam, with the number in
+# brackets: ... "എന്റെ രക്ഷിതാവേ ..." (20:114). The Arabic is not on the page and
+# there is no directive, so a check that knew only > V: and :::ayah called those
+# pages "refs cite 20:114 but the body never uses it" and a desk nearly stripped
+# the citation to satisfy it. The verse is on the page; the checker could not see
+# it. It is seen now: a bracketed number counts when a run of at least
+# INLINE_RUN characters of that verse's Malayalam sits next to it, compared with
+# orthography folded, because the typed quotes use older spellings (ൿ, റൿ, ൻൻ)
+# where the data file uses chillu.
+INLINE_RUN = 40
+INLINE_WINDOW = 700
+
+_CHILLU = {'\u0d15': '\u0d7f'}  # ക -> ൿ ; the rest are consonant+virama -> chillu
+_CHILLU.update({'ന': '\u0d7b', 'ണ': '\u0d7a', 'ര': '\u0d7c', 'ല': '\u0d7d',
+                'ള': '\u0d7e', 'ക': '\u0d7f', 'ന്': '\u0d7b'})
+_PUNCT = re.compile(r'[\s\u200c\u200d.,;:!?()\[\]{}"\u201c\u201d\u2018\u2019\-\u2013\u2014/|*#>]')
+
+
+def fold_ml(text):
+    """Fold Malayalam orthography so a typed quote and the data file compare."""
+    t = str(text or '')
+    t = t.replace('\u0d7f', '\u0d15\u0d4d')  # ൿ -> ക്, then re-chillu below
+    for base, chillu in (('ന', '\u0d7b'), ('ണ', '\u0d7a'), ('ര', '\u0d7c'),
+                         ('ല', '\u0d7d'), ('ള', '\u0d7e'), ('ക', '\u0d7f')):
+        t = t.replace(base + '\u0d4d', chillu)
+    t = t.replace('\u0d7f', '\u0d15\u0d4d')
+    t = t.replace('\u200c', '').replace('\u200d', '')
+    return _PUNCT.sub('', t)
+
+
+def _lcs(a, b):
+    """Longest common substring length, small inputs only."""
+    if not a or not b:
+        return 0
+    best = 0
+    prev = [0] * (len(b) + 1)
+    for i in range(1, len(a) + 1):
+        cur = [0] * (len(b) + 1)
+        ai = a[i - 1]
+        for j in range(1, len(b) + 1):
+            if ai == b[j - 1]:
+                cur[j] = prev[j - 1] + 1
+                if cur[j] > best:
+                    best = cur[j]
+        prev = cur
+    return best
+
+
+def inline_verses(body):
+    """Verses quoted in Malayalam next to their number in brackets."""
+    fence = re.search(r':::refs\n.*?\n:::', body, re.S)
+    prose = body[:fence.start()] + body[fence.end():] if fence else body
+    out = []
+    for m in re.finditer(r'[\(\uff08]\s*(\d{1,3})\s*[:\uff1a]\s*(\d{1,3})\s*[\)\uff09]', prose):
+        key = (int(m.group(1)), int(m.group(2)))
+        verse = ML_VERSES.get(key)
+        if not verse:
+            continue
+        window = prose[max(0, m.start() - INLINE_WINDOW):m.end()]
+        if _lcs(fold_ml(window), fold_ml(verse)) >= INLINE_RUN:
+            out.append(key)
+    return out
+
+
 def body_verses(body):
     """Every verse the page shows, in either shape the site uses.
 
@@ -110,7 +185,10 @@ def body_verses(body):
         t = raw.lstrip('>').strip()
         if not t or t.startswith(('-', ':::', '|', '#')):
             continue
-        if not ('സൂറ' in t or 'അധ്യായം' in t or (len(t) < 45 and re.search(r'\d+:\d+', t) and any(n in t for n in SURAH_NAMES))):
+        # A caption that says ഖുർആൻ carries a citation even without a surah
+        # name, the same way a refs line does: "> ഖുർആൻ 33:59" under the verse.
+        if not ('സൂറ' in t or 'അധ്യായം' in t or (len(t) < 45 and re.search(r'\d+:\d+', t)
+                and (any(n in t for n in SURAH_NAMES) or 'ഖുർആൻ' in t))):
             continue
         if not re.search(r'\d+:\d+', t):
             continue
@@ -118,6 +196,7 @@ def body_verses(body):
             continue
         for a, b in re.findall(r'(\d+):(\d+)', t):
             out.append((int(a), int(b)))
+    out.extend(inline_verses(body))
     return out
 
 
@@ -274,24 +353,29 @@ def guard_codes(targets):
     return codes, []
 
 
-targets = []
-for t in sys.argv[1:]:
-    if os.path.isdir(t):
-        for root, _, files in os.walk(t):
-            targets += [os.path.join(root, f) for f in sorted(files) if f.endswith('.md')]
-    else:
-        targets.append(t)
-if not targets:
-    sys.exit('nothing to check: pass a .md file or a folder')
+def main(argv=None):
+    targets = []
+    for t in (sys.argv[1:] if argv is None else argv):
+        if os.path.isdir(t):
+            for root, _, files in os.walk(t):
+                targets += [os.path.join(root, f) for f in sorted(files) if f.endswith('.md')]
+        else:
+            targets.append(t)
+    if not targets:
+        sys.exit('nothing to check: pass a .md file or a folder')
 
-guard_map, guard_err = guard_codes(targets)
-bad = 0
-for p in targets:
-    errs = check(p) + guard_map.get(os.path.normpath(p), []) + guard_err
-    if errs:
-        bad += 1
-        print('FAIL ' + p)
-        for e in errs:
-            print('   - ' + e)
-print(f'\n{len(targets) - bad}/{len(targets)} pages pass' + (f', {bad} fail' if bad else ''))
-sys.exit(1 if bad else 0)
+    guard_map, guard_err = guard_codes(targets)
+    bad = 0
+    for p in targets:
+        errs = check(p) + guard_map.get(os.path.normpath(p), []) + guard_err
+        if errs:
+            bad += 1
+            print('FAIL ' + p)
+            for e in errs:
+                print('   - ' + e)
+    print(f'\n{len(targets) - bad}/{len(targets)} pages pass' + (f', {bad} fail' if bad else ''))
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == '__main__':
+    sys.exit(main())

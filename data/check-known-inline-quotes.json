@@ -1,0 +1,105 @@
+{
+ "generated": "2027-01-01",
+ "source": "publisher audit verse-quoted-but-checker-says-unused-2027-01-01-90567843.txt",
+ "what": "Verses quoted inline in Malayalam, which check.py reported as \"body never uses it\" until the inline rule landed.",
+ "entries": [
+  {
+   "page": "marupadi/niyantranangal-purushanum",
+   "verse": "33:59",
+   "longest_run_on_page": "150 chars",
+   "where": "blockquote, number in brackets",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "marupadi/streeyude-shabdam",
+   "verse": "58:1",
+   "longest_run_on_page": "120 chars",
+   "where": "blockquote, number in brackets",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "marupadi/umma-makal-sahodari-sthanam",
+   "verse": "2:187",
+   "longest_run_on_page": "50 chars",
+   "where": "quoted clause, number in brackets",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "marupadi/umma-makal-sahodari-sthanam",
+   "verse": "4:34",
+   "longest_run_on_page": "150 chars",
+   "where": "blockquote, number in brackets",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/azhar",
+   "verse": "20:114",
+   "longest_run_on_page": "60 chars",
+   "where": "quotation marks, (20:114)",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/azhar",
+   "verse": "2:269",
+   "longest_run_on_page": "120 chars",
+   "where": "quotation marks, (2:269)",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/bayt-al-hikma",
+   "verse": "35:28",
+   "longest_run_on_page": "50 chars",
+   "where": "quotation marks, (35:28)",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/bayt-al-hikma",
+   "verse": "39:9",
+   "longest_run_on_page": "60 chars",
+   "where": "quotation marks, (39:9)",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/bukhari",
+   "verse": "20:114",
+   "longest_run_on_page": "60 chars",
+   "where": "quotation marks, (20:114)",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/bukhari",
+   "verse": "58:11",
+   "longest_run_on_page": "60 chars",
+   "where": "quotation marks, (58:11)",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/tarikh-al-khwarizmi",
+   "verse": "54:49",
+   "longest_run_on_page": "whole verse (68 chars)",
+   "where": "blockquote, number in brackets",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/tarikh-al-khwarizmi",
+   "verse": "55:5",
+   "longest_run_on_page": "whole verse (49 chars)",
+   "where": "blockquote, number in brackets",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/tarikh-ibn-khaldun",
+   "verse": "17:36",
+   "longest_run_on_page": "whole verse (120 chars)",
+   "where": "blockquote, number in brackets",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  },
+  {
+   "page": "tarikh/tarikh-ibn-khaldun",
+   "verse": "49:6",
+   "longest_run_on_page": "whole verse (225 chars)",
+   "where": "blockquote, number in brackets",
+   "note": "Quoted inline in Malayalam next to its number; the checker could not see an inline quote until 1 Jan 2027. Recorded so it is not re-opened as a fault."
+  }
+ ]
+}
