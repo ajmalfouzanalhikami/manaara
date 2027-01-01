@@ -1,0 +1,7 @@
+{
+ "_notes": {
+  "what this is": "Pages allowed to lose their refs fence or every bullet in it, with the reason the citations went away. Checked by tools/fence-regression.mjs in the build.",
+  "what a reason must say": "That the claim the citations supported is gone from the page, not that the fence was inconvenient. An entry with no reason, or a reason too short to mean anything, fails the build exactly as if it were absent.",
+  "keep it empty if you can": "Every entry here is a page where a reader can no longer see what a statement rests on."
+ }
+}

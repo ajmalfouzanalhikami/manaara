@@ -8,6 +8,7 @@ import { execSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import { guardFences, staleBaseline } from './tools/fence-guard.mjs';
 import { checkProvenance } from './tools/refs-provenance.mjs';
+import { checkFenceRegression } from './tools/fence-regression.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 /* --drafts builds the review copy: the same site, the same templates, but with
@@ -3835,6 +3836,33 @@ if (fenceViolations.length) {
   console.error(`\nFAIL: ${fenceViolations.length} fence fault(s) that data/fence-baseline.json does not record.`);
   for (const v of fenceViolations.slice(0, 40)) console.error('  -', v.slug, v.code);
   throw new Error(`${fenceViolations.length} new fence fault(s): fix them, or the page does not ship`);
+}
+
+/* ---------- fence regression: a fence that vanished between commits ----------
+   The guard above only sees pages that still have a fence, so a page whose whole
+   :::refs block was deleted passes it. This compares every page that changed
+   since the base commit with itself then, and fails when bullets that were there
+   are gone - the fence dropped or left empty behind. See tools/fence-regression.mjs. */
+{
+  const base = (process.env.FENCE_BASE || '').trim() || 'HEAD~1';
+  const reg = checkFenceRegression({
+    root: ROOT,
+    base,
+    exceptionsPath: path.join(ROOT, 'data', 'fence-regression-exceptions.json'),
+  });
+  if (reg.skipped) {
+    if (!SKIP_GUARD) console.log(`fences: regression check did not run - ${reg.skipped}`);
+  } else {
+    if (!SKIP_GUARD) console.log(`fences: regression check against ${base}, ${reg.changed} changed page(s) with refs, ${reg.failed.length} lost fence(s)`);
+    for (const v of reg.violations.slice(0, 40)) {
+      console.log(`  - ${v.page} ${v.code}: ${v.before} bullet(s) to ${v.after}` + (v.excepted ? ` (excepted: ${v.excepted})` : '') + (v.note ? ` (${v.note})` : ''));
+    }
+    if (reg.failed.length) {
+      console.error(`\nFAIL: ${reg.failed.length} page(s) lost their refs fence or every bullet in it since ${base}.`);
+      for (const v of reg.failed.slice(0, 40)) console.error('  -', v.page, v.code, `${v.before} bullet(s) to ${v.after}`);
+      throw new Error(`${reg.failed.length} fence regression(s) since ${base}: a page sourced before a rewrite would read as unsourced after it`);
+    }
+  }
 }
 
 /* ---------- reference provenance ----------
