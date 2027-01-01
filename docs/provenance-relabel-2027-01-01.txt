@@ -1,0 +1,48 @@
+The 44 baseline ids relabelled from ::no-row to ::unowned on 2027-01-01.
+Each line is page::reference-identity::code. The reference text is unchanged; only the code moved.
+No reference in this list was verified. The coverage desk records them as unowned, which is what no-row already meant: nobody has opened the place.
+
+tarikh/kerala-organisations::wfilippo osella caroline osella islamism and social reform in kerala south india *modern asian studies* -::no-row
+tarikh/kerala-organisations::wmohamed t a *muslim politics in kerala - * പി എച്ച് ഡി പ്രബന്ധം കാലിക്കറ്റ് സർവകലാശാല മജ്‌ലിസ് മലബാർ ലീഗ് എന്നിവയുടെ തീയതികൾ::no-row
+tarikh/kerala-organisations::wsharafuddin k v *history of religious organisations and ideological conflicts among the muslims of malabar from - * പി എച്ച് ഡി പ്രബന്ധം കാലിക്കറ്റ് സർവകലാശാല::no-row
+tarikh/kerala-organisations::wഇന്ത്യൻ യൂണിയൻ മുസ്‌ലിം ലീഗിന്റെ മാർച്ച് സ്ഥാപനത്തെക്കുറിച്ച് r santhosh *seminar* *economic and political weekly*::no-row
+tarikh/kerala-organisations::wഇഷാഖലി കല്ലിക്കണ്ടി *മുജാഹിദ് പ്രസ്ഥാനം കേരളത്തിൽ* കോഴിക്കോട് കെ എൻ എം പ്രസിദ്ധീകരണം - പ്രസ്ഥാനത്തിന്റെ സ്വന്തം ചരിത്രം::no-row
+tarikh/kerala-organisations::wസമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമ സ്വന്തം ചരിത്രരേഖ സംഘടനയുടെ പ്രസിദ്ധീകരണം::no-row
+tarikh/khalid-ibn-al-walid::wഅൽ-ത്വബരി താരീഖ് റിദ്ദയും സിറിയയുടെ വിജയവും::no-row
+tarikh/khalid-ibn-al-walid::wഇബ്നു സഅ്‌ദ് ത്വബഖാത്::no-row
+tarikh/khalid-ibn-al-walid::wഇബ്നു ഹിഷാം സീറത്ത് റസൂലുല്ലാഹ് ഗിയോം പരിഭാഷ::no-row
+tarikh/malik-ibn-dinar::w*ഖിസ്സത്ത് ശകർവതി ഫർമാദ്* ബ്രിട്ടീഷ് ലൈബ്രറി ഇന്ത്യാ ഓഫീസ് ശേഖരം ms islamic d ഫോളിയോ a- a -ലെ ഒരു പകർപ്പും ഉണ്ട്::no-row
+tarikh/malik-ibn-dinar::wm g s narayanan *perumals of kerala* മടായി പള്ളിയിലെ ലിഖിതത്തെക്കുറിച്ച്::no-row
+tarikh/malik-ibn-dinar::wscott kugle roxani eleni margariti narrating community the qissat shakarwati farmad and accounts of origin in kerala and around the indian ocean *journal of the economic and social history of the orient* -::no-row
+tarikh/malik-ibn-dinar::wsebastian r prange *monsoon islam trade and faith on the medieval malabar coast* cambridge university press അധ്യായം the mosque ഒപ്പം അധ്യായം the palace::no-row
+tarikh/malik-ibn-dinar::wyohanan alemanno *ലിഖ്വൂത്തീം* കുറിപ്പുകൾ ഫ്ലോറൻസ് - ഇതിനെക്കുറിച്ച് f lelli കൂടാതെ ഗ്ലാസ്ഗോ സർവകലാശാലയുടെ himuje malabar പദ്ധതിയുടെ ഉറവിട പട്ടിക::no-row
+tarikh/malik-ibn-dinar::wyohanan friedmann qissat shakarwati farmad a tradition concerning the introduction of islam to malabar *israel oriental studies* -::no-row
+tarikh/malik-ibn-dinar::wസൈനുദ്ദീൻ മഖ്ദൂം *തുഹ്ഫത്തുൽ മുജാഹിദീൻ* ഇംഗ്ലീഷ് പരിഭാഷ s m h nainar രണ്ടാം ഭാഗം::no-row
+tarikh/mappila-1921::wconrad wood *the moplah rebellion and its genesis*::no-row
+tarikh/mappila-1921::wdavid arnold islam the mappilas and peasant revolt in malabar *journal of peasant studies* -::no-row
+tarikh/mappila-1921::wk n panikkar *against lord and state religion and peasant uprisings in malabar - * oxford::no-row
+tarikh/mappila-1921::wmanaf kottakkunnummal indigenous customs and colonial law contesting mappila matriliny in colonial malabar *sage open*::no-row
+tarikh/mappila-1921::wrobert l hardgrave the mappilla rebellion peasant revolt in malabar *modern asian studies* -::no-row
+tarikh/mappila-1921::wstephen f dale *islamic society on the south asian frontier the mappilas of malabar - * oxford::no-row
+tarikh/mappila-1921::wഔദ്യോഗിക കണക്കുകൾ മലബാർ സ്പെഷ്യൽ പോലീസ് റിപ്പോർട്ട് - hitchcock റിപ്പോർട്ട്::no-row
+tarikh/mughal-period::waudrey truschke *aurangzeb the life and legacy of india s most controversial king* stanford ഒപ്പം the great aurangzeb is everybody s least favourite mughal *aeon*::no-row
+tarikh/mughal-period::wjadunath sarkar *history of aurangzib* -::no-row
+tarikh/mughal-period::wjohn f richards *the mughal empire* cambridge::no-row
+tarikh/mughal-period::wrichard m eaton temple desecration and indo-muslim states *journal of islamic studies*::no-row
+tarikh/mughal-period::wsatish chandra *medieval india from sultanat to the mughals* ഭാഗം::no-row
+tarikh/mughal-period::wശൈഖ് അഹ്മദ് സിർഹിന്ദി *മക്തൂബാത്ത്*::no-row
+tarikh/mughal-period::wഷാ വലിയുല്ലാഹ് *ഹുജ്ജത്തുല്ലാഹിൽ ബാലിഗ* ഒപ്പം ഫാർസി പരിഭാഷ::no-row
+tarikh/partition-1947::wabul kalam azad *india wins freedom*::no-row
+tarikh/partition-1947::wayesha jalal *the sole spokesman jinnah the muslim league and the demand for pakistan* cambridge::no-row
+tarikh/partition-1947::wvazira fazila-yacoobali zamindar india-pakistan partition and forced migration *the encyclopedia of global human migration*::no-row
+tarikh/partition-1947::wyasmin khan *the great partition the making of india and pakistan* yale::no-row
+tarikh/partition-1947::wലാഹോർ പ്രമേയം മാർച്ച് കാബിനറ്റ് മിഷൻ പ്ലാൻ ജൂൺ പ്ലാൻ റാഡ്ക്ലിഫ് റിപ്പോർട്ട്::no-row
+tarikh/sindh-muhammad-ibn-qasim::wderryl n maclean *religion and society in arab sind* brill::no-row
+tarikh/sindh-muhammad-ibn-qasim::wj hämeen-anttila *a book of conquest* എന്ന ഗ്രന്ഥത്തിന്റെ സമീക്ഷ::no-row
+tarikh/sindh-muhammad-ibn-qasim::wmanan ahmed asif *a book of conquest the chachnama and muslim origins in south asia* harvard university press::no-row
+tarikh/sindh-muhammad-ibn-qasim::wഅലി കൂഫി *ചച്നാമ* ഇംഗ്ലീഷ് പരിഭാഷ mirza kalichbeg fredunbeg::no-row
+tarikh/sindh-muhammad-ibn-qasim::wബലാദുരി *ഫുതൂഹുൽ ബുൽദാൻ* സിന്ധ് അധ്യായം ഇംഗ്ലീഷ് പരിഭാഷ h m elliot *the history of india as told by its own historians* വോള്യം i::no-row
+tarikh/zamorin-mappila::wibn battuta *travels in asia and africa* vol iv h a r gibb tr calicut section pp -::no-row
+tarikh/zamorin-mappila::wkeralolpatti tradition as quoted in the tuhfat translation with the editor s note on the sword::no-row
+tarikh/zamorin-mappila::wtuhfat translation introduction on zainuddin makhdum ii as the zamorin s envoy to egypt and turkey::no-row
+tarikh/zamorin-mappila::wzainuddin makhdum ii *tuhfat al-mujahidin* s muhammad husayn nainar tr chapters on the zamorin s treaties and the kunhalis and the translator s notes on the kunhali family::no-row
