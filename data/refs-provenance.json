@@ -3723,6 +3723,18 @@
         "brief": "brief-ws-keam-entrance.md",
         "status": "confirmed"
       }
+    ],
+    "samooham/covid-19-anchu-varshangal": [
+      {
+        "ref": "ഖുർആൻ 2:155",
+        "brief": "brief-ws-covid-19-anchu-varshangal.md",
+        "status": "confirmed"
+      },
+      {
+        "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+        "brief": "brief-ws-covid-19-anchu-varshangal.md",
+        "status": "confirmed"
+      }
     ]
   }
 }

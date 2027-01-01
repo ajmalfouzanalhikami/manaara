@@ -697,6 +697,10 @@
     "brief-ws-keam-entrance.md": {
       "held_by": "wisdom spotlight desk",
       "source": "https://wisdom-spotlight.vercel.app/articles/keam-entrance/"
+    },
+    "brief-ws-covid-19-anchu-varshangal.md": {
+      "held_by": "wisdom spotlight desk",
+      "source": "https://wisdom-spotlight.vercel.app/articles/covid-19-anchu-varshangal/"
     }
   }
 }
