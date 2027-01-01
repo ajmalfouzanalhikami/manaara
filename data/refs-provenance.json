@@ -2975,6 +2975,19 @@
     "brief": "brief-quran-text.md",
     "status": "confirmed"
    }
+  ],
+  "sthree/manasika-arogyam": [
+   {
+    "ref": "ഹദീസ്: സ്വഹീഹ് ബുഖാരി 5678, അബൂ ഹുറൈറ (റ). ഗ്രേഡിംഗ്: സ്വഹീഹ്.",
+    "brief": "",
+    "status": "confirmed",
+    "note": "the number the page already carried, opened on sunnah.com: Book 76 (Medicine), in-book hadith 1, the chapter on every disease having a cure",
+    "verification": {
+     "desk": "sthree desk",
+     "date": "2027-01-01",
+     "edition": "sunnah.com, Sahih al-Bukhari 5678, Book 76 (Medicine), in-book hadith 1, USC-MSA 7/71/582"
+    }
+   }
   ]
  }
 }
