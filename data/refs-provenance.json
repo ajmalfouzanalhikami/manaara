@@ -3010,6 +3010,13 @@
     "brief": "brief-quran-text.md",
     "status": "confirmed"
    }
+  ],
+  "sanshayam/quran-arabic": [
+   {
+    "ref": "3. ഖുർആൻ: ഫുസ്സിലത്ത് 41:44.",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
   ]
  }
 }

@@ -54,6 +54,22 @@ def main():
                  ['ഖുർആൻ 20:114'])
         expect('older orthography still counts', check.check(p), False)
 
+        # the three spellings that caused the blind spot must fold to the data
+        # file's chillu, each pinned on its own so a regression fails loudly
+        for older, modern in (('\u0d7f', '\u0d15\u0d4d'),            # ൿ / ക്
+                              ('\u0d31\u0d7f', '\u0d31\u0d15\u0d4d'),  # റൿ / റക്
+                              ('\u0d7b\u0d7b', '\u0d28\u0d4d\u0d28\u0d4d')):  # ൻൻ / ന്ന്
+            same = check.fold_ml(older) == check.fold_ml(modern)
+            print(('ok   ' if same else 'FAIL ') + f'orthography folds {older!r} to {modern!r}')
+            if not same:
+                FAILS.append('fold ' + older)
+
+        # and end to end: a quote typed in those spellings still counts
+        typed = run.replace('\u0d28\u0d4d\u0d28\u0d4d', '\u0d7b\u0d7b').replace('\u0d15\u0d4d', '\u0d7f')
+        p = page(tmp, 'oldspell', f'അല്ലാഹു പറയുന്നു: "{typed}" (20:114).\n\n:::refs\n- ഖുർആൻ 20:114\n:::\n',
+                 ['ഖുർആൻ 20:114'])
+        expect('quote in ൿ and ൻൻ spellings counts', check.check(p), False)
+
         # a bare citation with no wording on the page is still the defect
         p = page(tmp, 'bare', 'ഇവിടെ വചനത്തിന്റെ ആശയം മാത്രം പറയുന്നു.\n\n:::refs\n- ഖുർആൻ 20:114\n:::\n',
                  ['ഖുർആൻ 20:114'])
