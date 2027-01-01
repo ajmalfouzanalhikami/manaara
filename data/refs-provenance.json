@@ -2677,6 +2677,19 @@
     "brief": "brief-quran-text.md",
     "status": "confirmed"
    }
+  ],
+  "tarikh/khalid-ibn-al-walid": [
+   {
+    "ref": "അൽ-ബുഖാരി (ഖാലിദിന്റെ വിശേഷങ്ങൾ)",
+    "brief": "",
+    "status": "confirmed",
+    "note": "verified against the hadith text on sunnah.com; the page cites the chapter, the row names the hadith",
+    "verification": {
+     "desk": "coverage desk",
+     "date": "2027-01-01",
+     "edition": "sunnah.com, Sahih al-Bukhari 3757, Book 62 (Companions), in-book hadith 103, USC-MSA 5/57/102"
+    }
+   }
   ]
  }
 }
