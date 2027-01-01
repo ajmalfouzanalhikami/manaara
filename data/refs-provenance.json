@@ -3699,6 +3699,30 @@
         "brief": "brief-ws-pothuvidyabhyasam-nannavande.md",
         "status": "confirmed"
       }
+    ],
+    "samooham/madrasakal-adachu-poottukayo": [
+      {
+        "ref": "ഖുർആൻ 39:9",
+        "brief": "brief-ws-madrasakal-adachu-poottukayo.md",
+        "status": "confirmed"
+      },
+      {
+        "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+        "brief": "brief-ws-madrasakal-adachu-poottukayo.md",
+        "status": "confirmed"
+      }
+    ],
+    "samooham/keam-entrance": [
+      {
+        "ref": "ഖുർആൻ 5:1",
+        "brief": "brief-ws-keam-entrance.md",
+        "status": "confirmed"
+      },
+      {
+        "ref": "ഖുർആൻ പരിഭാഷ: ചെറിയമുണ്ടം അബ്ദുൽ ഹമീദ, കുഞ്ഞിമുഹമ്മദ് പറപ്പൂർ (ഉഥ്മാനി പാഠം)",
+        "brief": "brief-ws-keam-entrance.md",
+        "status": "confirmed"
+      }
     ]
   }
 }
