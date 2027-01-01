@@ -1,5 +1,5 @@
 ---
-{"title":"കോഴിക്കോട്ടെ സാമൂതിരിയും മാപ്പിളമാരും: കച്ചവടം വളർത്തിയ ഒരു പഴയ ഉടമ്പടിയുടെ കഥ","slug":"zamorin-mappila","desc":"കോഴിക്കോട്ടെ സാമൂതിരി ഒരിക്കലും മുസ്‌ലിം രാജാവായിരുന്നില്ല, മുസ്‌ലിം സമുദായം ഒരിക്കലും ഭരണാധികാരികളായിരുന്നുമില്ല. എന്നിട്ടും നാലു നൂറ്റാണ്ടോളം ആ തുറമുഖത്ത് ഒരു.","seoTitle":"കോഴിക്കോട്ടെ സാമൂതിരിയും മാപ്പിളമാരും: കച്ചവടം വളർത്തിയ ഒരു പഴയ ഉടമ്പടിയുടെ കഥ","era":"kerala","order":"4","updated":"2026-12-30","approved":true,"approvedAt":"2026-12-30","review":"pending","approvedHash":"eb054940024ed3a2"}
+{"title": "കോഴിക്കോട്ടെ സാമൂതിരിയും മാപ്പിളമാരും: കച്ചവടം വളർത്തിയ ഒരു പഴയ ഉടമ്പടിയുടെ കഥ", "slug": "zamorin-mappila", "desc": "കോഴിക്കോട്ടെ സാമൂതിരി ഒരിക്കലും മുസ്‌ലിം രാജാവായിരുന്നില്ല, മുസ്‌ലിം സമുദായം ഒരിക്കലും ഭരണാധികാരികളായിരുന്നുമില്ല. എന്നിട്ടും നാലു നൂറ്റാണ്ടോളം ആ തുറമുഖത്ത് ഒരു.", "seoTitle": "കോഴിക്കോട്ടെ സാമൂതിരിയും മാപ്പിളമാരും: കച്ചവടം വളർത്തിയ ഒരു പഴയ ഉടമ്പടിയുടെ കഥ", "era": "kerala", "order": "4", "updated": "2026-12-30", "approved": true, "approvedAt": "2026-12-30", "review": "pending", "approvedHash": "eb054940024ed3a2", "sources": ["Ibn Battuta, *Travels in Asia and Africa*, vol. IV (H.A.R. Gibb tr.), Calicut section, pp. 811-815.", "Zainuddin Makhdum II, *Tuhfat al-Mujahidin* (S. Muhammad Husayn Nainar tr.), chapters on the Zamorin's treaties and the Kunhalis, and the translator's notes on the Kunhali family.", "Keralolpatti tradition, as quoted in the Tuhfat translation, with the editor's note on the sword.", "Tuhfat translation, introduction, on Zainuddin Makhdum II as the Zamorin's envoy to Egypt and Turkey."]}
 ---
 കോഴിക്കോട്ടെ സാമൂതിരി ഒരിക്കലും മുസ്‌ലിം രാജാവായിരുന്നില്ല, മുസ്‌ലിം സമുദായം ഒരിക്കലും ഭരണാധികാരികളായിരുന്നുമില്ല. എന്നിട്ടും നാലു നൂറ്റാണ്ടോളം ആ തുറമുഖത്ത് ഒരു മുസ്‌ലിം സമുദായം സ്വന്തം ഖാജിയെയും സ്വന്തം കച്ചവടത്തലവനെയും സ്വന്തം പള്ളികളെയും വെച്ച് ജീവിച്ചു. അതിന്റെ അടിസ്ഥാനം വിശ്വാസമല്ല, കരാർ ആയിരുന്നു:
 
@@ -74,3 +74,10 @@
 4. Tuhfat translation, introduction, on Zainuddin Makhdum II as the Zamorin's envoy to Egypt and Turkey.
 
 **ഒരു കുറിപ്പ്:** തുഹ്ഫത്തിന്റെ ഇംഗ്ലീഷ് പരിഭാഷയിൽ ഒരു കരാറിന്റെ തീയതി "12 January 1340" എന്ന് അച്ചടിച്ചിട്ടുണ്ട്. ആ കരാർ ഒപ്പിട്ട വൈസ്രോയി ഗാർസിയ ഡി നൊറോന്യ 1538 മുതൽ 1540 വരെയാണ് അധികാരത്തിലിരുന്നത്; അതിനാൽ അത് 1540 ആയിരിക്കണം, 1340 അച്ചടിപ്പിഴയാണ്. ഈ പേജിൽ 1540 എന്നാണ് എടുത്തിട്ടുള്ളത്.
+
+:::refs
+- Ibn Battuta, *Travels in Asia and Africa*, vol. IV (H.A.R. Gibb tr.), Calicut section, pp. 811-815.
+- Zainuddin Makhdum II, *Tuhfat al-Mujahidin* (S. Muhammad Husayn Nainar tr.), chapters on the Zamorin's treaties and the Kunhalis, and the translator's notes on the Kunhali family.
+- Keralolpatti tradition, as quoted in the Tuhfat translation, with the editor's note on the sword.
+- Tuhfat translation, introduction, on Zainuddin Makhdum II as the Zamorin's envoy to Egypt and Turkey.
+:::

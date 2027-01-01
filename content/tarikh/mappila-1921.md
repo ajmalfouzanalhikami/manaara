@@ -1,5 +1,5 @@
 ---
-{"title":"മാപ്പിള സമുദായവും 1921-ലെ കലാപവും: രണ്ടു മുഖമുള്ള ഒരു ചരിത്രം","slug":"mappila-1921","desc":"കേരളത്തിലെ മുസ്‌ലിംകളിൽ വലിയൊരു ഭാഗത്തെ നാം വിളിക്കുന്നത് മാപ്പിള എന്നാണ്. അവരുടെ സാമൂഹിക ക്രമത്തിന് ഒരു പ്രത്യേകത ഉണ്ടായിരുന്നു. അത് മരുമക്കത്തായം എന്ന.","seoTitle":"മാപ്പിള സമുദായവും 1921-ലെ കലാപവും: രണ്ടു മുഖമുള്ള ഒരു ചരിത്രം","era":"kerala","order":"9","updated":"2026-12-30","approved":true,"approvedAt":"2026-12-30","review":"pending","approvedHash":"e01b3663aa910b7b"}
+{"title": "മാപ്പിള സമുദായവും 1921-ലെ കലാപവും: രണ്ടു മുഖമുള്ള ഒരു ചരിത്രം", "slug": "mappila-1921", "desc": "കേരളത്തിലെ മുസ്‌ലിംകളിൽ വലിയൊരു ഭാഗത്തെ നാം വിളിക്കുന്നത് മാപ്പിള എന്നാണ്. അവരുടെ സാമൂഹിക ക്രമത്തിന് ഒരു പ്രത്യേകത ഉണ്ടായിരുന്നു. അത് മരുമക്കത്തായം എന്ന.", "seoTitle": "മാപ്പിള സമുദായവും 1921-ലെ കലാപവും: രണ്ടു മുഖമുള്ള ഒരു ചരിത്രം", "era": "kerala", "order": "9", "updated": "2026-12-30", "approved": true, "approvedAt": "2026-12-30", "review": "pending", "approvedHash": "e01b3663aa910b7b", "sources": ["Robert L. Hardgrave, \"The Mappilla Rebellion, 1921: Peasant Revolt in Malabar\", *Modern Asian Studies* 11/1 (1977), 57-99.", "Stephen F. Dale, *Islamic Society on the South Asian Frontier: The Mappilas of Malabar, 1498-1922* (Oxford, 1980).", "K. N. Panikkar, *Against Lord and State: Religion and Peasant Uprisings in Malabar, 1836-1921* (Oxford, 1989).", "Conrad Wood, *The Moplah Rebellion and Its Genesis* (1987).", "David Arnold, \"Islam, the Mappilas and Peasant Revolt in Malabar\", *Journal of Peasant Studies* 9/4 (1982), 255-265.", "Manaf Kottakkunnummal, \"Indigenous Customs and Colonial Law: Contesting Mappila Matriliny in Colonial Malabar\", *SAGE Open* (2014).", "ഔദ്യോഗിക കണക്കുകൾ: മലബാർ സ്പെഷ്യൽ പോലീസ് റിപ്പോർട്ട്, 1921-22 (Hitchcock റിപ്പോർട്ട്)."]}
 ---
 കേരളത്തിലെ മുസ്‌ലിംകളിൽ വലിയൊരു ഭാഗത്തെ നാം വിളിക്കുന്നത് മാപ്പിള എന്നാണ്. അവരുടെ സാമൂഹിക ക്രമത്തിന് ഒരു പ്രത്യേകത ഉണ്ടായിരുന്നു. അത് മരുമക്കത്തായം എന്ന രീതിയായിരുന്നു. ഈ സാമൂഹിക ക്രമവും കൊളോണിയൽ ഭൂനികുതിയും ചേർന്ന് ഉണ്ടാക്കിയ സംഘർഷമാണ് 1921-ലെ മലബാർ കലാപത്തിൽ ചെന്ന് അവസാനിച്ചത്.
 
@@ -84,3 +84,13 @@
 6. Manaf Kottakkunnummal, "Indigenous Customs and Colonial Law: Contesting Mappila Matriliny in Colonial Malabar", SAGE Open (2014).
 
 7. ഔദ്യോഗിക കണക്കുകൾ: മലബാർ സ്പെഷ്യൽ പോലീസ് റിപ്പോർട്ട്, 1921-22 (Hitchcock റിപ്പോർട്ട്).
+
+:::refs
+- Robert L. Hardgrave, "The Mappilla Rebellion, 1921: Peasant Revolt in Malabar", *Modern Asian Studies* 11/1 (1977), 57-99.
+- Stephen F. Dale, *Islamic Society on the South Asian Frontier: The Mappilas of Malabar, 1498-1922* (Oxford, 1980).
+- K. N. Panikkar, *Against Lord and State: Religion and Peasant Uprisings in Malabar, 1836-1921* (Oxford, 1989).
+- Conrad Wood, *The Moplah Rebellion and Its Genesis* (1987).
+- David Arnold, "Islam, the Mappilas and Peasant Revolt in Malabar", *Journal of Peasant Studies* 9/4 (1982), 255-265.
+- Manaf Kottakkunnummal, "Indigenous Customs and Colonial Law: Contesting Mappila Matriliny in Colonial Malabar", *SAGE Open* (2014).
+- ഔദ്യോഗിക കണക്കുകൾ: മലബാർ സ്പെഷ്യൽ പോലീസ് റിപ്പോർട്ട്, 1921-22 (Hitchcock റിപ്പോർട്ട്).
+:::

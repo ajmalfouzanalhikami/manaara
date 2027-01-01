@@ -1,5 +1,5 @@
 ---
-{"title":"ചന്ദ്രൻ പിളർന്ന കഥയും പെരുമാൾ പോയ വഴികളും","slug":"malik-ibn-dinar","desc":"കേരളത്തിൽ ഇസ്‌ലാം മതം എത്തിയത് എങ്ങനെയാണ്? ഈ ചോദ്യത്തിന് നമ്മൾ കേട്ടുശീലിച്ച ഒരു മറുപടിയുണ്ട്. ചേരമാൻ പെരുമാളും മാലിക് ഇബ്നു ദിനാറും കഥയാണ്. ഏറ്റവും പ്രചാരമുള്ള.","seoTitle":"ചന്ദ്രൻ പിളർന്ന കഥയും പെരുമാൾ പോയ വഴികളും","era":"kerala","order":"2","updated":"2026-12-30","approved":true,"approvedAt":"2026-12-30","review":"pending","approvedHash":"09364085972b2201"}
+{"title": "ചന്ദ്രൻ പിളർന്ന കഥയും പെരുമാൾ പോയ വഴികളും", "slug": "malik-ibn-dinar", "desc": "കേരളത്തിൽ ഇസ്‌ലാം മതം എത്തിയത് എങ്ങനെയാണ്? ഈ ചോദ്യത്തിന് നമ്മൾ കേട്ടുശീലിച്ച ഒരു മറുപടിയുണ്ട്. ചേരമാൻ പെരുമാളും മാലിക് ഇബ്നു ദിനാറും കഥയാണ്. ഏറ്റവും പ്രചാരമുള്ള.", "seoTitle": "ചന്ദ്രൻ പിളർന്ന കഥയും പെരുമാൾ പോയ വഴികളും", "era": "kerala", "order": "2", "updated": "2026-12-30", "approved": true, "approvedAt": "2026-12-30", "review": "pending", "approvedHash": "09364085972b2201", "sources": ["*ഖിസ്സത്ത് ശകർവതി ഫർമാദ്*, ബ്രിട്ടീഷ് ലൈബ്രറി, ഇന്ത്യാ ഓഫീസ് ശേഖരം, MS Islamic 2807d, ഫോളിയോ 81a-104a; 1853-ലെ ഒരു പകർപ്പും ഉണ്ട്.", "Yohanan Friedmann, \"Qissat Shakarwati Farmad: A Tradition Concerning the Introduction of Islam to Malabar\", *Israel Oriental Studies* 5 (1975), 233-258.", "Scott Kugle, Roxani Eleni Margariti, \"Narrating Community: the Qissat Shakarwati Farmad and Accounts of Origin in Kerala and around the Indian Ocean\", *Journal of the Economic and Social History of the Orient* 60 (2017), 337-380.", "Sebastian R. Prange, *Monsoon Islam: Trade and Faith on the Medieval Malabar Coast* (Cambridge University Press, 2018), അധ്യായം 2 (The Mosque) ഒപ്പം അധ്യായം 3 (The Palace).", "സൈനുദ്ദീൻ മഖ്ദൂം, *തുഹ്ഫത്തുൽ മുജാഹിദീൻ*, ഇംഗ്ലീഷ് പരിഭാഷ S. M. H. Nainar (1942), രണ്ടാം ഭാഗം.", "Yohanan Alemanno, *ലിഖ്വൂത്തീം* കുറിപ്പുകൾ (ഫ്ലോറൻസ്, 1490-1504); ഇതിനെക്കുറിച്ച് F. Lelli (2011), കൂടാതെ ഗ്ലാസ്ഗോ സർവകലാശാലയുടെ HiMuJe Malabar പദ്ധതിയുടെ ഉറവിട പട്ടിക.", "M. G. S. Narayanan, *Perumals of Kerala*, മടായി പള്ളിയിലെ ലിഖിതത്തെക്കുറിച്ച്."]}
 ---
 കേരളത്തിൽ ഇസ്‌ലാം മതം എത്തിയത് എങ്ങനെയാണ്? ഈ ചോദ്യത്തിന് നമ്മൾ കേട്ടുശീലിച്ച ഒരു മറുപടിയുണ്ട്. ചേരമാൻ പെരുമാളും മാലിക് ഇബ്നു ദിനാറും കഥയാണ്. ഏറ്റവും പ്രചാരമുള്ള കഥയാണത്. ഇതൊരു പഴയ കഥയാണ് എന്ന് നമുക്കറിയാം. പല ഭാഷകളിൽ പല രൂപത്തിൽ ഈ കഥ പറയപ്പെട്ടിട്ടുണ്ട്. പക്ഷേ അതിൽ പറയുന്ന സംഭവം ഏഴാം നൂറ്റാണ്ടിൽ നടന്നു എന്നതിന് സമകാലികമായ ഒരു തെളിവുമില്ല. ഈ പേജ് കഥ പറയുന്നതിനൊപ്പം അതിന്റെ ഉറവിടങ്ങളും പരിധികളും വ്യക്തമാക്കുന്നു.
 
@@ -72,3 +72,13 @@
 6. Yohanan Alemanno, ലിഖ്വൂത്തീം കുറിപ്പുകൾ (ഫ്ലോറൻസ്, 1490-1504); ഇതിനെക്കുറിച്ച് F. Lelli (2011), ഒപ്പം ഗ്ലാസ്ഗോ സർവകലാശാലയുടെ HiMuJe Malabar പദ്ധതിയുടെ ഉറവിട പട്ടിക.
 
 7. M. G. S. Narayanan, Perumals of Kerala, മടായി പള്ളിയിലെ ലിഖിതത്തെക്കുറിച്ച്.
+
+:::refs
+- *ഖിസ്സത്ത് ശകർവതി ഫർമാദ്*, ബ്രിട്ടീഷ് ലൈബ്രറി, ഇന്ത്യാ ഓഫീസ് ശേഖരം, MS Islamic 2807d, ഫോളിയോ 81a-104a; 1853-ലെ ഒരു പകർപ്പും ഉണ്ട്.
+- Yohanan Friedmann, "Qissat Shakarwati Farmad: A Tradition Concerning the Introduction of Islam to Malabar", *Israel Oriental Studies* 5 (1975), 233-258.
+- Scott Kugle, Roxani Eleni Margariti, "Narrating Community: the Qissat Shakarwati Farmad and Accounts of Origin in Kerala and around the Indian Ocean", *Journal of the Economic and Social History of the Orient* 60 (2017), 337-380.
+- Sebastian R. Prange, *Monsoon Islam: Trade and Faith on the Medieval Malabar Coast* (Cambridge University Press, 2018), അധ്യായം 2 (The Mosque) ഒപ്പം അധ്യായം 3 (The Palace).
+- സൈനുദ്ദീൻ മഖ്ദൂം, *തുഹ്ഫത്തുൽ മുജാഹിദീൻ*, ഇംഗ്ലീഷ് പരിഭാഷ S. M. H. Nainar (1942), രണ്ടാം ഭാഗം.
+- Yohanan Alemanno, *ലിഖ്വൂത്തീം* കുറിപ്പുകൾ (ഫ്ലോറൻസ്, 1490-1504); ഇതിനെക്കുറിച്ച് F. Lelli (2011), കൂടാതെ ഗ്ലാസ്ഗോ സർവകലാശാലയുടെ HiMuJe Malabar പദ്ധതിയുടെ ഉറവിട പട്ടിക.
+- M. G. S. Narayanan, *Perumals of Kerala*, മടായി പള്ളിയിലെ ലിഖിതത്തെക്കുറിച്ച്.
+:::

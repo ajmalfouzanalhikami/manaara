@@ -1,5 +1,5 @@
 ---
-{"title":"സിന്ധ്: ഇന്ത്യയിലേക്കുള്ള കവാടം തുറന്ന കഥ","slug":"sindh-muhammad-ibn-qasim","desc":"ഇന്നത്തെ പാകിസ്താനിലെ സിന്ധ് പ്രവിശ്യയിലേക്ക് ഉമവി സാമ്രാജ്യത്തിന്റെ ഒരു സൈന്യം 711-712-ൽ കടന്നുകയറി.","seoTitle":"സിന്ധ്: ഇന്ത്യയിലേക്കുള്ള കവാടം തുറന്ന കഥ","era":"india","order":"1","updated":"2026-12-30","approved":true,"approvedAt":"2026-12-30","review":"pending","approvedHash":"491a879460821c20"}
+{"title": "സിന്ധ്: ഇന്ത്യയിലേക്കുള്ള കവാടം തുറന്ന കഥ", "slug": "sindh-muhammad-ibn-qasim", "desc": "ഇന്നത്തെ പാകിസ്താനിലെ സിന്ധ് പ്രവിശ്യയിലേക്ക് ഉമവി സാമ്രാജ്യത്തിന്റെ ഒരു സൈന്യം 711-712-ൽ കടന്നുകയറി.", "seoTitle": "സിന്ധ്: ഇന്ത്യയിലേക്കുള്ള കവാടം തുറന്ന കഥ", "era": "india", "order": "1", "updated": "2026-12-30", "approved": true, "approvedAt": "2026-12-30", "review": "pending", "approvedHash": "491a879460821c20", "sources": ["അൽ ബലാദുരി, *ഫുതൂഹുൽ ബുൽദാൻ*, സിന്ധ് അധ്യായം; ഇംഗ്ലീഷ് പരിഭാഷ H. M. Elliot, *The History of India as told by its own Historians*, വോള്യം I (1867).", "അലി കൂഫി, *ചച്നാമ*, ഇംഗ്ലീഷ് പരിഭാഷ Mirza Kalichbeg Fredunbeg (1900).", "Manan Ahmed Asif, *A Book of Conquest: The Chachnama and Muslim Origins in South Asia* (Harvard University Press, 2016).", "J. Hämeen-Anttila, *A Book of Conquest* എന്ന ഗ്രന്ഥത്തിന്റെ സമീക്ഷ (2018).", "Derryl N. MacLean, *Religion and Society in Arab Sind* (Brill, 1989)."]}
 ---
 ഇന്നത്തെ പാകിസ്താനിലെ സിന്ധ് പ്രവിശ്യയിലേക്ക് ഉമവി സാമ്രാജ്യത്തിന്റെ ഒരു സൈന്യം 711-712-ൽ കടന്നുകയറി.
 
@@ -136,3 +136,11 @@
 4. J. Hämeen-Anttila, A Book of Conquest എന്ന ഗ്രന്ഥത്തിന്റെ സമീക്ഷ (2018).
 
 5. Derryl N. MacLean, Religion and Society in Arab Sind (Brill, 1989).
+
+:::refs
+- അൽ ബലാദുരി, *ഫുതൂഹുൽ ബുൽദാൻ*, സിന്ധ് അധ്യായം; ഇംഗ്ലീഷ് പരിഭാഷ H. M. Elliot, *The History of India as told by its own Historians*, വോള്യം I (1867).
+- അലി കൂഫി, *ചച്നാമ*, ഇംഗ്ലീഷ് പരിഭാഷ Mirza Kalichbeg Fredunbeg (1900).
+- Manan Ahmed Asif, *A Book of Conquest: The Chachnama and Muslim Origins in South Asia* (Harvard University Press, 2016).
+- J. Hämeen-Anttila, *A Book of Conquest* എന്ന ഗ്രന്ഥത്തിന്റെ സമീക്ഷ (2018).
+- Derryl N. MacLean, *Religion and Society in Arab Sind* (Brill, 1989).
+:::
