@@ -2968,6 +2968,13 @@
     "status": "unowned",
     "note": "origin: b10204dd (migration commit, 28 Dec 2026); no earlier history in this repo. not opened."
    }
+  ],
+  "sthree/sahabiyat-dawa": [
+   {
+    "ref": "ഖുർആൻ 16:125",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
