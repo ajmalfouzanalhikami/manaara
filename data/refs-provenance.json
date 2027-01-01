@@ -2417,6 +2417,266 @@
      "edition": "sunnah.com: അബൂദാവൂദ് 2149, കിതാബുന്നികാഹ് (ബുക്ക് 12, ഹദീസ് 104), ബുറൈദ ഇബ്നുൽ ഹസീബിൽ നിന്ന്; ഗ്രേഡ്: ഹസൻ (അൽ-ബാനി)"
     }
    }
+  ],
+  "adisthanangal/granthangal": [
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:3",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:4",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:46",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:48",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അല്‍-അഅ്‌ലാ 87:18",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അല്‍-അഅ്‌ലാ 87:19",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-അൻകബൂത് 29:48",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അശ്ശൂറാ 42:52",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "adisthanangal/iman": [
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:136",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-അൻആം 6:82",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "adisthanangal/islam-enthu": [
+   {
+    "ref": "ഖുർആൻ അന്നഹ്ൽ 16:36",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:19",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "adisthanangal/malakukal": [
+   {
+    "ref": "ഖുർആൻ ഫാത്വിർ 35:1",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:285",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ഹിജ്ർ 15:27",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ജിന്ന് 72:1",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "adisthanangal/puthiya-muslim": [
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:185",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:28",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-മുംതഹിന 60:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ഫുർഖാൻ 25:70",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അലംനശ്‌റഹ്‌ 94:5",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അലംനശ്‌റഹ്‌ 94:6",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/sthree-adhikaram": [
+   {
+    "ref": "ഖുർആൻ അൽ-മുംതഹിന 60:12",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൻ-നംൽ 27:23",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/sthree-adikkal": [
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:34",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/sthree-krishi": [
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:223",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:19",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/sthree-sakshi": [
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:282",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/sthree-vivaham": [
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:229",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:231",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "marupadi/sthree-yathra": [
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:34",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mathangal/buddhism": [
+   {
+    "ref": "ഖുർആൻ അന്നഹ്ൽ 16:36",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mathangal/cristhumatam": [
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:59",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അന്നിസാഅ് 4:171",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-മാഇദ 5:82",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അസ്-സ്വഫ്ഫ് 61:6",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mathangal/hindumatham": [
+   {
+    "ref": "ഖുർആൻ അൽ-ഇഖ്ലാസ് 112:1",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ഇഖ്ലാസ് 112:2",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:256",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-കാഫിറൂൻ 109:6",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-അൻആം 6:108",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-മുംതഹിന 60:8",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
+  ],
+  "mathangal/yahoodam": [
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:3",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:40",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ അൽ-ബഖറ 2:83",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   },
+   {
+    "ref": "ഖുർആൻ ആലു ഇംറാൻ 3:199",
+    "brief": "brief-quran-text.md",
+    "status": "confirmed"
+   }
   ]
  }
 }
