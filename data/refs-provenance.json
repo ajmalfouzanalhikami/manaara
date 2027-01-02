@@ -325,12 +325,22 @@
       {
         "ref": "സ്വഹീഹുൽ ബുഖാരി",
         "brief": "",
-        "status": "unowned"
+        "status": "confirmed",
+        "verification": {
+          "desk": "Manaara source desk",
+          "date": "2027-01-02",
+          "edition": "sunnah.com: സ്വഹീഹുൽ ബുഖാരി 7352, കിതാബുൽ അഹ്കാം (അംറുബ്നുൽ ആസ്)"
+        }
       },
       {
         "ref": "സ്വഹീഹ് മുസ്‌ലിം.",
         "brief": "",
-        "status": "unowned"
+        "status": "confirmed",
+        "verification": {
+          "desk": "Manaara source desk",
+          "date": "2027-01-02",
+          "edition": "sunnah.com: സ്വഹീഹ് മുസ്‌ലിം 1716, കിതാബുൽ അഖ്ദിയ (അംറുബ്നുൽ ആസ്)"
+        }
       },
       {
         "ref": "അംറുബ്നുൽ ആസിൽ നിന്ന്: അബൂ ദാവൂദ് 3574 (കിതാബുൽ അഖ്ദിയ); അബൂ ഹുറൈറയിൽ നിന്ന്: ഇബ്നു ഹിബ്ബാൻ 5060 (കിതാബുൽ ഖദാഅ്). ഒരേ പാഠം, രണ്ട് പ്രയോക്താക്കൾ.",
