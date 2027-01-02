@@ -269,7 +269,47 @@
     ],
     "sthree/social-media-suraksha": [
       {
-        "ref": "ഖുർആൻ അൽ-ഹുജുറാത്ത് 49:6, 49:12",
+        "ref": "സ്വഹീഹ് മുസ്‌ലിം 2589 (ഗീബത്ത്: ഇഷ്ടപ്പെടാത്തത് പറയൽ)",
+        "brief": "",
+        "status": "confirmed",
+        "verification": {
+          "desk": "Manaara source desk",
+          "date": "2027-01-02",
+          "edition": "sunnah.com: സ്വഹീഹ് മുസ്‌ലിം 2589, ഗീബത്തിന്റെ നിർവചനം (അബൂ ഹുറൈറ)"
+        }
+      },
+      {
+        "ref": "സ്വഹീഹ് മുസ്‌ലിം 2699 (ഒരു മുസ്‌ലിമിന്റെ കുറവ് മറയ്ക്കൽ)",
+        "brief": "",
+        "status": "confirmed",
+        "verification": {
+          "desk": "Manaara source desk",
+          "date": "2027-01-02",
+          "edition": "sunnah.com: സ്വഹീഹ് മുസ്‌ലിം 2699 (അബൂ ഹുറൈറ)"
+        }
+      },
+      {
+        "ref": "സ്വഹീഹ് മുസ്‌ലിം 1437 (ദമ്പതികളുടെ രഹസ്യം)",
+        "brief": "",
+        "status": "confirmed",
+        "verification": {
+          "desk": "Manaara source desk",
+          "date": "2027-01-02",
+          "edition": "sunnah.com: സ്വഹീഹ് മുസ്‌ലിം 1437 (അബൂ സഈദ് അൽ-ഖുദ്‌രി)"
+        }
+      },
+      {
+        "ref": "സ്വഹീഹുൽ ബുഖാരി 6412 (ആരോഗ്യവും ഒഴിവുസമയവും)",
+        "brief": "",
+        "status": "confirmed",
+        "verification": {
+          "desk": "Manaara source desk",
+          "date": "2027-01-02",
+          "edition": "sunnah.com: സ്വഹീഹുൽ ബുഖാരി 6412 (ഇബ്നു അബ്ബാസ്)"
+        }
+      },
+      {
+        "ref": "ഖുർആൻ: അൽ-ഹുജുറാത്ത് 49:6, 49:12",
         "brief": "brief-quran-text.md",
         "status": "confirmed"
       }
