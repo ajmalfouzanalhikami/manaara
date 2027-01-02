@@ -29,7 +29,8 @@ import json, os, re, sys
 
 # Collections whose text we hold, keyed by the prefix data/hadith.json uses.
 HELD = {'b': 'സ്വഹീഹുൽ ബുഖാരി', 'm': 'സ്വഹീഹു മുസ്‌ലിം',
-        'ad': 'സുനൻ അബൂ ദാവൂദ്', 'im': 'സുനൻ ഇബ്നു മാജ'}
+        'ad': 'സുനൻ അബൂ ദാവൂദ്', 'im': 'സുനൻ ഇബ്നു മാജ',
+        't': 'ജാമിഉ തിർമിദി', 'n': 'സുനൻ നസാഈ'}
 
 # Name -> prefix. Order matters: the longer/more specific names first, so
 # "അബൂ ദാവൂദ്" is not read as "ദാവൂദ്" twice and "ഇബ്നു മാജ" is not lost.
@@ -37,7 +38,10 @@ NAMES = [
     ('അബൂ ദാവൂദ്', 'ad'), ('അബൂദാവൂദ്', 'ad'), ('ദാവൂദ്', 'ad'),
     ('ഇബ്നു മാജ', 'im'), ('ഇബ്നുമാജ', 'im'),
     ('ബുഖാരി', 'b'),
-    ('മുസ്‌ലിം', 'm'), ('മുസ്ലിം', 'm'),
+    # "മുസ്ലിം" on its own is the community far more often than the book
+    # ("മുസ്ലിം സാക്ഷരത 89.4%"), so only the qualified forms count as a citation.
+    ('സ്വഹീഹുൽ മുസ്‌ലിം', 'm'), ('സ്വഹീഹു മുസ്‌ലിം', 'm'), ('സ്വഹീഹ് മുസ്‌ലിം', 'm'),
+    ('സഹീഹ് മുസ്‌ലിം', 'm'), ('സ്വഹീഹുൽ മുസ്ലിം', 'm'), ('സ്വഹീഹ് മുസ്ലിം', 'm'),
     ('തിർമിദി', 't'), ('തിർമുദി', 't'),
     ('നസാഈ', 'n'), ('നസായി', 'n'),
     ('മുസ്‌നദ് അഹ്‌മദ്', 'a'), ('അഹ്‌മദ്', 'a'),
@@ -68,7 +72,9 @@ def citations(line):
         name = m.group(0)
         prefix = PREFIX_OF[name]
         tail = line[m.end():m.end() + 60]
-        nums = re.findall(r'(?<![\d:])(\d{1,5})(?![\d:])', tail.split(';')[0])
+        # a decimal ("89.4%") is a statistic, not a hadith number
+        tail = re.sub(r'\d+\.\d+', ' ', tail)
+        nums = re.findall(r'(?<![\d:])(\d{1,5})(?![\d:.])', tail.split(';')[0])
         num = nums[0] if nums else None
         key = (prefix, num)
         if key in seen:
@@ -119,7 +125,7 @@ def main():
                 if prefix not in HELD:
                     totals['untestable'] += 1
                     detail.append({'page': slug, 'section': section, 'collection': name,
-                                   'number': num, 'outcome': 'untestable', 'line': line[:120]})
+                                   'prefix': prefix, 'number': num, 'outcome': 'untestable', 'line': line[:120]})
                     continue
                 key = prefix + num
                 if key in held:
@@ -127,7 +133,7 @@ def main():
                 else:
                     totals['unresolved'] += 1
                     detail.append({'page': slug, 'section': section, 'collection': name,
-                                   'number': num, 'outcome': 'unresolved', 'line': line[:120]})
+                                   'prefix': prefix, 'number': num, 'outcome': 'unresolved', 'line': line[:120]})
                 pages_touched.add(slug)
     if as_json:
         print(json.dumps({'totals': totals, 'detail': detail}, ensure_ascii=False, indent=1))
