@@ -129,7 +129,7 @@ def main():
     if '--write' in args:
         data = json.load(open(os.path.join(REPO, 'data/hadith.json'), encoding='utf-8'))
         for k, v in entries.items():
-            data.setdefault(k, {kk: vv for kk, vv in v.items() if kk != 'arabicnumber'})
+            data.setdefault(k, v)
         with open(os.path.join(REPO, 'data/hadith.json'), 'w', encoding='utf-8') as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)
             fh.write('\n')
