@@ -1,5 +1,5 @@
 ---
-{"title":"മരണം ഓർക്കുക","seoTitle":"മരണം ഓർക്കുക: എന്തിന്, എങ്ങനെ | മനാറ","desc":"മരണം ഓർക്കുന്നത് ദുഃഖത്തിനല്ല, തയ്യാറെടുപ്പിനാണ്: കടം, ക്ഷമ, അവകാശങ്ങൾ. വചനവും ഹദീസും സഹിതം.","slug":"maranam-orkkuka","updated":"2026-12-29","sources":["1. \u0d16\u0d41\u0d7c\u0d06\u0d7b: \u0d06\u0d32\u0d41 \u0d07\u0d02\u0d31\u0d3e\u0d7b 3:185.","2. \u0d39\u0d26\u0d40\u0d38\u0d4d: \u0d05\u0d2c\u0d42 \u0d39\u0d41\u0d31\u0d48\u0d31 (\u0d31); \u0d17\u0d4d\u0d30\u0d47\u0d21\u0d3f\u0d02\u0d17\u0d4d \u0d38\u0d4d\u0d35\u0d39\u0d40\u0d39\u0d4d (\u0d05\u0d7d-\u0d05\u0d7d\u0d2c\u0d3e\u0d28\u0d3f, \u0d07\u0d7c\u0d35\u0d3e\u0d09\u0d7d \u0d17\u0d32\u0d40\u0d7d 682).","3. \u0d2e\u0d30\u0d23\u0d35\u0d40\u0d1f\u0d4d\u0d1f\u0d3f\u0d32\u0d46 \u0d2e\u0d30\u0d4d\u0d2f\u0d3e\u0d26: \u0d2e\u0d30\u0d23\u0d35\u0d40\u0d1f\u0d4d\u0d1f\u0d3f\u0d32\u0d46 \u0d2e\u0d30\u0d4d\u0d2f\u0d3e\u0d26 \u0d0e\u0d28\u0d4d\u0d28 \u0d2a\u0d47\u0d1c\u0d4d; \u0d24\u0d3f\u0d30\u0d41\u0d24\u0d4d\u0d24\u0d7d: \u0d24\u0d57\u0d2c \u0d0e\u0d28\u0d4d\u0d28 \u0d2a\u0d47\u0d1c\u0d4d."],"related":["maranaveettile-maryada","tawba","muhasaba"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"c62709708526c71c"}
+{"title":"മരണം ഓർക്കുക","seoTitle":"മരണം ഓർക്കുക: എന്തിന്, എങ്ങനെ | മനാറ","desc":"മരണം ഓർക്കുന്നത് ദുഃഖത്തിനല്ല, തയ്യാറെടുപ്പിനാണ്: കടം, ക്ഷമ, അവകാശങ്ങൾ. വചനവും ഹദീസും സഹിതം.","slug":"maranam-orkkuka","updated":"2026-12-29","sources":["1. \u0d16\u0d41\u0d7c\u0d06\u0d7b: \u0d06\u0d32\u0d41 \u0d07\u0d02\u0d31\u0d3e\u0d7b 3:185.","2. \u0d39\u0d26\u0d40\u0d38\u0d4d: \u0d05\u0d2c\u0d42 \u0d39\u0d41\u0d31\u0d48\u0d31 (\u0d31); \u0d17\u0d4d\u0d30\u0d47\u0d21\u0d3f\u0d02\u0d17\u0d4d \u0d38\u0d4d\u0d35\u0d39\u0d40\u0d39\u0d4d (\u0d05\u0d7d-\u0d2c\u0d3e\u0d28\u0d3f, \u0d07\u0d7c\u0d35\u0d3e\u0d09\u0d7d \u0d17\u0d32\u0d40\u0d7d 682).","3. \u0d2e\u0d30\u0d23\u0d35\u0d40\u0d1f\u0d4d\u0d1f\u0d3f\u0d32\u0d46 \u0d2e\u0d30\u0d4d\u0d2f\u0d3e\u0d26: \u0d2e\u0d30\u0d23\u0d35\u0d40\u0d1f\u0d4d\u0d1f\u0d3f\u0d32\u0d46 \u0d2e\u0d30\u0d4d\u0d2f\u0d3e\u0d26 \u0d0e\u0d28\u0d4d\u0d28 \u0d2a\u0d47\u0d1c\u0d4d; \u0d24\u0d3f\u0d30\u0d41\u0d24\u0d4d\u0d24\u0d7d: \u0d24\u0d57\u0d2c \u0d0e\u0d28\u0d4d\u0d28 \u0d2a\u0d47\u0d1c\u0d4d."],"related":["maranaveettile-maryada","tawba","muhasaba"],"approved":true,"approvedAt":"2026-12-29","review":"pending","approvedHash":"c62709708526c71c"}
 ---
 :::answer
 മരണം ഓർക്കുന്നത് ദുഃഖിച്ചിരിക്കാനല്ല; തയ്യാറെടുപ്പിനാണ്. കടം വീട്ടൽ, മാപ്പ് ചോദിക്കൽ, അവകാശങ്ങൾ തിരികെ കൊടുക്കൽ എന്നിവയാണ് ഒരാളെ മരണത്തിന് തയ്യാറാക്കുന്നത്. മരണം ഒരു അപകടമല്ല; ഒരു കവാടമാണ്.
@@ -22,7 +22,7 @@
 
 അബൂ ഹുറൈറ (റ) ൽ നിന്ന്: നബി ﷺ പറഞ്ഞു, "ആസ്വാദനങ്ങളെ മുറിച്ചുകളയുന്നതിനെ ധാരാളമായി ഓർക്കുക"; അതായത് മരണത്തെ.
 
-ഗ്രേഡിംഗ്: സ്വഹീഹ് (അൽ-അൽബാനി, ഇർവാഉൽ ഗലീൽ 682).
+ഗ്രേഡിംഗ്: സ്വഹീഹ് (അൽ-ബാനി, ഇർവാഉൽ ഗലീൽ 682).
 
 ## എന്തുകൊണ്ട്
 
@@ -47,7 +47,7 @@
 
 :::refs
 - 1. ഖുർആൻ: ആലു ഇംറാൻ 3:185.
-- 2. ഹദീസ്: അബൂ ഹുറൈറ (റ); ഗ്രേഡിംഗ് സ്വഹീഹ് (അൽ-അൽബാനി, ഇർവാഉൽ ഗലീൽ 682).
+- 2. ഹദീസ്: അബൂ ഹുറൈറ (റ); ഗ്രേഡിംഗ് സ്വഹീഹ് (അൽ-ബാനി, ഇർവാഉൽ ഗലീൽ 682).
 - 3. മരണവീട്ടിലെ മര്യാദ: മരണവീട്ടിലെ മര്യാദ എന്ന പേജ്; തിരുത്തൽ: തൗബ എന്ന പേജ്.
 :::
 
