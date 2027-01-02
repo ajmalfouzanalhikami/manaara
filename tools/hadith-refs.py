@@ -74,6 +74,8 @@ def citations(line):
         tail = line[m.end():m.end() + 60]
         # a decimal ("89.4%") is a statistic, not a hadith number
         tail = re.sub(r'\d+\.\d+', ' ', tail)
+        # a volume/page pair ("1/14", "9/54") is a book citation, not a hadith number
+        tail = re.sub(r'\d{1,5}\s*/\s*\d{1,5}', ' ', tail)
         nums = re.findall(r'(?<![\d:])(\d{1,5})(?![\d:.])', tail.split(';')[0])
         num = nums[0] if nums else None
         key = (prefix, num)
